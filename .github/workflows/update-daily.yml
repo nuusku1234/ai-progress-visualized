@@ -1,0 +1,73 @@
+# Daily: trend data from METR, Epoch AI and the Arena leaderboard.
+# Same failure rules as the hourly job. Also keeps the scheduled workflows switched on (see the last step).
+name: Update data (daily)
+
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      actions: write
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+      failed: ${{ steps.fetch.outputs.failed }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci --omit=dev
+      - id: fetch
+        name: Fetch daily sources
+        run: |
+          if node scripts/run-jobs.mjs daily; then echo "failed=false" >> "$GITHUB_OUTPUT"; else echo "failed=true" >> "$GITHUB_OUTPUT"; fi
+      - id: commit
+        name: Commit data if it changed
+        run: bash scripts/commit-data.sh "Update daily data"
+      # GitHub switches off scheduled workflows in public repos after 60 days without "repository activity".
+      # Its docs do not say whether commits made by this bot count. As a safety net, re-enable the
+      # scheduled workflows every day (harmless when they are already on). Unproven until day 60.
+      - name: Keep scheduled workflows enabled
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for wf in update-hourly.yml update-daily.yml weekly-milestones.yml; do
+            gh workflow enable "$wf" --repo "$GITHUB_REPOSITORY" && echo "enabled $wf"
+          done
+
+  deploy:
+    needs: update
+    if: ${{ !cancelled() && needs.update.outputs.changed == 'true' }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy.yml
+
+  report:
+    needs: [update, deploy]
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fail if a source failed
+        if: ${{ needs.update.outputs.failed == 'true' || needs.update.result == 'failure' || needs.deploy.result == 'failure' }}
+        run: |
+          echo "At least one data source failed. Its card shows a stale badge. See the 'update' job summary for which one."
+          exit 1

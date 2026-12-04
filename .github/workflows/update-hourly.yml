@@ -1,0 +1,65 @@
+# Hourly: news feed, lab blogs, arXiv counts and Metaculus forecasts.
+# A failing source keeps its last good data (marked stale); the others still update and deploy.
+# If any source failed, the last job fails so GitHub emails the owner.
+name: Update data (hourly)
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+      failed: ${{ steps.fetch.outputs.failed }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci --omit=dev
+      - id: fetch
+        name: Fetch hourly sources
+        env:
+          # Optional. When the secret is missing, Metaculus cards show "needs token".
+          METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}
+        run: |
+          if node scripts/run-jobs.mjs hourly; then echo "failed=false" >> "$GITHUB_OUTPUT"; else echo "failed=true" >> "$GITHUB_OUTPUT"; fi
+      - id: commit
+        name: Commit data if it changed
+        run: bash scripts/commit-data.sh "Update hourly data"
+
+  deploy:
+    needs: update
+    if: ${{ !cancelled() && needs.update.outputs.changed == 'true' }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy.yml
+
+  report:
+    needs: [update, deploy]
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fail if a source failed
+        if: ${{ needs.update.outputs.failed == 'true' || needs.update.result == 'failure' || needs.deploy.result == 'failure' }}
+        run: |
+          echo "At least one data source failed. Its card shows a stale badge. See the 'update' job summary for which one."
+          exit 1

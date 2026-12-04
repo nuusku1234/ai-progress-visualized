@@ -7,7 +7,19 @@
   "engines": {
     "node": ">=22"
   },
-  "scripts": {},
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\"",
+    "data:hourly": "node scripts/run-jobs.mjs hourly",
+    "data:daily": "node scripts/run-jobs.mjs daily",
+    "data:all": "node scripts/run-jobs.mjs all",
+    "data:fixtures": "node scripts/run-jobs.mjs all --fixtures",
+    "build": "node scripts/build.mjs",
+    "build:fixtures": "node scripts/run-jobs.mjs all --fixtures && node scripts/build.mjs --data tmp/fixture-data",
+    "serve": "node scripts/serve.mjs 4173 dist",
+    "bot:dry-run": "node scripts/milestone-bot.mjs --dry-run",
+    "check:links": "node scripts/check-links.mjs",
+    "check:browser": "node scripts/browser-check.mjs"
+  },
   "dependencies": {
     "ajv": "8.20.0",
     "csv-parse": "7.0.3",
