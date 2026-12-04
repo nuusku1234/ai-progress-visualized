@@ -1,5 +1,6 @@
 // Runs a group of sources, then the derive step.
-//   node scripts/run-jobs.mjs hourly|daily|all [--fixtures] [--out dir]
+//   node scripts/run-jobs.mjs hourly|daily|all [--fixtures] [--out dir] [--break <source name>]
+// --break is for the failure drill only: that one source fails as if its site were down.
 // A failing source never stops the others. The exit code is 1 if any source failed,
 // so the GitHub Actions run is marked failed and GitHub emails the owner.
 import fs from 'node:fs';
@@ -26,7 +27,8 @@ export async function runGroup(group, args, opts = {}) {
   const sources = GROUPS[group];
   if (!sources) throw new Error(`Unknown group "${group}". Use: ${Object.keys(GROUPS).join(', ')}`);
   const results = [];
-  for (const src of sources) {
+  for (const s of sources) {
+    const src = args.break === s.name ? { ...s, getRaw: async () => { throw new Error(`failure drill: ${s.name} made to fail on purpose`); } } : s;
     try {
       results.push(...(await runSource(src, args, opts)));
     } catch (e) {

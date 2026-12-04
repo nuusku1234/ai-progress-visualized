@@ -18,6 +18,7 @@ export function parseArgs(argv = process.argv.slice(2)) {
     else if (a === '--dry-run') args.dryRun = true;
     else if (a === '--stub-model') args.stubModel = true;
     else if (a === '--out') args.out = argv[++i];
+    else if (a === '--break') args.break = argv[++i]; // failure drill: make this source fail on purpose
     else args.rest.push(a);
   }
   // Fixture runs never overwrite the real data folder unless --out says so.

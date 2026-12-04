@@ -79,7 +79,7 @@ function renderMeta(card, ds) {
   if (ds && ds.status !== 'needs-token' && isStale(ds)) {
     card.classList.add('is-stale');
     const why = ds.status === 'stale' || ds.status === 'error' ? ds.note : `Last update was ${timeAgo(ds.fetchedAt, NOW)}, later than expected.`;
-    if (meta && why) meta.insertAdjacentHTML('beforeend', `<p class="stale-note">${esc(why)}${ds.data ? ' Showing the last good data.' : ''}</p>`);
+    if (meta && why) meta.insertAdjacentHTML('beforeend', `<p class="stale-note">${esc(/[.!?]$/.test(why.trim()) ? why.trim() : why.trim() + '.')}${ds.data ? ' Showing the last good data.' : ''}</p>`);
   }
 }
 
