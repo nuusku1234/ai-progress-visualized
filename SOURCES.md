@@ -7,7 +7,8 @@ User-Agent for all requests: `ai-progress-now/1.0 (static open-source dashboard;
 
 | Source | URL fetched | Used for | License / terms | Source updates | Our fetch | Status |
 |---|---|---|---|---|---|---|
-| METR time horizons | https://metr.org/time-horizons/ (finds newest `/assets/benchmark_results_X_Y.yaml`) | D1 time-horizon chart, ticker, meter | CC BY 4.0, "please attribute to METR" (stated on the page) | When METR measures new models (last: model dated 2026-04-07) | Daily, 2 requests | ok |
+| METR Q4 2026 capability update (newest series, TH1.1 + TH2) | https://metr.org/assets/images/q4-2026-capability-update/cad6b5d98261f80c.json (the "Download data (JSON)" file of Figure 10 in https://metr.org/blog/2026-11-20-q4-2026-capability-update/) | D1 trend line, task-length ticker, meter | No license stated on the post; we attribute METR and link the post. (METR's time-horizons page data is CC BY 4.0.) | Quarterly capability updates (this one 2026-11-20; newest model GPT-6 Astra, released 2026-09-03) | Daily, 1 request | ok (added in fix run 1) |
+| METR time horizons (earlier series, Time Horizon 1.1 and 1.0) | https://metr.org/time-horizons/ (finds newest `/assets/benchmark_results_X_Y.yaml`) | D1 chart, drawn as a separate series, not in the trend | CC BY 4.0, "please attribute to METR" (stated on the page) | Page says "no longer actively updated" (last updated 2026-09-08; newest model dated 2026-04-07) | Daily, 2 requests | ok |
 | Epoch AI benchmark hub | https://epoch.ai/data/benchmark_data.zip | D2 ECI chart, D4 benchmark race, N2 lab models, meter | CC BY 4.0 (README in the zip; cite Epoch AI) | Several times a week | Daily, 1 request | ok |
 | Epoch AI notable models | https://epoch.ai/data/notable_ai_models.csv | D3 training compute, N2 lab models | CC BY 4.0 | Weekly or more | Daily, 1 request | ok |
 | Epoch AI data centers | https://epoch.ai/data/data_centers/data_centers.zip | D5 largest data centers | CC BY 4.0 | Monthly or more | Daily, 1 request | ok |
@@ -40,7 +41,8 @@ Their models still appear in N2 through Epoch's lists.
 | GitHub Models (milestone bot summaries) | Retired 2026-07-30 (GitHub docs). Bot works without it. |
 | Microsoft AI blog feed | Feed returns HTTP 410 (gone). |
 | Qwen blog feed | Last post 2025; not current. |
-| METR GitHub repository | Only raw run logs; the published YAML on metr.org is the documented source. |
+| METR GitHub repository (github.com/METR/eval-analysis-public) | Analysis code and report configs only; last change 2026-03-06 (Time Horizon 1.1). No TH2 data. Checked 2026-12-04 (fix run 1). |
+| Epoch AI's METR mirror (`metr_time_horizons_external.csv` in Epoch's benchmark zip) | Same Time Horizon 1.1 data as METR's YAML (newest model dated 2026-04-07); no TH2 values. Checked 2026-12-04 (fix run 1). |
 | Epoch's SWE-bench Verified data | Last evaluation April 2026. |
 | Anthropic, Meta, xAI, DeepSeek RSS | No working feed (404 or HTML). No scraping. |
 

@@ -1,0 +1,262 @@
+{
+  "viewports": {
+    "phone-390": {
+      "consoleErrors": [],
+      "horizontalOverflowPx": 0,
+      "hosts": [
+        "localhost:4180"
+      ],
+      "requests": 22,
+      "transferredKB": 306,
+      "cookies": 0,
+      "storageKeys": [
+        "ai-progress-now.lastVisit.v1"
+      ]
+    },
+    "desktop-1440": {
+      "consoleErrors": [],
+      "horizontalOverflowPx": 0,
+      "hosts": [
+        "localhost:4180"
+      ],
+      "requests": 22,
+      "transferredKB": 306,
+      "cookies": 0,
+      "storageKeys": [
+        "ai-progress-now.lastVisit.v1"
+      ]
+    }
+  },
+  "sinceLastVisit": "Since your last visit 2 days ago: 3 new stories, 2 updated numbers, 1 new milestone.",
+  "tickers": {
+    "fresh": {
+      "clock": "2026-11-20T12:00:00Z",
+      "modes": {
+        "horizon": {
+          "mode": "ticking",
+          "value": "66 h 03 min 16.654 s",
+          "tag": "trend estimate",
+          "line": "Last measured: 40 h (GPT-6 Astra, released Sep 3, 2026, METR TH1.1 + TH2 tasks). Doubling every 110 days.",
+          "estimate": null
+        },
+        "compute": {
+          "mode": "ticking",
+          "value": "1.31370352 × 10²⁷ FLOP",
+          "tag": "trend estimate",
+          "line": "Last measured: 9.4 × 10²⁶ FLOP (GPT-6 Astra, Sep 3, 2026). Growing about 4.7× a year.",
+          "estimate": null
+        },
+        "eci": {
+          "mode": "ticking",
+          "value": "173.404273",
+          "tag": "trend estimate",
+          "line": "Last measured: 172.9 (Claude Fable 5.2, Nov 9, 2026). Rising about 17 points a year.",
+          "estimate": null
+        }
+      },
+      "consoleErrors": []
+    },
+    "old": {
+      "clock": "now",
+      "modes": {
+        "horizon": {
+          "mode": "held",
+          "value": "40 h",
+          "tag": "last measured, Sep 3, 2026",
+          "line": "GPT-6 Astra, released Sep 3, 2026, METR TH1.1 + TH2 tasks. Doubling every 110 days.",
+          "estimate": "If the trend held: about 72 hours today (not measured)."
+        },
+        "compute": {
+          "mode": "held",
+          "value": "9.4 × 10²⁶ FLOP",
+          "tag": "last measured, Sep 3, 2026",
+          "line": "GPT-6 Astra, Sep 3, 2026. Growing about 4.7× a year.",
+          "estimate": "If the trend held: about 1.4 × 10²⁷ FLOP today (not measured)."
+        },
+        "eci": {
+          "mode": "ticking",
+          "value": "174.068584",
+          "tag": "trend estimate",
+          "line": "Last measured: 172.9 (Claude Fable 5.2, Nov 9, 2026). Rising about 17 points a year.",
+          "estimate": null
+        }
+      },
+      "consoleErrors": []
+    }
+  },
+  "drill": {
+    "arxivStaleBadge": 1,
+    "tickerStaleMarks": 1,
+    "consoleErrors": []
+  },
+  "contrast": {
+    "min": {
+      "fg": "dim",
+      "bg": "panel2",
+      "ratio": 5.84
+    },
+    "all": [
+      {
+        "fg": "text",
+        "bg": "bg",
+        "ratio": 17.26
+      },
+      {
+        "fg": "text",
+        "bg": "bg2",
+        "ratio": 16.77
+      },
+      {
+        "fg": "text",
+        "bg": "panel",
+        "ratio": 16.22
+      },
+      {
+        "fg": "text",
+        "bg": "panel2",
+        "ratio": 15.42
+      },
+      {
+        "fg": "muted",
+        "bg": "bg",
+        "ratio": 9.79
+      },
+      {
+        "fg": "muted",
+        "bg": "bg2",
+        "ratio": 9.51
+      },
+      {
+        "fg": "muted",
+        "bg": "panel",
+        "ratio": 9.2
+      },
+      {
+        "fg": "muted",
+        "bg": "panel2",
+        "ratio": 8.74
+      },
+      {
+        "fg": "dim",
+        "bg": "bg",
+        "ratio": 6.54
+      },
+      {
+        "fg": "dim",
+        "bg": "bg2",
+        "ratio": 6.35
+      },
+      {
+        "fg": "dim",
+        "bg": "panel",
+        "ratio": 6.14
+      },
+      {
+        "fg": "dim",
+        "bg": "panel2",
+        "ratio": 5.84
+      },
+      {
+        "fg": "cyan",
+        "bg": "bg",
+        "ratio": 13.21
+      },
+      {
+        "fg": "cyan",
+        "bg": "bg2",
+        "ratio": 12.84
+      },
+      {
+        "fg": "cyan",
+        "bg": "panel",
+        "ratio": 12.42
+      },
+      {
+        "fg": "cyan",
+        "bg": "panel2",
+        "ratio": 11.8
+      },
+      {
+        "fg": "violet",
+        "bg": "bg",
+        "ratio": 9.77
+      },
+      {
+        "fg": "violet",
+        "bg": "bg2",
+        "ratio": 9.5
+      },
+      {
+        "fg": "violet",
+        "bg": "panel",
+        "ratio": 9.19
+      },
+      {
+        "fg": "violet",
+        "bg": "panel2",
+        "ratio": 8.73
+      },
+      {
+        "fg": "green",
+        "bg": "bg",
+        "ratio": 13.97
+      },
+      {
+        "fg": "green",
+        "bg": "bg2",
+        "ratio": 13.57
+      },
+      {
+        "fg": "green",
+        "bg": "panel",
+        "ratio": 13.13
+      },
+      {
+        "fg": "green",
+        "bg": "panel2",
+        "ratio": 12.48
+      },
+      {
+        "fg": "amber",
+        "bg": "bg",
+        "ratio": 12.17
+      },
+      {
+        "fg": "amber",
+        "bg": "bg2",
+        "ratio": 11.82
+      },
+      {
+        "fg": "amber",
+        "bg": "panel",
+        "ratio": 11.44
+      },
+      {
+        "fg": "amber",
+        "bg": "panel2",
+        "ratio": 10.87
+      },
+      {
+        "fg": "red",
+        "bg": "bg",
+        "ratio": 8.07
+      },
+      {
+        "fg": "red",
+        "bg": "bg2",
+        "ratio": 7.84
+      },
+      {
+        "fg": "red",
+        "bg": "panel",
+        "ratio": 7.58
+      },
+      {
+        "fg": "red",
+        "bg": "panel2",
+        "ratio": 7.21
+      }
+    ]
+  },
+  "problems": []
+}

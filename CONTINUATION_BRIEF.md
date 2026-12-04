@@ -1,6 +1,18 @@
 # Continuation brief
 
-Updated 2026-12-04, end of version 1. Read `AGENTS.md` first (layout, commands, rules), then `DECISIONS.md`.
+## 2026-12-04, fix run 1
+
+- Prompt: `docs/prompts/FIX1_PROMPT.md`. Report: `reports/fix1/report.md`. Still local on `main`, no remote, nothing pushed.
+- **C1 done:** METR's newest data is the TH1.1 + TH2 series from its Q4 2026 capability update (2026-11-20), read from the post's Figure 10 JSON (`LATEST` in `scripts/sources/metr.mjs`). Newest frontier: GPT-6 Astra, 2416.33 min (40 h), released 2026-09-03; METR's trend 110 days (3.61 months). Time Horizon 1.1/1.0 shown as separate series, not in the trend. The post states no license (decision 34).
+- **C2 done:** tickers with a measurement over 90 days old are "held" (`site/js/tickers.js`, `tickerMode` in `site/js/trends.js`). On 2026-12-04, METR and compute are held (92 days), Epoch's index ticks. The meter used and uses measured values only.
+- **C3 skipped:** `METACULUS_TOKEN` was not set. Next steps item 2 below still stands.
+- **C4 done (dry-run only):** the weekly bot's pull-request description is a task list; `milestone-approval.yml` + `scripts/milestone-merge.mjs` add the ticked ones on merge and comment. First real run is the first Monday after the push.
+- `npm test`: 39 pass. Browser check (`node scripts/browser-check.mjs --drill-dist tmp/dist-drill --report-dir reports/fix1`), fresh clone and failure drill pass.
+- New gotchas: when METR publishes its next capability update, point `LATEST` at the new headline figure JSON and add a fixture. Ticker screenshots use Playwright's clock (`page.clock.install`). The merge workflow needs pushes to `main` to be allowed (no blocking branch protection).
+
+## 2026-12-04, end of version 1
+
+Read `AGENTS.md` first (layout, commands, rules), then `DECISIONS.md`.
 
 ## State
 
@@ -15,7 +27,7 @@ Updated 2026-12-04, end of version 1. Read `AGENTS.md` first (layout, commands, 
 2. When a Metaculus token exists: watch the first hourly run. If parsing fails, save one real response (without the token) as a fixture in `tests/fixtures/metaculus/` and fix `scripts/sources/metaculus.mjs`. Confirm none of the 9 questions is closed. Replace question 46082 after it closes on 2026-12-31.
 3. After 60 days on GitHub: confirm the scheduled workflows were not disabled (see DECISIONS #10).
 4. If a free AI model API becomes available through GitHub Actions again, re-enable summaries in `config/milestone-bot.yaml` (code is kept; it falls back safely).
-5. Later list (not started): real-money markets (ruled out for now), cost of intelligence, AI money, open vs closed gap, US vs China, stock signals, Hugging Face trending, AI summaries on every feed item, weekly archive, RSS out, chart detail pages, custom domain, Cloudflare Worker, monetization.
+5. Later list (not started): cost of intelligence, AI money, open vs closed gap, US vs China, stock signals, Hugging Face trending, AI summaries on every feed item, weekly archive, RSS out, chart detail pages, custom domain, Cloudflare Worker, monetization. Real-money prediction markets are ruled out permanently (DECISIONS #39).
 
 ## Gotchas
 

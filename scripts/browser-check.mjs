@@ -6,7 +6,9 @@
 // no cookies; page weight; WCAG AA contrast of the text colors. Saves screenshots to reports/v1/:
 //   phone-390.png, phone-390-top.png, desktop-1440.png, desktop-1440-top.png,
 //   needs-token.png, since-last-visit.png, and (with --drill-dist dir) stale-state.png.
-// Usage: node scripts/browser-check.mjs [--dist dist] [--drill-dist tmp/dist-drill]
+//   Fix run 1 adds tickers-390-fresh.png and tickers-390-old.png: the trend tickers with the clock set to
+//   2026-11-20 (every measurement under 90 days old) and to today (older measurements are held).
+// Usage: node scripts/browser-check.mjs [--dist dist] [--drill-dist tmp/dist-drill] [--report-dir reports/v1]
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
@@ -16,7 +18,7 @@ import { ROOT } from './lib/util.mjs';
 const arg = (name, def) => { const i = process.argv.indexOf(name); return i > 0 ? process.argv[i + 1] : def; };
 const DIST = arg('--dist', 'dist');
 const DRILL = arg('--drill-dist', null);
-const OUT = path.join(ROOT, 'reports', 'v1');
+const OUT = path.join(ROOT, arg('--report-dir', path.join('reports', 'v1')));
 fs.mkdirSync(OUT, { recursive: true });
 const problems = [];
 const report = { viewports: {} };
@@ -30,9 +32,10 @@ function serve(dir, port) {
   });
 }
 
-async function openPage(browser, url, viewport, { initVisit } = {}) {
+async function openPage(browser, url, viewport, { initVisit, clockTime } = {}) {
   const ctx = await browser.newContext({ viewport, deviceScaleFactor: 1, reducedMotion: 'reduce' });
   const page = await ctx.newPage();
+  if (clockTime) await page.clock.install({ time: new Date(clockTime) });
   const errors = [];
   const requests = [];
   page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
@@ -106,6 +109,19 @@ try {
       if (!/new stor/.test(sinceText)) problems.push(`since-last-visit text looks wrong: ${sinceText}`);
       await again.ctx.close();
     }
+    await ctx.close();
+  }
+
+  // C2: ticker states at 390 px. Fresh = the day METR published its newest data; old = today.
+  report.tickers = {};
+  for (const [name, clockTime] of [['fresh', '2026-11-20T12:00:00Z'], ['old', null]]) {
+    const { ctx, page, errors } = await openPage(browser, base, { width: 390, height: 844 }, { clockTime });
+    const modes = await page.evaluate(() => Object.fromEntries([...document.querySelectorAll('.ticker[data-mode]')].map((c) => [c.dataset.ticker, { mode: c.dataset.mode, value: c.querySelector('.t-value').textContent, tag: c.querySelector('.t-tag').textContent, line: c.querySelector('.t-measured').textContent, estimate: c.querySelector('.t-estimate')?.textContent || null }])));
+    report.tickers[name] = { clock: clockTime || 'now', modes, consoleErrors: errors };
+    await page.locator('#ticker-grid').screenshot({ path: path.join(OUT, `tickers-390-${name}.png`) });
+    if (errors.length) problems.push(`tickers-${name}: console errors: ${errors.join(' | ')}`);
+    if (name === 'fresh' && Object.values(modes).some((m) => m.mode !== 'ticking')) problems.push('tickers-fresh: a ticker is not ticking');
+    if (name === 'old' && Object.values(modes).some((m) => m.mode === 'held' && !/^If the trend held: about .+ today \(not measured\)\.$/.test(m.estimate || ''))) problems.push('tickers-old: held ticker without its estimate line');
     await ctx.close();
   }
 
