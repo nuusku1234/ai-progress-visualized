@@ -164,3 +164,11 @@ test('workflows: pinned actions, schedules, scripts that exist, required permiss
   const bot = YAML.parse(fs.readFileSync(path.join(dir, 'weekly-milestones.yml'), 'utf8'));
   assert.equal(bot.jobs.propose.permissions['pull-requests'], 'write');
 });
+
+test('a milestone whose placeholder text was not replaced is refused', async () => {
+  const { validateEntries } = await import('../scripts/derive.mjs');
+  const ok = { date: '2026-12-03', title: 'X', text: 'A real sentence.', url: 'https://x.test/' };
+  assert.doesNotThrow(() => validateEntries([ok], ['date', 'title', 'text', 'url'], 'milestone'));
+  assert.throws(() => validateEntries([{ ...ok, text: 'WRITE ONE PLAIN SENTENCE' }], ['date', 'title', 'text', 'url'], 'milestone'), /placeholder/);
+  assert.throws(() => validateEntries([{ ...ok, url: 'http://x.test/' }], ['date', 'title', 'text', 'url'], 'milestone'), /https/);
+});

@@ -68,11 +68,13 @@ export function buildLabReleases(labsCfg, eci, compute, labPosts, now = new Date
   });
 }
 
-function validateEntries(list, fields, kind) {
+export function validateEntries(list, fields, kind) {
   const errors = [];
   list.forEach((e, i) => {
     for (const f of fields) if (!e[f]) errors.push(`${kind} #${i + 1} is missing "${f}"`);
     if (e.url && !/^https:\/\//.test(e.url)) errors.push(`${kind} #${i + 1} url must start with https://`);
+    // The milestone bot's candidates carry this placeholder; never publish one the owner did not finish.
+    if (/WRITE ONE PLAIN SENTENCE/.test(String(e.text))) errors.push(`${kind} #${i + 1} (${e.title}) still has the placeholder text`);
   });
   if (errors.length) throw new Error(errors.join('; '));
 }
