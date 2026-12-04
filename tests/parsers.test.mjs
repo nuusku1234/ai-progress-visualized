@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import metr from '../scripts/sources/metr.mjs';
-import { prettyModelName, pickResultsFile } from '../scripts/sources/metr.mjs';
+import { prettyModelName, pickResultsFile, parseLatest } from '../scripts/sources/metr.mjs';
 import epochBenchmarks from '../scripts/sources/epoch-benchmarks.mjs';
 import { prettyVersion } from '../scripts/sources/epoch-benchmarks.mjs';
 import epochModels from '../scripts/sources/epoch-models.mjs';
@@ -15,20 +15,40 @@ import arxiv, { weekQuery } from '../scripts/sources/arxiv.mjs';
 const fx = { fixtures: true, out: 'tmp/test-none' };
 const NOW = new Date('2026-12-04T19:00:00Z');
 
-test('METR: current method only, older-method points flagged, fit matches METR', async () => {
+test('METR: newest series (TH1.1 + TH2) drives trend and ticker; newest 3 frontier values match METR', async () => {
   const { metr_horizon: r } = metr.parse(await metr.getRaw(fx));
   const d = r.data;
-  assert.equal(d.methodology, 'METR-Horizon-v1.1');
-  assert.equal(d.models.length, 26);
-  assert.deepEqual(d.models.filter((m) => m.olderMethod).map((m) => m.id).sort(), ['davinci_002', 'gpt2', 'gpt_3_5_turbo_instruct']);
-  // Our own fit reproduces METR's published doubling time (128.744 days since 2023).
-  assert.ok(Math.abs(d.fit.doublingDays - d.metrPublishedDoublingDays.since2023) < 0.5, `fit ${d.fit.doublingDays}`);
-  // D1 test: three models match METR's published file (p50 minutes).
-  const by = Object.fromEntries(d.models.map((m) => [m.id, m.p50Minutes]));
-  assert.equal(by.gpt_5_2025_08_07_inspect, 203.012577);
-  assert.equal(by.claude_opus_4_5_inspect, 292.994594);
-  assert.equal(by.gemini_3_pro, 224.325884);
-  assert.deepEqual(d.lastMeasured, { date: '2026-04-07', value: 1044.780145, model: 'Claude Mythos Preview Early' });
+  assert.equal(d.methodology, 'TH1.1 + TH2');
+  assert.equal(d.primarySeries, 'th2');
+  assert.equal(r.dataAsOf, '2026-11-20');
+  // C1 test: the newest 3 frontier models of the newest series, as published by METR (minutes).
+  const frontier = d.models.filter((m) => m.series === 'th2' && m.isSota).sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 3);
+  assert.deepEqual(frontier.map((m) => [m.name, m.date, m.p50Minutes]), [
+    ['GPT-6 Astra', '2026-09-03', 2416.33], // METR's post text: 40 h (95% CI 13–2645 h)
+    ['Claude Fable 5.1', '2026-09-01', 1812.89],
+    ['Claude Opus 5', '2026-07-24', 1194.81],
+  ]);
+  assert.equal(Math.round(frontier[0].p50Low / 60), 13);
+  assert.equal(Math.round(frontier[0].p50High / 60), 2645);
+  // The ticker's last measurement is the newest record in the newest series.
+  assert.deepEqual(d.lastMeasured, { date: '2026-09-03', value: 2416.33, model: 'GPT-6 Astra', series: 'TH1.1 + TH2' });
+  // Trend = METR's own published line: 3.61 months (110 days). Our own fit on the same points agrees.
+  assert.equal(d.fit.doublingMonths, 3.61275);
+  assert.equal(Math.round(d.fit.doublingDays), 110);
+  assert.ok(Math.abs(d.ownFitDoublingDays - d.fit.doublingDays) < 0.5, `own fit ${d.ownFitDoublingDays}`);
+});
+
+test('METR: series are kept apart and only the newest one is in the trend', async () => {
+  const { metr_horizon: { data: d } } = metr.parse(await metr.getRaw(fx));
+  const count = (s) => d.models.filter((m) => m.series === s).length;
+  assert.deepEqual([count('th2'), count('th11'), count('th10')], [15, 23, 3]);
+  assert.deepEqual(d.series.map((s) => [s.id, s.inTrend]), [['th2', true], ['th11', false], ['th10', false]]);
+  // Same model, different suite, different number: never mixed. (Claude Opus 4.6: 384 min on TH1.1 + TH2, 719 min on TH1.1.)
+  const opus46 = d.models.filter((m) => /Opus 4\.6/.test(m.name)).map((m) => [m.series, Math.round(m.p50Minutes)]).sort();
+  assert.deepEqual(opus46, [['th11', 719], ['th2', 384]]);
+  assert.deepEqual(d.models.filter((m) => m.series === 'th10').map((m) => m.name).sort(), ['GPT-2', 'GPT-3.5 Turbo Instruct', 'davinci 002']);
+  // Unexpected JSON fails loudly instead of showing wrong numbers.
+  assert.throws(() => parseLatest({ chart: 'something/else', panels: [] }), /expected "headline\/panel2"/);
 });
 
 test('METR: model names and results-file discovery', () => {

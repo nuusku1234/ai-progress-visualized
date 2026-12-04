@@ -1,359 +1,522 @@
 {
  "dataset": "metr_horizon",
  "source": "METR",
- "sourceUrl": "https://metr.org/time-horizons/",
- "license": "CC BY 4.0",
+ "sourceUrl": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+ "license": "Attributed to METR (no license stated on the Q4 2026 post; time-horizons page data CC BY 4.0)",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-04T18:19:38.582Z",
- "dataAsOf": "2026-04-07",
+ "fetchedAt": "2026-12-04T19:02:52.775Z",
+ "dataAsOf": "2026-11-20",
  "status": "ok",
  "note": "",
  "data": {
-  "methodology": "METR-Horizon-v1.1",
-  "olderMethodVersions": [
-   "METR-Horizon-v1.0"
+  "methodology": "TH1.1 + TH2",
+  "primarySeries": "th2",
+  "series": [
+   {
+    "id": "th2",
+    "label": "TH1.1 + TH2",
+    "title": "METR Q4 2026 capability update",
+    "published": "2026-11-20",
+    "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+    "dataUrl": "https://metr.org/assets/images/q4-2026-capability-update/cad6b5d98261f80c.json",
+    "inTrend": true,
+    "longestTaskMinutes": 12000
+   },
+   {
+    "id": "th11",
+    "label": "Time Horizon 1.1",
+    "title": "METR time-horizons page",
+    "url": "https://metr.org/time-horizons/",
+    "dataUrl": "https://metr.org/assets/benchmark_results_1_1.yaml",
+    "inTrend": false,
+    "publishedDoublingDays": 128.744
+   },
+   {
+    "id": "th10",
+    "label": "Time Horizon 1.0",
+    "title": "METR time-horizons page (older method)",
+    "url": "https://metr.org/time-horizons/",
+    "dataUrl": "https://metr.org/assets/benchmark_results_1_1.yaml",
+    "inTrend": false
+   }
   ],
   "availableVersions": [
    "1.1",
    "1.0"
   ],
-  "resultsFile": "https://metr.org/assets/benchmark_results_1_1.yaml",
   "models": [
    {
-    "id": "gpt2",
+    "id": "th10:gpt2",
     "name": "GPT-2",
     "date": "2019-02-14",
     "p50Minutes": 0.053778,
     "p50Low": 0.009994,
     "p50High": 0.141825,
-    "p80Minutes": 0.0128,
     "isSota": true,
-    "version": "METR-Horizon-v1.0",
-    "olderMethod": true
+    "series": "th10",
+    "version": "METR-Horizon-v1.0"
    },
    {
-    "id": "davinci_002",
+    "id": "th10:davinci_002",
     "name": "davinci 002",
     "date": "2020-05-28",
     "p50Minutes": 0.144057,
     "p50Low": 0.093319,
     "p50High": 0.221209,
-    "p80Minutes": 0.056238,
     "isSota": true,
-    "version": "METR-Horizon-v1.0",
-    "olderMethod": true
+    "series": "th10",
+    "version": "METR-Horizon-v1.0"
    },
    {
-    "id": "gpt_3_5_turbo_instruct",
+    "id": "th10:gpt_3_5_turbo_instruct",
     "name": "GPT-3.5 Turbo Instruct",
     "date": "2022-03-15",
     "p50Minutes": 0.599247,
     "p50Low": 0.255148,
     "p50High": 1.115905,
-    "p80Minutes": 0.25538,
     "isSota": true,
-    "version": "METR-Horizon-v1.0",
-    "olderMethod": true
+    "series": "th10",
+    "version": "METR-Horizon-v1.0"
    },
    {
-    "id": "gpt_4",
+    "id": "th11:gpt_4",
     "name": "GPT-4",
     "date": "2023-03-14",
     "p50Minutes": 3.987428,
     "p50Low": 1.93292,
     "p50High": 7.995283,
-    "p80Minutes": 0.889561,
     "isSota": true,
-    "version": "METR-Horizon-v1.1",
-    "olderMethod": false
+    "series": "th11",
+    "version": "METR-Horizon-v1.1"
    },
    {
-    "id": "gpt_4_1106_inspect",
+    "id": "th11:gpt_4_1106_inspect",
     "name": "GPT-4 1106",
     "date": "2023-11-06",
     "p50Minutes": 4.044959,
     "p50Low": 1.866859,
     "p50High": 8.443226,
-    "p80Minutes": 0.783032,
     "isSota": true,
-    "version": "METR-Horizon-v1.1",
-    "olderMethod": false
+    "series": "th11",
+    "version": "METR-Horizon-v1.1"
    },
    {
-    "id": "claude_3_opus_inspect",
+    "id": "th11:claude_3_opus_inspect",
     "name": "Claude 3 Opus",
     "date": "2024-03-04",
     "p50Minutes": 3.952262,
     "p50Low": 1.706313,
     "p50High": 8.76484,
-    "p80Minutes": 0.638973,
     "isSota": false,
-    "version": "METR-Horizon-v1.1",
-    "olderMethod": false
+    "series": "th11",
+    "version": "METR-Horizon-v1.1"
    },
    {
-    "id": "gpt_4_turbo_inspect",
+    "id": "th11:gpt_4_turbo_inspect",
     "name": "GPT-4 Turbo",
     "date": "2024-04-09",
     "p50Minutes": 3.732787,
     "p50Low": 1.980046,
     "p50High": 6.736613,
-    "p80Minutes": 0.927933,
     "isSota": false,
-    "version": "METR-Horizon-v1.1",
-    "olderMethod": false
+    "series": "th11",
+    "version": "METR-Horizon-v1.1"
    },
    {
-    "id": "gpt_4o_inspect",
+    "id": "th2:gpt_4o",
+    "name": "GPT-4o",
+    "date": "2024-05-13",
+    "p50Minutes": 7.11244,
+    "p50Low": 3.81807,
+    "p50High": 13.529,
+    "isSota": true,
+    "series": "th2",
+    "version": "TH1.1 + TH2"
+   },
+   {
+    "id": "th11:gpt_4o_inspect",
     "name": "GPT-4o",
     "date": "2024-05-13",
     "p50Minutes": 6.991195,
     "p50Low": 4.001482,
     "p50High": 12.905741,
-    "p80Minutes": 1.267009,
     "isSota": true,
-    "version": "METR-Horizon-v1.1",
-    "olderMethod": false
+    "series": "th11",
+    "version": "METR-Horizon-v1.1"
    },
    {
-    "id": "claude_3_5_sonnet_20240620_inspect",
+    "id": "th11:claude_3_5_sonnet_20240620_inspect",
     "name": "Claude 3.5 Sonnet (Jun 2024)",
     "date": "2024-06-20",
     "p50Minutes": 11.395377,
     "p50Low": 5.489734,
     "p50High": 22.384214,
-    "p80Minutes": 1.671757,
     "isSota": true,
-    "version": "METR-Horizon-v1.1",
-    "olderMethod": false
+    "series": "th11",
+    "version": "METR-Horizon-v1.1"
    },
    {
-    "id": "o1_preview",
+    "id": "th11:o1_preview",
     "name": "o1 Preview",
     "date": "2024-09-12",
     "p50Minutes": 20.326586,
     "p50Low": 11.716193,
     "p50High": 33.379877,
-    "p80Minutes": 4.420545,
     "isSota": true,
-    "version": "METR-Horizon-v1.1",
-    "olderMethod": false
+    "series": "th11",
+    "version": "METR-Horizon-v1.1"
    },
    {
-    "id": "claude_3_5_sonnet_20241022_inspect",
+    "id": "th11:claude_3_5_sonnet_20241022_inspect",
     "name": "Claude 3.5 Sonnet (Oct 2024)",
     "date": "2024-10-22",
     "p50Minutes": 20.522872,
     "p50Low": 10.144026,
     "p50High": 40.82028,
-    "p80Minutes": 2.595677,
     "isSota": true,
-    "version": "METR-Horizon-v1.1",
-    "olderMethod": false
+    "series": "th11",
+    "version": "METR-Horizon-v1.1"
    },
    {
-    "id": "o1_inspect",
+    "id": "th2:o1",
+    "name": "o1",
+    "date": "2024-12-05",
+    "p50Minutes": 35.2501,
+    "p50Low": 15.6642,
+    "p50High": 66.0704,
+    "isSota": true,
+    "series": "th2",
+    "version": "TH1.1 + TH2"
+   },
+   {
+    "id": "th11:o1_inspect",
     "name": "o1",
     "date": "2024-12-05",
     "p50Minutes": 38.831588,
     "p50Low": 21.164512,
     "p50High": 64.95249,
-    "p80Minutes": 7.090121,
     "isSota": true,
-    "version": "METR-Horizon-v1.1",
-    "olderMethod": false
+    "series": "th11",
+    "version": "METR-Horizon-v1.1"
    },
    {
-    "id": "claude_3_7_sonnet_inspect",
+    "id": "th11:claude_3_7_sonnet_inspect",
     "name": "Claude 3.7 Sonnet",
     "date": "2025-02-24",
     "p50Minutes": 60.388937,
     "p50Low": 33.006168,
     "p50High": 104.226017,
-    "p80Minutes": 12.09179,
     "isSota": true,
-    "version": "METR-Horizon-v1.1",
-    "olderMethod": false
+    "series": "th11",
+    "version": "METR-Horizon-v1.1"
    },
    {
-    "id": "o3_inspect",
+    "id": "th11:o3_inspect",
     "name": "o3",
     "date": "2025-04-16",
     "p50Minutes": 119.732634,
     "p50Low": 74.615398,
     "p50High": 190.943818,
-    "p80Minutes": 29.981603,
     "isSota": true,
-    "version": "METR-Horizon-v1.1",
-    "olderMethod": false
+    "series": "th11",
+    "version": "METR-Horizon-v1.1"
    },
    {
-    "id": "claude_4_opus_inspect",
+    "id": "th11:claude_4_opus_inspect",
     "name": "Claude 4 Opus",
     "date": "2025-05-22",
     "p50Minutes": 100.366123,
     "p50Low": 59.994073,
     "p50High": 163.454074,
-    "p80Minutes": 20.429752,
     "isSota": false,
-    "version": "METR-Horizon-v1.1",
-    "olderMethod": false
+    "series": "th11",
+    "version": "METR-Horizon-v1.1"
    },
    {
-    "id": "claude_4_1_opus_inspect",
+    "id": "th11:claude_4_1_opus_inspect",
     "name": "Claude 4.1 Opus",
     "date": "2025-08-05",
     "p50Minutes": 100.472004,
     "p50Low": 59.272391,
     "p50High": 159.451918,
-    "p80Minutes": 23.455761,
     "isSota": false,
-    "version": "METR-Horizon-v1.1",
-    "olderMethod": false
+    "series": "th11",
+    "version": "METR-Horizon-v1.1"
    },
    {
-    "id": "gpt_5_2025_08_07_inspect",
+    "id": "th2:gpt_5",
+    "name": "GPT-5",
+    "date": "2025-08-07",
+    "p50Minutes": 180.559,
+    "p50Low": 97.8775,
+    "p50High": 334.456,
+    "isSota": true,
+    "series": "th2",
+    "version": "TH1.1 + TH2"
+   },
+   {
+    "id": "th11:gpt_5_2025_08_07_inspect",
     "name": "GPT-5",
     "date": "2025-08-07",
     "p50Minutes": 203.012577,
     "p50Low": 112.641357,
     "p50High": 405.551565,
-    "p80Minutes": 38.312431,
     "isSota": true,
-    "version": "METR-Horizon-v1.1",
-    "olderMethod": false
+    "series": "th11",
+    "version": "METR-Horizon-v1.1"
    },
    {
-    "id": "gemini_3_pro",
+    "id": "th11:gemini_3_pro",
     "name": "Gemini 3 Pro",
     "date": "2025-11-18",
     "p50Minutes": 224.325884,
     "p50Low": 139.565157,
     "p50High": 379.235434,
-    "p80Minutes": 54.142849,
     "isSota": true,
-    "version": "METR-Horizon-v1.1",
-    "olderMethod": false
+    "series": "th11",
+    "version": "METR-Horizon-v1.1"
    },
    {
-    "id": "gpt_5_1_codex_max_inspect",
+    "id": "th11:gpt_5_1_codex_max_inspect",
     "name": "GPT-5.1 Codex Max",
     "date": "2025-11-19",
     "p50Minutes": 223.714694,
     "p50Low": 134.31077,
     "p50High": 396.206723,
-    "p80Minutes": 50.632499,
     "isSota": false,
-    "version": "METR-Horizon-v1.1",
-    "olderMethod": false
+    "series": "th11",
+    "version": "METR-Horizon-v1.1"
    },
    {
-    "id": "claude_opus_4_5_inspect",
+    "id": "th2:claude_opus_4_5",
+    "name": "Claude Opus 4.5",
+    "date": "2025-11-24",
+    "p50Minutes": 275.373,
+    "p50Low": 144.68,
+    "p50High": 510.983,
+    "isSota": true,
+    "series": "th2",
+    "version": "TH1.1 + TH2"
+   },
+   {
+    "id": "th11:claude_opus_4_5_inspect",
     "name": "Claude Opus 4.5",
     "date": "2025-11-24",
     "p50Minutes": 292.994594,
     "p50Low": 161.717714,
     "p50High": 623.704698,
-    "p80Minutes": 49.430584,
     "isSota": true,
-    "version": "METR-Horizon-v1.1",
-    "olderMethod": false
+    "series": "th11",
+    "version": "METR-Horizon-v1.1"
    },
    {
-    "id": "gpt_5_2",
+    "id": "th11:gpt_5_2",
     "name": "GPT-5.2",
     "date": "2025-12-11",
     "p50Minutes": 352.249302,
     "p50Low": 198.067494,
     "p50High": 815.177445,
-    "p80Minutes": 66.002649,
     "isSota": true,
-    "version": "METR-Horizon-v1.1",
-    "olderMethod": false
+    "series": "th11",
+    "version": "METR-Horizon-v1.1"
    },
    {
-    "id": "claude_opus_4_6_inspect",
+    "id": "th2:claude_opus_4_6",
+    "name": "Claude Opus 4.6",
+    "date": "2026-02-05",
+    "p50Minutes": 384.048,
+    "p50Low": 193.378,
+    "p50High": 729.588,
+    "isSota": true,
+    "series": "th2",
+    "version": "TH1.1 + TH2"
+   },
+   {
+    "id": "th11:claude_opus_4_6_inspect",
     "name": "Claude Opus 4.6",
     "date": "2026-02-05",
     "p50Minutes": 718.80683,
     "p50Low": 316.685725,
     "p50High": 3633.786163,
-    "p80Minutes": 69.874587,
     "isSota": true,
-    "version": "METR-Horizon-v1.1",
-    "olderMethod": false
+    "series": "th11",
+    "version": "METR-Horizon-v1.1"
    },
    {
-    "id": "gpt_5_3_codex",
+    "id": "th11:gpt_5_3_codex",
     "name": "GPT-5.3 Codex",
     "date": "2026-02-05",
     "p50Minutes": 349.530732,
     "p50Low": 194.913134,
     "p50High": 816.351994,
-    "p80Minutes": 54.739407,
     "isSota": false,
-    "version": "METR-Horizon-v1.1",
-    "olderMethod": false
+    "series": "th11",
+    "version": "METR-Horizon-v1.1"
    },
    {
-    "id": "gemini_3_1_pro",
+    "id": "th11:gemini_3_1_pro",
     "name": "Gemini 3.1 Pro",
     "date": "2026-02-19",
     "p50Minutes": 384.147435,
     "p50Low": 233.50073,
     "p50High": 694.750898,
-    "p80Minutes": 89.801503,
     "isSota": false,
-    "version": "METR-Horizon-v1.1",
-    "olderMethod": false
+    "series": "th11",
+    "version": "METR-Horizon-v1.1"
    },
    {
-    "id": "gpt_5_4",
+    "id": "th2:gpt_5_4",
+    "name": "GPT-5.4",
+    "date": "2026-03-05",
+    "p50Minutes": 356.668,
+    "p50Low": 199.457,
+    "p50High": 592.046,
+    "isSota": false,
+    "series": "th2",
+    "version": "TH1.1 + TH2"
+   },
+   {
+    "id": "th11:gpt_5_4",
     "name": "GPT-5.4",
     "date": "2026-03-05",
     "p50Minutes": 341.735276,
     "p50Low": 186.581591,
     "p50High": 768.779526,
-    "p80Minutes": 53.877851,
     "isSota": false,
-    "version": "METR-Horizon-v1.1",
-    "olderMethod": false
+    "series": "th11",
+    "version": "METR-Horizon-v1.1"
    },
    {
-    "id": "claude_mythos_preview_early_inspect",
+    "id": "th11:claude_mythos_preview_early_inspect",
     "name": "Claude Mythos Preview Early",
     "date": "2026-04-07",
     "p50Minutes": 1044.780145,
     "p50Low": 508.876789,
     "p50High": 3304.261235,
-    "p80Minutes": 185.911829,
     "isSota": true,
-    "version": "METR-Horizon-v1.1",
-    "olderMethod": false
+    "series": "th11",
+    "version": "METR-Horizon-v1.1"
+   },
+   {
+    "id": "th2:claude_opus_4_7",
+    "name": "Claude Opus 4.7",
+    "date": "2026-04-16",
+    "p50Minutes": 502.97,
+    "p50Low": 257.936,
+    "p50High": 937.606,
+    "isSota": true,
+    "series": "th2",
+    "version": "TH1.1 + TH2"
+   },
+   {
+    "id": "th2:gpt_5_5",
+    "name": "GPT-5.5",
+    "date": "2026-04-23",
+    "p50Minutes": 664.343,
+    "p50Low": 365.901,
+    "p50High": 1116.4,
+    "isSota": true,
+    "series": "th2",
+    "version": "TH1.1 + TH2"
+   },
+   {
+    "id": "th2:claude_opus_4_8",
+    "name": "Claude Opus 4.8",
+    "date": "2026-05-28",
+    "p50Minutes": 710.613,
+    "p50Low": 366.906,
+    "p50High": 1268.14,
+    "isSota": true,
+    "series": "th2",
+    "version": "TH1.1 + TH2"
+   },
+   {
+    "id": "th2:claude_fable_5",
+    "name": "Claude Fable 5",
+    "date": "2026-06-09",
+    "p50Minutes": 934.74,
+    "p50Low": 534.843,
+    "p50High": 1939.3,
+    "isSota": true,
+    "series": "th2",
+    "version": "TH1.1 + TH2"
+   },
+   {
+    "id": "th2:gpt_5_6_sol",
+    "name": "GPT-5.6 Sol",
+    "date": "2026-07-09",
+    "p50Minutes": 716.592,
+    "p50Low": 393.39,
+    "p50High": 1239.23,
+    "isSota": false,
+    "series": "th2",
+    "version": "TH1.1 + TH2"
+   },
+   {
+    "id": "th2:claude_opus_5",
+    "name": "Claude Opus 5",
+    "date": "2026-07-24",
+    "p50Minutes": 1194.81,
+    "p50Low": 566.788,
+    "p50High": 5174.83,
+    "isSota": true,
+    "series": "th2",
+    "version": "TH1.1 + TH2"
+   },
+   {
+    "id": "th2:claude_fable_5_1",
+    "name": "Claude Fable 5.1",
+    "date": "2026-09-01",
+    "p50Minutes": 1812.89,
+    "p50Low": 718.743,
+    "p50High": 18464.1,
+    "isSota": true,
+    "series": "th2",
+    "version": "TH1.1 + TH2"
+   },
+   {
+    "id": "th2:gpt_6_astra",
+    "name": "GPT-6 Astra",
+    "date": "2026-09-03",
+    "p50Minutes": 2416.33,
+    "p50Low": 791.513,
+    "p50High": 158701,
+    "isSota": true,
+    "series": "th2",
+    "version": "TH1.1 + TH2"
+   },
+   {
+    "id": "th2:claude_opus_5_5",
+    "name": "Claude Opus 5.5",
+    "date": "2026-09-22",
+    "p50Minutes": 2337.38,
+    "p50Low": 714.87,
+    "p50High": 75176.6,
+    "isSota": false,
+    "series": "th2",
+    "version": "TH1.1 + TH2"
    }
   ],
   "fit": {
-   "log2PerDay": 0.0077673641714043435,
-   "log2Intercept": -150.4418370176289,
-   "doublingDays": 128.7438026507774,
-   "growthPerYear": 7.145474232430569,
-   "r2": 0.9337455621038759,
-   "n": 14,
-   "from": "2023-03-14",
-   "to": "2026-02-05",
-   "fitFrom": "2023-01-01",
-   "excludesAboveMinutes": 960,
-   "basis": "METR state-of-the-art models"
+   "log2PerDay": 0.009093968073377033,
+   "log2Intercept": -177.55375277940036,
+   "doublingDays": 109.96299876261291,
+   "growthPerYear": 9.997530925848078,
+   "doublingMonths": 3.61275,
+   "doublingMonthsLow95": 2.08267,
+   "doublingMonthsHigh95": 4.93514,
+   "r2": 0.985704,
+   "from": "2024-05-13",
+   "to": "2026-09-03",
+   "fitFrom": "2024-05-13",
+   "basis": "METR's published frontier trend (TH1.1 + TH2)"
   },
-  "metrPublishedDoublingDays": {
-   "since2023": 128.744,
-   "ciLow": 104.428,
-   "ciHigh": 158.012
-  },
+  "ownFitDoublingDays": 109.9629902883807,
   "lastMeasured": {
-   "date": "2026-04-07",
-   "value": 1044.780145,
-   "model": "Claude Mythos Preview Early"
+   "date": "2026-09-03",
+   "value": 2416.33,
+   "model": "GPT-6 Astra",
+   "series": "TH1.1 + TH2"
   }
  }
 }

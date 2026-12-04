@@ -78,3 +78,9 @@ export function compactNumber(n) {
   if (n >= 1e3) return `${(n / 1e3).toFixed(0)}k`;
   return String(Math.round(n));
 }
+
+/** Task length rounded for "about … today" lines: minutes below an hour, whole hours above. */
+export function fmtHoursAbout(m) {
+  if (m < 60) return `${Math.round(m)} minutes`;
+  return `${fmtInt(m / 60)} hours`;
+}

@@ -91,6 +91,21 @@ export function linearEstimate(anchor, perDay, atMs) {
   return anchor.value + perDay * days;
 }
 
+// ---- Old measurements (owner's decision, fix run 1) ----
+// A ticker whose last real measurement is more than this many days old stops ticking:
+// the measured value becomes the big number, and the trend estimate becomes one small "if the trend held" line.
+export const MAX_TICKING_AGE_DAYS = 90;
+
+/** Whole days between a measurement's date (YYYY-MM-DD, UTC) and now. */
+export function measurementAgeDays(date, atMs) {
+  return Math.floor((atMs - new Date(`${String(date).slice(0, 10)}T00:00:00Z`).getTime()) / DAY_MS);
+}
+
+/** 'ticking' (v1 behavior: the estimate is the big number) or 'held' (the measurement is the big number). */
+export function tickerMode(date, atMs) {
+  return measurementAgeDays(date, atMs) > MAX_TICKING_AGE_DAYS ? 'held' : 'ticking';
+}
+
 // ---- Singularity meter (a playful composite, documented in DECISIONS.md) ----
 export const METER = {
   // METR 50% time horizon on a log scale: 1 minute = 0, one work-year (2,000 hours) = 100.

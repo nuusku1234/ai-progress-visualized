@@ -1,7 +1,8 @@
 // AI progress, now: renders every card from the data files saved with the site.
 // Each card is rendered on its own; one broken data file never breaks the others.
-import { esc, fmtDate, fmtInt, timeAgo, daysAgoText, fmtMinutes, fmtMinutesPrecise, sci, pct, compactNumber } from './format.js';
-import { exponentialEstimate, linearEstimate, fitValueAt, METER, DAY_MS } from './trends.js';
+import { esc, fmtDate, fmtInt, timeAgo, daysAgoText, fmtMinutes, sci, pct, compactNumber } from './format.js';
+import { fitValueAt, METER, DAY_MS, measurementAgeDays, MAX_TICKING_AGE_DAYS } from './trends.js';
+import { tickerSpecs, tickerView } from './tickers.js';
 
 const DATASETS = ['metr_horizon', 'epoch_eci', 'epoch_compute', 'epoch_benchmarks', 'epoch_capacity', 'arena', 'forecasts', 'agi_date',
   'predictions', 'feed', 'lab_releases', 'arxiv', 'milestones', 'meter'];
@@ -61,7 +62,7 @@ function trackValue(key, value, el) {
 
 // ---------------------------------------------------------------- shared card footer
 function sourceLabel(ds) {
-  const lic = ds.license && /CC BY/.test(ds.license) ? ` (${ds.license.match(/CC BY[\d. ]*/)[0].trim()})` : '';
+  const lic = ds.license && /^CC BY/.test(ds.license) ? ` (${ds.license.match(/CC BY[\d. ]*/)[0].trim()})` : '';
   return `${esc(ds.source)}${lic}`;
 }
 
@@ -125,31 +126,24 @@ const ts = (d) => new Date(String(d).length === 10 ? `${d}T00:00:00Z` : d).getTi
 // ---------------------------------------------------------------- tickers (F2)
 function setupTickers(D) {
   const tick = [];
-  const m = D.metr_horizon;
-  const horizonCard = document.querySelector('[data-ticker="horizon"]');
-  if (m?.data?.fit && m.data.lastMeasured) {
-    const last = m.data.lastMeasured;
-    const dd = m.data.fit.doublingDays;
-    horizonCard.querySelector('.t-measured').innerHTML = `Last measured: <strong>${esc(fmtMinutes(last.value))}</strong> (${esc(last.model)}, released ${esc(fmtDate(last.date))}). Doubling every ${Math.round(dd)} days.`;
-    trackValue('horizon', last.value, horizonCard);
-    tick.push(() => { horizonCard.querySelector('.t-value').textContent = fmtMinutesPrecise(exponentialEstimate(last, dd, Date.now())); });
-  }
-  const c = D.epoch_compute;
-  const computeCard = document.querySelector('[data-ticker="compute"]');
-  if (c?.data?.fit && c.data.largest) {
-    const last = { date: c.data.largest.date, value: c.data.largest.flop };
-    const dd = c.data.fit.doublingDays;
-    computeCard.querySelector('.t-measured').innerHTML = `Last measured: <strong>${sci(last.value, 1)} FLOP</strong> (${esc(c.data.largest.model)}, ${esc(fmtDate(last.date))}). Growing about ${c.data.fit.growthPerYear.toFixed(1)}× a year.`;
-    trackValue('compute', last.value, computeCard);
-    tick.push(() => { computeCard.querySelector('.t-value').textContent = `${sci(exponentialEstimate(last, dd, Date.now()), 8)} FLOP`; });
-  }
-  const e = D.epoch_eci;
-  const eciCard = document.querySelector('[data-ticker="eci"]');
-  if (e?.data?.fit && e.data.top) {
-    const last = { date: e.data.top.date, value: e.data.top.value };
-    eciCard.querySelector('.t-measured').innerHTML = `Last measured: <strong>${last.value.toFixed(1)}</strong> (${esc(e.data.top.model)}, ${esc(fmtDate(last.date))}). Rising about ${e.data.fit.perYear.toFixed(0)} points a year.`;
-    trackValue('eci', last.value, eciCard);
-    tick.push(() => { eciCard.querySelector('.t-value').textContent = linearEstimate(last, e.data.fit.perDay, Date.now()).toFixed(6); });
+  const specs = tickerSpecs(D);
+  // Measurement 90 days old or less: v1 behavior (the estimate ticks as the big number).
+  // Older: the measured value is the big number and the estimate is one small "if the trend held" line.
+  for (const key of ['horizon', 'compute', 'eci']) {
+    const spec = specs[key];
+    const card = document.querySelector(`[data-ticker="${key}"]`);
+    if (!spec || !card) continue;
+    const view = tickerView(spec, NOW);
+    card.dataset.mode = view.mode;
+    const value = card.querySelector('.t-value');
+    const tag = card.querySelector('.t-tag');
+    tag.textContent = view.tag;
+    if (view.mode === 'held') tag.classList.add('t-real');
+    card.querySelector('.t-measured').innerHTML = view.measuredHtml;
+    if (view.estimateText) card.querySelector('.t-measured').insertAdjacentHTML('afterend', `<p class="t-estimate">${esc(view.estimateText)}</p>`);
+    trackValue(key, spec.last.value, card);
+    if (view.mode === 'ticking') tick.push(() => { value.textContent = view.value(Date.now()); });
+    else value.textContent = view.value(NOW);
   }
   const a = D.arxiv;
   const arxivCard = document.querySelector('[data-ticker="arxiv"]');
@@ -169,7 +163,7 @@ function setupTickers(D) {
   const run = () => tick.forEach((f) => f());
   run();
   // Smooth ticking; once a minute when the visitor prefers less motion.
-  setInterval(run, reducedMotion ? 60000 : 100);
+  if (tick.length) setInterval(run, reducedMotion ? 60000 : 100);
 }
 
 // ---------------------------------------------------------------- meter (F5)
@@ -184,12 +178,14 @@ function renderMeter(D) {
   trackValue('meter', Math.round(v * 10) / 10, btn);
   const rows = ds.data.components.map((p) => {
     const input = p.id === 'horizon' ? fmtMinutes(p.input) : p.id === 'agi2030' ? pct(p.input) : p.input.toFixed(2);
-    return `<tr><td>${esc(p.label)}</td><td class="num">${esc(input)}</td><td class="num">${p.score.toFixed(1)}</td></tr>`;
+    const age = p.measured ? measurementAgeDays(p.measured.date, NOW) : null;
+    const when = p.measured ? `<br><span class="small">${esc(p.measured.model)}, ${esc(fmtDate(p.measured.date))}${age > MAX_TICKING_AGE_DAYS ? `, over ${MAX_TICKING_AGE_DAYS} days ago` : ''}</span>` : '';
+    return `<tr><td>${esc(p.label)}${when}</td><td class="num">${esc(input)}</td><td class="num">${p.score.toFixed(1)}</td></tr>`;
   }).join('');
   const missing = ds.data.missing.length ? `<p>Not included right now: ${ds.data.missing.map(esc).join('; ')}.</p>` : '';
   box.innerHTML = `
-    <p><strong>This is a toy, not a forecast.</strong> It squeezes a few real measurements onto one 0–100 scale for fun. The scale ends are arbitrary choices, so 100 does not mean "singularity reached".</p>
-    <table><thead><tr><th>Part</th><th class="num">Input</th><th class="num">Score</th></tr></thead><tbody>${rows}</tbody>
+    <p><strong>This is a toy, not a forecast.</strong> It squeezes a few real measurements onto one 0–100 scale for fun. The scale ends are arbitrary choices, so 100 does not mean "singularity reached". Every part uses the last real measurement, never a trend estimate.</p>
+    <table><thead><tr><th>Part</th><th class="num">Measured</th><th class="num">Score</th></tr></thead><tbody>${rows}</tbody>
     <tfoot><tr><td><strong>Meter (average of the parts)</strong></td><td></td><td class="num"><strong>${v.toFixed(1)}</strong></td></tr></tfoot></table>
     ${missing}
     <div class="formula">task length score = 100 × ln(minutes) ÷ ln(${fmtInt(METER.horizonMaxMinutes)})   (1 minute = 0, 2,000 work hours = 100)
@@ -207,26 +203,39 @@ meter             = average of the scores that are available</div>`;
 function renderMetr(D) {
   const ds = D.metr_horizon;
   const d = ds.data;
+  const primary = d.series.find((s) => s.id === d.primarySeries);
+  const label = (id) => d.series.find((s) => s.id === id)?.label || id;
   document.querySelector('[data-fill="metr-doubling"]').textContent = `${Math.round(d.fit.doublingDays)} days (${(d.fit.doublingDays / 30.44).toFixed(1)} months)`;
-  const older = d.olderMethodVersions?.length ? ` Three early models measured with METR's older method (${d.olderMethodVersions.map((v) => v.replace('METR-Horizon-v', '')).join(', ')}) are shown as hollow circles and left out of the trend.` : '';
-  const pub = d.metrPublishedDoublingDays?.since2023 ? ` METR's own estimate since 2023: ${Math.round(d.metrPublishedDoublingDays.since2023)} days.` : '';
-  document.querySelector('[data-fill="metr-method"]').textContent = `Method: ${d.methodology.replace('METR-Horizon-v', 'METR Time Horizon ')}. Trend fitted to frontier models since ${d.fit.fitFrom.slice(0, 4)}, leaving out points above 16 hours as METR does.${pub}${older}`;
-  const pt = (m) => ({ value: [ts(m.date), m.p50Minutes], name: m.name, lo: m.p50Low, hi: m.p50High });
+  const has = (id) => d.models.some((m) => m.series === id);
+  const parts = [
+    `Trend line and ticker: METR's newest series, measured on its ${primary.label} task suites (published ${fmtDate(primary.published)}). The solid line is METR's own trend through its frontier models, ${fmtDate(d.fit.from)} to ${fmtDate(d.fit.to)}; the dashed part is a trend estimate, not a measurement.`,
+    has('th11') ? `Hollow circles: METR's earlier ${label('th11')} results, measured on easier tasks only, so the same model gets a higher number there. They are a separate series and are not in the trend.` : '',
+    has('th10') ? `Grey diamonds: ${d.models.filter((m) => m.series === 'th10').length} early models measured with METR's original method (${label('th10')}), also not in the trend.` : '',
+    primary.longestTaskMinutes ? `The longest task in the newest suite takes a person about ${fmtInt(primary.longestTaskMinutes / 60)} hours, so lengths far above that cannot be measured yet.` : '',
+  ];
+  document.querySelector('[data-fill="metr-method"]').textContent = parts.filter(Boolean).join(' ');
+  const pt = (m) => ({ value: [ts(m.date), m.p50Minutes], name: m.name, lo: m.p50Low, hi: m.p50High, suite: label(m.series) });
   const fitEnd = new Date(NOW).toISOString().slice(0, 10);
-  const fitLine = [d.fit.fitFrom, d.fit.to].map((x) => [ts(x), fitValueAt(d.fit, x)]);
+  const fitLine = [d.fit.from, d.fit.to].map((x) => [ts(x), fitValueAt(d.fit, x)]);
   const extLine = [d.fit.to, fitEnd].map((x) => [ts(x), fitValueAt(d.fit, x)]);
+  const inSeries = (id, frontier) => d.models.filter((m) => m.series === id && (frontier === undefined || m.isSota === frontier)).map(pt);
+  const legendIcon = (name) => (name.endsWith(label('th10')) ? { name, icon: 'diamond' } : name);
   baseChart(document.getElementById('chart-metr'), {
+    grid: { left: 8, right: 16, top: 54, bottom: 8, containLabel: true },
     xAxis: timeAxis(),
     yAxis: { type: 'log', logBase: 10, ...axisCommon, axisLabel: { ...axisCommon.axisLabel, formatter: (v) => fmtMinutes(v) } },
-    tooltip: { ...{ backgroundColor: '#0b1119', borderColor: C.line, textStyle: { color: C.text } }, formatter: (p) => p.data?.name ? `<b>${esc(p.data.name)}</b><br>${fmtDate(new Date(p.value[0]).toISOString())}<br>${fmtMinutes(p.value[1])} at 50% success${p.data.lo ? `<br><span style="color:${C.dim}">95% range ${fmtMinutes(p.data.lo)}–${fmtMinutes(p.data.hi)}</span>` : ''}` : `${p.seriesName}` },
+    tooltip: { ...{ backgroundColor: '#0b1119', borderColor: C.line, textStyle: { color: C.text } }, formatter: (p) => p.data?.name ? `<b>${esc(p.data.name)}</b><br>${fmtDate(new Date(p.value[0]).toISOString())}<br>${fmtMinutes(p.value[1])} at 50% success<br><span style="color:${C.dim}">Tasks: ${esc(p.data.suite)}</span>${p.data.lo ? `<br><span style="color:${C.dim}">95% range ${fmtMinutes(p.data.lo)}–${fmtMinutes(p.data.hi)}</span>` : ''}` : `${p.seriesName}` },
     series: [
-      { name: 'Other models', type: 'scatter', symbolSize: 7, itemStyle: { color: C.dim }, data: d.models.filter((m) => !m.isSota && !m.olderMethod).map(pt) },
-      { name: 'Frontier models', type: 'scatter', symbolSize: 10, itemStyle: { color: C.cyan, shadowBlur: 10, shadowColor: C.cyan }, data: d.models.filter((m) => m.isSota && !m.olderMethod).map(pt) },
-      { name: 'Older method', type: 'scatter', symbolSize: 9, itemStyle: { color: 'transparent', borderColor: C.muted, borderWidth: 1.5 }, data: d.models.filter((m) => m.olderMethod).map(pt) },
-      { name: 'Trend', type: 'line', showSymbol: false, data: fitLine, lineStyle: { color: C.violet, width: 2 }, silent: true },
-      { name: 'Trend estimate', type: 'line', showSymbol: false, data: extLine, lineStyle: { color: C.violet, width: 2, type: 'dashed' }, silent: true },
+      { name: `Frontier (${primary.label})`, type: 'scatter', symbolSize: 10, itemStyle: { color: C.cyan, shadowBlur: 10, shadowColor: C.cyan }, data: inSeries(primary.id, true) },
+      { name: `Other (${primary.label})`, type: 'scatter', symbolSize: 7, itemStyle: { color: C.dim }, data: inSeries(primary.id, false) },
+      ...(has('th11') ? [{ name: `Earlier: ${label('th11')}`, type: 'scatter', symbolSize: 8, itemStyle: { color: 'transparent', borderColor: C.violet, borderWidth: 1.5, opacity: 0.8 }, data: inSeries('th11') }] : []),
+      ...(has('th10') ? [{ name: `Earlier: ${label('th10')}`, type: 'scatter', symbol: 'diamond', symbolSize: 9, itemStyle: { color: 'transparent', borderColor: C.muted, borderWidth: 1.5 }, data: inSeries('th10') }] : []),
+      { name: 'Trend', type: 'line', showSymbol: false, data: fitLine, lineStyle: { color: C.cyan, width: 2 }, itemStyle: { color: C.cyan }, silent: true },
+      { name: 'Trend estimate', type: 'line', showSymbol: false, data: extLine, lineStyle: { color: C.cyan, width: 2, type: 'dashed' }, itemStyle: { color: C.cyan }, silent: true },
     ],
   });
+  const chart = charts[charts.length - 1];
+  chart?.setOption({ legend: { data: chart.getOption().series.map((x) => legendIcon(x.name)) } });
 }
 
 // ---------------------------------------------------------------- D2 ECI

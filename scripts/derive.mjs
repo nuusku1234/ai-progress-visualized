@@ -121,11 +121,16 @@ export async function derive(args, { log = console.log, now = new Date() } = {})
 
   results.push(await runDataset(dir, { dataset: 'meter', source: 'Computed from METR, Epoch AI and Metaculus data', sourceUrl: 'https://metr.org/time-horizons/', staleAfterHours: 72 }, async () => {
     const agi = forecasts?.status === 'ok' ? (forecasts.data.questions.find((q) => q.id === 3479)?.probBefore2030 ?? null) : null;
+    // The meter uses real measured values only, never trend estimates: METR's last measured model and Epoch's top-scoring model.
+    const measured = {
+      horizon: metr?.data?.lastMeasured && { model: metr.data.lastMeasured.model, date: metr.data.lastMeasured.date },
+      eci: eci?.data?.top && { model: eci.data.top.model, date: eci.data.top.date },
+    };
     const parts = meterComponents({
       horizonMinutes: metr?.data?.lastMeasured?.value,
       eciTop: eci?.data?.top?.value,
       agiBy2030Probability: agi,
-    });
+    }).map((p) => ({ ...p, measured: measured[p.id] || null }));
     if (!parts.length) throw new Error('no meter inputs yet');
     const missing = [];
     if (agi === null) missing.push('Metaculus chance of weakly general AI before 2030 (needs the Metaculus token)');

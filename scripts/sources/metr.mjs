@@ -1,23 +1,45 @@
 // METR time horizons: how long a task (in human working time) AI agents finish with 50% success.
-// Source: METR's own published results file (CC BY 4.0), linked from https://metr.org/time-horizons/
+//
+// METR now publishes two kinds of time-horizon data, measured on different task suites.
+// They are NOT comparable (a harder suite gives every model a lower number), so we keep them apart:
+//
+//  1. Newest series, used for the trend line, the ticker and the meter:
+//     "TH1.1 + TH2" from METR's Q4 2026 capability update (published 2026-11-20). METR publishes each
+//     figure's data as JSON ("Download data (JSON)"). We read the headline figure: per-model 50% time
+//     horizons with METR's own frontier flags, and METR's own frontier trend line and doubling time.
+//  2. Earlier series, drawn separately and never mixed into the trend:
+//     "Time Horizon 1.1" (and the 3 models METR still lists under Time Horizon 1.0), from the results
+//     file linked on https://metr.org/time-horizons/ (CC BY 4.0). That page says it is no longer updated.
+//
+// When METR publishes a newer update, point LATEST at its headline figure's JSON (see DECISIONS.md).
 import YAML from 'yaml';
 import { httpGet, readFixture } from '../lib/util.mjs';
 import { runIfMain } from '../lib/source-runner.mjs';
-import { fitExponential, runningRecords } from '../../site/js/trends.js';
+import { fitExponential, runningRecords, toDays } from '../../site/js/trends.js';
 
 const PAGE = 'https://metr.org/time-horizons/';
 const FALLBACK_FILE = 'https://metr.org/assets/benchmark_results_1_1.yaml';
-// METR leaves out points whose central estimate is above 16 hours when it fits the trend.
-const FIT_MAX_MINUTES = 16 * 60;
-const FIT_FROM = '2023-01-01';
+
+export const LATEST = {
+  id: 'th2',
+  label: 'TH1.1 + TH2',
+  title: 'METR Q4 2026 capability update',
+  published: '2026-11-20',
+  postUrl: 'https://metr.org/blog/2026-11-20-q4-2026-capability-update/',
+  dataUrl: 'https://metr.org/assets/images/q4-2026-capability-update/cad6b5d98261f80c.json',
+  // What we expect inside the JSON; anything else fails loudly (the card then shows Stale).
+  chart: 'headline/panel2',
+  series: 'TH1.1 and TH2',
+};
 
 export const name = 'metr';
 export const datasets = [
   {
     dataset: 'metr_horizon',
     source: 'METR',
-    sourceUrl: PAGE,
-    license: 'CC BY 4.0',
+    sourceUrl: LATEST.postUrl,
+    // The Q4 2026 post states no license; METR's time-horizons page data is CC BY 4.0. We attribute and link.
+    license: 'Attributed to METR (no license stated on the Q4 2026 post; time-horizons page data CC BY 4.0)',
     staleAfterHours: 72,
   },
 ];
@@ -36,7 +58,11 @@ export function pickResultsFile(html) {
 
 export async function getRaw(args) {
   if (args.fixtures) {
-    return { yaml: readFixture('metr/benchmark_results_1_1.yaml'), file: { url: FALLBACK_FILE, version: '1.1', allVersions: ['1.1'] } };
+    return {
+      yaml: readFixture('metr/benchmark_results_1_1.yaml'),
+      file: { url: FALLBACK_FILE, version: '1.1', allVersions: ['1.1'] },
+      latestJson: readFixture('metr/q4_2026_th11_th2_headline.json'),
+    };
   }
   let file = null;
   try {
@@ -45,7 +71,9 @@ export async function getRaw(args) {
     // fall through to the known file
   }
   file = file || { url: FALLBACK_FILE, version: '1.1', allVersions: ['1.1'] };
-  return { yaml: await httpGet(file.url), file };
+  const yaml = await httpGet(file.url);
+  const latestJson = await httpGet(LATEST.dataUrl);
+  return { yaml, file, latestJson };
 }
 
 const NAME_FIXES = [
@@ -70,7 +98,7 @@ export function prettyModelName(id) {
 }
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-/** Two entries with the same name (e.g. two Claude 3.5 Sonnet versions) get their month added. */
+/** Two entries with the same name in one series (e.g. two Claude 3.5 Sonnet versions) get their month added. */
 function disambiguate(models) {
   const count = {};
   for (const m of models) count[m.name] = (count[m.name] || 0) + 1;
@@ -84,56 +112,108 @@ function dateStr(v) {
   return String(v).slice(0, 10);
 }
 
-export function parse(raw) {
+const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '');
+
+/** The earlier series: METR's Time Horizon 1.1 results file (with a few models still on 1.0). */
+export function parseEarlier(raw) {
   const doc = YAML.parse(raw.yaml);
   const version = doc.benchmark_name || `METR-Horizon-v${raw.file.version}`;
   const models = Object.entries(doc.results || {}).map(([id, r]) => {
     const m = r.metrics || {};
+    const v = r.benchmark_name || version;
     return {
-      id,
+      id: `${v === version ? 'th11' : 'th10'}:${id}`,
       name: prettyModelName(id),
       date: dateStr(r.release_date),
       p50Minutes: m.p50_horizon_length?.estimate ?? null,
       p50Low: m.p50_horizon_length?.ci_low ?? null,
       p50High: m.p50_horizon_length?.ci_high ?? null,
-      p80Minutes: m.p80_horizon_length?.estimate ?? null,
       isSota: Boolean(m.is_sota),
-      version: r.benchmark_name || version,
+      series: v === version ? 'th11' : 'th10',
+      version: v,
     };
   }).filter((m) => m.p50Minutes > 0 && m.date);
-  models.sort((a, b) => (a.date < b.date ? -1 : 1));
   disambiguate(models);
+  const dt = doc.doubling_time_in_days?.from_2023_on;
+  return { version, models, publishedDoublingDays: dt ? dt.point_estimate ?? null : null };
+}
 
-  // METR's file can carry a few old models measured with an earlier method version.
-  // We never mix them silently: they are flagged, drawn differently, and left out of the fit.
-  for (const m of models) m.olderMethod = m.version !== version;
-  const olderVersions = [...new Set(models.filter((m) => m.olderMethod).map((m) => m.version))];
+/** The newest series: the headline figure of METR's latest capability update. */
+export function parseLatest(jsonText) {
+  const doc = typeof jsonText === 'string' ? JSON.parse(jsonText) : jsonText;
+  if (doc.chart !== LATEST.chart) throw new Error(`METR figure is "${doc.chart}", expected "${LATEST.chart}"`);
+  const panel = (doc.panels || []).find((p) => p.tables?.some((t) => t.name === 'models'));
+  if (!panel) throw new Error('METR figure has no "models" table');
+  if (panel.y?.unit !== 'minutes') throw new Error(`METR figure y unit is "${panel.y?.unit}", expected minutes`);
+  const table = (n) => panel.tables.find((t) => t.name === n)?.rows || [];
+  const rows = table('models').filter((r) => r.series === LATEST.series);
+  if (rows.length < 5) throw new Error(`METR figure has only ${rows.length} models in series "${LATEST.series}"`);
+  const models = rows.map((r) => {
+    for (const k of ['model', 'released', 'horizon_minutes']) if (r[k] === undefined || r[k] === null) throw new Error(`METR figure row is missing "${k}"`);
+    return {
+      id: `${LATEST.id}:${slug(r.model)}`,
+      name: r.model,
+      date: String(r.released).slice(0, 10),
+      p50Minutes: Number(r.horizon_minutes),
+      p50Low: r.horizon_minutes_low_95 ?? null,
+      p50High: r.horizon_minutes_high_95 ?? null,
+      isSota: Boolean(r.frontier),
+      series: LATEST.id,
+      version: LATEST.label,
+    };
+  }).filter((m) => m.p50Minutes > 0 && /^\d{4}-\d{2}-\d{2}$/.test(m.date));
+  const trend = table('frontier trends').find((t) => t.series === LATEST.series);
+  if (!trend) throw new Error('METR figure has no frontier trend for the newest series');
+  // METR's own trend line, as published: two end points on an exponential.
+  const days = toDays(trend.to) - toDays(trend.from);
+  const log2PerDay = Math.log2(trend.horizon_minutes_to / trend.horizon_minutes_from) / days;
+  const fit = {
+    log2PerDay,
+    log2Intercept: Math.log2(trend.horizon_minutes_from) - log2PerDay * toDays(trend.from),
+    doublingDays: 1 / log2PerDay,
+    growthPerYear: 2 ** (log2PerDay * 365.25),
+    doublingMonths: trend.doubling_months ?? null,
+    doublingMonthsLow95: trend.doubling_months_low_95 ?? null,
+    doublingMonthsHigh95: trend.doubling_months_high_95 ?? null,
+    r2: trend.r_squared ?? null,
+    from: trend.from,
+    to: trend.to,
+    fitFrom: trend.from,
+    basis: "METR's published frontier trend (TH1.1 + TH2)",
+  };
+  const longest = table('task limits').find((t) => t.task_set === LATEST.series)?.longest_task_minutes ?? null;
+  return { models, fit, longestTaskMinutes: longest };
+}
 
-  // Trend: frontier models (METR's "state of the art" flag) since 2023, same 16-hour cut as METR.
-  const fitPoints = models
-    .filter((m) => m.isSota && !m.olderMethod && m.date >= FIT_FROM && m.p50Minutes <= FIT_MAX_MINUTES)
-    .map((m) => ({ date: m.date, value: m.p50Minutes }));
-  const fit = fitExponential(fitPoints);
-  const frontier = runningRecords(models.filter((m) => !m.olderMethod).map((m) => ({ date: m.date, value: m.p50Minutes, id: m.id })));
-  const last = frontier[frontier.length - 1];
-  const lastModel = models.find((m) => m.id === last.id);
+export function parse(raw) {
+  const latest = parseLatest(raw.latestJson);
+  const earlier = parseEarlier(raw);
+  const models = [...latest.models, ...earlier.models].sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0));
 
-  const dt = doc.doubling_time_in_days || {};
+  // Check: our own least-squares fit on METR's frontier points of the newest series.
+  const ownFit = fitExponential(latest.models.filter((m) => m.isSota).map((m) => ({ date: m.date, value: m.p50Minutes })));
+
+  // Last real measurement = newest record-setting model in the newest series.
+  const frontier = runningRecords(latest.models.map((m) => ({ date: m.date, value: m.p50Minutes, id: m.id })));
+  const last = latest.models.find((m) => m.id === frontier[frontier.length - 1].id);
+
   return {
     metr_horizon: {
-      dataAsOf: models[models.length - 1].date,
+      dataAsOf: LATEST.published,
       note: '',
       data: {
-        methodology: version,
-        olderMethodVersions: olderVersions,
+        methodology: LATEST.label,
+        primarySeries: LATEST.id,
+        series: [
+          { id: LATEST.id, label: LATEST.label, title: LATEST.title, published: LATEST.published, url: LATEST.postUrl, dataUrl: LATEST.dataUrl, inTrend: true, longestTaskMinutes: latest.longestTaskMinutes },
+          { id: 'th11', label: 'Time Horizon 1.1', title: 'METR time-horizons page', url: PAGE, dataUrl: raw.file.url, inTrend: false, publishedDoublingDays: earlier.publishedDoublingDays },
+          { id: 'th10', label: 'Time Horizon 1.0', title: 'METR time-horizons page (older method)', url: PAGE, dataUrl: raw.file.url, inTrend: false },
+        ].filter((s) => models.some((m) => m.series === s.id)),
         availableVersions: raw.file.allVersions,
-        resultsFile: raw.file.url,
         models,
-        fit: fit && { ...fit, fitFrom: FIT_FROM, excludesAboveMinutes: FIT_MAX_MINUTES, basis: 'METR state-of-the-art models' },
-        metrPublishedDoublingDays: dt.from_2023_on
-          ? { since2023: dt.from_2023_on.point_estimate ?? null, ciLow: dt.from_2023_on.ci_low ?? null, ciHigh: dt.from_2023_on.ci_high ?? null }
-          : null,
-        lastMeasured: { date: lastModel.date, value: lastModel.p50Minutes, model: lastModel.name },
+        fit: latest.fit,
+        ownFitDoublingDays: ownFit ? ownFit.doublingDays : null,
+        lastMeasured: { date: last.date, value: last.p50Minutes, model: last.name, series: LATEST.label },
       },
     },
   };

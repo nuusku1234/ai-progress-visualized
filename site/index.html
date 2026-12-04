@@ -29,7 +29,7 @@
 <section class="band" id="tickers" aria-labelledby="tickers-h">
   <div class="wrap">
     <h2 id="tickers-h">Right now</h2>
-    <p class="explain">The first three numbers creep up second by second. They are <strong>trend estimates</strong>: each starts at the last real measurement and grows at the rate of its trend line below. The real measurement and its date are shown under each one.</p>
+    <p class="explain">The first three numbers come from the trend charts below. If the last real measurement is at most 90 days old, the big number is a <strong>trend estimate</strong> that creeps up second by second from it. If the measurement is older, the big number stops at the <strong>last measured</strong> value, with the trend estimate in one small line under it.</p>
     <div class="tickers" id="ticker-grid">
       <div class="ticker card" data-ticker="horizon" data-dataset="metr_horizon">
         <p class="t-label">Task length AI agents can finish half the time</p>
@@ -74,7 +74,7 @@
     <div class="grid">
       <article class="card chart-card" data-dataset="metr_horizon" id="card-metr">
         <h3>How long a task can AI agents finish?</h3>
-        <p class="explain">METR gives AI agents software tasks and times how long each takes a skilled person. The chart shows the task length an agent finishes half the time. That length has doubled about every <span data-fill="metr-doubling">…</span>, which is why the line is straight on this scale.</p>
+        <p class="explain">METR gives AI agents software and research tasks and times how long each takes a skilled person. The chart shows the task length an agent finishes half the time. That length has doubled about every <span data-fill="metr-doubling">…</span>, which is why the line is straight on this scale.</p>
         <div class="chart" id="chart-metr" role="img" aria-label="Chart of METR 50% time horizon by model release date, log scale"></div>
         <p class="method" data-fill="metr-method"></p>
         <footer class="meta"></footer>
@@ -196,7 +196,7 @@
 
 <footer class="site-foot">
   <div class="wrap">
-    <p><strong>Where the data comes from.</strong> Every number on this page comes from a published source and is linked on its card: METR (CC BY 4.0), Epoch AI (CC BY 4.0), Arena (CC BY 4.0), Metaculus, Hacker News, arXiv and official lab blogs. Data is fetched on a schedule and saved with the site; your browser only loads files from this site.</p>
+    <p><strong>Where the data comes from.</strong> Every number on this page comes from a published source and is linked on its card: METR, Epoch AI (CC BY 4.0), Arena (CC BY 4.0), Metaculus, Hacker News, arXiv and official lab blogs. Data is fetched on a schedule and saved with the site; your browser only loads files from this site.</p>
     <p><strong>Privacy.</strong> No cookies, no tracking, no ads. To highlight what is new since your last visit, this page stores a few numbers in your own browser; nothing is sent anywhere.</p>
     <p class="small">Trend estimates are extrapolations, not measurements. Forecasts are community opinions, not facts. Thank you to arXiv for use of its open access interoperability.</p>
   </div>

@@ -24,14 +24,16 @@
   "datasets": {
     "metr_horizon": {
       "type": "object",
-      "required": ["methodology", "models", "fit", "lastMeasured"],
+      "required": ["methodology", "primarySeries", "series", "models", "fit", "lastMeasured"],
       "properties": {
         "methodology": { "type": "string" },
+        "primarySeries": { "type": "string" },
+        "series": { "type": "array", "minItems": 1, "items": { "type": "object", "required": ["id", "label", "url", "inTrend"] } },
         "models": {
           "type": "array", "minItems": 5,
           "items": {
             "type": "object",
-            "required": ["id", "name", "date", "p50Minutes", "isSota", "olderMethod"],
+            "required": ["id", "name", "date", "p50Minutes", "isSota", "series"],
             "properties": { "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" }, "p50Minutes": { "type": "number", "exclusiveMinimum": 0 } }
           }
         },
