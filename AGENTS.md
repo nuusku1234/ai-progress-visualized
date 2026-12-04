@@ -1,0 +1,54 @@
+# AGENTS.md: how this project works
+
+A free, static, one-page website about AI progress. GitHub Actions fetch public data on a schedule,
+commit it to `data/`, build the site and publish it on GitHub Pages. No server, database, accounts,
+paid APIs or trackers. Cost: €0/month.
+
+## Layout
+
+| Path | What it is |
+|---|---|
+| `site/` | The page: `index.html` (all visible text), `styles.css`, `js/` (app, formatting, trend math) |
+| `scripts/sources/*.mjs` | One fetcher per source. Each exports `datasets`, `getRaw(args)`, `parse(raw)` |
+| `scripts/run-jobs.mjs` | Runs a group of fetchers (`hourly`, `daily`, `all`) then `derive.mjs` |
+| `scripts/derive.mjs` | Builds feed, lab releases, milestones, predictions and meter from other data files |
+| `scripts/build.mjs` | Copies `site/` + `data/` + ECharts into `dist/` |
+| `scripts/milestone-bot.mjs` | Weekly: opens a pull request with milestone candidates |
+| `scripts/commit-data.sh` | Used by workflows: commit `data/` only if it changed, then push |
+| `config/*.yaml` | Owner-editable settings: site title, forecast questions, labs, feed, benchmarks, bot |
+| `content/*.yaml` | Hand-checked lists: milestones, famous predictions (every entry has a source URL and date) |
+| `schema/` | JSON Schemas every data file must pass |
+| `data/` | Fetched data (committed). Shared header: `dataset, source, sourceUrl, license, fetchedAt, dataAsOf, status, note, staleAfterHours, data` |
+| `tests/` | `node:test` unit tests; `tests/fixtures/` holds raw samples of every source |
+| `.github/workflows/` | `update-hourly`, `update-daily`, `weekly-milestones`, `deploy` |
+
+## Commands
+
+```
+npm ci                      # install (exact versions from package-lock.json)
+npm test                    # unit tests, offline
+npm run data:fixtures       # run every fetcher on saved samples into tmp/fixture-data
+npm run data:all            # fetch every source live into data/
+npm run build               # build dist/ from data/
+npm run serve               # http://localhost:4173
+npm run bot:dry-run         # preview the milestone pull request (add --fixtures for offline)
+npm run check:links         # check every link in content/ and config/labs.yaml
+npm run check:browser       # Playwright: console errors, screenshots, weight, hosts
+```
+
+Any fetcher alone: `node scripts/sources/arxiv.mjs [--fixtures] [--out dir]`.
+
+## Rules (short)
+
+- Every number on the page comes from a fetched file. Never type numbers in. Trend estimates are labelled as such and shown next to the last real measurement and its date.
+- Hand-made lists: only entries whose source URL was opened and checked. Record `checked:` date.
+- Sources: official APIs, published CSV/JSON/RSS only. No scraping behind logins, no getting around blocks, rate limits or CORS. arXiv: at most one request per 3 seconds. Record every source in `SOURCES.md`.
+- Feed: title, source, date, link only. No article text or images.
+- No analytics, cookies, trackers, ads, third-party fonts or embeds. The visitor's browser loads only this site's own files. `localStorage` only for "new since last visit", in try/catch.
+- Play-money forecasting only. No real-money markets, and no names, links or logos of betting sites anywhere.
+- Only secret: optional `METACULUS_TOKEN` (GitHub Actions secret, read from env). Never in code, logs, data or the site.
+- A failing source keeps its last good data, gets status `stale`, and the workflow ends failed so GitHub emails the owner.
+- Exact dependency versions; few dependencies; nothing installed globally.
+- Plain words, American spelling, no hype.
+- Record every lasting choice in `DECISIONS.md` (dated, with reason). Keep `CONTINUATION_BRIEF.md` current.
+- Git: small local commits as `git -c user.name=Claude -c user.email=noreply@anthropic.com commit`. Never force, reset, clean, rebase, stash or gc. Do not push.

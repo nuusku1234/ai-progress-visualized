@@ -23,7 +23,7 @@ labs:
     site: https://x.ai/news
   - name: DeepSeek
     epochNames: [DeepSeek]
-    site: https://api-docs.deepseek.com/news/
+    site: https://api-docs.deepseek.com/  # its news posts are listed in the sidebar; /news/ itself is 404 (2026-12-04)
   - name: Alibaba (Qwen)
     epochNames: [Alibaba]
     site: https://qwen.ai/research

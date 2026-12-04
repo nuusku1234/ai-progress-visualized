@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0 (Epoch AI)",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-04T18:20:53.197Z",
+ "fetchedAt": "2026-12-04T18:25:51.551Z",
  "dataAsOf": "2026-11-20",
  "status": "ok",
  "note": "",
@@ -80,7 +80,7 @@
    },
    {
     "lab": "DeepSeek",
-    "site": "https://api-docs.deepseek.com/news/",
+    "site": "https://api-docs.deepseek.com/",
     "latestModel": {
      "model": "DeepSeek V4.1 Flash 1017",
      "date": "2026-10-17",
