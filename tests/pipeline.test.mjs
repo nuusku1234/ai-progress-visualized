@@ -8,7 +8,8 @@ import YAML from 'yaml';
 import { fitExponential, exponentialEstimate, linearEstimate, meterComponents, meterValue, runningRecords } from '../site/js/trends.js';
 import { runDataset, writeDataset, validateDataset } from '../scripts/lib/dataset.mjs';
 import { buildFeed, buildLabReleases } from '../scripts/derive.mjs';
-import { gatherCandidates, parseModelReply, yamlAddition, prBody } from '../scripts/milestone-bot.mjs';
+import { gatherCandidates, parseModelReply, prBody } from '../scripts/milestone-bot.mjs';
+import { candidatesFileYaml, parseApproval } from '../scripts/lib/milestone-approval.mjs';
 import { ROOT, readYaml } from '../scripts/lib/util.mjs';
 
 const tmp = () => fs.mkdtempSync(path.join(os.tmpdir(), 'aipn-'));
@@ -103,7 +104,7 @@ test('lab releases: newest model across Epoch lists, with the list that dated it
 
 test('seed milestones and predictions: counts, fields, https sources', () => {
   const m = readYaml('content/milestones.yaml').milestones;
-  assert.ok(m.length >= 15 && m.length <= 25, `${m.length} milestones`);
+  assert.ok(m.length >= 15, `${m.length} milestones`);
   for (const e of m) {
     assert.ok(e.date && e.title && e.text && e.checked, JSON.stringify(e));
     assert.match(e.url, /^https:\/\//);
@@ -116,7 +117,7 @@ test('seed milestones and predictions: counts, fields, https sources', () => {
   }
 });
 
-test('milestone bot: candidates, strict model-reply parsing, valid YAML in both modes', () => {
+test('milestone bot: candidates, strict model-reply parsing, task-list description in both modes', () => {
   const cfg = readYaml('config/milestone-bot.yaml');
   const now = new Date('2026-12-04T12:00:00Z');
   const feed = { data: { items: [
@@ -130,18 +131,22 @@ test('milestone bot: candidates, strict model-reply parsing, valid YAML in both 
   const picks = parseModelReply('```json\n{"picks":[{"n":1,"title":"Model X","sentence":"Lab releases Model X.","why":"major release"},{"n":99,"sentence":"invented"}]}\n```', cands, 5);
   assert.equal(picks.length, 1, 'unknown candidate numbers are ignored');
   assert.throws(() => parseModelReply('OK', cands, 5), 'a non-JSON reply (as the retired endpoint gives) fails, so the bot falls back');
-  const base = fs.readFileSync(path.join(ROOT, 'content', 'milestones.yaml'), 'utf8');
-  for (const [p, used] of [[picks, true], [[], false]]) {
-    const doc = YAML.parse(base + yamlAddition(p, cands, '2026-12-04', used));
-    assert.equal(doc.milestones.length, readYaml('content/milestones.yaml').milestones.length + (used ? 1 : 0));
-  }
-  assert.match(prBody({ cands, picks: [], usedModel: false, modelError: 'off', today: '2026-12-04' }), /Introducing Model X\]\(https:\/\/lab\.test\/x\)/);
+  const plain = prBody({ cands, picks: [], usedModel: false, modelError: 'off', today: '2026-12-04' });
+  assert.match(plain, /^- \[ \] Introducing Model X — https:\/\/lab\.test\/x\n  Sentence:$/m);
+  assert.match(plain, /^- \[ \] Some story — https:\/\/news\.test\/s\n  Sentence:$/m);
+  // With model picks, the sentence is pre-filled but the box stays unticked: the owner decides.
+  const withModel = prBody({ cands, picks, usedModel: true, modelError: '', today: '2026-12-04' });
+  assert.match(withModel, /^- \[ \] Introducing Model X — https:\/\/lab\.test\/x\n  Sentence: Lab releases Model X\.$/m);
+  // An untouched description adds nothing.
+  const file = YAML.parse(candidatesFileYaml(cands, '2026-12-04'));
+  assert.equal(file.candidates.length, 2);
+  assert.equal(parseApproval(plain, file.candidates).approved.length, 0);
 });
 
 test('workflows: pinned actions, schedules, scripts that exist, required permissions', () => {
   const dir = path.join(ROOT, '.github', 'workflows');
   const files = fs.readdirSync(dir).filter((f) => f.endsWith('.yml'));
-  assert.deepEqual(files.sort(), ['deploy.yml', 'update-daily.yml', 'update-hourly.yml', 'weekly-milestones.yml']);
+  assert.deepEqual(files.sort(), ['deploy.yml', 'milestone-approval.yml', 'update-daily.yml', 'update-hourly.yml', 'weekly-milestones.yml']);
   const cronOk = (c) => /^(\S+\s+){4}\S+$/.test(c);
   for (const f of files) {
     const text = fs.readFileSync(path.join(dir, f), 'utf8');
@@ -163,6 +168,16 @@ test('workflows: pinned actions, schedules, scripts that exist, required permiss
   assert.equal(hourly.jobs.deploy.permissions.pages, 'write');
   const bot = YAML.parse(fs.readFileSync(path.join(dir, 'weekly-milestones.yml'), 'utf8'));
   assert.equal(bot.jobs.propose.permissions['pull-requests'], 'write');
+  // The merge workflow: only merged bot pull requests from this repository, and only the two permissions it needs.
+  const approvalText = fs.readFileSync(path.join(dir, 'milestone-approval.yml'), 'utf8');
+  const approval = YAML.parse(approvalText);
+  assert.deepEqual(approval.on, { pull_request: { types: ['closed'], branches: ['main'] } });
+  assert.deepEqual(approval.permissions, { contents: 'read' });
+  assert.deepEqual(approval.jobs.add.permissions, { contents: 'write', 'pull-requests': 'write' });
+  assert.match(approval.jobs.add.if, /merged == true/);
+  assert.match(approval.jobs.add.if, /startsWith\(github\.event\.pull_request\.head\.ref, 'milestone-bot\/'\)/);
+  assert.match(approval.jobs.add.if, /head\.repo\.full_name == github\.repository/);
+  assert.ok(!/\$\{\{\s*github\.event\.pull_request\.(body|title|head\.ref)/.test(approvalText), 'pull-request text is never pasted into a shell line');
 });
 
 test('a milestone whose placeholder text was not replaced is refused', async () => {

@@ -1,0 +1,28 @@
+note: Written by the weekly milestone bot. Read by the "Add approved milestones" workflow when this pull request is merged, then removed. Do not edit.
+created: 2026-12-07
+candidates:
+  - n: 1
+    title: Introducing mid-conversation instructions in the Gemini API
+    url: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/
+    date: 2026-12-03
+    source: Google AI blog (official blog)
+  - n: 2
+    title: "Introducing MedGemma 2: Our most capable open model for health AI developers"
+    url: https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/
+    date: 2026-12-03
+    source: Google Research (official blog)
+  - n: 3
+    title: Introducing Mistral Crash Dynamics.
+    url: https://mistral.ai/news/mistral-crash-dynamics/
+    date: 2026-12-03
+    source: Mistral AI (official blog)
+  - n: 4
+    title: Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth
+    url: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html
+    date: 2026-12-02
+    source: Hacker News (991 points)
+  - n: 5
+    title: Anthropic and OpenAI should release their secret internal models
+    url: https://www.dwarkesh.com/p/no-internal-external-gap
+    date: 2026-12-02
+    source: Hacker News (871 points)

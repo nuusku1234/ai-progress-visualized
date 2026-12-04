@@ -1,4 +1,5 @@
 // Weekly milestone bot: proposes new timeline entries in a pull request. It never merges.
+// The owner approves by ticking candidates in the pull-request description (see lib/milestone-approval.mjs).
 //   node scripts/milestone-bot.mjs [--dry-run] [--fixtures] [--stub-model] [--out <data dir>]
 // --dry-run     print the pull request it would open (and save it to tmp/), change nothing
 // --fixtures    read candidates from the fixture data (run `npm run data:fixtures` first)
@@ -7,9 +8,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { ROOT, parseArgs, readYaml, readJsonIfExists, normalizeUrl } from './lib/util.mjs';
+import { CANDIDATES_DIR, candidatesFileYaml, taskList, lineTitle } from './lib/milestone-approval.mjs';
 
 const DAY = 86400000;
-const MILESTONES = path.join(ROOT, 'content', 'milestones.yaml');
 
 export function gatherCandidates({ feed, labReleases, existing, cfg, now }) {
   const cutoff = now.getTime() - cfg.lookbackDays * DAY;
@@ -73,40 +74,31 @@ async function callModel(cfg, messages, token) {
 
 const STUB_REPLY = (cands) => JSON.stringify({ picks: cands.slice(0, 2).map((c) => ({ n: c.n, title: 'Stub pick', sentence: `Stubbed summary for test purposes of: ${c.title}.`, why: 'Stubbed model reply used in a dry run.' })) });
 
-const yamlStr = (s) => JSON.stringify(String(s)); // JSON strings are valid YAML strings
-
-export function yamlAddition(picks, cands, today, usedModel) {
-  if (usedModel && picks.length) {
-    return picks.map((p) => [
-      `  - date: "${p.date}"`,
-      `    title: ${yamlStr(p.pickTitle)}`,
-      `    text: ${yamlStr(p.sentence)}`,
-      `    url: ${p.url}`,
-      `    checked: ${today}`,
-      '    addedBy: milestone-bot (check the sentence and source before merging)',
-    ].join('\n')).join('\n') + '\n';
-  }
-  // No AI summaries: list candidates as commented-out entries for the owner to edit or delete.
-  return [
-    `  # --- Milestone bot, ${today}: candidates without summaries (AI step unavailable). ---`,
-    '  # To add one: remove the "# " in front of its lines and write the text in plain words.',
-    ...cands.map((c) => [`  # - date: "${c.date}"`, `  #   title: ${yamlStr(c.title)}`, '  #   text: "WRITE ONE PLAIN SENTENCE"', `  #   url: ${c.url}`, `  #   checked: ${today}`].join('\n')),
-  ].join('\n') + '\n';
-}
-
+/**
+ * The pull-request description: a task list the owner edits (fix run 1, C4).
+ * With model picks, their sentences are pre-filled on the "Sentence:" lines (still unticked: the owner decides).
+ */
 export function prBody({ cands, picks, usedModel, modelError, today }) {
-  const lines = [`Weekly milestone candidates, ${today}.`, ''];
-  if (usedModel) lines.push(`An AI model picked ${picks.length} of ${cands.length} candidates and wrote one sentence each, from the title only. Please check each sentence and its source before merging.`, '');
-  else lines.push(`No AI summaries this week: ${modelError}. The candidates are added to \`content/milestones.yaml\` as commented-out entries. To keep one, edit the file in this pull request: remove the \`# \` in front of its lines and write one plain sentence. Delete the rest, or close this pull request if none qualify.`, '');
-  lines.push('**Merging adds the entries to the site timeline. Closing does nothing.**', '');
-  if (usedModel && picks.length) {
-    lines.push('### Picked', '');
-    for (const p of picks) lines.push(`- **${p.pickTitle}** (${p.date}): ${p.sentence}  `, `  Source: [${p.title}](${p.url})  `, `  Why: ${p.modelWhy || p.why}`);
-    lines.push('');
-  }
-  lines.push('### All candidates', '');
-  for (const c of cands) lines.push(`${c.n}. [${c.title}](${c.url}), ${c.date}, ${c.source}. Why it is a candidate: ${c.why}`);
-  lines.push('', '_Opened by the weekly milestone bot. It never merges; the owner decides._');
+  const sentences = Object.fromEntries((usedModel ? picks : []).map((p) => [p.n, p.sentence]));
+  const lines = [
+    `Weekly milestone candidates, ${today}.`,
+    '',
+    '**To approve (phone or computer):** edit this description. For each candidate worth keeping, open its link to check it, change `[ ]` to `[x]`, and if you like write one plain sentence after `Sentence:`. Save, then merge. A ticked candidate without a sentence uses its title. If nothing is ticked, nothing is added. If none qualify, close this pull request instead.',
+    '',
+    usedModel
+      ? `_An AI model suggested sentences for ${picks.length} candidates, from the title only. Check them before ticking._`
+      : `_No AI suggestions this week: ${modelError}._`,
+    '',
+    '### Candidates',
+    '',
+    taskList(cands, sentences),
+    '',
+    '### Why each is a candidate',
+    '',
+    ...cands.map((c) => `${c.n}. ${lineTitle(c.title)}: ${c.date}, ${c.source}. ${c.why}`),
+    '',
+    '_Opened by the weekly milestone bot. It never merges; the owner decides. When you merge, only the ticked lines under "Candidates" are read._',
+  ];
   return lines.join('\n');
 }
 
@@ -151,10 +143,11 @@ async function main() {
 
   const title = `Milestone candidates for the week of ${today}`;
   const body = prBody({ cands, picks, usedModel, modelError, today });
-  const addition = yamlAddition(picks, cands, today, usedModel);
+  const candFile = `${CANDIDATES_DIR}/${today}.yaml`;
+  const candYaml = candidatesFileYaml(cands, today);
 
   if (args.dryRun) {
-    const preview = `# Pull request preview (dry run)\n\n**Title:** ${title}\n\n**Branch:** milestone-bot/${today}\n\n## Description\n\n${body}\n\n## Change to content/milestones.yaml (appended)\n\n\`\`\`yaml\n${addition}\`\`\`\n`;
+    const preview = `# Pull request preview (dry run)\n\n**Title:** ${title}\n\n**Branch:** milestone-bot/${today}\n\n## Description\n\n${body}\n\n## New file ${candFile}\n\n\`\`\`yaml\n${candYaml}\`\`\`\n`;
     fs.mkdirSync(path.join(ROOT, 'tmp'), { recursive: true });
     const file = path.join(ROOT, 'tmp', `milestone-pr-preview${args.stubModel ? '-stub' : ''}.md`);
     fs.writeFileSync(file, preview);
@@ -166,8 +159,11 @@ async function main() {
   // Real run (in GitHub Actions): branch, commit, push, open the pull request with the gh tool.
   const branch = `milestone-bot/${today}`;
   git('checkout', '-b', branch);
-  fs.appendFileSync(MILESTONES, (fs.readFileSync(MILESTONES, 'utf8').endsWith('\n') ? '' : '\n') + addition);
-  git('add', 'content/milestones.yaml');
+  // The pull request adds only the candidates file. Milestones are added after the merge, from the
+  // ticked lines in the description (scripts/milestone-merge.mjs, workflow milestone-approval.yml).
+  fs.mkdirSync(path.join(ROOT, CANDIDATES_DIR), { recursive: true });
+  fs.writeFileSync(path.join(ROOT, candFile), candYaml);
+  git('add', candFile);
   git('-c', 'user.name=milestone-bot', '-c', 'user.email=41898282+github-actions[bot]@users.noreply.github.com', 'commit', '-m', title);
   git('push', 'origin', branch);
   const bodyFile = path.join(ROOT, 'tmp', 'pr-body.md');

@@ -1,0 +1,45 @@
+# Runs when the owner merges a milestone-bot pull request. Reads the ticked candidates from the
+# pull-request description, adds them to content/milestones.yaml in a new commit on main, and comments
+# on the pull request with what was added and what was skipped. Malformed lines are never published.
+# The site picks up the new milestones on the next hourly run (within about an hour).
+name: Add approved milestones
+
+on:
+  pull_request:
+    types: [closed]
+    branches: [main]
+
+permissions:
+  contents: read
+
+# Same group as the data jobs, so two jobs never push to main at the same moment.
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+jobs:
+  add:
+    # Only merged pull requests from the bot's own branches in this repository (never from forks).
+    if: >-
+      github.event.pull_request.merged == true &&
+      startsWith(github.event.pull_request.head.ref, 'milestone-bot/') &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write        # commit the new milestones to main
+      pull-requests: write   # comment on the merged pull request
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci --omit=dev
+      - name: Add the ticked candidates
+        env:
+          GH_TOKEN: ${{ github.token }}
+        # The description is read from the event file by the script, never pasted into this shell line.
+        run: node scripts/milestone-merge.mjs
