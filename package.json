@@ -1,0 +1,22 @@
+{
+  "name": "ai-progress-now",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static one-page dashboard of AI progress. Data fetched by scheduled GitHub Actions.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {},
+  "dependencies": {
+    "ajv": "8.20.0",
+    "csv-parse": "7.0.3",
+    "echarts": "6.1.0",
+    "fast-xml-parser": "5.12.1",
+    "fflate": "0.8.3",
+    "yaml": "2.9.1"
+  },
+  "devDependencies": {
+    "playwright": "1.65.2"
+  }
+}

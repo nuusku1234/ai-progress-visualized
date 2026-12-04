@@ -1,0 +1,149 @@
+// Builds the derived data files from the fetched ones (no network):
+//   feed.json          Hacker News + official lab posts, deduplicated
+//   lab_releases.json  latest model per major lab, with the source that dated it
+//   milestones.json    from content/milestones.yaml (owner-editable)
+//   predictions.json   from content/predictions.yaml (owner-editable)
+//   meter.json         the playful "singularity meter"
+import path from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { parseArgs, readYaml, readJsonIfExists, normalizeUrl } from './lib/util.mjs';
+import { runDataset } from './lib/dataset.mjs';
+import { meterComponents, meterValue } from '../site/js/trends.js';
+
+const DAY = 86400000;
+
+function load(dir, name) {
+  return readJsonIfExists(path.join(dir, `${name}.json`));
+}
+
+function inputStatus(...files) {
+  const bad = files.filter((f) => !f || f.status !== 'ok');
+  return bad.length ? { status: 'stale', note: `Built from inputs that are not fresh: ${bad.map((f) => (f ? f.dataset : 'missing file')).join(', ')}` } : { status: 'ok', note: '' };
+}
+
+const titleKey = (t) => String(t).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().slice(0, 70);
+
+export function buildFeed(hn, labPosts, cfg, now = new Date()) {
+  const labCutoff = now.getTime() - cfg.labPosts.lookbackDays * DAY;
+  const perLab = {};
+  const labs = (labPosts?.data?.items || [])
+    .filter((i) => Date.parse(i.publishedAt) >= labCutoff)
+    .filter((i) => (perLab[i.source] = (perLab[i.source] || 0) + 1) <= cfg.labPosts.maxPerLab)
+    .map((i) => ({ ...i, kind: 'lab' }));
+  const stories = (hn?.data?.items || []).map((i) => ({ ...i, kind: 'hn' }));
+  const seenUrl = new Set();
+  const seenTitle = new Set();
+  const out = [];
+  // Official posts first, so a Hacker News link to the same post is the one dropped.
+  for (const it of [...labs, ...stories]) {
+    const u = normalizeUrl(it.url);
+    const t = titleKey(it.title);
+    if (seenUrl.has(u) || seenTitle.has(t)) continue;
+    seenUrl.add(u);
+    seenTitle.add(t);
+    out.push(it);
+  }
+  out.sort((a, b) => (a.publishedAt < b.publishedAt ? 1 : -1));
+  return out.slice(0, cfg.maxItems);
+}
+
+export function buildLabReleases(labsCfg, eci, compute, labPosts, now = new Date()) {
+  const matches = (org, names) => {
+    const parts = String(org || '').split(/\s*,\s*/);
+    return names.some((n) => parts.includes(n));
+  };
+  return labsCfg.labs.map((lab) => {
+    const cands = [
+      ...(eci?.data?.models || []).filter((m) => matches(m.org, lab.epochNames)).map((m) => ({ model: m.model, date: m.date, datedBy: 'Epoch AI Capabilities Index', datedByUrl: 'https://epoch.ai/benchmarks/eci' })),
+      ...(compute?.data?.recentModels || []).filter((m) => matches(m.org, lab.epochNames)).map((m) => ({ model: m.model, date: m.date, datedBy: 'Epoch AI notable models', datedByUrl: 'https://epoch.ai/data/ai-models' })),
+    ].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+    const latest = cands[0] || null;
+    const post = (labPosts?.data?.items || []).find((i) => i.source === lab.name) || null;
+    return {
+      lab: lab.name,
+      site: lab.site,
+      latestModel: latest && { ...latest, daysAgo: Math.floor((now - Date.parse(latest.date)) / DAY) },
+      latestPost: post && { title: post.title, url: post.url, publishedAt: post.publishedAt },
+    };
+  });
+}
+
+function validateEntries(list, fields, kind) {
+  const errors = [];
+  list.forEach((e, i) => {
+    for (const f of fields) if (!e[f]) errors.push(`${kind} #${i + 1} is missing "${f}"`);
+    if (e.url && !/^https:\/\//.test(e.url)) errors.push(`${kind} #${i + 1} url must start with https://`);
+  });
+  if (errors.length) throw new Error(errors.join('; '));
+}
+
+export async function derive(args, { log = console.log, now = new Date() } = {}) {
+  const dir = args.out;
+  log(`[derive] -> ${dir}`);
+  const hn = load(dir, 'hn');
+  const labPosts = load(dir, 'lab_posts');
+  const eci = load(dir, 'epoch_eci');
+  const compute = load(dir, 'epoch_compute');
+  const metr = load(dir, 'metr_horizon');
+  const forecasts = load(dir, 'forecasts');
+  const feedCfg = readYaml('config/feed.yaml');
+  const labsCfg = readYaml('config/labs.yaml');
+  const results = [];
+
+  results.push(await runDataset(dir, { dataset: 'feed', source: 'Hacker News and official lab blogs', sourceUrl: 'https://news.ycombinator.com/', staleAfterHours: 4 }, async () => {
+    if (!hn && !labPosts) throw new Error('no feed inputs yet');
+    const items = buildFeed(hn, labPosts, feedCfg, now);
+    return { ...inputStatus(hn, labPosts), dataAsOf: items[0]?.publishedAt || null, data: { items } };
+  }, { log, now }));
+
+  results.push(await runDataset(dir, { dataset: 'lab_releases', source: 'Epoch AI model data and official lab blogs', sourceUrl: 'https://epoch.ai/data/ai-models', license: 'CC BY 4.0 (Epoch AI)', staleAfterHours: 72 }, async () => {
+    if (!eci && !compute) throw new Error('no Epoch model data yet');
+    const labs = buildLabReleases(labsCfg, eci, compute, labPosts, now);
+    const st = inputStatus(eci, compute);
+    return { ...st, dataAsOf: [eci?.dataAsOf, compute?.dataAsOf].filter(Boolean).sort().pop() || null, data: { labs } };
+  }, { log, now }));
+
+  results.push(await runDataset(dir, { dataset: 'milestones', source: 'Hand-checked list (content/milestones.yaml)', sourceUrl: 'https://en.wikipedia.org/wiki/Timeline_of_artificial_intelligence', staleAfterHours: 8760 }, async () => {
+    const m = readYaml('content/milestones.yaml');
+    validateEntries(m.milestones, ['date', 'title', 'text', 'url'], 'milestone');
+    const items = [...m.milestones].map((e) => ({ ...e, date: String(e.date) })).sort((a, b) => (a.date < b.date ? -1 : 1));
+    return { dataAsOf: items[items.length - 1].date, data: { items } };
+  }, { log, now }));
+
+  results.push(await runDataset(dir, { dataset: 'predictions', source: 'Hand-checked list (content/predictions.yaml)', sourceUrl: 'https://en.wikipedia.org/wiki/Artificial_general_intelligence', staleAfterHours: 8760 }, async () => {
+    const p = readYaml('content/predictions.yaml');
+    validateEntries(p.predictions, ['person', 'saidYear', 'predicts', 'targetYear', 'url'], 'prediction');
+    const items = p.predictions.map((e) => ({ ...e, saidYear: Number(e.saidYear), targetYear: Number(e.targetYear) })).sort((a, b) => a.targetYear - b.targetYear);
+    return { dataAsOf: String(Math.max(...items.map((i) => i.saidYear))), data: { items } };
+  }, { log, now }));
+
+  results.push(await runDataset(dir, { dataset: 'meter', source: 'Computed from METR, Epoch AI and Metaculus data', sourceUrl: 'https://metr.org/time-horizons/', staleAfterHours: 72 }, async () => {
+    const agi = forecasts?.status === 'ok' ? (forecasts.data.questions.find((q) => q.id === 3479)?.probBefore2030 ?? null) : null;
+    const parts = meterComponents({
+      horizonMinutes: metr?.data?.lastMeasured?.value,
+      eciTop: eci?.data?.top?.value,
+      agiBy2030Probability: agi,
+    });
+    if (!parts.length) throw new Error('no meter inputs yet');
+    const missing = [];
+    if (agi === null) missing.push('Metaculus chance of weakly general AI before 2030 (needs the Metaculus token)');
+    return {
+      ...inputStatus(metr, eci),
+      dataAsOf: [metr?.dataAsOf, eci?.dataAsOf].filter(Boolean).sort().pop() || null,
+      data: {
+        value: meterValue(parts),
+        components: parts.map((p) => ({ ...p, score: Math.round(p.score * 10) / 10 })),
+        missing,
+        inputs: { horizonModel: metr?.data?.lastMeasured?.model, horizonDate: metr?.data?.lastMeasured?.date, eciModel: eci?.data?.top?.model, eciDate: eci?.data?.top?.date },
+      },
+    };
+  }, { log, now }));
+
+  return results;
+}
+
+if (process.argv[1] && pathToFileURL(path.resolve(process.argv[1])).href === import.meta.url) {
+  derive(parseArgs()).then((rs) => {
+    process.exitCode = rs.every((r) => r.ok) ? 0 : 1;
+  });
+}

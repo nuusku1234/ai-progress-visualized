@@ -1,0 +1,49 @@
+# Breakthrough feed settings.
+hackerNews:
+  # Only stories with at least this many points are shown.
+  minPoints: 100
+  # How far back to look, in hours.
+  lookbackHours: 48
+  # A story is kept when its title matches one of these words (case does not matter).
+  # Short words are matched as whole words only.
+  terms:
+    - AI
+    - AGI
+    - LLM
+    - LLMs
+    - GPT
+    - ChatGPT
+    - OpenAI
+    - Anthropic
+    - Claude
+    - Gemini
+    - DeepMind
+    - Llama
+    - Mistral
+    - DeepSeek
+    - Qwen
+    - Grok
+    - xAI
+    - machine learning
+    - neural network
+    - language model
+    - transformer
+    - diffusion model
+    - superintelligence
+    - artificial intelligence
+    - agentic
+    - AI agent
+    - AI agents
+    - chatbot
+    - inference
+    - Nvidia
+    - Hugging Face
+    - fine-tuning
+    - reinforcement learning
+labPosts:
+  # How far back official lab posts are shown, in days.
+  lookbackDays: 10
+  # Posts per lab at most, so one busy blog cannot fill the feed.
+  maxPerLab: 4
+# Total items on the page.
+maxItems: 30

@@ -1,0 +1,30 @@
+# Benchmarks shown in the "Benchmark race" chart (3-4 work best).
+# Each one is a CSV file inside Epoch AI's benchmark download (https://epoch.ai/data/benchmark_data.zip).
+# To swap one: change `file` and `column` to another file/column from that zip,
+# and set `metadataName` to its name in benchmark_metadata.csv (used for the saturation ceiling).
+# A benchmark is marked "saturated" when the best score is within 2 points of Epoch's ceiling estimate.
+benchmarks:
+  - id: hle
+    label: Humanity's Last Exam
+    file: hle_external.csv
+    column: Accuracy
+    metadataName: HLE
+    about: Expert-written questions across many fields, built to be hard for AI.
+  - id: rli
+    label: Remote Labor Index
+    file: rli_external.csv
+    column: Score
+    metadataName: Remote Labor Index
+    about: Real paid freelance projects; the score is the share an AI completes well enough to be accepted.
+  - id: critpt
+    label: CritPt (physics research)
+    file: critpt_external.csv
+    column: Accuracy
+    metadataName: CritPt
+    about: Unpublished research-level physics problems.
+  - id: frontiermath
+    label: FrontierMath (tiers 1-3)
+    file: frontiermath_tiers_1_3_v2.csv
+    column: Best score (across scorers)
+    metadataName: FrontierMath-Tiers-1-3-v2-Private
+    about: Hard, original math problems written by mathematicians; Epoch runs it itself.

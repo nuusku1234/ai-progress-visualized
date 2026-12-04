@@ -1,0 +1,161 @@
+{
+  "$comment": "Schema for the `data` part of each file in data/. The shared header is in dataset.schema.json.",
+  "definitions": {
+    "date": { "type": "string", "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$" },
+    "isoTime": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T" },
+    "url": { "type": "string", "pattern": "^https?://" },
+    "num": { "type": "number" },
+    "point": {
+      "type": "object",
+      "required": ["date", "value"],
+      "properties": { "date": { "type": "string" }, "value": { "type": "number" } }
+    },
+    "feedItem": {
+      "type": "object",
+      "required": ["id", "title", "url", "source", "publishedAt"],
+      "properties": {
+        "title": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "pattern": "^https?://" },
+        "source": { "type": "string" },
+        "publishedAt": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T" }
+      }
+    }
+  },
+  "datasets": {
+    "metr_horizon": {
+      "type": "object",
+      "required": ["methodology", "models", "fit", "lastMeasured"],
+      "properties": {
+        "methodology": { "type": "string" },
+        "models": {
+          "type": "array", "minItems": 5,
+          "items": {
+            "type": "object",
+            "required": ["id", "name", "date", "p50Minutes", "isSota", "olderMethod"],
+            "properties": { "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" }, "p50Minutes": { "type": "number", "exclusiveMinimum": 0 } }
+          }
+        },
+        "fit": { "type": ["object", "null"], "required": ["doublingDays", "log2PerDay", "log2Intercept"] },
+        "lastMeasured": { "type": "object", "required": ["date", "value", "model"] }
+      }
+    },
+    "epoch_eci": {
+      "type": "object",
+      "required": ["models", "records", "top"],
+      "properties": {
+        "models": { "type": "array", "minItems": 20, "items": { "type": "object", "required": ["model", "date", "value"] } },
+        "records": { "type": "array", "minItems": 2 },
+        "top": { "type": "object", "required": ["model", "date", "value"] }
+      }
+    },
+    "epoch_benchmarks": {
+      "type": "object",
+      "required": ["benchmarks"],
+      "properties": {
+        "benchmarks": {
+          "type": "array", "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["id", "label", "ceiling", "saturated", "best", "points", "records"],
+            "properties": { "saturated": { "type": "boolean" }, "points": { "type": "array", "minItems": 1 } }
+          }
+        }
+      }
+    },
+    "epoch_compute": {
+      "type": "object",
+      "required": ["models", "fit", "largest", "recentModels"],
+      "properties": {
+        "models": { "type": "array", "minItems": 100, "items": { "type": "object", "required": ["model", "date", "flop"], "properties": { "flop": { "type": "number", "exclusiveMinimum": 0 } } } },
+        "largest": { "type": "object", "required": ["model", "date", "flop"] }
+      }
+    },
+    "epoch_capacity": {
+      "type": "object",
+      "required": ["dataCenters", "quarters", "latestTotal", "growthLastYear"],
+      "properties": {
+        "dataCenters": { "type": "array", "minItems": 1, "items": { "type": "object", "required": ["name", "h100e"] } },
+        "quarters": { "type": "array", "minItems": 4, "items": { "type": "object", "required": ["date", "total", "byDesigner"] } }
+      }
+    },
+    "arena": {
+      "type": "object",
+      "required": ["top", "publishedOn"],
+      "properties": { "top": { "type": "array", "minItems": 5, "items": { "type": "object", "required": ["rank", "model", "rating"] } } }
+    },
+    "forecasts": {
+      "type": "object",
+      "required": ["platform", "questions"],
+      "properties": {
+        "questions": { "type": "array", "items": { "type": "object", "required": ["id", "label", "kind", "url"] } },
+        "skipped": { "type": "array" }
+      }
+    },
+    "agi_date": {
+      "type": "object",
+      "required": ["questions"],
+      "properties": { "questions": { "type": "array", "items": { "type": "object", "required": ["id", "label", "url", "series"] } } }
+    },
+    "hn": {
+      "type": "object",
+      "required": ["items"],
+      "properties": { "items": { "type": "array", "items": { "$ref": "#/definitions/feedItem" } } }
+    },
+    "lab_posts": {
+      "type": "object",
+      "required": ["feeds", "items"],
+      "properties": { "items": { "type": "array", "items": { "$ref": "#/definitions/feedItem" } } }
+    },
+    "arxiv": {
+      "type": "object",
+      "required": ["latestAnnouncement", "weekSubmitted", "history"],
+      "properties": {
+        "latestAnnouncement": { "type": "object", "required": ["date", "count"], "properties": { "count": { "type": "integer", "minimum": 0 } } },
+        "weekSubmitted": { "type": "object", "required": ["count"], "properties": { "count": { "type": "integer", "minimum": 0 } } }
+      }
+    },
+    "feed": {
+      "type": "object",
+      "required": ["items"],
+      "properties": { "items": { "type": "array", "maxItems": 60, "items": { "$ref": "#/definitions/feedItem" } } }
+    },
+    "lab_releases": {
+      "type": "object",
+      "required": ["labs"],
+      "properties": { "labs": { "type": "array", "minItems": 1, "items": { "type": "object", "required": ["lab"] } } }
+    },
+    "milestones": {
+      "type": "object",
+      "required": ["items"],
+      "properties": {
+        "items": {
+          "type": "array", "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["date", "title", "text", "url"],
+            "properties": { "date": { "$ref": "#/definitions/date" }, "url": { "type": "string", "pattern": "^https://" } }
+          }
+        }
+      }
+    },
+    "predictions": {
+      "type": "object",
+      "required": ["items"],
+      "properties": {
+        "items": {
+          "type": "array", "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["person", "saidYear", "predicts", "targetYear", "url"],
+            "properties": { "saidYear": { "type": "integer" }, "targetYear": { "type": "integer" }, "url": { "type": "string", "pattern": "^https://" } }
+          }
+        }
+      }
+    },
+    "meter": {
+      "type": "object",
+      "required": ["value", "components"],
+      "properties": { "value": { "type": "number", "minimum": 0, "maximum": 100 }, "components": { "type": "array", "minItems": 1 } }
+    }
+  }
+}

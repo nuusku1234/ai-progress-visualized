@@ -1,0 +1,129 @@
+# Key AI milestones shown on the timeline. Owner-editable.
+# Each entry needs:
+#   date:  YYYY, YYYY-MM or YYYY-MM-DD (as exact as the source allows)
+#   title: a few words
+#   text:  one plain sentence in our own words
+#   url:   a source page you have opened and checked (https only)
+#   checked: the date the source was opened and the fact confirmed
+# The weekly milestone bot proposes new entries in a pull request; nothing is added without the owner merging it.
+milestones:
+  - date: "1950-10"
+    title: Turing asks "Can machines think?"
+    text: Alan Turing's paper proposes the imitation game, later known as the Turing test.
+    url: https://en.wikipedia.org/wiki/Computing_Machinery_and_Intelligence
+    checked: 2026-12-04
+  - date: "1956"
+    title: The field gets its name
+    text: A summer workshop at Dartmouth College launches "artificial intelligence" as a research field.
+    url: https://en.wikipedia.org/wiki/Dartmouth_workshop
+    checked: 2026-12-04
+  - date: "1958"
+    title: The perceptron
+    text: Frank Rosenblatt describes the perceptron, an early machine that learns, loosely modeled on brain cells.
+    url: https://en.wikipedia.org/wiki/Perceptron
+    checked: 2026-12-04
+  - date: "1966"
+    title: ELIZA chats
+    text: Joseph Weizenbaum's ELIZA holds simple text conversations by matching patterns, and many users treat it as if it understood them.
+    url: https://en.wikipedia.org/wiki/ELIZA
+    checked: 2026-12-04
+  - date: "1986"
+    title: Neural networks learn in layers
+    text: Rumelhart, Hinton and Williams popularize backpropagation, a way for many-layered neural networks to learn from their errors.
+    url: https://en.wikipedia.org/wiki/Backpropagation
+    checked: 2026-12-04
+  - date: "1997-05-11"
+    title: Deep Blue beats Kasparov
+    text: IBM's Deep Blue wins a six-game rematch against world chess champion Garry Kasparov.
+    url: https://en.wikipedia.org/wiki/Deep_Blue_versus_Garry_Kasparov
+    checked: 2026-12-04
+  - date: "2011-02"
+    title: Watson wins Jeopardy!
+    text: IBM's Watson beats two of the quiz show's best champions, Ken Jennings and Brad Rutter.
+    url: https://en.wikipedia.org/wiki/IBM_Watson
+    checked: 2026-12-04
+  - date: "2012-09-30"
+    title: AlexNet starts the deep learning boom
+    text: A deep neural network trained on graphics chips wins the ImageNet image contest by a wide margin.
+    url: https://en.wikipedia.org/wiki/AlexNet
+    checked: 2026-12-04
+  - date: "2016-03-15"
+    title: AlphaGo beats Lee Sedol
+    text: DeepMind's AlphaGo beats one of the world's best Go players four games to one.
+    url: https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol
+    checked: 2026-12-04
+  - date: "2017-06-12"
+    title: The Transformer
+    text: Google researchers publish "Attention Is All You Need", the design that today's large language models are built on.
+    url: https://arxiv.org/abs/1706.03762
+    checked: 2026-12-04
+  - date: "2018-06-11"
+    title: GPT-1
+    text: OpenAI shows that a Transformer first trained on lots of plain text, then fine-tuned, does well on many language tasks.
+    url: https://openai.com/index/language-unsupervised/
+    checked: 2026-12-04
+  - date: "2018-12-06"
+    title: AlphaZero
+    text: One DeepMind system teaches itself chess, shogi and Go from the rules alone and beats the best programs at each.
+    url: https://deepmind.google/blog/alphazero-shedding-new-light-on-chess-shogi-and-go/
+    checked: 2026-12-04
+  - date: "2019-02-14"
+    title: GPT-2
+    text: OpenAI's GPT-2 writes coherent paragraphs, and OpenAI at first holds back the full model over misuse worries.
+    url: https://openai.com/index/better-language-models/
+    checked: 2026-12-04
+  - date: "2020-05-28"
+    title: GPT-3
+    text: A 175-billion-parameter language model learns new tasks from just a few examples in its prompt.
+    url: https://arxiv.org/abs/2005.14165
+    checked: 2026-12-04
+  - date: "2020-11-30"
+    title: AlphaFold 2
+    text: DeepMind's AlphaFold predicts protein shapes with accuracy close to lab experiments in the CASP14 contest.
+    url: https://deepmind.google/blog/alphafold-a-solution-to-a-50-year-old-grand-challenge-in-biology/
+    checked: 2026-12-04
+  - date: "2022-11-30"
+    title: ChatGPT launches
+    text: OpenAI releases ChatGPT, and talking to an AI becomes an everyday thing for millions of people.
+    url: https://openai.com/index/chatgpt/
+    checked: 2026-12-04
+  - date: "2023-03-14"
+    title: GPT-4
+    text: GPT-4 passes a simulated bar exam with a score around the top 10% of human test takers.
+    url: https://openai.com/index/gpt-4-research/
+    checked: 2026-12-04
+  - date: "2024-07-25"
+    title: Math Olympiad silver
+    text: DeepMind's AlphaProof and AlphaGeometry 2 solve four of six International Mathematical Olympiad problems, a silver-medal score.
+    url: https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/
+    checked: 2026-12-04
+  - date: "2024-09-12"
+    title: Models that think first
+    text: OpenAI's o1 works through a long chain of thought before answering, and gets much better at math and coding.
+    url: https://openai.com/index/learning-to-reason-with-llms/
+    checked: 2026-12-04
+  - date: "2024-10-08"
+    title: Nobel Prize in Physics
+    text: John Hopfield and Geoffrey Hinton win the physics Nobel for foundational work on artificial neural networks.
+    url: https://www.nobelprize.org/prizes/physics/2024/press-release/
+    checked: 2026-12-04
+  - date: "2024-10-09"
+    title: Nobel Prize in Chemistry
+    text: Demis Hassabis and John Jumper share the chemistry Nobel for AlphaFold's protein structure prediction, with David Baker.
+    url: https://www.nobelprize.org/prizes/chemistry/2024/press-release/
+    checked: 2026-12-04
+  - date: "2025-01-20"
+    title: DeepSeek-R1
+    text: DeepSeek releases an open reasoning model under the MIT license that it says performs on par with OpenAI's o1.
+    url: https://api-docs.deepseek.com/news/news250120/
+    checked: 2026-12-04
+  - date: "2025-03-19"
+    title: Measuring task length
+    text: METR measures how long a task AI agents can finish and finds that length has been doubling about every seven months.
+    url: https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/
+    checked: 2026-12-04
+  - date: "2025-07-21"
+    title: Math Olympiad gold
+    text: An advanced version of Google's Gemini Deep Think reaches officially graded gold-medal standard at the International Mathematical Olympiad.
+    url: https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/
+    checked: 2026-12-04
