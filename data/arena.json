@@ -1,0 +1,117 @@
+{
+ "dataset": "arena",
+ "source": "Arena text leaderboard (lmarena-ai dataset)",
+ "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
+ "license": "CC BY 4.0",
+ "staleAfterHours": 72,
+ "fetchedAt": "2026-12-04T18:19:40.489Z",
+ "dataAsOf": "2026-11-22",
+ "status": "ok",
+ "note": "",
+ "data": {
+  "board": "Text, overall, with style control (default view)",
+  "publishedOn": "2026-11-22",
+  "top": [
+   {
+    "rank": 1,
+    "model": "Gemini 4 Carbon (High)",
+    "org": "google",
+    "rating": 1527,
+    "ciLow": 1517,
+    "ciHigh": 1536,
+    "votes": 4255,
+    "license": "Proprietary"
+   },
+   {
+    "rank": 2,
+    "model": "Gemini 4 Argon (High)",
+    "org": "google",
+    "rating": 1520,
+    "ciLow": 1515,
+    "ciHigh": 1525,
+    "votes": 28856,
+    "license": "Proprietary"
+   },
+   {
+    "rank": 3,
+    "model": "Gemini 4 Neon (High)",
+    "org": "google",
+    "rating": 1512,
+    "ciLow": 1504,
+    "ciHigh": 1521,
+    "votes": 5611,
+    "license": "Proprietary"
+   },
+   {
+    "rank": 4,
+    "model": "Muse Wonder (Max)",
+    "org": "meta",
+    "rating": 1512,
+    "ciLow": 1506,
+    "ciHigh": 1518,
+    "votes": 17102,
+    "license": "Proprietary"
+   },
+   {
+    "rank": 5,
+    "model": "Claude Opus 5.5 (High)",
+    "org": "anthropic",
+    "rating": 1507,
+    "ciLow": 1501,
+    "ciHigh": 1513,
+    "votes": 18959,
+    "license": "Proprietary"
+   },
+   {
+    "rank": 6,
+    "model": "Claude Fable 5 (High)",
+    "org": "anthropic",
+    "rating": 1504,
+    "ciLow": 1500,
+    "ciHigh": 1508,
+    "votes": 45277,
+    "license": "Proprietary"
+   },
+   {
+    "rank": 7,
+    "model": "Claude Opus 4.6 (High)",
+    "org": "anthropic",
+    "rating": 1503,
+    "ciLow": 1500,
+    "ciHigh": 1506,
+    "votes": 84109,
+    "license": "Proprietary"
+   },
+   {
+    "rank": 8,
+    "model": "Claude Fable 5.2 (Max)",
+    "org": "anthropic",
+    "rating": 1502,
+    "ciLow": 1494,
+    "ciHigh": 1511,
+    "votes": 5842,
+    "license": "Proprietary"
+   },
+   {
+    "rank": 9,
+    "model": "Claude Fable 5.1 (Max)",
+    "org": "anthropic",
+    "rating": 1502,
+    "ciLow": 1497,
+    "ciHigh": 1507,
+    "votes": 22920,
+    "license": "Proprietary"
+   },
+   {
+    "rank": 10,
+    "model": "Claude Opus 4.7 (High)",
+    "org": "anthropic",
+    "rating": 1501,
+    "ciLow": 1497,
+    "ciHigh": 1505,
+    "votes": 64030,
+    "license": "Proprietary"
+   }
+  ]
+ }
+}

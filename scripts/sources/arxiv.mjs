@@ -23,7 +23,7 @@ function ymd(d) {
 export function weekQuery(now) {
   const from = new Date(now.getTime() - 7 * 86400000);
   const cats = CATS.map((c) => `cat:${c}`).join(' OR ');
-  return `${API}?search_query=${encodeURIComponent(`(${cats}) AND submittedDate:[${ymd(from)}0000 TO ${ymd(now)}2359]`)}&max_results=0`;
+  return `${API}?search_query=${encodeURIComponent(`(${cats}) AND submittedDate:[${ymd(from)}0000 TO ${ymd(now)}2359]`)}&max_results=1`; // max_results=0 returns HTTP 500 (seen 2026-12-04); one entry is enough to read totalResults.
 }
 
 export async function getRaw(args, now = new Date()) {

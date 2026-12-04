@@ -1,0 +1,72 @@
+{
+ "dataset": "forecasts",
+ "source": "Metaculus community forecasts",
+ "sourceUrl": "https://www.metaculus.com/",
+ "license": "Metaculus terms of use (see SOURCES.md)",
+ "staleAfterHours": 6,
+ "fetchedAt": "2026-12-04T18:20:38.850Z",
+ "dataAsOf": null,
+ "status": "needs-token",
+ "note": "Needs a Metaculus API token (METACULUS_TOKEN). Without it Metaculus shows no forecast numbers.",
+ "data": {
+  "platform": "Metaculus",
+  "questions": [
+   {
+    "id": 3479,
+    "label": "When will weakly general AI arrive?",
+    "kind": "date",
+    "url": "https://www.metaculus.com/questions/3479/"
+   },
+   {
+    "id": 5121,
+    "label": "When will general AI (a stronger test) arrive?",
+    "kind": "date",
+    "url": "https://www.metaculus.com/questions/5121/"
+   },
+   {
+    "id": 384,
+    "label": "Human-machine intelligence parity before 2040?",
+    "kind": "binary",
+    "url": "https://www.metaculus.com/questions/384/"
+   },
+   {
+    "id": 3648,
+    "label": "Will an AI pass the Kurzweil-Kapor Turing test bet before 2030?",
+    "kind": "binary",
+    "url": "https://www.metaculus.com/questions/3648/"
+   },
+   {
+    "id": 11861,
+    "label": "When will an AI first pass a long, informed, adversarial Turing test?",
+    "kind": "date",
+    "url": "https://www.metaculus.com/questions/11861/"
+   },
+   {
+    "id": 9062,
+    "label": "Months from weak AGI to the first superintelligence",
+    "kind": "numeric",
+    "url": "https://www.metaculus.com/questions/9062/"
+   },
+   {
+    "id": 45465,
+    "label": "Open-weights model with \"Mythos-level\" cyber skills before July 2027?",
+    "kind": "binary",
+    "url": "https://www.metaculus.com/questions/45465/"
+   },
+   {
+    "id": 46082,
+    "label": "Will Safe Superintelligence (SSI) release a model in 2026?",
+    "kind": "binary",
+    "url": "https://www.metaculus.com/questions/46082/"
+   },
+   {
+    "id": 19356,
+    "label": "When will AI push world output growth above 30% a year?",
+    "kind": "date",
+    "url": "https://www.metaculus.com/questions/19356/"
+   }
+  ],
+  "skipped": [],
+  "history": {}
+ }
+}

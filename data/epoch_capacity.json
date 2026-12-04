@@ -1,0 +1,289 @@
+{
+ "dataset": "epoch_capacity",
+ "source": "Epoch AI, AI Data Centers and AI Chip Sales",
+ "sourceUrl": "https://epoch.ai/data/ai-data-centers",
+ "license": "CC BY 4.0",
+ "staleAfterHours": 72,
+ "fetchedAt": "2026-12-04T18:19:40.333Z",
+ "dataAsOf": "2026-06-30",
+ "status": "ok",
+ "note": "",
+ "data": {
+  "dataCenters": [
+   {
+    "name": "Colossus 2",
+    "owner": "SpaceXAI",
+    "country": "United States",
+    "h100e": 1475492.6730672056,
+    "powerMW": 1246
+   },
+   {
+    "name": "OpenAI Stargate Abilene",
+    "owner": "Oracle",
+    "country": "United States",
+    "h100e": 1018696.3112683173,
+    "powerMW": 824
+   },
+   {
+    "name": "Anthropic-Amazon New Carlisle",
+    "owner": "Amazon",
+    "country": "United States",
+    "h100e": 818428.4992420415,
+    "powerMW": 1037
+   },
+   {
+    "name": "Meta Prometheus",
+    "owner": "Meta",
+    "country": "United States",
+    "h100e": 770145.528044467,
+    "powerMW": 676
+   },
+   {
+    "name": "Microsoft Fairwater Atlanta",
+    "owner": "Microsoft",
+    "country": "United States",
+    "h100e": 768768.7220818596,
+    "powerMW": 636
+   },
+   {
+    "name": "Google Pryor (North)",
+    "owner": "Google",
+    "country": "United States",
+    "h100e": 636685.1945426983,
+    "powerMW": 368
+   },
+   {
+    "name": "DayOne Nusajaya",
+    "owner": "",
+    "country": "Malaysia",
+    "h100e": 583836.7862556847,
+    "powerMW": 473
+   },
+   {
+    "name": "DayOne Kempas",
+    "owner": "",
+    "country": "Malaysia",
+    "h100e": 480638.7064173825,
+    "powerMW": 421.691664
+   },
+   {
+    "name": "Microsoft Fairwater Wisconsin",
+    "owner": "Microsoft",
+    "country": "United States",
+    "h100e": 445679.63617988885,
+    "powerMW": 369
+   },
+   {
+    "name": "Google Fort Wayne",
+    "owner": "Google",
+    "country": "United States",
+    "h100e": 383021.72814552806,
+    "powerMW": 173
+   }
+  ],
+  "dataCentersTracked": 81,
+  "quarters": [
+   {
+    "date": "2022-03-31",
+    "byDesigner": {
+     "Nvidia": 66883
+    },
+    "total": 66883
+   },
+   {
+    "date": "2022-06-30",
+    "byDesigner": {
+     "Nvidia": 138356
+    },
+    "total": 138356
+   },
+   {
+    "date": "2022-09-30",
+    "byDesigner": {
+     "Nvidia": 212491
+    },
+    "total": 212491
+   },
+   {
+    "date": "2022-12-31",
+    "byDesigner": {
+     "Nvidia": 289671,
+     "Google": 13917
+    },
+    "total": 303588
+   },
+   {
+    "date": "2023-03-31",
+    "byDesigner": {
+     "Nvidia": 381697,
+     "Google": 39171
+    },
+    "total": 420868
+   },
+   {
+    "date": "2023-06-30",
+    "byDesigner": {
+     "Nvidia": 594337,
+     "Google": 72652
+    },
+    "total": 666989
+   },
+   {
+    "date": "2023-09-30",
+    "byDesigner": {
+     "Nvidia": 938873,
+     "Google": 124223
+    },
+    "total": 1063096
+   },
+   {
+    "date": "2023-12-31",
+    "byDesigner": {
+     "Nvidia": 1391249,
+     "Google": 208319
+    },
+    "total": 1599568
+   },
+   {
+    "date": "2024-03-31",
+    "byDesigner": {
+     "Nvidia": 1965484,
+     "Google": 330843,
+     "AMD": 55200,
+     "Amazon": 32654,
+     "Huawei": 45028,
+     "Cambricon": 142
+    },
+    "total": 2429351
+   },
+   {
+    "date": "2024-06-30",
+    "byDesigner": {
+     "Nvidia": 2649128,
+     "Google": 474130,
+     "AMD": 173975,
+     "Amazon": 77978,
+     "Huawei": 90056,
+     "Cambricon": 357
+    },
+    "total": 3465624
+   },
+   {
+    "date": "2024-09-30",
+    "byDesigner": {
+     "Nvidia": 3483078,
+     "Google": 660348,
+     "AMD": 344148,
+     "Amazon": 153989,
+     "Huawei": 135084,
+     "Cambricon": 1021
+    },
+    "total": 4777668
+   },
+   {
+    "date": "2024-12-31",
+    "byDesigner": {
+     "Nvidia": 4724425,
+     "Google": 946901,
+     "AMD": 549726,
+     "Amazon": 306270,
+     "Huawei": 180112,
+     "Cambricon": 6468
+    },
+    "total": 6713902
+   },
+   {
+    "date": "2025-03-31",
+    "byDesigner": {
+     "Nvidia": 6418210,
+     "Google": 1392546,
+     "AMD": 712234,
+     "Amazon": 445095,
+     "Huawei": 312076,
+     "Cambricon": 11337
+    },
+    "total": 9291498
+   },
+   {
+    "date": "2025-06-30",
+    "byDesigner": {
+     "Nvidia": 8317762,
+     "Google": 2025600,
+     "AMD": 820424,
+     "Amazon": 608662,
+     "Huawei": 444040,
+     "Cambricon": 19086
+    },
+    "total": 12235574
+   },
+   {
+    "date": "2025-09-30",
+    "byDesigner": {
+     "Nvidia": 10703369,
+     "Google": 2832174,
+     "AMD": 1025015,
+     "Amazon": 798994,
+     "Huawei": 576004,
+     "Cambricon": 26649
+    },
+    "total": 15962205
+   },
+   {
+    "date": "2025-12-31",
+    "byDesigner": {
+     "Nvidia": 13659258,
+     "Amazon": 1021181,
+     "AMD": 1245259,
+     "Huawei": 707968,
+     "Google": 3709614,
+     "Cambricon": 34926
+    },
+    "total": 20378206
+   },
+   {
+    "date": "2026-03-31",
+    "byDesigner": {
+     "Nvidia": 17048399,
+     "Google": 4639923,
+     "AMD": 1476712,
+     "Huawei": 910382,
+     "Cambricon": 47324,
+     "Amazon": 1253123
+    },
+    "total": 25375863
+   },
+   {
+    "date": "2026-06-30",
+    "byDesigner": {
+     "Nvidia": 20987084,
+     "Google": 6258434,
+     "AMD": 1739995,
+     "Huawei": 1115058,
+     "Cambricon": 59689,
+     "Amazon": 1562425
+    },
+    "total": 31722685
+   }
+  ],
+  "designers": [
+   "Nvidia",
+   "Google",
+   "AMD",
+   "Amazon",
+   "Huawei",
+   "Cambricon"
+  ],
+  "latestTotal": {
+   "date": "2026-06-30",
+   "h100e": 31722685
+  },
+  "growthLastYear": {
+   "from": "2025-06-30",
+   "to": "2026-06-30",
+   "factor": 2.5926601400146816
+  },
+  "skippedIncompleteQuarters": [
+   "2026-09-30"
+  ]
+ }
+}

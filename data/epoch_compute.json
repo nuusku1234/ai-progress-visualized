@@ -1,0 +1,5503 @@
+{
+ "dataset": "epoch_compute",
+ "source": "Epoch AI, Notable AI Models",
+ "sourceUrl": "https://epoch.ai/data/ai-models",
+ "license": "CC BY 4.0",
+ "staleAfterHours": 72,
+ "fetchedAt": "2026-12-04T18:19:39.916Z",
+ "dataAsOf": "2026-11-10",
+ "status": "ok",
+ "note": "",
+ "data": {
+  "models": [
+   {
+    "model": "Theseus",
+    "org": "Bell Laboratories",
+    "date": "1950-07-02",
+    "flop": 40,
+    "frontier": true
+   },
+   {
+    "model": "Perceptron Mark I",
+    "org": "Cornell Aeronautical Laboratory,Cornell University",
+    "date": "1957-01-01",
+    "flop": 694894.9377361819,
+    "frontier": true
+   },
+   {
+    "model": "Pandemonium (morse)",
+    "org": "Massachusetts Institute of Technology (MIT)",
+    "date": "1959-02-01",
+    "flop": 600000000,
+    "frontier": true
+   },
+   {
+    "model": "Samuel Neural Checkers",
+    "org": "IBM",
+    "date": "1959-07-01",
+    "flop": 428400000,
+    "frontier": true
+   },
+   {
+    "model": "Perceptron (1960)",
+    "org": "Cornell Aeronautical Laboratory",
+    "date": "1960-03-30",
+    "flop": 720000000,
+    "frontier": true
+   },
+   {
+    "model": "ADALINE",
+    "org": "Stanford University",
+    "date": "1960-06-30",
+    "flop": 6600,
+    "frontier": true
+   },
+   {
+    "model": "Linear Decision Functions",
+    "org": "Bell Laboratories",
+    "date": "1962-06-01",
+    "flop": 1559250,
+    "frontier": true
+   },
+   {
+    "model": "Print Recognition Logic",
+    "org": "IBM",
+    "date": "1963-01-01",
+    "flop": 22500000,
+    "frontier": true
+   },
+   {
+    "model": "Heuristic Reinforcement Learning",
+    "org": "Purdue University",
+    "date": "1965-10-01",
+    "flop": 1080000,
+    "frontier": false
+   },
+   {
+    "model": "LTE speaker verification system",
+    "org": "IBM",
+    "date": "1966-11-01",
+    "flop": 105917060,
+    "frontier": true
+   },
+   {
+    "model": "Cognitron",
+    "org": "Biological Cybernetics",
+    "date": "1975-09-01",
+    "flop": 5184000,
+    "frontier": false
+   },
+   {
+    "model": "Neocognitron",
+    "org": "NHK Broadcasting Science Research Laboratories",
+    "date": "1980-04-01",
+    "flop": 273738240,
+    "frontier": true
+   },
+   {
+    "model": "ASE+ACE",
+    "org": "University of Massachusetts Amherst",
+    "date": "1983-09-01",
+    "flop": 324000000,
+    "frontier": true
+   },
+   {
+    "model": "Distributed representation NN",
+    "org": "Carnegie Mellon University (CMU)",
+    "date": "1986-08-15",
+    "flop": 388800000,
+    "frontier": true
+   },
+   {
+    "model": "MLP with back-propagation",
+    "org": "University of California San Diego,Carnegie Mellon University (CMU)",
+    "date": "1986-10-01",
+    "flop": 673920000,
+    "frontier": true
+   },
+   {
+    "model": "NetTalk (transcription)",
+    "org": "Princeton University",
+    "date": "1987-06-06",
+    "flop": 28328002560,
+    "frontier": true
+   },
+   {
+    "model": "NetTalk (dictionary)",
+    "org": "Princeton University",
+    "date": "1987-06-06",
+    "flop": 27664065000,
+    "frontier": true
+   },
+   {
+    "model": "Translation-invariant MLP",
+    "org": "Carnegie Mellon University (CMU)",
+    "date": "1987-06-15",
+    "flop": 18032947200,
+    "frontier": true
+   },
+   {
+    "model": "MLN-ASR",
+    "org": "McGill University",
+    "date": "1988-08-01",
+    "flop": 296425000,
+    "frontier": false
+   },
+   {
+    "model": "Invariant image recognition",
+    "org": "Complutense University of Madrid",
+    "date": "1989-06-18",
+    "flop": 27000000000,
+    "frontier": true
+   },
+   {
+    "model": "Speaker-independent vowel classification",
+    "org": "University of Washington",
+    "date": "1989-11-27",
+    "flop": 7485696000,
+    "frontier": false
+   },
+   {
+    "model": "Handwritten digit recognition network",
+    "org": "AT&T",
+    "date": "1989-11-27",
+    "flop": 181440000000,
+    "frontier": true
+   },
+   {
+    "model": "Zip CNN",
+    "org": "AT&T,Bell Laboratories",
+    "date": "1989-12-01",
+    "flop": 1496338054440,
+    "frontier": true
+   },
+   {
+    "model": "NETtalk reimplementation",
+    "org": "Oregon State University",
+    "date": "1990-06-01",
+    "flop": 35811936000,
+    "frontier": true
+   },
+   {
+    "model": "Bankruptcy-NN",
+    "org": "",
+    "date": "1990-06-17",
+    "flop": 3059337600,
+    "frontier": false
+   },
+   {
+    "model": "SexNet compression",
+    "org": "",
+    "date": "1990-10-01",
+    "flop": 78775200000,
+    "frontier": true
+   },
+   {
+    "model": "Weight Decay",
+    "org": "",
+    "date": "1991-12-02",
+    "flop": 75474000000,
+    "frontier": true
+   },
+   {
+    "model": "TD-Gammon",
+    "org": "IBM",
+    "date": "1992-05-01",
+    "flop": 18232157622832.703,
+    "frontier": true
+   },
+   {
+    "model": "Cancer drug mechanism prediction",
+    "org": "National Cancer Institute",
+    "date": "1992-10-16",
+    "flop": 53460000,
+    "frontier": false
+   },
+   {
+    "model": "Siamese-TDNN",
+    "org": "Bell Laboratories",
+    "date": "1993-08-01",
+    "flop": 12869570138112,
+    "frontier": true
+   },
+   {
+    "model": "ANN Eye Tracker",
+    "org": "",
+    "date": "1993-11-29",
+    "flop": 17534400000,
+    "frontier": false
+   },
+   {
+    "model": "Ceramic-MLP",
+    "org": "Sapienza Università di Roma",
+    "date": "1994-01-07",
+    "flop": 4531200000,
+    "frontier": false
+   },
+   {
+    "model": "Predictive Coding NN",
+    "org": "Technical University of Munich",
+    "date": "1994-12-02",
+    "flop": 18621900000000,
+    "frontier": true
+   },
+   {
+    "model": "NeuroChess",
+    "org": "",
+    "date": "1994-12-02",
+    "flop": 858730812676,
+    "frontier": true
+   },
+   {
+    "model": "Mixture of linear models",
+    "org": "",
+    "date": "1994-12-02",
+    "flop": 453600000000,
+    "frontier": false
+   },
+   {
+    "model": "JPMAX",
+    "org": "",
+    "date": "1994-12-02",
+    "flop": 80828280,
+    "frontier": false
+   },
+   {
+    "model": "LISSOM",
+    "org": "University of Texas at Austin",
+    "date": "1995-11-27",
+    "flop": 195544800000,
+    "frontier": false
+   },
+   {
+    "model": "MUSIC perceptron",
+    "org": "",
+    "date": "1996-06-03",
+    "flop": 881733600000,
+    "frontier": true
+   },
+   {
+    "model": "System 11",
+    "org": "Carnegie Mellon University (CMU)",
+    "date": "1996-06-18",
+    "flop": 25859616000,
+    "frontier": false
+   },
+   {
+    "model": "SOM-CNN",
+    "org": "",
+    "date": "1997-01-31",
+    "flop": 31431600000,
+    "frontier": false
+   },
+   {
+    "model": "LSTM",
+    "org": "Technical University of Munich",
+    "date": "1997-11-15",
+    "flop": 31512000000000,
+    "frontier": true
+   },
+   {
+    "model": "LeNet-5",
+    "org": "AT&T",
+    "date": "1998-11-01",
+    "flop": 2810937600000,
+    "frontier": true
+   },
+   {
+    "model": "RECONTRA-uncategorized",
+    "org": "",
+    "date": "1999-06-02",
+    "flop": 3864000000000,
+    "frontier": false
+   },
+   {
+    "model": "RECONTRA-categorized",
+    "org": "",
+    "date": "1999-06-02",
+    "flop": 8013600000000,
+    "frontier": true
+   },
+   {
+    "model": "PoE MNIST",
+    "org": "University College London (UCL)",
+    "date": "2000-11-28",
+    "flop": 51810000000000,
+    "frontier": true
+   },
+   {
+    "model": "Neural LM",
+    "org": "University of Montreal / Université de Montréal",
+    "date": "2000-11-28",
+    "flop": 6339000000000000,
+    "frontier": true
+   },
+   {
+    "model": "Decision tree (classification)",
+    "org": "Mitsubishi Electric Research Labs,Compaq CRL",
+    "date": "2001-12-08",
+    "flop": 63000000000000,
+    "frontier": true
+   },
+   {
+    "model": "NPLM (Brown)",
+    "org": "University of Montreal / Université de Montréal",
+    "date": "2003-03-15",
+    "flop": 132076260000000,
+    "frontier": true
+   },
+   {
+    "model": "NPLM (AP News)",
+    "org": "University of Montreal / Université de Montréal",
+    "date": "2003-03-15",
+    "flop": 1666869200000000,
+    "frontier": true
+   },
+   {
+    "model": "Invariant CNN",
+    "org": "New York University (NYU)",
+    "date": "2004-06-27",
+    "flop": 974230000000,
+    "frontier": false
+   },
+   {
+    "model": "LMICA",
+    "org": "",
+    "date": "2004-12-01",
+    "flop": 2782080000000000,
+    "frontier": true
+   },
+   {
+    "model": "Hierarchical LM",
+    "org": "",
+    "date": "2005-01-06",
+    "flop": 115848000000000,
+    "frontier": true
+   },
+   {
+    "model": "RankNet",
+    "org": "Microsoft Research,Microsoft",
+    "date": "2005-08-07",
+    "flop": 3482081588304,
+    "frontier": false
+   },
+   {
+    "model": "SVM-CNN",
+    "org": "New York University (NYU)",
+    "date": "2006-06-17",
+    "flop": 745200000000000,
+    "frontier": true
+   },
+   {
+    "model": "SB-LM",
+    "org": "Google",
+    "date": "2007-06-22",
+    "flop": 1449446400000000000,
+    "frontier": true
+   },
+   {
+    "model": "KN-LM",
+    "org": "Google",
+    "date": "2007-06-22",
+    "flop": 773038080000000000,
+    "frontier": true
+   },
+   {
+    "model": "GNN",
+    "org": "University of Siena",
+    "date": "2008-12-09",
+    "flop": 1614600000,
+    "frontier": false
+   },
+   {
+    "model": "GPU DBNs",
+    "org": "Stanford University",
+    "date": "2009-06-15",
+    "flop": 1000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Two Stage Feature Extraction (MNIST)",
+    "org": "New York University (NYU)",
+    "date": "2009-09-01",
+    "flop": 20754000000000,
+    "frontier": false
+   },
+   {
+    "model": "LCNP NORB",
+    "org": "",
+    "date": "2009-11-22",
+    "flop": 2452090060800000,
+    "frontier": false
+   },
+   {
+    "model": "LCNP MNIST",
+    "org": "",
+    "date": "2009-11-22",
+    "flop": 4181852160000000,
+    "frontier": true
+   },
+   {
+    "model": "LCNP LabelMe",
+    "org": "University of Bonn",
+    "date": "2009-11-22",
+    "flop": 3295150080000000,
+    "frontier": true
+   },
+   {
+    "model": "Feedforward NN",
+    "org": "University of Montreal / Université de Montréal",
+    "date": "2010-05-13",
+    "flop": 350000000000000,
+    "frontier": false
+   },
+   {
+    "model": "iCCCP",
+    "org": "Massachusetts Institute of Technology (MIT)",
+    "date": "2010-06-13",
+    "flop": 1080000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Pooling CNN (NORB)",
+    "org": "University of Bonn",
+    "date": "2010-09-15",
+    "flop": 1456277227200000,
+    "frontier": false
+   },
+   {
+    "model": "Pooling CNN (Caltech 101)",
+    "org": "University of Bonn",
+    "date": "2010-09-15",
+    "flop": 1221124128768000,
+    "frontier": false
+   },
+   {
+    "model": "RNN LM",
+    "org": "Johns Hopkins University",
+    "date": "2010-09-26",
+    "flop": 53960000000000000,
+    "frontier": true
+   },
+   {
+    "model": "Deep Autoencoders",
+    "org": "University of Toronto",
+    "date": "2011-04-29",
+    "flop": 36728640000000000,
+    "frontier": true
+   },
+   {
+    "model": "High Performance CNN (NORB)",
+    "org": "IDSIA,SUPSI",
+    "date": "2011-07-16",
+    "flop": 25798500000000000,
+    "frontier": false
+   },
+   {
+    "model": "CNN Committee (NIST)",
+    "org": "IDSIA",
+    "date": "2011-09-18",
+    "flop": 26000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "CNN Committee (MNIST)",
+    "org": "IDSIA",
+    "date": "2011-09-18",
+    "flop": 52000000000000000,
+    "frontier": true
+   },
+   {
+    "model": "CNN committee (traffic sign)",
+    "org": "IDSIA",
+    "date": "2011-10-03",
+    "flop": 991981425600000,
+    "frontier": false
+   },
+   {
+    "model": "Dropout (MNIST)",
+    "org": "University of Toronto",
+    "date": "2012-06-03",
+    "flop": 6039370800000000,
+    "frontier": false
+   },
+   {
+    "model": "Dropout (ImageNet)",
+    "org": "University of Toronto",
+    "date": "2012-06-03",
+    "flop": 273196800000000000,
+    "frontier": true
+   },
+   {
+    "model": "Dropout (CIFAR)",
+    "org": "University of Toronto",
+    "date": "2012-06-03",
+    "flop": 4268700000000000,
+    "frontier": false
+   },
+   {
+    "model": "Unsupervised High-level Feature Learner",
+    "org": "Google",
+    "date": "2012-07-12",
+    "flop": 600000000000000000,
+    "frontier": true
+   },
+   {
+    "model": "LSTM LM",
+    "org": "RWTH Aachen University",
+    "date": "2012-09-09",
+    "flop": 16600000000000000,
+    "frontier": false
+   },
+   {
+    "model": "AlexNet",
+    "org": "University of Toronto",
+    "date": "2012-09-30",
+    "flop": 470000000000000000,
+    "frontier": true
+   },
+   {
+    "model": "DNN EM segmentation",
+    "org": "IDSIA,SUPSI",
+    "date": "2012-12-03",
+    "flop": 478000000000000000,
+    "frontier": true
+   },
+   {
+    "model": "DistBelief Speech",
+    "org": "Google",
+    "date": "2012-12-03",
+    "flop": 311400000000000000,
+    "frontier": false
+   },
+   {
+    "model": "DistBelief NNLM",
+    "org": "Google",
+    "date": "2013-01-16",
+    "flop": 2612736000000000000,
+    "frontier": true
+   },
+   {
+    "model": "ReLU-Speech",
+    "org": "Google,University of Toronto,New York University (NYU)",
+    "date": "2013-05-26",
+    "flop": 127733760000000000,
+    "frontier": false
+   },
+   {
+    "model": "Hierarchical Scene Labeling (Stanford Background)",
+    "org": "New York University (NYU)",
+    "date": "2013-08-01",
+    "flop": 237746880000000000,
+    "frontier": false
+   },
+   {
+    "model": "RNTN",
+    "org": "Stanford University",
+    "date": "2013-10-01",
+    "flop": 14220000000000000,
+    "frontier": false
+   },
+   {
+    "model": "RCTM",
+    "org": "University of Oxford",
+    "date": "2013-10-01",
+    "flop": 9331200000000000,
+    "frontier": false
+   },
+   {
+    "model": "Word2Vec (large)",
+    "org": "Google",
+    "date": "2013-10-16",
+    "flop": 38880000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Visualizing CNNs",
+    "org": "New York University (NYU)",
+    "date": "2013-11-12",
+    "flop": 532000000000000000,
+    "frontier": true
+   },
+   {
+    "model": "TransE",
+    "org": "Universite de Technologie de Compiègne – CNRS,Google",
+    "date": "2013-12-05",
+    "flop": 1340928000000000000,
+    "frontier": true
+   },
+   {
+    "model": "DQN",
+    "org": "DeepMind",
+    "date": "2013-12-19",
+    "flop": 2846883840000000,
+    "frontier": false
+   },
+   {
+    "model": "Image generation",
+    "org": "University of Amsterdam",
+    "date": "2013-12-20",
+    "flop": 475200000000000,
+    "frontier": false
+   },
+   {
+    "model": "GANs",
+    "org": "University of Montreal / Université de Montréal",
+    "date": "2014-06-10",
+    "flop": 518400000000000000,
+    "frontier": false
+   },
+   {
+    "model": "SPPNet",
+    "org": "Microsoft,Xi’an Jiaotong University,University of Science and Technology of China (USTC)",
+    "date": "2014-06-18",
+    "flop": 3411072000000000000,
+    "frontier": true
+   },
+   {
+    "model": "SmooCT",
+    "org": "University College London (UCL)",
+    "date": "2014-07-01",
+    "flop": 69000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "ACF-WIDER",
+    "org": "Chinese Academy of Sciences",
+    "date": "2014-07-15",
+    "flop": 76380000000000,
+    "frontier": false
+   },
+   {
+    "model": "RNNsearch-50*",
+    "org": "Jacobs University Bremen,University of Montreal / Université de Montréal",
+    "date": "2014-09-01",
+    "flop": 1555200000000000000,
+    "frontier": true
+   },
+   {
+    "model": "VGG19",
+    "org": "University of Oxford",
+    "date": "2014-09-04",
+    "flop": 11000000000000000000,
+    "frontier": true
+   },
+   {
+    "model": "VGG16",
+    "org": "University of Oxford",
+    "date": "2014-09-04",
+    "flop": 12291000000000000000,
+    "frontier": true
+   },
+   {
+    "model": "Seq2Seq LSTM",
+    "org": "Google",
+    "date": "2014-09-10",
+    "flop": 56000000000000000000,
+    "frontier": true
+   },
+   {
+    "model": "SPN-4+KN5",
+    "org": "Singapore University of Technology & Design,DSO National Laboratories",
+    "date": "2014-09-14",
+    "flop": 44000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "GoogLeNet / InceptionV1",
+    "org": "Google,University of Michigan,University of North Carolina",
+    "date": "2014-09-17",
+    "flop": 1510000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "TA-CNN",
+    "org": "Chinese University of Hong Kong (CUHK)",
+    "date": "2014-11-29",
+    "flop": 10854000000000000,
+    "frontier": false
+   },
+   {
+    "model": "SNM-skip",
+    "org": "Google",
+    "date": "2014-12-03",
+    "flop": 297600000001000000000,
+    "frontier": true
+   },
+   {
+    "model": "Fractional Max-Pooling",
+    "org": "University of Warwick",
+    "date": "2014-12-18",
+    "flop": 100000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "ADAM (CIFAR-10)",
+    "org": "University of Amsterdam,OpenAI,University of Toronto",
+    "date": "2014-12-22",
+    "flop": 624979800000000,
+    "frontier": false
+   },
+   {
+    "model": "MSRA (C, PReLU)",
+    "org": "Microsoft Research",
+    "date": "2015-02-06",
+    "flop": 23974030080000000000,
+    "frontier": true
+   },
+   {
+    "model": "genCNN + dyn eval",
+    "org": "Chinese Academy of Sciences,Huawei Noah's Ark Lab,Dublin City University",
+    "date": "2015-03-17",
+    "flop": 34153451000000000,
+    "frontier": false
+   },
+   {
+    "model": "TC-DNN-BLSTM-DNN",
+    "org": "Carnegie Mellon University (CMU)",
+    "date": "2015-04-06",
+    "flop": 194101919999999970,
+    "frontier": false
+   },
+   {
+    "model": "U-Net",
+    "org": "University of Freiburg",
+    "date": "2015-05-18",
+    "flop": 50832252000000000,
+    "frontier": false
+   },
+   {
+    "model": "DCNN",
+    "org": "University of Maryland,Rutgers University",
+    "date": "2015-08-07",
+    "flop": 480986910000000000,
+    "frontier": false
+   },
+   {
+    "model": "AlphaGo Fan",
+    "org": "DeepMind",
+    "date": "2015-10-01",
+    "flop": 380000000000000000000,
+    "frontier": true
+   },
+   {
+    "model": "SAF R-CNN",
+    "org": "Beijing Institute of Technology,Sun Yat-sen University,Panasonic R&D,National University of Singapore",
+    "date": "2015-10-28",
+    "flop": 12311081250000001000,
+    "frontier": true
+   },
+   {
+    "model": "Inception v3",
+    "org": "Google,University College London (UCL)",
+    "date": "2015-12-02",
+    "flop": 100000000000000000000,
+    "frontier": true
+   },
+   {
+    "model": "ResNet-152 (ImageNet)",
+    "org": "Microsoft",
+    "date": "2015-12-10",
+    "flop": 10414080000000000000,
+    "frontier": false
+   },
+   {
+    "model": "ResNet-101 (ImageNet)",
+    "org": "Microsoft",
+    "date": "2015-12-10",
+    "flop": 7004000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Variational (untied weights, MC) LSTM (Large)",
+    "org": "University of Cambridge",
+    "date": "2015-12-16",
+    "flop": 5886144000000000,
+    "frontier": false
+   },
+   {
+    "model": "AlphaGo Lee",
+    "org": "DeepMind",
+    "date": "2016-01-27",
+    "flop": 1.9e+21,
+    "frontier": true
+   },
+   {
+    "model": "Named Entity Recognition model",
+    "org": "Carnegie Mellon University (CMU)",
+    "date": "2016-03-04",
+    "flop": 96940800000000000,
+    "frontier": false
+   },
+   {
+    "model": "R-FCN",
+    "org": "Tsinghua University,Microsoft Research",
+    "date": "2016-06-21",
+    "flop": 719357760000000000,
+    "frontier": false
+   },
+   {
+    "model": "ResNet-200",
+    "org": "Microsoft Research Asia",
+    "date": "2016-09-17",
+    "flop": 29741645000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Pointer Sentinel-LSTM (medium)",
+    "org": "MetaMind Inc,Salesforce",
+    "date": "2016-09-26",
+    "flop": 7490000000000000,
+    "frontier": false
+   },
+   {
+    "model": "GNMT",
+    "org": "Google",
+    "date": "2016-09-26",
+    "flop": 6.620000000001e+21,
+    "frontier": true
+   },
+   {
+    "model": "Xception",
+    "org": "Google",
+    "date": "2016-10-07",
+    "flop": 436000000000000000000,
+    "frontier": true
+   },
+   {
+    "model": "SPIDER2",
+    "org": "Griffith University,University of Iowa,Dezhou University",
+    "date": "2016-10-28",
+    "flop": 18220000000000000,
+    "frontier": false
+   },
+   {
+    "model": "VD-LSTM+REAL Large",
+    "org": "Salesforce Research,Stanford University",
+    "date": "2016-11-04",
+    "flop": 21300000000000000,
+    "frontier": false
+   },
+   {
+    "model": "NASv3 (CIFAR-10)",
+    "org": "Google Brain",
+    "date": "2016-11-05",
+    "flop": 2.2e+21,
+    "frontier": true
+   },
+   {
+    "model": "NAS with base 8 and shared embeddings",
+    "org": "Google Brain",
+    "date": "2016-11-05",
+    "flop": 10500000000000000,
+    "frontier": false
+   },
+   {
+    "model": "BIDAF",
+    "org": "University of Washington,Allen Institute for AI",
+    "date": "2016-11-05",
+    "flop": 3468614400000000000,
+    "frontier": false
+   },
+   {
+    "model": "ResNeXt-101 (64×4d)",
+    "org": "University of California San Diego,Facebook",
+    "date": "2016-11-16",
+    "flop": 12000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "PolyNet",
+    "org": "Chinese University of Hong Kong (CUHK)",
+    "date": "2016-11-17",
+    "flop": 64000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "HR-ResNet101",
+    "org": "Carnegie Mellon University (CMU)",
+    "date": "2016-12-13",
+    "flop": 7077000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "EnhanceNet",
+    "org": "Max Planck Institute for Intelligent Systems",
+    "date": "2016-12-23",
+    "flop": 130792319999999980,
+    "frontier": false
+   },
+   {
+    "model": "DeepStack",
+    "org": "University of Alberta,Charles University,Czech Technical University",
+    "date": "2017-01-06",
+    "flop": 14463360000000000000,
+    "frontier": false
+   },
+   {
+    "model": "MoE-Multi",
+    "org": "Jagiellonian University,Google Brain",
+    "date": "2017-01-23",
+    "flop": 93939056640000000000,
+    "frontier": false
+   },
+   {
+    "model": "Transformer",
+    "org": "Google Research,Google Brain",
+    "date": "2017-06-12",
+    "flop": 7424524800000000000,
+    "frontier": false
+   },
+   {
+    "model": "DeepLoc",
+    "org": "Technical University of Denmark,University of Copenhagen",
+    "date": "2017-07-07",
+    "flop": 578102400000000000,
+    "frontier": false
+   },
+   {
+    "model": "JFT",
+    "org": "Google Research,Carnegie Mellon University (CMU)",
+    "date": "2017-07-10",
+    "flop": 843000000000000000000,
+    "frontier": true
+   },
+   {
+    "model": "ConvS2S (ensemble of 8 models)",
+    "org": "Meta AI",
+    "date": "2017-07-25",
+    "flop": 56400000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "RetinaNet-R101",
+    "org": "Facebook AI Research",
+    "date": "2017-08-07",
+    "flop": 2065392000000000000,
+    "frontier": false
+   },
+   {
+    "model": "AWD-LSTM - 3-layer LSTM (tied) + continuous cache pointer (WT2)",
+    "org": "Salesforce Research",
+    "date": "2017-08-07",
+    "flop": 297000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "OpenAI TI7 DOTA 1v1",
+    "org": "OpenAI",
+    "date": "2017-08-11",
+    "flop": 604609522259200200000,
+    "frontier": true
+   },
+   {
+    "model": "EI-REHN-1000D",
+    "org": "Korea Advanced Institute of Science and Technology (KAIST)",
+    "date": "2017-08-14",
+    "flop": 10600000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Libratus",
+    "org": "Carnegie Mellon University (CMU)",
+    "date": "2017-08-19",
+    "flop": 551000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "GL-LWGC-AWD-MoS-LSTM + dynamic evaluation (WT2)",
+    "org": "Ben-Gurion University of the Negev",
+    "date": "2017-08-29",
+    "flop": 456000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "PyramidNet",
+    "org": "Korea Advanced Institute of Science and Technology (KAIST)",
+    "date": "2017-09-06",
+    "flop": 2340000000000000,
+    "frontier": false
+   },
+   {
+    "model": "ISS",
+    "org": "Duke University,Microsoft",
+    "date": "2017-09-15",
+    "flop": 3400000000000000,
+    "frontier": false
+   },
+   {
+    "model": "AWD-LSTM+WT+Cache+IOG (WT2)",
+    "org": "NTT Communication Science Laboratories",
+    "date": "2017-09-26",
+    "flop": 3180000000000000,
+    "frontier": false
+   },
+   {
+    "model": "AlphaGo Zero",
+    "org": "DeepMind",
+    "date": "2017-10-18",
+    "flop": 649439910290227000000,
+    "frontier": true
+   },
+   {
+    "model": "AlphaGo Master",
+    "org": "DeepMind",
+    "date": "2017-10-19",
+    "flop": 341000000010000000000,
+    "frontier": false
+   },
+   {
+    "model": "Fraternal dropout + AWD-LSTM 3-layer (WT2)",
+    "org": "Jagiellonian University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),University of Montreal / Université de Montréal",
+    "date": "2017-10-31",
+    "flop": 306000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "AWD-LSTM-MoS + dynamic evaluation (WT2, 2017)",
+    "org": "Carnegie Mellon University (CMU)",
+    "date": "2017-11-10",
+    "flop": 3360000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "AlphaZero",
+    "org": "DeepMind",
+    "date": "2017-12-05",
+    "flop": 106000000010000000000,
+    "frontier": false
+   },
+   {
+    "model": "QRNN",
+    "org": "Salesforce Research",
+    "date": "2018-02-01",
+    "flop": 688664720000000000,
+    "frontier": false
+   },
+   {
+    "model": "ELMo",
+    "org": "University of Washington,Allen Institute for AI",
+    "date": "2018-02-01",
+    "flop": 3300100000000010,
+    "frontier": false
+   },
+   {
+    "model": "IMPALA",
+    "org": "DeepMind",
+    "date": "2018-02-05",
+    "flop": 168000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "4 layer QRNN (h=2500)",
+    "org": "Salesforce Research",
+    "date": "2018-03-22",
+    "flop": 591588150000000000,
+    "frontier": false
+   },
+   {
+    "model": "YOLOv3",
+    "org": "University of Washington",
+    "date": "2018-04-08",
+    "flop": 13416380824000000000,
+    "frontier": false
+   },
+   {
+    "model": "ResNeXt-101 32x48d",
+    "org": "Facebook",
+    "date": "2018-05-02",
+    "flop": 8.74395e+21,
+    "frontier": true
+   },
+   {
+    "model": "Dropout-LSTM+Noise(Bernoulli) (WT2)",
+    "org": "Columbia University,New York University (NYU),Princeton University",
+    "date": "2018-05-03",
+    "flop": 127000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "aLSTM(depth-2)+RecurrentPolicy (WT2)",
+    "org": "University of Manchester,Alan Turing Institute",
+    "date": "2018-05-22",
+    "flop": 72960000000000000,
+    "frontier": false
+   },
+   {
+    "model": "GPT-1",
+    "org": "OpenAI",
+    "date": "2018-06-01",
+    "flop": 17578125000000000000,
+    "frontier": false
+   },
+   {
+    "model": "FTW (For The Win)",
+    "org": "DeepMind",
+    "date": "2018-07-03",
+    "flop": 34900000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Big-Little Net (speech)",
+    "org": "IBM",
+    "date": "2018-07-10",
+    "flop": 429004800000000000,
+    "frontier": false
+   },
+   {
+    "model": "Big-Little Net",
+    "org": "IBM",
+    "date": "2018-07-10",
+    "flop": 246048000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Big Transformer for Back-Translation",
+    "org": "Facebook AI Research,Google Brain",
+    "date": "2018-08-28",
+    "flop": 478080000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "(ensemble): AWD-LSTM-DOC (fin) × 5 (WT2)",
+    "org": "NTT Communication Science Laboratories,Tohoku University",
+    "date": "2018-08-30",
+    "flop": 666000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Transformer + Simple Recurrent Unit",
+    "org": "ASAPP,Cornell University,Google,Princeton University",
+    "date": "2018-09-17",
+    "flop": 11000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "LSTM+NeuralCache",
+    "org": "KU Leuven,ESAT - PSI,Apple",
+    "date": "2018-09-24",
+    "flop": 982800000000000,
+    "frontier": false
+   },
+   {
+    "model": "Transformer (Adaptive Input Embeddings) WT103",
+    "org": "Facebook AI Research",
+    "date": "2018-09-28",
+    "flop": 44700000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "BERT-Large",
+    "org": "Google",
+    "date": "2018-10-11",
+    "flop": 285000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "TrellisNet",
+    "org": "Carnegie Mellon University (CMU),Bosch Center for Artificial Intelligence,Intel Labs",
+    "date": "2018-10-15",
+    "flop": 2780000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Mesh-TensorFlow Transformer 4.9B (language)",
+    "org": "Google Brain",
+    "date": "2018-11-05",
+    "flop": 161740800000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Mesh-TensorFlow Transformer 2.9B (translation)",
+    "org": "Google Brain",
+    "date": "2018-11-05",
+    "flop": 68428800000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Fine-tuned-AWD-LSTM-DOC (fin)",
+    "org": "Samsung R&D Institute Russia",
+    "date": "2018-11-12",
+    "flop": 51880000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Multi-cell LSTM",
+    "org": "University of Hyderabad",
+    "date": "2018-11-15",
+    "flop": 2006640000000000,
+    "frontier": false
+   },
+   {
+    "model": "StyleGAN",
+    "org": "Nvidia",
+    "date": "2018-12-12",
+    "flop": 39300000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Transformer-XL (257M)",
+    "org": "Carnegie Mellon University (CMU),Google Brain",
+    "date": "2019-01-09",
+    "flop": 378327710000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Hanabi 4 player",
+    "org": "DeepMind,University of Oxford,Carnegie Mellon University (CMU),Google Brain",
+    "date": "2019-02-01",
+    "flop": 4300000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "GPT-2 (1.5B)",
+    "org": "OpenAI",
+    "date": "2019-02-14",
+    "flop": 1.920000000001e+21,
+    "frontier": false
+   },
+   {
+    "model": "KataGo",
+    "org": "Jane Street",
+    "date": "2019-02-27",
+    "flop": 23200000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "SciBERT",
+    "org": "Allen Institute for AI",
+    "date": "2019-03-26",
+    "flop": 89268480000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Cross-lingual alignment",
+    "org": "Tel Aviv University,Massachusetts Institute of Technology (MIT)",
+    "date": "2019-04-04",
+    "flop": 2560000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "WeNet (Penn Treebank)",
+    "org": "Amazon",
+    "date": "2019-04-08",
+    "flop": 730000001000000000,
+    "frontier": false
+   },
+   {
+    "model": "BERT-Large-CAS (PTB+WT2+WT103)",
+    "org": "Amazon",
+    "date": "2019-04-20",
+    "flop": 154050000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "MuseNet",
+    "org": "OpenAI",
+    "date": "2019-04-25",
+    "flop": 220830105600000000000,
+    "frontier": false
+   },
+   {
+    "model": "AWD-LSTM-DRILL + dynamic evaluation† (WT2)",
+    "org": "IDIAP",
+    "date": "2019-05-14",
+    "flop": 408000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "DLRM-2020",
+    "org": "Facebook AI",
+    "date": "2019-05-31",
+    "flop": 4000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "XLNet",
+    "org": "Carnegie Mellon University (CMU),Google Brain",
+    "date": "2019-06-01",
+    "flop": 6.19e+21,
+    "frontier": true
+   },
+   {
+    "model": "Transformer-XL Large + Phrase Induction",
+    "org": "Massachusetts Institute of Technology (MIT),University of Illinois Urbana-Champaign (UIUC)",
+    "date": "2019-06-04",
+    "flop": 378486510000000000000,
+    "frontier": false
+   },
+   {
+    "model": "AWD-LSTM + MoS + Partial Shuffled",
+    "org": "University of Texas at Austin",
+    "date": "2019-06-10",
+    "flop": 315000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "RoBERTa Large",
+    "org": "Facebook,University of Washington",
+    "date": "2019-07-01",
+    "flop": 8.5067e+21,
+    "frontier": true
+   },
+   {
+    "model": "Pluribus",
+    "org": "Facebook AI Research",
+    "date": "2019-07-11",
+    "flop": 66000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "trRosetta",
+    "org": "Nankai University,University of Washington,Tianjin University,Harvard University",
+    "date": "2019-08-22",
+    "flop": 38047968000000000000,
+    "frontier": false
+   },
+   {
+    "model": "UDSMProt",
+    "org": "Fraunhofer Heinrich Hertz Institute",
+    "date": "2019-09-04",
+    "flop": 637000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Megatron-LM (8.3B)",
+    "org": "Nvidia",
+    "date": "2019-09-17",
+    "flop": 9.1e+21,
+    "frontier": true
+   },
+   {
+    "model": "Megatron-LM (1.2B)",
+    "org": "Nvidia",
+    "date": "2019-09-17",
+    "flop": 1.1304e+21,
+    "frontier": false
+   },
+   {
+    "model": "Megatron-BERT",
+    "org": "Nvidia",
+    "date": "2019-09-17",
+    "flop": 2.2e+22,
+    "frontier": true
+   },
+   {
+    "model": "DistilBERT",
+    "org": "Hugging Face",
+    "date": "2019-10-02",
+    "flop": 12441600000000000000,
+    "frontier": false
+   },
+   {
+    "model": "AlphaX-1",
+    "org": "Facebook AI Research,Brown University",
+    "date": "2019-10-02",
+    "flop": 889344000000000000,
+    "frontier": false
+   },
+   {
+    "model": "T5-11B",
+    "org": "Google",
+    "date": "2019-10-23",
+    "flop": 3.3e+22,
+    "frontier": true
+   },
+   {
+    "model": "T5-3B",
+    "org": "Google",
+    "date": "2019-10-23",
+    "flop": 9.0000000001e+21,
+    "frontier": true
+   },
+   {
+    "model": "AlphaStar",
+    "org": "DeepMind",
+    "date": "2019-10-30",
+    "flop": 1.0773400001e+23,
+    "frontier": true
+   },
+   {
+    "model": "Base LM + kNN LM + Continuous Cache",
+    "org": "Stanford University,Facebook AI Research",
+    "date": "2019-11-01",
+    "flop": 30529200000000000000,
+    "frontier": false
+   },
+   {
+    "model": "XLM-RoBERTa",
+    "org": "Facebook AI",
+    "date": "2019-11-05",
+    "flop": 2.076e+22,
+    "frontier": true
+   },
+   {
+    "model": "Sandwich Transformer",
+    "org": "Allen Institute for AI,Facebook AI Research",
+    "date": "2019-11-10",
+    "flop": 23504093000000000000,
+    "frontier": false
+   },
+   {
+    "model": "CamemBERT",
+    "org": "Facebook,INRIA,Sorbonne University",
+    "date": "2019-11-10",
+    "flop": 830000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Noisy Student (L2)",
+    "org": "Carnegie Mellon University (CMU),Google",
+    "date": "2019-11-11",
+    "flop": 2.612e+22,
+    "frontier": true
+   },
+   {
+    "model": "MuZero",
+    "org": "DeepMind",
+    "date": "2019-11-19",
+    "flop": 48000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Transformer-XL DeFINE (141M)",
+    "org": "University of Washington,Allen Institute for AI",
+    "date": "2019-11-27",
+    "flop": 1742760000000000000,
+    "frontier": false
+   },
+   {
+    "model": "MMLSTM (WT-2)",
+    "org": "Beijing University of Posts and Telecommunications,University of West London",
+    "date": "2019-12-05",
+    "flop": 193800000000000000,
+    "frontier": false
+   },
+   {
+    "model": "MMLSTM (PTB)",
+    "org": "Beijing University of Posts and Telecommunications,University of West London",
+    "date": "2019-12-05",
+    "flop": 58298782000000000,
+    "frontier": false
+   },
+   {
+    "model": "OpenAI Five Rerun",
+    "org": "OpenAI",
+    "date": "2019-12-13",
+    "flop": 1.3e+22,
+    "frontier": false
+   },
+   {
+    "model": "OpenAI Five",
+    "org": "OpenAI",
+    "date": "2019-12-13",
+    "flop": 6.7e+22,
+    "frontier": true
+   },
+   {
+    "model": "DD-PPO",
+    "org": "Georgia Institute of Technology,Facebook AI Research,Oregon State University,Simon Fraser University",
+    "date": "2019-12-19",
+    "flop": 780000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "AlphaFold",
+    "org": "DeepMind",
+    "date": "2020-01-15",
+    "flop": 100000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "ContextNet + Noisy Student",
+    "org": "Google",
+    "date": "2020-01-19",
+    "flop": 8.16e+21,
+    "frontier": false
+   },
+   {
+    "model": "Meena",
+    "org": "Google Brain",
+    "date": "2020-01-28",
+    "flop": 1.12e+23,
+    "frontier": true
+   },
+   {
+    "model": "TaLK Convolution",
+    "org": "Carleton University",
+    "date": "2020-02-08",
+    "flop": 26990346000000000000,
+    "frontier": false
+   },
+   {
+    "model": "ALBERT-xxlarge",
+    "org": "Toyota Technological Institute at Chicago,Google",
+    "date": "2020-02-09",
+    "flop": 2.39e+21,
+    "frontier": false
+   },
+   {
+    "model": "Turing-NLG",
+    "org": "Microsoft",
+    "date": "2020-02-13",
+    "flop": 1.57e+22,
+    "frontier": false
+   },
+   {
+    "model": "FFN SwiGLU",
+    "org": "Google",
+    "date": "2020-02-14",
+    "flop": 33687317000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Feedback Transformer",
+    "org": "LORIA,University of Lorraine,Facebook AI Research",
+    "date": "2020-02-21",
+    "flop": 7690547000000000000,
+    "frontier": false
+   },
+   {
+    "model": "TransformerXL + spectrum control",
+    "org": "University of California Los Angeles (UCLA),JD.com",
+    "date": "2020-03-11",
+    "flop": 26289761000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Tensor-Transformer(1core)+PN (WT103)",
+    "org": "University of California (UC) Berkeley",
+    "date": "2020-03-17",
+    "flop": 1580000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "ELECTRA",
+    "org": "Stanford University,Google,Google Brain",
+    "date": "2020-03-23",
+    "flop": 3.1e+21,
+    "frontier": false
+   },
+   {
+    "model": "MetNet",
+    "org": "Google",
+    "date": "2020-03-24",
+    "flop": 9510912000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Once for All",
+    "org": "MIT-IBM Watson AI Lab,Massachusetts Institute of Technology (MIT),IBM",
+    "date": "2020-04-29",
+    "flop": 623700000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "UnifiedQA",
+    "org": "Allen Institute for AI,University of Washington",
+    "date": "2020-05-02",
+    "flop": 16500000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "DETR",
+    "org": "Facebook",
+    "date": "2020-05-26",
+    "flop": 400000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "GPT-3 175B (davinci)",
+    "org": "OpenAI",
+    "date": "2020-05-28",
+    "flop": 3.14e+23,
+    "frontier": true
+   },
+   {
+    "model": "GShard (dense)",
+    "org": "Google",
+    "date": "2020-06-30",
+    "flop": 4.765e+22,
+    "frontier": true
+   },
+   {
+    "model": "DeLighT",
+    "org": "University of Washington,Allen Institute for AI,Facebook AI Research",
+    "date": "2020-08-03",
+    "flop": 3801600000000000000,
+    "frontier": false
+   },
+   {
+    "model": "ERNIE-GEN (large)",
+    "org": "Baidu",
+    "date": "2020-08-06",
+    "flop": 200000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "ProBERTa",
+    "org": "University of Illinois Urbana-Champaign (UIUC),Reed College",
+    "date": "2020-09-01",
+    "flop": 9720000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "LUKE",
+    "org": "University of Washington,National Institute of Informatics",
+    "date": "2020-10-02",
+    "flop": 1.8144e+22,
+    "frontier": false
+   },
+   {
+    "model": "mT5-XXL",
+    "org": "Google,Google Research",
+    "date": "2020-10-20",
+    "flop": 8.2e+22,
+    "frontier": true
+   },
+   {
+    "model": "Conformer + Wav2vec 2.0 + Noisy Student",
+    "org": "Google,Google Research,Google Brain",
+    "date": "2020-10-20",
+    "flop": 7.6e+21,
+    "frontier": false
+   },
+   {
+    "model": "German ELECTRA Large",
+    "org": "deepset,Bayerische Staatsbibliothek Muenchen",
+    "date": "2020-10-21",
+    "flop": 1.42829568e+21,
+    "frontier": false
+   },
+   {
+    "model": "wave2vec 2.0 LARGE",
+    "org": "Facebook",
+    "date": "2020-10-22",
+    "flop": 3.87072e+21,
+    "frontier": false
+   },
+   {
+    "model": "ViT-Huge/14",
+    "org": "Google Brain,Google Research",
+    "date": "2020-10-22",
+    "flop": 4.262e+21,
+    "frontier": false
+   },
+   {
+    "model": "KEPLER",
+    "org": "Tsinghua University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),HEC,CIFAR AI Research,Princeton University,University of Montreal / Université de Montréal",
+    "date": "2020-11-23",
+    "flop": 1.66e+21,
+    "frontier": false
+   },
+   {
+    "model": "AlphaFold 2",
+    "org": "DeepMind",
+    "date": "2020-11-30",
+    "flop": 2.99e+21,
+    "frontier": false
+   },
+   {
+    "model": "CPM-Large",
+    "org": "Tsinghua University,Beijing Academy of Artificial Intelligence / BAAI",
+    "date": "2020-12-01",
+    "flop": 260520000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "ESM1b",
+    "org": "Facebook AI Research,New York University (NYU)",
+    "date": "2020-12-15",
+    "flop": 5.1e+21,
+    "frontier": false
+   },
+   {
+    "model": "DensePhrases",
+    "org": "Korea University,Princeton University",
+    "date": "2020-12-23",
+    "flop": 2099520000000000000,
+    "frontier": false
+   },
+   {
+    "model": "CT-MoS (WT2)",
+    "org": "Google,National Tsing Hua University",
+    "date": "2020-12-25",
+    "flop": 540000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "ERNIE-Doc (247M)",
+    "org": "Baidu",
+    "date": "2020-12-31",
+    "flop": 30302798000000000000,
+    "frontier": false
+   },
+   {
+    "model": "DALL-E",
+    "org": "OpenAI",
+    "date": "2021-01-05",
+    "flop": 4.7e+22,
+    "frontier": false
+   },
+   {
+    "model": "CLIP (ViT L/14@336px)",
+    "org": "OpenAI",
+    "date": "2021-01-05",
+    "flop": 1.05e+22,
+    "frontier": false
+   },
+   {
+    "model": "Switch",
+    "org": "Google",
+    "date": "2021-01-11",
+    "flop": 8.22e+22,
+    "frontier": true
+   },
+   {
+    "model": "DeiT-B",
+    "org": "Meta AI,Sorbonne University",
+    "date": "2021-01-15",
+    "flop": 78840000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "DLWP",
+    "org": "University of Washington,Microsoft Research",
+    "date": "2021-02-09",
+    "flop": 5684515200000000000,
+    "frontier": false
+   },
+   {
+    "model": "MSA Transformer",
+    "org": "Facebook AI Research,University of California (UC) Berkeley,New York University (NYU)",
+    "date": "2021-02-13",
+    "flop": 5.49e+21,
+    "frontier": false
+   },
+   {
+    "model": "SRU++ Large",
+    "org": "ASAPP",
+    "date": "2021-02-24",
+    "flop": 21173704000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Meta Pseudo Labels",
+    "org": "Google Brain,Google AI",
+    "date": "2021-03-01",
+    "flop": 4.79e+22,
+    "frontier": false
+   },
+   {
+    "model": "M6-T",
+    "org": "Alibaba",
+    "date": "2021-03-05",
+    "flop": 5.5e+21,
+    "frontier": false
+   },
+   {
+    "model": "Generative BST",
+    "org": "Facebook AI Research",
+    "date": "2021-03-05",
+    "flop": 1.449e+22,
+    "frontier": false
+   },
+   {
+    "model": "PLUG",
+    "org": "Alibaba",
+    "date": "2021-04-19",
+    "flop": 3.5997696e+22,
+    "frontier": false
+   },
+   {
+    "model": "ProtT5-XL-U50",
+    "org": "Technical University of Munich,Med AI Technology,Nvidia,Oak Ridge National Laboratory,Google,Seoul National University",
+    "date": "2021-05-04",
+    "flop": 1.8704498688e+22,
+    "frontier": false
+   },
+   {
+    "model": "ProtBERT-BFD",
+    "org": "Technical University of Munich,Nvidia,Seoul National University,Google,Oak Ridge National Laboratory,Med AI Technology",
+    "date": "2021-05-04",
+    "flop": 3.9e+22,
+    "frontier": false
+   },
+   {
+    "model": "ADM",
+    "org": "OpenAI",
+    "date": "2021-05-11",
+    "flop": 6.2e+21,
+    "frontier": false
+   },
+   {
+    "model": "MedBERT",
+    "org": "Peng Cheng Laboratory,University of Texas at Houston",
+    "date": "2021-05-20",
+    "flop": 9470000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Transformer local-attention (NesT-B)",
+    "org": "Google Cloud,Google Research",
+    "date": "2021-05-26",
+    "flop": 24057600000000000000,
+    "frontier": false
+   },
+   {
+    "model": "CogView",
+    "org": "Tsinghua University,Alibaba DAMO Academy",
+    "date": "2021-05-26",
+    "flop": 2.68e+22,
+    "frontier": false
+   },
+   {
+    "model": "ByT5-XXL",
+    "org": "Google,Google Research",
+    "date": "2021-05-28",
+    "flop": 8.1e+22,
+    "frontier": false
+   },
+   {
+    "model": "ViT-G/14",
+    "org": "Google Brain,Google Research",
+    "date": "2021-06-08",
+    "flop": 5.85e+22,
+    "frontier": false
+   },
+   {
+    "model": "EMDR",
+    "org": "Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),McGill University,DeepMind",
+    "date": "2021-06-09",
+    "flop": 1.91e+21,
+    "frontier": false
+   },
+   {
+    "model": "CoAtNet",
+    "org": "Google,Google Research,Google Brain",
+    "date": "2021-06-09",
+    "flop": 4.27e+22,
+    "frontier": false
+   },
+   {
+    "model": "DeBERTa",
+    "org": "Microsoft",
+    "date": "2021-06-10",
+    "flop": 2.588e+22,
+    "frontier": false
+   },
+   {
+    "model": "Denoising Diffusion Probabilistic Models (LSUN Bedroom)",
+    "org": "University of California (UC) Berkeley",
+    "date": "2021-06-11",
+    "flop": 78401250000000010000,
+    "frontier": false
+   },
+   {
+    "model": "ALIGN",
+    "org": "Google Research",
+    "date": "2021-06-11",
+    "flop": 2.598670000001e+22,
+    "frontier": false
+   },
+   {
+    "model": "StyleGAN3-T",
+    "org": "Nvidia,Aalto University",
+    "date": "2021-06-21",
+    "flop": 1.70208e+21,
+    "frontier": false
+   },
+   {
+    "model": "StyleGAN3-R",
+    "org": "Nvidia,Aalto University",
+    "date": "2021-06-21",
+    "flop": 2.42784e+21,
+    "frontier": false
+   },
+   {
+    "model": "EfficientNetV2-XL",
+    "org": "Google,Google Brain",
+    "date": "2021-06-23",
+    "flop": 95600000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Fold2Seq",
+    "org": "IBM,Texas A&M",
+    "date": "2021-06-24",
+    "flop": 140000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Adaptive Input Transformer + RD",
+    "org": "Microsoft Research Asia,Soochow University",
+    "date": "2021-06-28",
+    "flop": 85800000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "ERNIE 3.0",
+    "org": "Baidu",
+    "date": "2021-07-05",
+    "flop": 2.25e+22,
+    "frontier": false
+   },
+   {
+    "model": "Codex",
+    "org": "OpenAI",
+    "date": "2021-07-07",
+    "flop": 7.344e+22,
+    "frontier": false
+   },
+   {
+    "model": "HuBERT",
+    "org": "Facebook AI Research",
+    "date": "2021-07-27",
+    "flop": 5.54e+21,
+    "frontier": false
+   },
+   {
+    "model": "GOAT",
+    "org": "DeepMind",
+    "date": "2021-07-27",
+    "flop": 2.412e+22,
+    "frontier": false
+   },
+   {
+    "model": "SEER",
+    "org": "Facebook AI Research,INRIA",
+    "date": "2021-07-29",
+    "flop": 1.8e+22,
+    "frontier": false
+   },
+   {
+    "model": "YOLOX-X",
+    "org": "Megvii Inc",
+    "date": "2021-08-06",
+    "flop": 634275000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Zidong Taichu",
+    "org": "Chinese Academy of Sciences,Wuhan AI Computing Center",
+    "date": "2021-08-11",
+    "flop": 801600000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Jurassic-1-Jumbo",
+    "org": "AI21 Labs",
+    "date": "2021-08-11",
+    "flop": 3.7e+23,
+    "frontier": true
+   },
+   {
+    "model": "DNABERT",
+    "org": "Northeastern University",
+    "date": "2021-08-15",
+    "flop": 107000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "XLMR-XXL",
+    "org": "Facebook AI Research",
+    "date": "2021-08-17",
+    "flop": 3.366e+22,
+    "frontier": false
+   },
+   {
+    "model": "FLAN 137B",
+    "org": "Google Research",
+    "date": "2021-09-03",
+    "flop": 2.047e+24,
+    "frontier": true
+   },
+   {
+    "model": "PermuteFormer",
+    "org": "Peking University",
+    "date": "2021-09-06",
+    "flop": 2775000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "HyperCLOVA 204B",
+    "org": "NAVER",
+    "date": "2021-09-10",
+    "flop": 2.0000000001e+23,
+    "frontier": true
+   },
+   {
+    "model": "PLATO-XL",
+    "org": "Baidu",
+    "date": "2021-09-20",
+    "flop": 9.9e+21,
+    "frontier": false
+   },
+   {
+    "model": "Turing ULRv5",
+    "org": "Microsoft",
+    "date": "2021-09-28",
+    "flop": 2.8983951e+22,
+    "frontier": false
+   },
+   {
+    "model": "AlphaFold-Multimer",
+    "org": "Google DeepMind,DeepMind",
+    "date": "2021-10-04",
+    "flop": 4.35e+21,
+    "frontier": false
+   },
+   {
+    "model": "Megatron-Turing NLG 530B",
+    "org": "Microsoft,Nvidia",
+    "date": "2021-10-11",
+    "flop": 8.586e+23,
+    "frontier": true
+   },
+   {
+    "model": "Yuan 1.0",
+    "org": "Inspur",
+    "date": "2021-10-12",
+    "flop": 3.5380000000001e+23,
+    "frontier": true
+   },
+   {
+    "model": "base LM+GNN+kNN",
+    "org": "Shannon.AI,Nanjing University,Nanyang Technological University,Zhejiang University (ZJU)",
+    "date": "2021-10-17",
+    "flop": 52587456000000000000,
+    "frontier": false
+   },
+   {
+    "model": "S4",
+    "org": "Stanford University",
+    "date": "2021-10-31",
+    "flop": 78328627000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Projected GAN",
+    "org": "Heidelberg University",
+    "date": "2021-11-01",
+    "flop": 10500000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "CodeT5-base",
+    "org": "Salesforce,Nanyang Technological University",
+    "date": "2021-11-01",
+    "flop": 1.56e+21,
+    "frontier": false
+   },
+   {
+    "model": "Masked Autoencoders ViT-H",
+    "org": "Facebook AI Research",
+    "date": "2021-11-11",
+    "flop": 460000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Swin Transformer V2 (SwinV2-G)",
+    "org": "Microsoft Research Asia",
+    "date": "2021-11-18",
+    "flop": 1.1e+21,
+    "frontier": false
+   },
+   {
+    "model": "BASIC-L",
+    "org": "Google",
+    "date": "2021-11-19",
+    "flop": 4.12e+22,
+    "frontier": false
+   },
+   {
+    "model": "Florence",
+    "org": "Microsoft",
+    "date": "2021-11-22",
+    "flop": 4.831e+22,
+    "frontier": false
+   },
+   {
+    "model": "NÜWA",
+    "org": "Microsoft Research,Peking University",
+    "date": "2021-11-24",
+    "flop": 7.24598784e+21,
+    "frontier": false
+   },
+   {
+    "model": "Student of Games",
+    "org": "DeepMind",
+    "date": "2021-12-06",
+    "flop": 3.6679273004682866e+22,
+    "frontier": false
+   },
+   {
+    "model": "Gopher (280B)",
+    "org": "DeepMind",
+    "date": "2021-12-08",
+    "flop": 6.31e+23,
+    "frontier": true
+   },
+   {
+    "model": "GLaM",
+    "org": "Google",
+    "date": "2021-12-13",
+    "flop": 3.6363112434e+23,
+    "frontier": false
+   },
+   {
+    "model": "Contriever",
+    "org": "Meta AI,University College London (UCL),PSL University,Université Grenoble Alpes",
+    "date": "2021-12-16",
+    "flop": 157000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "XGLM-7.5B",
+    "org": "Meta AI,Facebook AI Research",
+    "date": "2021-12-20",
+    "flop": 2.25e+22,
+    "frontier": false
+   },
+   {
+    "model": "ERNIE 3.0 Titan",
+    "org": "Baidu,Peng Cheng Laboratory",
+    "date": "2021-12-23",
+    "flop": 1.0421e+24,
+    "frontier": true
+   },
+   {
+    "model": "Detic",
+    "org": "Meta AI,University of Texas at Austin",
+    "date": "2022-01-07",
+    "flop": 23439974400000000000,
+    "frontier": false
+   },
+   {
+    "model": "InstructGPT 175B",
+    "org": "OpenAI",
+    "date": "2022-01-27",
+    "flop": 3.19181e+23,
+    "frontier": false
+   },
+   {
+    "model": "AlphaCode",
+    "org": "DeepMind",
+    "date": "2022-02-02",
+    "flop": 2.38010000000001e+23,
+    "frontier": false
+   },
+   {
+    "model": "RETRO-7B",
+    "org": "DeepMind",
+    "date": "2022-02-07",
+    "flop": 1.68e+22,
+    "frontier": false
+   },
+   {
+    "model": "GPT-NeoX-20B",
+    "org": "EleutherAI",
+    "date": "2022-02-09",
+    "flop": 9.31627008e+22,
+    "frontier": false
+   },
+   {
+    "model": "ProteinBERT",
+    "org": "Hebrew University of Jerusalem,Ben-Gurion University of the Negev,Deep Trading",
+    "date": "2022-02-10",
+    "flop": 65000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "LaMDA",
+    "org": "Google",
+    "date": "2022-02-10",
+    "flop": 3.55e+23,
+    "frontier": false
+   },
+   {
+    "model": "ST-MoE",
+    "org": "Google,Google Brain,Google Research",
+    "date": "2022-02-17",
+    "flop": 2.9e+23,
+    "frontier": false
+   },
+   {
+    "model": "FourCastNet",
+    "org": "Nvidia,NERSC, Lawrence Berkeley National Laboratory,University of Michigan,Rice University,California Institute of Technology,Purdue University",
+    "date": "2022-02-22",
+    "flop": 345047040000000000000,
+    "frontier": false
+   },
+   {
+    "model": "PolyCoder",
+    "org": "Carnegie Mellon University (CMU)",
+    "date": "2022-02-26",
+    "flop": 1.1e+21,
+    "frontier": false
+   },
+   {
+    "model": "Statement Curriculum Learning",
+    "org": "OpenAI",
+    "date": "2022-03-02",
+    "flop": 1.7901648e+22,
+    "frontier": false
+   },
+   {
+    "model": "ViT-G (model soup)",
+    "org": "University of Washington,Columbia University,Google,Meta AI,Tel Aviv University",
+    "date": "2022-03-10",
+    "flop": 3.4e+21,
+    "frontier": false
+   },
+   {
+    "model": "GPT-3.5 (davinci-002)",
+    "org": "OpenAI",
+    "date": "2022-03-15",
+    "flop": 2.578e+24,
+    "frontier": true
+   },
+   {
+    "model": "Segatron-XL large, M=384 + HCP",
+    "org": "Microsoft Research,University of Waterloo",
+    "date": "2022-03-21",
+    "flop": 26500000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Make-A-Scene",
+    "org": "Meta AI",
+    "date": "2022-03-24",
+    "flop": 6.4172851e+21,
+    "frontier": false
+   },
+   {
+    "model": "Chinchilla",
+    "org": "DeepMind",
+    "date": "2022-03-29",
+    "flop": 5.76e+23,
+    "frontier": false
+   },
+   {
+    "model": "PaLM (540B)",
+    "org": "Google Research",
+    "date": "2022-04-04",
+    "flop": 2.5272e+24,
+    "frontier": true
+   },
+   {
+    "model": "DALL·E 2",
+    "org": "OpenAI",
+    "date": "2022-04-06",
+    "flop": 3.3695784e+23,
+    "frontier": false
+   },
+   {
+    "model": "BERT-RBP",
+    "org": "Waseda University",
+    "date": "2022-04-07",
+    "flop": 140000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Stable Diffusion (LDM-KL-8-G)",
+    "org": "Runway,Ludwig Maximilian University of Munich,Heidelberg University",
+    "date": "2022-04-13",
+    "flop": 5.0000000000000004e+22,
+    "frontier": false
+   },
+   {
+    "model": "Sparse all-MLP",
+    "org": "Meta AI",
+    "date": "2022-04-14",
+    "flop": 532224000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Flamingo",
+    "org": "DeepMind",
+    "date": "2022-04-29",
+    "flop": 2.18972000000001e+23,
+    "frontier": false
+   },
+   {
+    "model": "OPT-175B",
+    "org": "Meta AI",
+    "date": "2022-05-02",
+    "flop": 4.3e+23,
+    "frontier": false
+   },
+   {
+    "model": "UL2",
+    "org": "Google Research,Google Brain",
+    "date": "2022-05-10",
+    "flop": 1.2e+23,
+    "frontier": false
+   },
+   {
+    "model": "Gato",
+    "org": "DeepMind",
+    "date": "2022-05-12",
+    "flop": 4.02e+21,
+    "frontier": false
+   },
+   {
+    "model": "Imagen",
+    "org": "Google Brain",
+    "date": "2022-05-23",
+    "flop": 1.46e+22,
+    "frontier": false
+   },
+   {
+    "model": "Tranception",
+    "org": "University of Oxford,Harvard Medical School,Cohere",
+    "date": "2022-05-27",
+    "flop": 7.24e+21,
+    "frontier": false
+   },
+   {
+    "model": "GPT-2 Medium (FlashAttention)",
+    "org": "Stanford University,University at Buffalo",
+    "date": "2022-05-27",
+    "flop": 892809220000000000000,
+    "frontier": false
+   },
+   {
+    "model": "DITTO",
+    "org": "Tsinghua University,Apple,Westlake University,Chinese University of Hong Kong (CUHK)",
+    "date": "2022-06-06",
+    "flop": 3317760000000000000,
+    "frontier": false
+   },
+   {
+    "model": "CoCa",
+    "org": "Google Research",
+    "date": "2022-06-14",
+    "flop": 7.3e+22,
+    "frontier": false
+   },
+   {
+    "model": "Parti",
+    "org": "Google Research",
+    "date": "2022-06-22",
+    "flop": 5.09607936e+23,
+    "frontier": false
+   },
+   {
+    "model": "ProGen2-xlarge",
+    "org": "Salesforce Research,Columbia University,Johns Hopkins University",
+    "date": "2022-06-27",
+    "flop": 1.35e+22,
+    "frontier": false
+   },
+   {
+    "model": "Minerva (540B)",
+    "org": "Google",
+    "date": "2022-06-29",
+    "flop": 2.7415e+24,
+    "frontier": true
+   },
+   {
+    "model": "CodeT5-large",
+    "org": "Salesforce",
+    "date": "2022-07-05",
+    "flop": 2.72e+21,
+    "frontier": false
+   },
+   {
+    "model": "NLLB",
+    "org": "Meta AI",
+    "date": "2022-07-06",
+    "flop": 1.751113728e+22,
+    "frontier": false
+   },
+   {
+    "model": "BLOOM-176B",
+    "org": "Hugging Face,BigScience",
+    "date": "2022-07-11",
+    "flop": 3.65664e+23,
+    "frontier": false
+   },
+   {
+    "model": "ESM2-15B",
+    "org": "Meta AI,New York University (NYU),Stanford University,Massachusetts Institute of Technology (MIT)",
+    "date": "2022-07-21",
+    "flop": 7.35000000001e+22,
+    "frontier": false
+   },
+   {
+    "model": "OmegaPLM",
+    "org": "Massachusetts Institute of Technology (MIT),Westlake University",
+    "date": "2022-07-22",
+    "flop": 1.03514112e+22,
+    "frontier": false
+   },
+   {
+    "model": "AlexaTM 20B",
+    "org": "Amazon",
+    "date": "2022-08-02",
+    "flop": 2.04374016e+23,
+    "frontier": false
+   },
+   {
+    "model": "GLM-130B",
+    "org": "Tsinghua University",
+    "date": "2022-08-04",
+    "flop": 3.5490054945e+23,
+    "frontier": false
+   },
+   {
+    "model": "BlenderBot 3",
+    "org": "McGill University,Meta AI,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms)",
+    "date": "2022-08-10",
+    "flop": 4.3e+23,
+    "frontier": false
+   },
+   {
+    "model": "BEIT-3",
+    "org": "Microsoft",
+    "date": "2022-08-22",
+    "flop": 70000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "PaLI",
+    "org": "Google",
+    "date": "2022-09-14",
+    "flop": 1.69e+23,
+    "frontier": false
+   },
+   {
+    "model": "Whisper",
+    "org": "OpenAI",
+    "date": "2022-09-21",
+    "flop": 4.2072663e+21,
+    "frontier": false
+   },
+   {
+    "model": "DiffDock",
+    "org": "Massachusetts Institute of Technology (MIT)",
+    "date": "2022-10-04",
+    "flop": 72000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "AlphaTensor",
+    "org": "DeepMind",
+    "date": "2022-10-05",
+    "flop": 714147840000000000000,
+    "frontier": false
+   },
+   {
+    "model": "GenSLM",
+    "org": "University of Chicago,Nvidia,Harvard University,Cerebras Systems,Technical University of Munich,California Institute of Technology",
+    "date": "2022-10-11",
+    "flop": 1.42e+21,
+    "frontier": false
+   },
+   {
+    "model": "U-PaLM (540B)",
+    "org": "Google",
+    "date": "2022-10-20",
+    "flop": 2.53e+24,
+    "frontier": true
+   },
+   {
+    "model": "Flan-PaLM 540B",
+    "org": "Google",
+    "date": "2022-10-20",
+    "flop": 2.540000000001e+24,
+    "frontier": true
+   },
+   {
+    "model": "eDiff-I",
+    "org": "Nvidia",
+    "date": "2022-11-02",
+    "flop": 54600000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Mogrifier RLSTM (WT2)",
+    "org": "DeepMind",
+    "date": "2022-11-03",
+    "flop": 140000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "InternImage",
+    "org": "Shanghai AI Lab,Tsinghua University,Nanjing University,SenseTime,Chinese University of Hong Kong (CUHK)",
+    "date": "2022-11-10",
+    "flop": 2.408e+21,
+    "frontier": false
+   },
+   {
+    "model": "EVA-01",
+    "org": "Beijing Academy of Artificial Intelligence / BAAI,Huazhong University of Science and Technology,Zhejiang University (ZJU),Beijing Institute of Technology",
+    "date": "2022-11-14",
+    "flop": 1.501e+22,
+    "frontier": false
+   },
+   {
+    "model": "Galactica",
+    "org": "Meta AI",
+    "date": "2022-11-16",
+    "flop": 3.24e+23,
+    "frontier": false
+   },
+   {
+    "model": "Fusion in Encoder",
+    "org": "Samsung",
+    "date": "2022-11-18",
+    "flop": 130000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "AR-LDM",
+    "org": "Alibaba,University of Waterloo,Vector Institute",
+    "date": "2022-11-20",
+    "flop": 510000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Discriminator Guidance",
+    "org": "Korea Advanced Institute of Science and Technology (KAIST),NAVER",
+    "date": "2022-11-28",
+    "flop": 215700000010000000000,
+    "frontier": false
+   },
+   {
+    "model": "Vega v2",
+    "org": "Wuhan University,JD Explore Academy,Shanghai AI Lab,Nanyang Technological University,Washington University in St Louis,Chongqing University of Posts and Telecommunications,University of Sydney",
+    "date": "2022-12-04",
+    "flop": 7.76e+22,
+    "frontier": false
+   },
+   {
+    "model": "CaLM",
+    "org": "University of Oxford",
+    "date": "2022-12-19",
+    "flop": 29000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Hybrid H3-2.7B",
+    "org": "Stanford University,University at Buffalo",
+    "date": "2022-12-28",
+    "flop": 6.48e+21,
+    "frontier": false
+   },
+   {
+    "model": "VALL-E",
+    "org": "Microsoft",
+    "date": "2023-01-05",
+    "flop": 10100000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "DreamerV3",
+    "org": "DeepMind,University of Toronto",
+    "date": "2023-01-10",
+    "flop": 220320000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Nucleotide Transformer",
+    "org": "Nvidia,Technical University of Munich,InstaDeep",
+    "date": "2023-01-15",
+    "flop": 8.08e+21,
+    "frontier": false
+   },
+   {
+    "model": "Ankh_large",
+    "org": "Technical University of Munich,Columbia University",
+    "date": "2023-01-16",
+    "flop": 6.5e+21,
+    "frontier": false
+   },
+   {
+    "model": "DDPM-IP (CelebA)",
+    "org": "Utrecht University",
+    "date": "2023-01-27",
+    "flop": 350000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "BLIP-2 (Q-Former)",
+    "org": "Salesforce Research",
+    "date": "2023-01-30",
+    "flop": 1.20000000001e+21,
+    "frontier": false
+   },
+   {
+    "model": "ViT-22B",
+    "org": "Google",
+    "date": "2023-02-10",
+    "flop": 1.93248e+23,
+    "frontier": false
+   },
+   {
+    "model": "LLaMA-65B",
+    "org": "Meta AI",
+    "date": "2023-02-24",
+    "flop": 5.5e+23,
+    "frontier": false
+   },
+   {
+    "model": "DiT-XL/2",
+    "org": "New York University (NYU),University of California (UC) Berkeley",
+    "date": "2023-03-02",
+    "flop": 600000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "AudioGen",
+    "org": "Meta AI,Hebrew University of Jerusalem",
+    "date": "2023-03-05",
+    "flop": 9.5e+21,
+    "frontier": false
+   },
+   {
+    "model": "GPT-4 (Mar 2023)",
+    "org": "OpenAI",
+    "date": "2023-03-15",
+    "flop": 2.1e+25,
+    "frontier": true
+   },
+   {
+    "model": "Falcon-40B",
+    "org": "Technology Innovation Institute",
+    "date": "2023-03-15",
+    "flop": 2.4e+23,
+    "frontier": false
+   },
+   {
+    "model": "PanGu-Σ",
+    "org": "Huawei Noah's Ark Lab",
+    "date": "2023-03-20",
+    "flop": 4.67e+23,
+    "frontier": false
+   },
+   {
+    "model": "SigLIP 400M",
+    "org": "Google DeepMind",
+    "date": "2023-03-27",
+    "flop": 4.9467301e+21,
+    "frontier": false
+   },
+   {
+    "model": "VideoMAE V2",
+    "org": "Nanjing University,Shenzhen Institute of Advanced Technology,Shanghai AI Lab",
+    "date": "2023-03-29",
+    "flop": 9.7e+21,
+    "frontier": false
+   },
+   {
+    "model": "BloombergGPT",
+    "org": "Bloomberg,Johns Hopkins University",
+    "date": "2023-03-30",
+    "flop": 2.36e+23,
+    "frontier": false
+   },
+   {
+    "model": "Segment Anything Model",
+    "org": "Meta AI",
+    "date": "2023-04-05",
+    "flop": 7.8e+21,
+    "frontier": false
+   },
+   {
+    "model": "Incoder-6.7B",
+    "org": "Facebook AI Research,University of Washington,University of California (UC) Berkeley,Carnegie Mellon University (CMU),Toyota Technological Institute at Chicago",
+    "date": "2023-04-09",
+    "flop": 3.00001e+21,
+    "frontier": false
+   },
+   {
+    "model": "DINOv2",
+    "org": "Facebook AI Research,INRIA",
+    "date": "2023-04-14",
+    "flop": 7.41851136e+21,
+    "frontier": false
+   },
+   {
+    "model": "LLaVA",
+    "org": "University of Wisconsin Madison,Microsoft Research,Columbia University",
+    "date": "2023-04-17",
+    "flop": 7.8049e+22,
+    "frontier": false
+   },
+   {
+    "model": "StarCoder",
+    "org": "Hugging Face,ServiceNow,Northeastern University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),Carnegie Mellon University (CMU),Johns Hopkins University,Leipzig University,ScaDS.AI,Queen Mary University of London,Roblox,Sea AI Lab,Technion - Israel Institute of Technology,Monash University,CSIRO,Data61,McGill University,Saama,University of British Columbia (UBC),Massachusetts Institute of Technology (MIT),Technical University of Munich,IBM,University of Vermont,UnfoldML,SAP,University of Notre Dame,Columbia University,New York University (NYU),University of Allahabad,Discover Dollar,Toloka,Telefonica,Stanford University,Weizmann Institute of Science,Alan Turing Institute,Wellesley College,EleutherAI,Forschungszentrum Julich",
+    "date": "2023-05-09",
+    "flop": 8.46e+22,
+    "frontier": false
+   },
+   {
+    "model": "PaLM 2",
+    "org": "Google",
+    "date": "2023-05-10",
+    "flop": 7.34e+24,
+    "frontier": true
+   },
+   {
+    "model": "InstructBLIP",
+    "org": "Salesforce Research,Hong Kong University of Science and Technology (HKUST),Nanyang Technological University",
+    "date": "2023-05-11",
+    "flop": 194000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "ONE-PEACE",
+    "org": "Alibaba,Huazhong University of Science and Technology",
+    "date": "2023-05-18",
+    "flop": 180000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "PaLI-X",
+    "org": "Google Research",
+    "date": "2023-05-29",
+    "flop": 5.6e+23,
+    "frontier": false
+   },
+   {
+    "model": "GPT-4 (Jun 2023)",
+    "org": "OpenAI",
+    "date": "2023-06-13",
+    "flop": 2.1e+25,
+    "frontier": true
+   },
+   {
+    "model": "HyenaDNA",
+    "org": "Stanford University,Harvard University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),University of Montreal / Université de Montréal",
+    "date": "2023-06-27",
+    "flop": 1.811e+21,
+    "frontier": false
+   },
+   {
+    "model": "Pangu-Weather",
+    "org": "Huawei",
+    "date": "2023-07-05",
+    "flop": 3.98e+22,
+    "frontier": false
+   },
+   {
+    "model": "xTrimoPGLM -100B",
+    "org": "Tsinghua University,BioMap Research",
+    "date": "2023-07-06",
+    "flop": 6.2e+23,
+    "frontier": false
+   },
+   {
+    "model": "InternLM",
+    "org": "Shanghai AI Lab,SenseTime",
+    "date": "2023-07-06",
+    "flop": 9.984e+23,
+    "frontier": false
+   },
+   {
+    "model": "Claude 2",
+    "org": "Anthropic",
+    "date": "2023-07-11",
+    "flop": 3.866e+24,
+    "frontier": true
+   },
+   {
+    "model": "Llama 2-70B",
+    "org": "Meta AI",
+    "date": "2023-07-18",
+    "flop": 8.1e+23,
+    "frontier": false
+   },
+   {
+    "model": "Llama 2-7B",
+    "org": "Meta AI",
+    "date": "2023-07-18",
+    "flop": 8.4e+22,
+    "frontier": false
+   },
+   {
+    "model": "AudioLM",
+    "org": "Google Research",
+    "date": "2023-07-26",
+    "flop": 3900000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "GGNN",
+    "org": "Westlake University,Tsinghua University,Toyota Technological Institute at Chicago",
+    "date": "2023-08-05",
+    "flop": 7.56e+21,
+    "frontier": false
+   },
+   {
+    "model": "PeptideBERT",
+    "org": "Carnegie Mellon University (CMU)",
+    "date": "2023-08-28",
+    "flop": 49000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Jais",
+    "org": "Cerebras Systems,Mohamed bin Zayed University of Artificial Intelligence (MBZUAI),Inception G42",
+    "date": "2023-08-29",
+    "flop": 4.8946763e+22,
+    "frontier": false
+   },
+   {
+    "model": "Swift",
+    "org": "Intel Labs",
+    "date": "2023-08-30",
+    "flop": 53370000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Falcon-180B",
+    "org": "Technology Innovation Institute",
+    "date": "2023-09-06",
+    "flop": 3.76e+24,
+    "frontier": true
+   },
+   {
+    "model": "Amazon Titan",
+    "org": "Amazon",
+    "date": "2023-09-28",
+    "flop": 4.8e+24,
+    "frontier": true
+   },
+   {
+    "model": "FinGPT-13B",
+    "org": "University of California Los Angeles (UCLA),Columbia University,New York University (NYU)",
+    "date": "2023-10-07",
+    "flop": 1.6e+23,
+    "frontier": false
+   },
+   {
+    "model": "RoseTTAFold All-Atom (RFAA)",
+    "org": "University of Washington,Seoul National University,University of Sheffield",
+    "date": "2023-10-09",
+    "flop": 214000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "CODEFUSION (Python)",
+    "org": "Microsoft,Microsoft Research",
+    "date": "2023-10-26",
+    "flop": 7920000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "ChatGLM3-6B",
+    "org": "Z.ai (Zhipu AI)",
+    "date": "2023-10-27",
+    "flop": 5.04e+22,
+    "frontier": false
+   },
+   {
+    "model": "Skywork-13B",
+    "org": "Kunlun Inc.",
+    "date": "2023-10-30",
+    "flop": 2.5e+23,
+    "frontier": false
+   },
+   {
+    "model": "Yi-34B",
+    "org": "01.AI",
+    "date": "2023-11-02",
+    "flop": 6.1e+23,
+    "frontier": false
+   },
+   {
+    "model": "Grok-1",
+    "org": "xAI",
+    "date": "2023-11-04",
+    "flop": 2.90000000001e+24,
+    "frontier": false
+   },
+   {
+    "model": "LLaVA 1.5",
+    "org": "University of Wisconsin Madison,Microsoft Research",
+    "date": "2023-11-05",
+    "flop": 7.807e+22,
+    "frontier": false
+   },
+   {
+    "model": "CogVLM-17B",
+    "org": "Tsinghua University,Z.ai (Zhipu AI),Beihang University",
+    "date": "2023-11-06",
+    "flop": 6.331e+22,
+    "frontier": false
+   },
+   {
+    "model": "RoFormer",
+    "org": "Zhuiyi Technology",
+    "date": "2023-11-08",
+    "flop": 2162688000000000000,
+    "frontier": false
+   },
+   {
+    "model": "MultiBand Diffusion",
+    "org": "Meta AI,Hebrew University of Jerusalem,LORIA",
+    "date": "2023-11-08",
+    "flop": 26000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Volcano 13B",
+    "org": "Korea University,Korea Advanced Institute of Science and Technology (KAIST),LG",
+    "date": "2023-11-13",
+    "flop": 4.56e+22,
+    "frontier": false
+   },
+   {
+    "model": "SPHINX (Llama 2 13B)",
+    "org": "Shanghai AI Lab,Chinese University of Hong Kong (CUHK),ShanghaiTech University",
+    "date": "2023-11-13",
+    "flop": 3.04e+22,
+    "frontier": false
+   },
+   {
+    "model": "GraphCast",
+    "org": "Google DeepMind",
+    "date": "2023-11-14",
+    "flop": 2.1000000000000002e+22,
+    "frontier": false
+   },
+   {
+    "model": "Nemotron-3-8B",
+    "org": "Nvidia",
+    "date": "2023-11-15",
+    "flop": 1.8e+23,
+    "frontier": false
+   },
+   {
+    "model": "Inflection-2",
+    "org": "Inflection AI",
+    "date": "2023-11-22",
+    "flop": 1.001e+25,
+    "frontier": true
+   },
+   {
+    "model": "Qwen-72B",
+    "org": "Alibaba",
+    "date": "2023-11-30",
+    "flop": 1.3e+24,
+    "frontier": false
+   },
+   {
+    "model": "Gemini 1.0 Ultra",
+    "org": "Google DeepMind",
+    "date": "2023-12-06",
+    "flop": 5.0000000001e+25,
+    "frontier": true
+   },
+   {
+    "model": "Llama Guard",
+    "org": "Meta AI",
+    "date": "2023-12-07",
+    "flop": 1.6e+23,
+    "frontier": false
+   },
+   {
+    "model": "Mixtral 8x7B",
+    "org": "Mistral AI",
+    "date": "2023-12-11",
+    "flop": 7.74e+23,
+    "frontier": false
+   },
+   {
+    "model": "VILA-13B",
+    "org": "Nvidia,Massachusetts Institute of Technology (MIT)",
+    "date": "2023-12-12",
+    "flop": 2.3003136e+21,
+    "frontier": false
+   },
+   {
+    "model": "FunSearch",
+    "org": "Google DeepMind",
+    "date": "2023-12-14",
+    "flop": 3.87e+23,
+    "frontier": false
+   },
+   {
+    "model": "CogAgent",
+    "org": "Tsinghua University,Z.ai (Zhipu AI)",
+    "date": "2023-12-14",
+    "flop": 6.707e+22,
+    "frontier": false
+   },
+   {
+    "model": "nekomata-14b",
+    "org": "rinna",
+    "date": "2023-12-21",
+    "flop": 2.5562e+23,
+    "frontier": false
+   },
+   {
+    "model": "GQA-8-XXL",
+    "org": "Google Research",
+    "date": "2023-12-23",
+    "flop": 3.4912896e+22,
+    "frontier": false
+   },
+   {
+    "model": "Qwen1.5-72B",
+    "org": "Alibaba",
+    "date": "2024-02-04",
+    "flop": 1.3e+24,
+    "frontier": false
+   },
+   {
+    "model": "Stable Diffusion 3",
+    "org": "Stability AI",
+    "date": "2024-02-22",
+    "flop": 5.0000000000000004e+22,
+    "frontier": false
+   },
+   {
+    "model": "MegaScale (Production)",
+    "org": "ByteDance,Peking University",
+    "date": "2024-02-23",
+    "flop": 3.9e+24,
+    "frontier": false
+   },
+   {
+    "model": "Aramco Metabrain AI",
+    "org": "Saudi Aramco",
+    "date": "2024-03-04",
+    "flop": 1.05e+25,
+    "frontier": false
+   },
+   {
+    "model": "Inflection-2.5",
+    "org": "Inflection AI",
+    "date": "2024-03-07",
+    "flop": 8.000001e+24,
+    "frontier": false
+   },
+   {
+    "model": "MM1-30B",
+    "org": "Apple",
+    "date": "2024-03-14",
+    "flop": 4.86e+23,
+    "frontier": false
+   },
+   {
+    "model": "DBRX",
+    "org": "Databricks",
+    "date": "2024-03-27",
+    "flop": 2.6e+24,
+    "frontier": false
+   },
+   {
+    "model": "Reka Core",
+    "org": "Reka AI",
+    "date": "2024-04-15",
+    "flop": 8.400010000000001e+24,
+    "frontier": false
+   },
+   {
+    "model": "Llama 3-70B",
+    "org": "Meta AI",
+    "date": "2024-04-18",
+    "flop": 7.861e+24,
+    "frontier": false
+   },
+   {
+    "model": "GenCast",
+    "org": "Google DeepMind",
+    "date": "2024-05-01",
+    "flop": 816998400000000000000,
+    "frontier": false
+   },
+   {
+    "model": "VILA1.5-13B",
+    "org": "Nvidia,Massachusetts Institute of Technology (MIT)",
+    "date": "2024-05-03",
+    "flop": 2.3003136e+21,
+    "frontier": false
+   },
+   {
+    "model": "AlphaFold 3",
+    "org": "Google DeepMind,Isomorphic Labs",
+    "date": "2024-05-08",
+    "flop": 4.1405645e+22,
+    "frontier": false
+   },
+   {
+    "model": "Yi-Large",
+    "org": "01.AI",
+    "date": "2024-05-13",
+    "flop": 1.8e+24,
+    "frontier": false
+   },
+   {
+    "model": "Octo-Base",
+    "org": "University of California (UC) Berkeley,Stanford University,Carnegie Mellon University (CMU),DeepMind",
+    "date": "2024-05-20",
+    "flop": 585000000000000000000,
+    "frontier": false
+   },
+   {
+    "model": "ALLaM adapted 70B",
+    "org": "Saudi Data and Artificial Intelligence Authority",
+    "date": "2024-05-21",
+    "flop": 1.062e+24,
+    "frontier": false
+   },
+   {
+    "model": "Qwen2-72B",
+    "org": "Alibaba",
+    "date": "2024-06-07",
+    "flop": 3.02e+24,
+    "frontier": false
+   },
+   {
+    "model": "OpenVLA",
+    "org": "Stanford University,University of California (UC) Berkeley,Toyota Research Institute,Google DeepMind,Massachusetts Institute of Technology (MIT),Physical Intelligence",
+    "date": "2024-06-13",
+    "flop": 1.1e+23,
+    "frontier": false
+   },
+   {
+    "model": "Nemotron-4 340B",
+    "org": "Nvidia",
+    "date": "2024-06-14",
+    "flop": 1.8e+25,
+    "frontier": true
+   },
+   {
+    "model": "DeepSeek-Coder-V2 236B",
+    "org": "DeepSeek",
+    "date": "2024-06-17",
+    "flop": 1.2852e+24,
+    "frontier": false
+   },
+   {
+    "model": "Claude 3.5 Sonnet",
+    "org": "Anthropic",
+    "date": "2024-06-20",
+    "flop": 2.700000000000001e+25,
+    "frontier": true
+   },
+   {
+    "model": "ESM3 (98B)",
+    "org": "EvolutionaryScale,University of California (UC) Berkeley",
+    "date": "2024-06-25",
+    "flop": 1.07e+24,
+    "frontier": false
+   },
+   {
+    "model": "Llama 3.1-405B",
+    "org": "Meta AI",
+    "date": "2024-07-23",
+    "flop": 3.8e+25,
+    "frontier": true
+   },
+   {
+    "model": "AFM-server",
+    "org": "Apple",
+    "date": "2024-07-29",
+    "flop": 4.3e+24,
+    "frontier": false
+   },
+   {
+    "model": "AFM-on-device",
+    "org": "Apple",
+    "date": "2024-07-29",
+    "flop": 4.5126e+23,
+    "frontier": false
+   },
+   {
+    "model": "LLaVA-OV-72B",
+    "org": "ByteDance,Nanyang Technological University,Chinese University of Hong Kong (CUHK),Hong Kong University of Science and Technology (HKUST)",
+    "date": "2024-08-06",
+    "flop": 3.036551985824e+24,
+    "frontier": false
+   },
+   {
+    "model": "Grok-2",
+    "org": "xAI",
+    "date": "2024-08-13",
+    "flop": 2.96e+25,
+    "frontier": true
+   },
+   {
+    "model": "DeepSeek-V2.5",
+    "org": "DeepSeek",
+    "date": "2024-09-06",
+    "flop": 1.7892e+24,
+    "frontier": false
+   },
+   {
+    "model": "Qwen2.5-32B",
+    "org": "Alibaba",
+    "date": "2024-09-17",
+    "flop": 3.51e+24,
+    "frontier": false
+   },
+   {
+    "model": "Qwen2.5-72B",
+    "org": "Alibaba",
+    "date": "2024-09-19",
+    "flop": 7.8e+24,
+    "frontier": false
+   },
+   {
+    "model": "Qwen2.5 Instruct (72B)",
+    "org": "Alibaba",
+    "date": "2024-09-19",
+    "flop": 7.8516e+24,
+    "frontier": false
+   },
+   {
+    "model": "Telechat2-115B",
+    "org": "China Telecom",
+    "date": "2024-09-20",
+    "flop": 6.9e+24,
+    "frontier": false
+   },
+   {
+    "model": "Llama 3.2 11B",
+    "org": "Meta AI",
+    "date": "2024-09-24",
+    "flop": 5.79e+23,
+    "frontier": false
+   },
+   {
+    "model": "Movie Gen Video",
+    "org": "Meta AI",
+    "date": "2024-10-04",
+    "flop": 1.65e+24,
+    "frontier": false
+   },
+   {
+    "model": "RDT-1B",
+    "org": "Tsinghua University",
+    "date": "2024-10-10",
+    "flop": 4.06e+22,
+    "frontier": false
+   },
+   {
+    "model": "Llama-3.1-Nemotron-70B-Instruct",
+    "org": "Nvidia,Meta AI",
+    "date": "2024-10-12",
+    "flop": 7.929e+24,
+    "frontier": false
+   },
+   {
+    "model": "CHAI-1",
+    "org": "Chai discovery",
+    "date": "2024-10-15",
+    "flop": 7.7605724e+21,
+    "frontier": false
+   },
+   {
+    "model": "Yi-Lightning",
+    "org": "01.AI",
+    "date": "2024-10-16",
+    "flop": 1.5e+24,
+    "frontier": false
+   },
+   {
+    "model": "NVLM-X 72B",
+    "org": "Nvidia",
+    "date": "2024-10-22",
+    "flop": 3.0398181e+24,
+    "frontier": false
+   },
+   {
+    "model": "NVLM-H 72B",
+    "org": "Nvidia",
+    "date": "2024-10-22",
+    "flop": 3.02e+24,
+    "frontier": false
+   },
+   {
+    "model": "NVLM-D 72B",
+    "org": "Nvidia",
+    "date": "2024-10-22",
+    "flop": 3.02e+24,
+    "frontier": false
+   },
+   {
+    "model": "Doubao-pro",
+    "org": "ByteDance",
+    "date": "2024-10-28",
+    "flop": 2.505e+25,
+    "frontier": false
+   },
+   {
+    "model": "Hunyuan-Large",
+    "org": "Tencent",
+    "date": "2024-11-06",
+    "flop": 3.49237e+24,
+    "frontier": false
+   },
+   {
+    "model": "Amazon Nova Pro",
+    "org": "Amazon",
+    "date": "2024-12-03",
+    "flop": 6.000010000000001e+24,
+    "frontier": false
+   },
+   {
+    "model": "Llama 3.3 70B",
+    "org": "Meta AI",
+    "date": "2024-12-06",
+    "flop": 6.8649768e+24,
+    "frontier": false
+   },
+   {
+    "model": "EXAONE 3.5 32B",
+    "org": "LG AI Research",
+    "date": "2024-12-09",
+    "flop": 1.25e+24,
+    "frontier": false
+   },
+   {
+    "model": "DeepSeek-V3",
+    "org": "DeepSeek",
+    "date": "2024-12-24",
+    "flop": 3.3e+24,
+    "frontier": false
+   },
+   {
+    "model": "Eurus-2-7B-PRIME",
+    "org": "Tsinghua University,University of Illinois Urbana-Champaign (UIUC),Shanghai AI Lab,Peking University,Shanghai Jiao Tong University,CUHK Shenzhen Research Institute",
+    "date": "2025-01-02",
+    "flop": 401915904000000000000,
+    "frontier": false
+   },
+   {
+    "model": "Eagle 2",
+    "org": "Nvidia,Nanjing University,Tsinghua University,Hong Kong Polytechnic University,Johns Hopkins University,New York University (NYU)",
+    "date": "2025-01-20",
+    "flop": 4.7156e+22,
+    "frontier": false
+   },
+   {
+    "model": "DeepSeek-R1",
+    "org": "DeepSeek",
+    "date": "2025-01-20",
+    "flop": 3.3e+24,
+    "frontier": false
+   },
+   {
+    "model": "Grok 3",
+    "org": "xAI",
+    "date": "2025-02-17",
+    "flop": 3.5e+26,
+    "frontier": true
+   },
+   {
+    "model": "Claude 3.7 Sonnet",
+    "org": "Anthropic",
+    "date": "2025-02-24",
+    "flop": 3.35e+25,
+    "frontier": false
+   },
+   {
+    "model": "GPT-4.5",
+    "org": "OpenAI",
+    "date": "2025-02-27",
+    "flop": 3.8e+26,
+    "frontier": true
+   },
+   {
+    "model": "QwQ-32B",
+    "org": "Alibaba",
+    "date": "2025-03-06",
+    "flop": 3.51e+24,
+    "frontier": false
+   },
+   {
+    "model": "Hunyuan-TurboS",
+    "org": "Tencent",
+    "date": "2025-03-11",
+    "flop": 5.4e+24,
+    "frontier": false
+   },
+   {
+    "model": "EXAONE Deep 32B",
+    "org": "LG AI Research",
+    "date": "2025-03-16",
+    "flop": 1.26e+24,
+    "frontier": false
+   },
+   {
+    "model": "DeepSeek-V3 (Mar 2025)",
+    "org": "DeepSeek",
+    "date": "2025-03-24",
+    "flop": 3.3e+24,
+    "frontier": false
+   },
+   {
+    "model": "Llama 4 Scout",
+    "org": "Meta AI",
+    "date": "2025-04-05",
+    "flop": 4.08e+24,
+    "frontier": false
+   },
+   {
+    "model": "Llama 4 Maverick",
+    "org": "Meta AI",
+    "date": "2025-04-05",
+    "flop": 2.244000000001e+24,
+    "frontier": false
+   },
+   {
+    "model": "Llama 4 Behemoth (preview)",
+    "org": "Meta AI",
+    "date": "2025-04-05",
+    "flop": 5.18400000000001e+25,
+    "frontier": true
+   },
+   {
+    "model": "Pangu Ultra",
+    "org": "Huawei",
+    "date": "2025-04-10",
+    "flop": 1.0692e+25,
+    "frontier": false
+   },
+   {
+    "model": "Qwen3-235B-A22B",
+    "org": "Alibaba",
+    "date": "2025-04-29",
+    "flop": 4.752e+24,
+    "frontier": false
+   },
+   {
+    "model": "Seed1.5-VL",
+    "org": "ByteDance",
+    "date": "2025-05-11",
+    "flop": 1.388556e+24,
+    "frontier": false
+   },
+   {
+    "model": "DeepSeek-R1 (May 2025)",
+    "org": "DeepSeek",
+    "date": "2025-05-28",
+    "flop": 3.3e+24,
+    "frontier": false
+   },
+   {
+    "model": "FGN",
+    "org": "Google DeepMind",
+    "date": "2025-06-12",
+    "flop": 9.618950880000001e+21,
+    "frontier": false
+   },
+   {
+    "model": "Grok 4",
+    "org": "xAI",
+    "date": "2025-07-09",
+    "flop": 5.0000000000001e+26,
+    "frontier": true
+   },
+   {
+    "model": "Kimi K2",
+    "org": "Moonshot",
+    "date": "2025-07-11",
+    "flop": 2.976e+24,
+    "frontier": false
+   },
+   {
+    "model": "EXAONE 4.0 (32B)",
+    "org": "LG AI Research",
+    "date": "2025-07-15",
+    "flop": 2.69000000000001e+24,
+    "frontier": false
+   },
+   {
+    "model": "Qwen3-Coder-480B-A35B",
+    "org": "Alibaba",
+    "date": "2025-07-22",
+    "flop": 1.575e+24,
+    "frontier": false
+   },
+   {
+    "model": "Qwen3-235B-A22B-Thinking (Jul 2025)",
+    "org": "Alibaba",
+    "date": "2025-07-25",
+    "flop": 4.752e+24,
+    "frontier": false
+   },
+   {
+    "model": "Qwen3-235B-A22B (Jul 2025)",
+    "org": "Alibaba",
+    "date": "2025-07-25",
+    "flop": 4.752e+24,
+    "frontier": false
+   },
+   {
+    "model": "GLM-4.5",
+    "org": "Z.ai (Zhipu AI),Tsinghua University",
+    "date": "2025-07-28",
+    "flop": 4.42e+24,
+    "frontier": false
+   },
+   {
+    "model": "gpt-oss-120b",
+    "org": "OpenAI",
+    "date": "2025-08-05",
+    "flop": 4.94e+24,
+    "frontier": false
+   },
+   {
+    "model": "gpt-oss-20b",
+    "org": "OpenAI",
+    "date": "2025-08-05",
+    "flop": 5.49e+23,
+    "frontier": false
+   },
+   {
+    "model": "GPT-5",
+    "org": "OpenAI",
+    "date": "2025-08-07",
+    "flop": 6.6e+25,
+    "frontier": false
+   },
+   {
+    "model": "LongCat-Flash",
+    "org": "Meituan Inc",
+    "date": "2025-09-01",
+    "flop": 3.726e+24,
+    "frontier": false
+   },
+   {
+    "model": "Qwen3-Max",
+    "org": "Alibaba",
+    "date": "2025-09-05",
+    "flop": 1.512e+25,
+    "frontier": false
+   },
+   {
+    "model": "AgentFounder-30B",
+    "org": "Alibaba",
+    "date": "2025-09-16",
+    "flop": 6.5367e+23,
+    "frontier": false
+   },
+   {
+    "model": "Qwen3-Omni-30B-A3B",
+    "org": "Alibaba",
+    "date": "2025-09-22",
+    "flop": 3.6e+22,
+    "frontier": false
+   },
+   {
+    "model": "Qwen3-VL-235B-A22B",
+    "org": "Alibaba",
+    "date": "2025-09-23",
+    "flop": 5.038044e+24,
+    "frontier": false
+   },
+   {
+    "model": "GLM-4.6",
+    "org": "Z.ai (Zhipu AI),Tsinghua University",
+    "date": "2025-09-30",
+    "flop": 4.42e+24,
+    "frontier": false
+   },
+   {
+    "model": "Ling-1T",
+    "org": "Ant Group",
+    "date": "2025-10-10",
+    "flop": 6.000001e+24,
+    "frontier": false
+   },
+   {
+    "model": "Kimi K2 Thinking",
+    "org": "Moonshot",
+    "date": "2025-11-06",
+    "flop": 4.2e+24,
+    "frontier": false
+   },
+   {
+    "model": "Olmo 3",
+    "org": "Allen Institute for AI",
+    "date": "2025-11-20",
+    "flop": 1.1e+24,
+    "frontier": false
+   },
+   {
+    "model": "Nemotron 3-Nano-30B-A3B",
+    "org": "Nvidia",
+    "date": "2025-12-15",
+    "flop": 4.8e+23,
+    "frontier": false
+   },
+   {
+    "model": "GLM-4.7",
+    "org": "Z.ai (Zhipu AI)",
+    "date": "2025-12-22",
+    "flop": 4.42e+24,
+    "frontier": false
+   },
+   {
+    "model": "Solar Open 100B",
+    "org": "Upstage",
+    "date": "2025-12-31",
+    "flop": 1.4e+24,
+    "frontier": false
+   },
+   {
+    "model": "K-EXAONE",
+    "org": "LG AI Research",
+    "date": "2025-12-31",
+    "flop": 1.52e+24,
+    "frontier": false
+   },
+   {
+    "model": "Kimi K2.5",
+    "org": "Moonshot",
+    "date": "2026-02-02",
+    "flop": 5.8e+24,
+    "frontier": false
+   },
+   {
+    "model": "GLM-5",
+    "org": "Z.ai (Zhipu AI)",
+    "date": "2026-02-12",
+    "flop": 6.84e+24,
+    "frontier": false
+   },
+   {
+    "model": "Composer 2",
+    "org": "Cursor",
+    "date": "2026-03-19",
+    "flop": 2.32e+25,
+    "frontier": false
+   },
+   {
+    "model": "MolmoAct 2",
+    "org": "Allen Institute for AI,University of Washington,National University of Singapore,University of Pennsylvania,Johns Hopkins University,Amazon,Cortex AI",
+    "date": "2026-04-05",
+    "flop": 1.1e+22,
+    "frontier": false
+   },
+   {
+    "model": "EXAONE 4.5",
+    "org": "LG AI Research",
+    "date": "2026-04-09",
+    "flop": 3.85e+24,
+    "frontier": false
+   },
+   {
+    "model": "MiMo-V2.5",
+    "org": "Xiaomi Corp",
+    "date": "2026-04-22",
+    "flop": 4.32e+24,
+    "frontier": false
+   },
+   {
+    "model": "MiMo-V2.5-Pro",
+    "org": "Xiaomi Corp",
+    "date": "2026-04-23",
+    "flop": 6.804e+24,
+    "frontier": false
+   },
+   {
+    "model": "DeepSeek-V4-Pro",
+    "org": "DeepSeek",
+    "date": "2026-04-24",
+    "flop": 9.702e+24,
+    "frontier": false
+   },
+   {
+    "model": "DeepSeek-V4-Flash",
+    "org": "DeepSeek",
+    "date": "2026-04-24",
+    "flop": 2.496e+24,
+    "frontier": false
+   },
+   {
+    "model": "Composer 2.5",
+    "org": "Cursor",
+    "date": "2026-05-18",
+    "flop": 3.87e+25,
+    "frontier": false
+   },
+   {
+    "model": "Nemotron 3 Ultra",
+    "org": "Nvidia",
+    "date": "2026-06-04",
+    "flop": 6.6e+24,
+    "frontier": false
+   },
+   {
+    "model": "Solar Open2 250B",
+    "org": "Upstage",
+    "date": "2026-06-28",
+    "flop": 1.05e+24,
+    "frontier": false
+   },
+   {
+    "model": "LongCat-2.0",
+    "org": "Meituan Inc",
+    "date": "2026-06-29",
+    "flop": 1.008e+25,
+    "frontier": false
+   },
+   {
+    "model": "Inkling",
+    "org": "Thinking Machines",
+    "date": "2026-07-15",
+    "flop": 1.1e+25,
+    "frontier": false
+   },
+   {
+    "model": "Kimi K3",
+    "org": "Moonshot",
+    "date": "2026-07-16",
+    "flop": 2.0001e+25,
+    "frontier": false
+   },
+   {
+    "model": "A.X K2",
+    "org": "SK Telecom",
+    "date": "2026-07-29",
+    "flop": 1.8e+24,
+    "frontier": false
+   },
+   {
+    "model": "K-EXAONE 2.0",
+    "org": "LG AI Research",
+    "date": "2026-07-31",
+    "flop": 3.55e+24,
+    "frontier": false
+   },
+   {
+    "model": "Motif-3",
+    "org": "Motif Technologies",
+    "date": "2026-08-07",
+    "flop": 1.1e+24,
+    "frontier": false
+   },
+   {
+    "model": "GLM-5.3-Flash",
+    "org": "Z.ai (Zhipu AI)",
+    "date": "2026-08-20",
+    "flop": 3.24e+24,
+    "frontier": false
+   },
+   {
+    "model": "WeatherNext 3",
+    "org": "Google DeepMind,Google Research",
+    "date": "2026-09-03",
+    "flop": 2.0725198384e+23,
+    "frontier": false
+   },
+   {
+    "model": "GPT-6 Astra",
+    "org": "OpenAI",
+    "date": "2026-09-03",
+    "flop": 9.4e+26,
+    "frontier": true
+   },
+   {
+    "model": "DeepSeek V4.1 Flash",
+    "org": "DeepSeek",
+    "date": "2026-09-09",
+    "flop": 4.32e+24,
+    "frontier": false
+   },
+   {
+    "model": "Mistral Large 4",
+    "org": "Mistral AI",
+    "date": "2026-10-06",
+    "flop": 1.24e+25,
+    "frontier": false
+   },
+   {
+    "model": "MAI-Base-2",
+    "org": "Microsoft",
+    "date": "2026-10-15",
+    "flop": 2.4e+25,
+    "frontier": false
+   },
+   {
+    "model": "DeepSeek V4.1 Flash 1017",
+    "org": "DeepSeek",
+    "date": "2026-10-17",
+    "flop": 4.32e+24,
+    "frontier": false
+   },
+   {
+    "model": "Ripple-65B Preview",
+    "org": "Ricursive Intelligence",
+    "date": "2026-11-04",
+    "flop": 4.83717e+24,
+    "frontier": false
+   },
+   {
+    "model": "Inkling 2 Small",
+    "org": "Thinking Machines",
+    "date": "2026-11-05",
+    "flop": 2.13418e+23,
+    "frontier": false
+   }
+  ],
+  "fit": {
+   "log2PerDay": 0.006151682141983387,
+   "log2Intercept": -37.300921222743575,
+   "doublingDays": 162.5571635399202,
+   "growthPerYear": 4.746624427689554,
+   "r2": 0.9402708760827478,
+   "n": 45,
+   "from": "2018-05-02",
+   "to": "2026-09-03",
+   "basis": "Epoch \"frontier\" models since 2018-01-01"
+  },
+  "largest": {
+   "model": "GPT-6 Astra",
+   "org": "OpenAI",
+   "date": "2026-09-03",
+   "flop": 9.4e+26
+  },
+  "recentModels": [
+   {
+    "model": "Gemini 4 Carbon",
+    "org": "Google DeepMind",
+    "date": "2026-11-10"
+   },
+   {
+    "model": "Claude Fable 5.2",
+    "org": "Anthropic",
+    "date": "2026-11-09"
+   },
+   {
+    "model": "Claude Mythos 5.2",
+    "org": "Anthropic",
+    "date": "2026-11-09"
+   },
+   {
+    "model": "Inkling 2 Small",
+    "org": "Thinking Machines",
+    "date": "2026-11-05"
+   },
+   {
+    "model": "Ripple-65B Preview",
+    "org": "Ricursive Intelligence",
+    "date": "2026-11-04"
+   },
+   {
+    "model": "DeepSeek V4.1 Flash 1017",
+    "org": "DeepSeek",
+    "date": "2026-10-17"
+   },
+   {
+    "model": "MAI-Base-2",
+    "org": "Microsoft",
+    "date": "2026-10-15"
+   },
+   {
+    "model": "Grok Voice 3.0",
+    "org": "xAI",
+    "date": "2026-10-14"
+   },
+   {
+    "model": "Gemini 4 Argon",
+    "org": "Google DeepMind",
+    "date": "2026-10-13"
+   },
+   {
+    "model": "Muse Wonder",
+    "org": "Meta AI",
+    "date": "2026-10-12"
+   },
+   {
+    "model": "Muse Wonder Full",
+    "org": "Meta AI",
+    "date": "2026-10-12"
+   },
+   {
+    "model": "Mistral Large 4",
+    "org": "Mistral AI",
+    "date": "2026-10-06"
+   },
+   {
+    "model": "GPT-6.1 Sol",
+    "org": "OpenAI",
+    "date": "2026-09-29"
+   },
+   {
+    "model": "Claude Sonnet 5.5",
+    "org": "Anthropic",
+    "date": "2026-09-28"
+   },
+   {
+    "model": "Claude Opus 5.5",
+    "org": "Anthropic",
+    "date": "2026-09-22"
+   },
+   {
+    "model": "GPT-6 Luna",
+    "org": "OpenAI",
+    "date": "2026-09-22"
+   },
+   {
+    "model": "GPT-6 Luna Decisions",
+    "org": "OpenAI",
+    "date": "2026-09-22"
+   },
+   {
+    "model": "GPT-6 Sol",
+    "org": "OpenAI",
+    "date": "2026-09-22"
+   },
+   {
+    "model": "MiMo-V2.6 Pro",
+    "org": "Xiaomi Corp",
+    "date": "2026-09-22"
+   },
+   {
+    "model": "Grok 4.7",
+    "org": "xAI",
+    "date": "2026-09-21"
+   },
+   {
+    "model": "Step 5 Preview",
+    "org": "StepFun",
+    "date": "2026-09-18"
+   },
+   {
+    "model": "DeepSeek V4.1 Flash",
+    "org": "DeepSeek",
+    "date": "2026-09-09"
+   },
+   {
+    "model": "ChatGPT Images 2.5",
+    "org": "OpenAI",
+    "date": "2026-09-08"
+   },
+   {
+    "model": "GPT-Image-2.5 Flare",
+    "org": "OpenAI",
+    "date": "2026-09-08"
+   },
+   {
+    "model": "GPT-Image-2.5 Sunburst",
+    "org": "OpenAI",
+    "date": "2026-09-08"
+   },
+   {
+    "model": "Mercury 2.5",
+    "org": "Inception Labs",
+    "date": "2026-09-08"
+   },
+   {
+    "model": "GPT-6 Astra",
+    "org": "OpenAI",
+    "date": "2026-09-03"
+   },
+   {
+    "model": "OpenEvidence Darwin",
+    "org": "OpenEvidence",
+    "date": "2026-09-03"
+   },
+   {
+    "model": "WeatherNext 3",
+    "org": "Google DeepMind,Google Research",
+    "date": "2026-09-03"
+   },
+   {
+    "model": "Gemini 3.8 Flash",
+    "org": "Google DeepMind",
+    "date": "2026-09-02"
+   },
+   {
+    "model": "Muse Spark 1.3",
+    "org": "Meta AI",
+    "date": "2026-09-02"
+   },
+   {
+    "model": "Claude Fable 5.1",
+    "org": "Anthropic",
+    "date": "2026-09-01"
+   },
+   {
+    "model": "Tencent Hy4 preview",
+    "org": "Tencent",
+    "date": "2026-08-28"
+   },
+   {
+    "model": "GLM-5.3-Flash",
+    "org": "Z.ai (Zhipu AI)",
+    "date": "2026-08-20"
+   },
+   {
+    "model": "GEN-1.5",
+    "org": "Generalist",
+    "date": "2026-08-19"
+   },
+   {
+    "model": "GLM-5.3",
+    "org": "Z.ai (Zhipu AI)",
+    "date": "2026-08-14"
+   },
+   {
+    "model": "GPT-5.6 Cyber",
+    "org": "OpenAI",
+    "date": "2026-08-11"
+   },
+   {
+    "model": "Qwen3.8-2.4T-A95B",
+    "org": "Alibaba",
+    "date": "2026-08-08"
+   },
+   {
+    "model": "Motif-3",
+    "org": "Motif Technologies",
+    "date": "2026-08-07"
+   },
+   {
+    "model": "Muse Spark 1.2",
+    "org": "Meta AI",
+    "date": "2026-08-05"
+   },
+   {
+    "model": "SeedRealtime",
+    "org": "ByteDance",
+    "date": "2026-08-05"
+   },
+   {
+    "model": "K-EXAONE 2.0",
+    "org": "LG AI Research",
+    "date": "2026-07-31"
+   },
+   {
+    "model": "A.X K2",
+    "org": "SK Telecom",
+    "date": "2026-07-29"
+   },
+   {
+    "model": "Claude Opus 5",
+    "org": "Anthropic",
+    "date": "2026-07-24"
+   },
+   {
+    "model": "Qwen 3.8 Max",
+    "org": "Alibaba",
+    "date": "2026-07-19"
+   },
+   {
+    "model": "Kimi K3",
+    "org": "Moonshot",
+    "date": "2026-07-16"
+   },
+   {
+    "model": "Inkling",
+    "org": "Thinking Machines",
+    "date": "2026-07-15"
+   },
+   {
+    "model": "Tencent Hy3",
+    "org": "Tencent",
+    "date": "2026-07-06"
+   },
+   {
+    "model": "LongCat-2.0",
+    "org": "Meituan Inc",
+    "date": "2026-06-29"
+   },
+   {
+    "model": "Solar Open2 250B",
+    "org": "Upstage",
+    "date": "2026-06-28"
+   },
+   {
+    "model": "Claude Fable 5",
+    "org": "Anthropic",
+    "date": "2026-06-09"
+   },
+   {
+    "model": "Claude Mythos 5",
+    "org": "Anthropic",
+    "date": "2026-06-09"
+   },
+   {
+    "model": "Nemotron 3 Ultra",
+    "org": "Nvidia",
+    "date": "2026-06-04"
+   },
+   {
+    "model": "Qwen3.7-Plus",
+    "org": "Alibaba",
+    "date": "2026-06-03"
+   },
+   {
+    "model": "MAI-Code-1-Flash",
+    "org": "Microsoft",
+    "date": "2026-06-02"
+   },
+   {
+    "model": "MAI-Image-2.5",
+    "org": "Microsoft",
+    "date": "2026-06-02"
+   },
+   {
+    "model": "MAI-Image-2.5-Flash",
+    "org": "Microsoft",
+    "date": "2026-06-02"
+   },
+   {
+    "model": "MiniMax-M3",
+    "org": "MiniMax",
+    "date": "2026-06-01"
+   },
+   {
+    "model": "Claude Opus 4.8",
+    "org": "Anthropic",
+    "date": "2026-05-28"
+   },
+   {
+    "model": "Gemini 3.5 Flash",
+    "org": "Google DeepMind",
+    "date": "2026-05-19"
+   },
+   {
+    "model": "Composer 2.5",
+    "org": "Cursor",
+    "date": "2026-05-18"
+   },
+   {
+    "model": "TML-Interaction-Small",
+    "org": "Thinking Machines",
+    "date": "2026-05-11"
+   },
+   {
+    "model": "GPT-5.5 Cyber",
+    "org": "OpenAI",
+    "date": "2026-05-07"
+   },
+   {
+    "model": "GPT-5.5 Instant",
+    "org": "OpenAI",
+    "date": "2026-05-05"
+   },
+   {
+    "model": "Mistral Medium 3.5",
+    "org": "Mistral AI",
+    "date": "2026-04-29"
+   },
+   {
+    "model": "DeepSeek-V4-Flash",
+    "org": "DeepSeek",
+    "date": "2026-04-24"
+   },
+   {
+    "model": "DeepSeek-V4-Pro",
+    "org": "DeepSeek",
+    "date": "2026-04-24"
+   },
+   {
+    "model": "GPT-5.5",
+    "org": "OpenAI",
+    "date": "2026-04-23"
+   },
+   {
+    "model": "GPT-5.5 Pro",
+    "org": "OpenAI",
+    "date": "2026-04-23"
+   },
+   {
+    "model": "MiMo-V2.5-Pro",
+    "org": "Xiaomi Corp",
+    "date": "2026-04-23"
+   },
+   {
+    "model": "Tencent Hy3 preview",
+    "org": "Tencent",
+    "date": "2026-04-23"
+   },
+   {
+    "model": "MiMo-V2.5",
+    "org": "Xiaomi Corp",
+    "date": "2026-04-22"
+   },
+   {
+    "model": "GPT Image 2",
+    "org": "OpenAI",
+    "date": "2026-04-21"
+   },
+   {
+    "model": "Kimi K2.6",
+    "org": "Moonshot",
+    "date": "2026-04-20"
+   },
+   {
+    "model": "Claude Opus 4.7",
+    "org": "Anthropic",
+    "date": "2026-04-16"
+   },
+   {
+    "model": "Gemini Flash 3.1 TTS",
+    "org": "Google DeepMind",
+    "date": "2026-04-15"
+   },
+   {
+    "model": "GPT-5.4-Cyber",
+    "org": "OpenAI",
+    "date": "2026-04-14"
+   },
+   {
+    "model": "EXAONE 4.5",
+    "org": "LG AI Research",
+    "date": "2026-04-09"
+   },
+   {
+    "model": "Muse Spark",
+    "org": "Meta AI",
+    "date": "2026-04-08"
+   },
+   {
+    "model": "Claude Mythos Preview",
+    "org": "Anthropic",
+    "date": "2026-04-07"
+   },
+   {
+    "model": "GLM-5.1",
+    "org": "Z.ai (Zhipu AI)",
+    "date": "2026-04-07"
+   },
+   {
+    "model": "MolmoAct 2",
+    "org": "Allen Institute for AI,University of Washington,National University of Singapore,University of Pennsylvania,Johns Hopkins University,Amazon,Cortex AI",
+    "date": "2026-04-05"
+   },
+   {
+    "model": "Qwen 3.6 Plus",
+    "org": "Alibaba",
+    "date": "2026-04-01"
+   },
+   {
+    "model": "Qwen3.5-Omni-Flash",
+    "org": "Alibaba",
+    "date": "2026-03-29"
+   },
+   {
+    "model": "Qwen3.5-Omni-Plus",
+    "org": "Alibaba",
+    "date": "2026-03-29"
+   },
+   {
+    "model": "Composer 2",
+    "org": "Cursor",
+    "date": "2026-03-19"
+   },
+   {
+    "model": "MiMo-V2-Pro",
+    "org": "Xiaomi Corp",
+    "date": "2026-03-18"
+   },
+   {
+    "model": "Nemotron 3 Super",
+    "org": "Nvidia",
+    "date": "2026-03-11"
+   },
+   {
+    "model": "GPT-5.4",
+    "org": "OpenAI",
+    "date": "2026-03-05"
+   },
+   {
+    "model": "GPT-5.4 Pro",
+    "org": "OpenAI",
+    "date": "2026-03-05"
+   },
+   {
+    "model": "Gemini 3.0 Flash-lite",
+    "org": "Google DeepMind",
+    "date": "2026-03-03"
+   },
+   {
+    "model": "SWE 1.6",
+    "org": "Cognition",
+    "date": "2026-03-01"
+   },
+   {
+    "model": "Qwen3.5-35B-A3B",
+    "org": "Alibaba",
+    "date": "2026-02-24"
+   },
+   {
+    "model": "Qwen3.5-122B-A10B",
+    "org": "Alibaba",
+    "date": "2026-02-24"
+   },
+   {
+    "model": "Grok 4.20",
+    "org": "xAI",
+    "date": "2026-02-17"
+   },
+   {
+    "model": "Qwen3.5 397B-A17B",
+    "org": "Alibaba",
+    "date": "2026-02-15"
+   },
+   {
+    "model": "Doubao-Seed-2.0 Pro",
+    "org": "ByteDance",
+    "date": "2026-02-14"
+   },
+   {
+    "model": "GLM-5",
+    "org": "Z.ai (Zhipu AI)",
+    "date": "2026-02-12"
+   },
+   {
+    "model": "GPT-5.3-Codex-Spark",
+    "org": "OpenAI",
+    "date": "2026-02-12"
+   },
+   {
+    "model": "Seedance 2.0",
+    "org": "ByteDance",
+    "date": "2026-02-12"
+   },
+   {
+    "model": "GPT-5.3 Codex",
+    "org": "OpenAI",
+    "date": "2026-02-05"
+   },
+   {
+    "model": "Kimi K2.5",
+    "org": "Moonshot",
+    "date": "2026-02-02"
+   },
+   {
+    "model": "Qwen3-Coder-Next",
+    "org": "Alibaba",
+    "date": "2026-02-02"
+   },
+   {
+    "model": "Qwen3-Max-Thinking",
+    "org": "Alibaba",
+    "date": "2026-01-25"
+   },
+   {
+    "model": "K-EXAONE",
+    "org": "LG AI Research",
+    "date": "2025-12-31"
+   },
+   {
+    "model": "Solar Open 100B",
+    "org": "Upstage",
+    "date": "2025-12-31"
+   },
+   {
+    "model": "A.X K1",
+    "org": "SK Telecom",
+    "date": "2025-12-30"
+   },
+   {
+    "model": "VAETKI",
+    "org": "NC AI",
+    "date": "2025-12-30"
+   },
+   {
+    "model": "HyperCLOVA X SEED 32B Think",
+    "org": "NAVER",
+    "date": "2025-12-29"
+   },
+   {
+    "model": "MiniMax-M2.1",
+    "org": "MiniMax",
+    "date": "2025-12-23"
+   },
+   {
+    "model": "GLM-4.7",
+    "org": "Z.ai (Zhipu AI)",
+    "date": "2025-12-22"
+   },
+   {
+    "model": "GPT-5.2 Codex",
+    "org": "OpenAI",
+    "date": "2025-12-18"
+   },
+   {
+    "model": "GPT Image 1.5",
+    "org": "OpenAI",
+    "date": "2025-12-16"
+   },
+   {
+    "model": "Nemotron 3-Nano-30B-A3B",
+    "org": "Nvidia",
+    "date": "2025-12-15"
+   },
+   {
+    "model": "GPT-5.2",
+    "org": "OpenAI",
+    "date": "2025-12-11"
+   },
+   {
+    "model": "GPT-5.2 Pro",
+    "org": "OpenAI",
+    "date": "2025-12-11"
+   },
+   {
+    "model": "SIMA 2",
+    "org": "Google DeepMind",
+    "date": "2025-12-04"
+   },
+   {
+    "model": "DeepSeekMath-V2",
+    "org": "DeepSeek",
+    "date": "2025-11-27"
+   },
+   {
+    "model": "Claude Opus 4.5",
+    "org": "Anthropic",
+    "date": "2025-11-24"
+   },
+   {
+    "model": "Gemini 3 Pro Image (Nano Banana Pro)",
+    "org": "Google DeepMind",
+    "date": "2025-11-20"
+   },
+   {
+    "model": "Olmo 3",
+    "org": "Allen Institute for AI",
+    "date": "2025-11-20"
+   },
+   {
+    "model": "GPT-5.1-Codex-Max",
+    "org": "OpenAI",
+    "date": "2025-11-19"
+   },
+   {
+    "model": "Grok 4.1 Fast",
+    "org": "xAI",
+    "date": "2025-11-19"
+   },
+   {
+    "model": "Gemini 3 Deep Think",
+    "org": "Google DeepMind",
+    "date": "2025-11-18"
+   },
+   {
+    "model": "Gemini 3 Pro",
+    "org": "Google DeepMind",
+    "date": "2025-11-18"
+   },
+   {
+    "model": "Grok 4.1",
+    "org": "xAI",
+    "date": "2025-11-17"
+   },
+   {
+    "model": "P1-235B-A22B",
+    "org": "Shanghai AI Lab",
+    "date": "2025-11-17"
+   },
+   {
+    "model": "π0.6 (pi-0.6)",
+    "org": "Physical Intelligence",
+    "date": "2025-11-17"
+   },
+   {
+    "model": "GPT-5.1",
+    "org": "OpenAI",
+    "date": "2025-11-13"
+   },
+   {
+    "model": "GPT-5.1 Instant",
+    "org": "OpenAI",
+    "date": "2025-11-13"
+   },
+   {
+    "model": "GPT-5.1-Codex",
+    "org": "OpenAI",
+    "date": "2025-11-12"
+   },
+   {
+    "model": "Meta's Generative Ads Model (GEM)",
+    "org": "Meta AI",
+    "date": "2025-11-10"
+   },
+   {
+    "model": "Kaiju Large",
+    "org": "Character.ai",
+    "date": "2025-11-07"
+   },
+   {
+    "model": "Kaiju Medium",
+    "org": "Character.ai",
+    "date": "2025-11-07"
+   },
+   {
+    "model": "Kaiju Small",
+    "org": "Character.ai",
+    "date": "2025-11-07"
+   },
+   {
+    "model": "Kimi K2 Thinking",
+    "org": "Moonshot",
+    "date": "2025-11-06"
+   },
+   {
+    "model": "Tongyi DeepResearch",
+    "org": "Alibaba",
+    "date": "2025-10-28"
+   },
+   {
+    "model": "MiniMax-M2",
+    "org": "MiniMax",
+    "date": "2025-10-27"
+   },
+   {
+    "model": "Claude Haiku 4.5",
+    "org": "Anthropic",
+    "date": "2025-10-15"
+   },
+   {
+    "model": "Veo 3.1",
+    "org": "Google DeepMind",
+    "date": "2025-10-15"
+   },
+   {
+    "model": "Ling-1T",
+    "org": "Ant Group",
+    "date": "2025-10-10"
+   },
+   {
+    "model": "GPT-5 Pro",
+    "org": "OpenAI",
+    "date": "2025-10-07"
+   },
+   {
+    "model": "GLM-4.6",
+    "org": "Z.ai (Zhipu AI),Tsinghua University",
+    "date": "2025-09-30"
+   },
+   {
+    "model": "Sora 2.0",
+    "org": "OpenAI",
+    "date": "2025-09-30"
+   },
+   {
+    "model": "Claude Sonnet 4.5",
+    "org": "Anthropic",
+    "date": "2025-09-29"
+   },
+   {
+    "model": "Gemini Robotics-ER 1.5",
+    "org": "Google DeepMind",
+    "date": "2025-09-25"
+   },
+   {
+    "model": "Qwen3-VL-235B-A22B",
+    "org": "Alibaba",
+    "date": "2025-09-23"
+   },
+   {
+    "model": "Qwen3-Omni-30B-A3B",
+    "org": "Alibaba",
+    "date": "2025-09-22"
+   },
+   {
+    "model": "AgentFounder-30B",
+    "org": "Alibaba",
+    "date": "2025-09-16"
+   },
+   {
+    "model": "Qwen3-Max",
+    "org": "Alibaba",
+    "date": "2025-09-05"
+   },
+   {
+    "model": "LongCat-Flash",
+    "org": "Meituan Inc",
+    "date": "2025-09-01"
+   },
+   {
+    "model": "Gemini 2.5 Flash Image (Nano Banana)",
+    "org": "Google",
+    "date": "2025-08-26"
+   },
+   {
+    "model": "GPT-5",
+    "org": "OpenAI",
+    "date": "2025-08-07"
+   },
+   {
+    "model": "GPT-5 mini",
+    "org": "OpenAI",
+    "date": "2025-08-07"
+   },
+   {
+    "model": "GPT-5 nano",
+    "org": "OpenAI",
+    "date": "2025-08-07"
+   },
+   {
+    "model": "Claude Opus 4.1",
+    "org": "Anthropic",
+    "date": "2025-08-05"
+   },
+   {
+    "model": "gpt-oss-20b",
+    "org": "OpenAI",
+    "date": "2025-08-05"
+   },
+   {
+    "model": "gpt-oss-120b",
+    "org": "OpenAI",
+    "date": "2025-08-05"
+   },
+   {
+    "model": "Hierarchical Reasoning Model (HPM)",
+    "org": "Sapient Intelligence",
+    "date": "2025-08-04"
+   },
+   {
+    "model": "Qwen Image",
+    "org": "Alibaba",
+    "date": "2025-08-04"
+   },
+   {
+    "model": "Gemini 2.5 Deep Think",
+    "org": "Google,Google DeepMind",
+    "date": "2025-08-01"
+   },
+   {
+    "model": "MindLink-72B",
+    "org": "Kunlun Inc.",
+    "date": "2025-08-01"
+   },
+   {
+    "model": "GLM-4.5",
+    "org": "Z.ai (Zhipu AI),Tsinghua University",
+    "date": "2025-07-28"
+   },
+   {
+    "model": "Qwen3-235B-A22B (Jul 2025)",
+    "org": "Alibaba",
+    "date": "2025-07-25"
+   },
+   {
+    "model": "Qwen3-235B-A22B-Thinking (Jul 2025)",
+    "org": "Alibaba",
+    "date": "2025-07-25"
+   },
+   {
+    "model": "Qwen3-Coder-480B-A35B",
+    "org": "Alibaba",
+    "date": "2025-07-22"
+   },
+   {
+    "model": "EXAONE 4.0 (32B)",
+    "org": "LG AI Research",
+    "date": "2025-07-15"
+   },
+   {
+    "model": "Gemini Embedding",
+    "org": "Google DeepMind",
+    "date": "2025-07-14"
+   },
+   {
+    "model": "Kimi K2",
+    "org": "Moonshot",
+    "date": "2025-07-11"
+   },
+   {
+    "model": "Grok 4 Heavy",
+    "org": "xAI",
+    "date": "2025-07-10"
+   },
+   {
+    "model": "EXAONE Path 2.0",
+    "org": "LG AI Research",
+    "date": "2025-07-09"
+   },
+   {
+    "model": "Grok 4",
+    "org": "xAI",
+    "date": "2025-07-09"
+   },
+   {
+    "model": "FGN",
+    "org": "Google DeepMind",
+    "date": "2025-06-12"
+   },
+   {
+    "model": "Seed-1.6-Thinking",
+    "org": "ByteDance",
+    "date": "2025-06-11"
+   },
+   {
+    "model": "Gemini 2.5 Pro (Jun 2025)",
+    "org": "Google DeepMind",
+    "date": "2025-06-05"
+   },
+   {
+    "model": "Qwen3 Embedding",
+    "org": "Alibaba",
+    "date": "2025-06-05"
+   },
+   {
+    "model": "DeepSeek-R1 (May 2025)",
+    "org": "DeepSeek",
+    "date": "2025-05-28"
+   },
+   {
+    "model": "Claude Opus 4",
+    "org": "Anthropic",
+    "date": "2025-05-22"
+   },
+   {
+    "model": "Claude Sonnet 4",
+    "org": "Anthropic",
+    "date": "2025-05-22"
+   },
+   {
+    "model": "Veo 3",
+    "org": "Google DeepMind",
+    "date": "2025-05-21"
+   },
+   {
+    "model": "Imagen 4",
+    "org": "Google",
+    "date": "2025-05-20"
+   },
+   {
+    "model": "Seed1.5-VL",
+    "org": "ByteDance",
+    "date": "2025-05-11"
+   },
+   {
+    "model": "Gemini 2.5 Pro (May 2025)",
+    "org": "Google DeepMind",
+    "date": "2025-05-06"
+   },
+   {
+    "model": "Qwen3-235B-A22B",
+    "org": "Alibaba",
+    "date": "2025-04-29"
+   },
+   {
+    "model": "gpt-image-1",
+    "org": "OpenAI",
+    "date": "2025-04-23"
+   },
+   {
+    "model": "π0.5 (pi-0.5)",
+    "org": "Physical Intelligence",
+    "date": "2025-04-22"
+   },
+   {
+    "model": "Pangu Ultra",
+    "org": "Huawei",
+    "date": "2025-04-10"
+   },
+   {
+    "model": "Llama 4 Behemoth (preview)",
+    "org": "Meta AI",
+    "date": "2025-04-05"
+   },
+   {
+    "model": "Llama 4 Maverick",
+    "org": "Meta AI",
+    "date": "2025-04-05"
+   },
+   {
+    "model": "Llama 4 Scout",
+    "org": "Meta AI",
+    "date": "2025-04-05"
+   },
+   {
+    "model": "GPT-4o (Mar 2025)",
+    "org": "OpenAI",
+    "date": "2025-03-27"
+   },
+   {
+    "model": "Gemini 2.5 Pro (Mar 2025)",
+    "org": "Google DeepMind",
+    "date": "2025-03-25"
+   },
+   {
+    "model": "DeepSeek-V3 (Mar 2025)",
+    "org": "DeepSeek",
+    "date": "2025-03-24"
+   },
+   {
+    "model": "Diffusion Renderer",
+    "org": "Nvidia,University of Toronto,Vector Institute,University of Illinois Urbana-Champaign (UIUC)",
+    "date": "2025-03-22"
+   },
+   {
+    "model": "o1-pro",
+    "org": "OpenAI",
+    "date": "2025-03-19"
+   },
+   {
+    "model": "ERNIE-4.5-VL-424B-A47B (文心大模型4.5)",
+    "org": "Baidu",
+    "date": "2025-03-16"
+   },
+   {
+    "model": "EXAONE Deep 32B",
+    "org": "LG AI Research",
+    "date": "2025-03-16"
+   },
+   {
+    "model": "Cohere Command A",
+    "org": "Cohere",
+    "date": "2025-03-13"
+   },
+   {
+    "model": "Hunyuan-TurboS",
+    "org": "Tencent",
+    "date": "2025-03-11"
+   },
+   {
+    "model": "Mistral OCR",
+    "org": "Mistral AI",
+    "date": "2025-03-06"
+   },
+   {
+    "model": "QwQ-32B",
+    "org": "Alibaba",
+    "date": "2025-03-06"
+   },
+   {
+    "model": "GPT-4.5",
+    "org": "OpenAI",
+    "date": "2025-02-27"
+   },
+   {
+    "model": "Mercury",
+    "org": "Inception Labs",
+    "date": "2025-02-27"
+   },
+   {
+    "model": "Claude 3.7 Sonnet",
+    "org": "Anthropic",
+    "date": "2025-02-24"
+   },
+   {
+    "model": "Grok 3",
+    "org": "xAI",
+    "date": "2025-02-17"
+   },
+   {
+    "model": "o3-mini",
+    "org": "OpenAI",
+    "date": "2025-01-31"
+   },
+   {
+    "model": "GPT-4o (Jan 2025)",
+    "org": "OpenAI",
+    "date": "2025-01-29"
+   },
+   {
+    "model": "Computer-Using Agent (CUA)",
+    "org": "OpenAI",
+    "date": "2025-01-23"
+   },
+   {
+    "model": "Doubao-1.5-pro",
+    "org": "ByteDance",
+    "date": "2025-01-22"
+   },
+   {
+    "model": "Kimi k1.5",
+    "org": "Moonshot",
+    "date": "2025-01-22"
+   },
+   {
+    "model": "DeepSeek-R1",
+    "org": "DeepSeek",
+    "date": "2025-01-20"
+   },
+   {
+    "model": "Eagle 2",
+    "org": "Nvidia,Nanjing University,Tsinghua University,Hong Kong Polytechnic University,Johns Hopkins University,New York University (NYU)",
+    "date": "2025-01-20"
+   },
+   {
+    "model": "INTELLECT-MATH",
+    "org": "Prime Intellect",
+    "date": "2025-01-17"
+   },
+   {
+    "model": "Stable Point Aware 3D (SPAR3D)",
+    "org": "Stability AI,University of Illinois Urbana-Champaign (UIUC)",
+    "date": "2025-01-08"
+   },
+   {
+    "model": "Eurus-2-7B-PRIME",
+    "org": "Tsinghua University,University of Illinois Urbana-Champaign (UIUC),Shanghai AI Lab,Peking University,Shanghai Jiao Tong University,CUHK Shenzhen Research Institute",
+    "date": "2025-01-02"
+   },
+   {
+    "model": "STORM-B/8",
+    "org": "University of Southern California,Georgia Institute of Technology,Stanford University,Nvidia",
+    "date": "2024-12-31"
+   },
+   {
+    "model": "DeepSeek-V3",
+    "org": "DeepSeek",
+    "date": "2024-12-24"
+   },
+   {
+    "model": "o3",
+    "org": "OpenAI",
+    "date": "2024-12-20"
+   },
+   {
+    "model": "Veo 2",
+    "org": "Google DeepMind",
+    "date": "2024-12-16"
+   },
+   {
+    "model": "Apollo 7B",
+    "org": "Meta AI,Stanford University",
+    "date": "2024-12-13"
+   },
+   {
+    "model": "Gemini 2.0 Pro",
+    "org": "Google DeepMind",
+    "date": "2024-12-11"
+   },
+   {
+    "model": "EXAONE 3.5 32B",
+    "org": "LG AI Research",
+    "date": "2024-12-09"
+   },
+   {
+    "model": "Sora Turbo",
+    "org": "OpenAI",
+    "date": "2024-12-09"
+   },
+   {
+    "model": "Llama 3.3 70B",
+    "org": "Meta AI",
+    "date": "2024-12-06"
+   },
+   {
+    "model": "Infinity",
+    "org": "ByteDance",
+    "date": "2024-12-05"
+   },
+   {
+    "model": "NVILA 15B",
+    "org": "Nvidia,Massachusetts Institute of Technology (MIT),University of California (UC) Berkeley,University of California San Diego,University of Washington,Tsinghua University",
+    "date": "2024-12-05"
+   },
+   {
+    "model": "o1",
+    "org": "OpenAI",
+    "date": "2024-12-05"
+   },
+   {
+    "model": "Amazon Nova Pro",
+    "org": "Amazon",
+    "date": "2024-12-03"
+   },
+   {
+    "model": "Fugatto 1",
+    "org": "Nvidia",
+    "date": "2024-11-25"
+   },
+   {
+    "model": "GPT-4o (Nov 2024)",
+    "org": "OpenAI",
+    "date": "2024-11-20"
+   },
+   {
+    "model": "Suno v4",
+    "org": "Suno",
+    "date": "2024-11-19"
+   },
+   {
+    "model": "Pixtral Large",
+    "org": "Mistral AI",
+    "date": "2024-11-18"
+   },
+   {
+    "model": "k0-math",
+    "org": "Moonshot",
+    "date": "2024-11-16"
+   },
+   {
+    "model": "Gemini-Exp-1114",
+    "org": "Google DeepMind",
+    "date": "2024-11-15"
+   },
+   {
+    "model": "SeedEdit",
+    "org": "ByteDance",
+    "date": "2024-11-11"
+   },
+   {
+    "model": "Hunyuan-Large",
+    "org": "Tencent",
+    "date": "2024-11-06"
+   },
+   {
+    "model": "Doubao-pro",
+    "org": "ByteDance",
+    "date": "2024-10-28"
+   },
+   {
+    "model": "Claude 3.5 Sonnet (October 2024)",
+    "org": "Anthropic",
+    "date": "2024-10-22"
+   },
+   {
+    "model": "NVLM-D 72B",
+    "org": "Nvidia",
+    "date": "2024-10-22"
+   },
+   {
+    "model": "NVLM-H 72B",
+    "org": "Nvidia",
+    "date": "2024-10-22"
+   },
+   {
+    "model": "NVLM-X 72B",
+    "org": "Nvidia",
+    "date": "2024-10-22"
+   },
+   {
+    "model": "Yi-Lightning",
+    "org": "01.AI",
+    "date": "2024-10-16"
+   },
+   {
+    "model": "CHAI-1",
+    "org": "Chai discovery",
+    "date": "2024-10-15"
+   },
+   {
+    "model": "Llama-3.1-Nemotron-70B-Instruct",
+    "org": "Nvidia,Meta AI",
+    "date": "2024-10-12"
+   },
+   {
+    "model": "RDT-1B",
+    "org": "Tsinghua University",
+    "date": "2024-10-10"
+   },
+   {
+    "model": "Palmyra X 004",
+    "org": "Writer",
+    "date": "2024-10-09"
+   },
+   {
+    "model": "GR-2",
+    "org": "ByteDance",
+    "date": "2024-10-08"
+   },
+   {
+    "model": "Movie Gen Video",
+    "org": "Meta AI",
+    "date": "2024-10-04"
+   },
+   {
+    "model": "Llama 3.2 11B",
+    "org": "Meta AI",
+    "date": "2024-09-24"
+   },
+   {
+    "model": "PixelDance",
+    "org": "ByteDance",
+    "date": "2024-09-24"
+   },
+   {
+    "model": "Telechat2-115B",
+    "org": "China Telecom",
+    "date": "2024-09-20"
+   },
+   {
+    "model": "Oryx 34B",
+    "org": "Tsinghua University,Tencent,Nanyang Technological University",
+    "date": "2024-09-19"
+   },
+   {
+    "model": "Qwen2.5 Instruct (72B)",
+    "org": "Alibaba",
+    "date": "2024-09-19"
+   },
+   {
+    "model": "Qwen2.5-72B",
+    "org": "Alibaba",
+    "date": "2024-09-19"
+   },
+   {
+    "model": "Qwen2.5-32B",
+    "org": "Alibaba",
+    "date": "2024-09-17"
+   },
+   {
+    "model": "o1-mini",
+    "org": "OpenAI",
+    "date": "2024-09-12"
+   },
+   {
+    "model": "o1-preview",
+    "org": "OpenAI",
+    "date": "2024-09-12"
+   },
+   {
+    "model": "DeepSeek-V2.5",
+    "org": "DeepSeek",
+    "date": "2024-09-06"
+   },
+   {
+    "model": "AlphaProteo",
+    "org": "Google DeepMind",
+    "date": "2024-09-05"
+   },
+   {
+    "model": "Harrison.rad.1",
+    "org": "Harrison.ai",
+    "date": "2024-09-05"
+   },
+   {
+    "model": "Hunyuan Turbo",
+    "org": "Tencent",
+    "date": "2024-09-05"
+   },
+   {
+    "model": "GLM-4-Plus",
+    "org": "Z.ai (Zhipu AI)",
+    "date": "2024-08-29"
+   },
+   {
+    "model": "Hairuo",
+    "org": "Inspur",
+    "date": "2024-08-29"
+   },
+   {
+    "model": "Jamba 1.5-Large",
+    "org": "AI21 Labs",
+    "date": "2024-08-22"
+   },
+   {
+    "model": "Grok-2",
+    "org": "xAI",
+    "date": "2024-08-13"
+   },
+   {
+    "model": "Table Tennis Agent",
+    "org": "Google DeepMind",
+    "date": "2024-08-07"
+   },
+   {
+    "model": "GPT-4o (Aug 2024)",
+    "org": "OpenAI",
+    "date": "2024-08-06"
+   },
+   {
+    "model": "LLaVA-OV-72B",
+    "org": "ByteDance,Nanyang Technological University,Chinese University of Hong Kong (CUHK),Hong Kong University of Science and Technology (HKUST)",
+    "date": "2024-08-06"
+   },
+   {
+    "model": "AFM-on-device",
+    "org": "Apple",
+    "date": "2024-07-29"
+   },
+   {
+    "model": "AFM-server",
+    "org": "Apple",
+    "date": "2024-07-29"
+   },
+   {
+    "model": "Mistral Large 2",
+    "org": "Mistral AI",
+    "date": "2024-07-24"
+   },
+   {
+    "model": "Llama 3.1-405B",
+    "org": "Meta AI",
+    "date": "2024-07-23"
+   },
+   {
+    "model": "GPT-4o mini",
+    "org": "OpenAI",
+    "date": "2024-07-18"
+   },
+   {
+    "model": "DeepL LLM",
+    "org": "DeepL",
+    "date": "2024-07-16"
+   },
+   {
+    "model": "Mathstral",
+    "org": "Mistral AI",
+    "date": "2024-07-16"
+   },
+   {
+    "model": "SenseChat 5.5",
+    "org": "SenseTime",
+    "date": "2024-07-06"
+   },
+   {
+    "model": "Ernie 4.0 Turbo",
+    "org": "Baidu",
+    "date": "2024-06-28"
+   },
+   {
+    "model": "ESM3 (98B)",
+    "org": "EvolutionaryScale,University of California (UC) Berkeley",
+    "date": "2024-06-25"
+   },
+   {
+    "model": "Cambrian-1-34B",
+    "org": "New York University (NYU)",
+    "date": "2024-06-24"
+   },
+   {
+    "model": "Claude 3.5 Sonnet",
+    "org": "Anthropic",
+    "date": "2024-06-20"
+   },
+   {
+    "model": "DeepSeek-Coder-V2 236B",
+    "org": "DeepSeek",
+    "date": "2024-06-17"
+   },
+   {
+    "model": "Nemotron-4 340B",
+    "org": "Nvidia",
+    "date": "2024-06-14"
+   },
+   {
+    "model": "OpenVLA",
+    "org": "Stanford University,University of California (UC) Berkeley,Toyota Research Institute,Google DeepMind,Massachusetts Institute of Technology (MIT),Physical Intelligence",
+    "date": "2024-06-13"
+   },
+   {
+    "model": "Qwen2-72B",
+    "org": "Alibaba",
+    "date": "2024-06-07"
+   },
+   {
+    "model": "ALLaM adapted 70B",
+    "org": "Saudi Data and Artificial Intelligence Authority",
+    "date": "2024-05-21"
+   },
+   {
+    "model": "GLM-4 (0520)",
+    "org": "Z.ai (Zhipu AI)",
+    "date": "2024-05-20"
+   },
+   {
+    "model": "Octo-Base",
+    "org": "University of California (UC) Berkeley,Stanford University,Carnegie Mellon University (CMU),DeepMind",
+    "date": "2024-05-20"
+   },
+   {
+    "model": "GPT-4o",
+    "org": "OpenAI",
+    "date": "2024-05-13"
+   },
+   {
+    "model": "Yi-Large",
+    "org": "01.AI",
+    "date": "2024-05-13"
+   },
+   {
+    "model": "AlphaFold 3",
+    "org": "Google DeepMind,Isomorphic Labs",
+    "date": "2024-05-08"
+   },
+   {
+    "model": "VILA1.5-13B",
+    "org": "Nvidia,Massachusetts Institute of Technology (MIT)",
+    "date": "2024-05-03"
+   },
+   {
+    "model": "GenCast",
+    "org": "Google DeepMind",
+    "date": "2024-05-01"
+   },
+   {
+    "model": "Llama 3-70B",
+    "org": "Meta AI",
+    "date": "2024-04-18"
+   },
+   {
+    "model": "Reka Core",
+    "org": "Reka AI",
+    "date": "2024-04-15"
+   },
+   {
+    "model": "GPT-4 Turbo (Apr 2024)",
+    "org": "OpenAI",
+    "date": "2024-04-09"
+   },
+   {
+    "model": "ReALM",
+    "org": "Apple",
+    "date": "2024-03-29"
+   },
+   {
+    "model": "DBRX",
+    "org": "Databricks",
+    "date": "2024-03-27"
+   },
+   {
+    "model": "MM1-30B",
+    "org": "Apple",
+    "date": "2024-03-14"
+   },
+   {
+    "model": "ManiGaussian",
+    "org": "Tsinghua University,Nanyang Technological University,Carnegie Mellon University (CMU)",
+    "date": "2024-03-13"
+   },
+   {
+    "model": "Inflection-2.5",
+    "org": "Inflection AI",
+    "date": "2024-03-07"
+   },
+   {
+    "model": "Aramco Metabrain AI",
+    "org": "Saudi Aramco",
+    "date": "2024-03-04"
+   },
+   {
+    "model": "Claude 3 Opus",
+    "org": "Anthropic",
+    "date": "2024-03-04"
+   },
+   {
+    "model": "Claude 3 Sonnet",
+    "org": "Anthropic",
+    "date": "2024-03-04"
+   },
+   {
+    "model": "Mistral Large",
+    "org": "Mistral AI",
+    "date": "2024-02-26"
+   },
+   {
+    "model": "MegaScale (Production)",
+    "org": "ByteDance,Peking University",
+    "date": "2024-02-23"
+   },
+   {
+    "model": "Stable Diffusion 3",
+    "org": "Stability AI",
+    "date": "2024-02-22"
+   },
+   {
+    "model": "Gemini 1.5 Pro",
+    "org": "Google DeepMind",
+    "date": "2024-02-15"
+   },
+   {
+    "model": "Sora",
+    "org": "OpenAI",
+    "date": "2024-02-15"
+   },
+   {
+    "model": "Aya",
+    "org": "Cohere Labs (formerly Cohere for AI),Brown University,Cohere,Carnegie Mellon University (CMU),Massachusetts Institute of Technology (MIT)",
+    "date": "2024-02-12"
+   },
+   {
+    "model": "Qwen1.5-72B",
+    "org": "Alibaba",
+    "date": "2024-02-04"
+   },
+   {
+    "model": "Qwen-VL-Max",
+    "org": "Alibaba",
+    "date": "2024-01-25"
+   },
+   {
+    "model": "AlphaGeometry",
+    "org": "Google DeepMind,New York University (NYU)",
+    "date": "2024-01-17"
+   },
+   {
+    "model": "Kimi Explorer",
+    "org": "Moonshot",
+    "date": "2024-01-01"
+   },
+   {
+    "model": "Palmyra X 003",
+    "org": "Writer",
+    "date": "2024-01-01"
+   },
+   {
+    "model": "CoRe",
+    "org": "Tsinghua University",
+    "date": "2023-12-29"
+   },
+   {
+    "model": "GQA-8-XXL",
+    "org": "Google Research",
+    "date": "2023-12-23"
+   },
+   {
+    "model": "nekomata-14b",
+    "org": "rinna",
+    "date": "2023-12-21"
+   },
+   {
+    "model": "Gemini Nano-1",
+    "org": "Google DeepMind",
+    "date": "2023-12-19"
+   },
+   {
+    "model": "Gemini Nano-2",
+    "org": "Google DeepMind",
+    "date": "2023-12-19"
+   },
+   {
+    "model": "CogAgent",
+    "org": "Tsinghua University,Z.ai (Zhipu AI)",
+    "date": "2023-12-14"
+   },
+   {
+    "model": "FunSearch",
+    "org": "Google DeepMind",
+    "date": "2023-12-14"
+   },
+   {
+    "model": "VILA-13B",
+    "org": "Nvidia,Massachusetts Institute of Technology (MIT)",
+    "date": "2023-12-12"
+   },
+   {
+    "model": "Mixtral 8x7B",
+    "org": "Mistral AI",
+    "date": "2023-12-11"
+   },
+   {
+    "model": "W.A.L.T",
+    "org": "Stanford University,Google Research,Georgia Institute of Technology",
+    "date": "2023-12-11"
+   },
+   {
+    "model": "SeamlessM4T",
+    "org": "Facebook,INRIA,University of California (UC) Berkeley",
+    "date": "2023-12-08"
+   },
+   {
+    "model": "Llama Guard",
+    "org": "Meta AI",
+    "date": "2023-12-07"
+   },
+   {
+    "model": "Gemini 1.0 Pro",
+    "org": "Google DeepMind",
+    "date": "2023-12-06"
+   },
+   {
+    "model": "Gemini 1.0 Ultra",
+    "org": "Google DeepMind",
+    "date": "2023-12-06"
+   }
+  ]
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "dataset": "lab_releases",
+ "source": "Epoch AI model data and official lab blogs",
+ "sourceUrl": "https://epoch.ai/data/ai-models",
+ "license": "CC BY 4.0 (Epoch AI)",
+ "staleAfterHours": 72,
+ "fetchedAt": "2026-12-04T18:20:53.197Z",
+ "dataAsOf": "2026-11-20",
+ "status": "ok",
+ "note": "",
+ "data": {
+  "labs": [
+   {
+    "lab": "OpenAI",
+    "site": "https://openai.com/news/",
+    "latestModel": {
+     "model": "GPT-6.2 Astra",
+     "date": "2026-11-17",
+     "datedBy": "Epoch AI Capabilities Index",
+     "datedByUrl": "https://epoch.ai/benchmarks/eci",
+     "daysAgo": 17
+    },
+    "latestPost": {
+     "title": "Expanding AI access for California’s public servants",
+     "url": "https://openai.com/index/expanding-ai-access-california-government",
+     "publishedAt": "2026-12-04T16:00:00.000Z"
+    }
+   },
+   {
+    "lab": "Anthropic",
+    "site": "https://www.anthropic.com/news",
+    "latestModel": {
+     "model": "Claude Fable 5.2",
+     "date": "2026-11-09",
+     "datedBy": "Epoch AI Capabilities Index",
+     "datedByUrl": "https://epoch.ai/benchmarks/eci",
+     "daysAgo": 25
+    },
+    "latestPost": null
+   },
+   {
+    "lab": "Google DeepMind",
+    "site": "https://deepmind.google/blog/",
+    "latestModel": {
+     "model": "Gemini 4 Neon",
+     "date": "2026-11-18",
+     "datedBy": "Epoch AI Capabilities Index",
+     "datedByUrl": "https://epoch.ai/benchmarks/eci",
+     "daysAgo": 16
+    },
+    "latestPost": {
+     "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+     "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+     "publishedAt": "2026-12-01T17:01:46.000Z"
+    }
+   },
+   {
+    "lab": "Meta",
+    "site": "https://ai.meta.com/blog/",
+    "latestModel": {
+     "model": "Muse Ember",
+     "date": "2026-11-09",
+     "datedBy": "Epoch AI Capabilities Index",
+     "datedByUrl": "https://epoch.ai/benchmarks/eci",
+     "daysAgo": 25
+    },
+    "latestPost": null
+   },
+   {
+    "lab": "xAI",
+    "site": "https://x.ai/news",
+    "latestModel": {
+     "model": "Grok Voice 3.0",
+     "date": "2026-10-14",
+     "datedBy": "Epoch AI notable models",
+     "datedByUrl": "https://epoch.ai/data/ai-models",
+     "daysAgo": 51
+    },
+    "latestPost": null
+   },
+   {
+    "lab": "DeepSeek",
+    "site": "https://api-docs.deepseek.com/news/",
+    "latestModel": {
+     "model": "DeepSeek V4.1 Flash 1017",
+     "date": "2026-10-17",
+     "datedBy": "Epoch AI Capabilities Index",
+     "datedByUrl": "https://epoch.ai/benchmarks/eci",
+     "daysAgo": 48
+    },
+    "latestPost": null
+   },
+   {
+    "lab": "Alibaba (Qwen)",
+    "site": "https://qwen.ai/research",
+    "latestModel": {
+     "model": "Qwen4-Max",
+     "date": "2026-11-16",
+     "datedBy": "Epoch AI Capabilities Index",
+     "datedByUrl": "https://epoch.ai/benchmarks/eci",
+     "daysAgo": 18
+    },
+    "latestPost": null
+   },
+   {
+    "lab": "Mistral AI",
+    "site": "https://mistral.ai/news",
+    "latestModel": {
+     "model": "Mistral Large 4",
+     "date": "2026-10-29",
+     "datedBy": "Epoch AI Capabilities Index",
+     "datedByUrl": "https://epoch.ai/benchmarks/eci",
+     "daysAgo": 36
+    },
+    "latestPost": {
+     "title": "Introducing Mistral Crash Dynamics.",
+     "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+     "publishedAt": "2026-12-03T12:00:09.000Z"
+    }
+   }
+  ]
+ }
+}

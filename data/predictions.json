@@ -1,0 +1,119 @@
+{
+ "dataset": "predictions",
+ "source": "Hand-checked list (content/predictions.yaml)",
+ "sourceUrl": "https://en.wikipedia.org/wiki/Artificial_general_intelligence",
+ "license": "",
+ "staleAfterHours": 8760,
+ "fetchedAt": "2026-12-04T18:20:53.197Z",
+ "dataAsOf": "2025",
+ "status": "ok",
+ "note": "",
+ "data": {
+  "items": [
+   {
+    "person": "Marvin Minsky",
+    "saidYear": 1970,
+    "predicts": "A machine with the general intelligence of an average person in three to eight years.",
+    "targetYear": 1973,
+    "targetYearHigh": 1978,
+    "url": "https://en.wikipedia.org/wiki/History_of_artificial_intelligence",
+    "checked": "2026-12-04"
+   },
+   {
+    "person": "Herbert Simon",
+    "saidYear": 1965,
+    "predicts": "Machines would be able to do any work a person can do within twenty years.",
+    "targetYear": 1985,
+    "url": "https://en.wikipedia.org/wiki/History_of_artificial_intelligence",
+    "checked": "2026-12-04"
+   },
+   {
+    "person": "Vernor Vinge",
+    "saidYear": 1993,
+    "predicts": "Within thirty years we would have the technology to create superhuman intelligence.",
+    "targetYear": 2023,
+    "url": "https://edoras.sdsu.edu/~vinge/misc/singularity.html",
+    "checked": "2026-12-04"
+   },
+   {
+    "person": "Elon Musk",
+    "saidYear": 2024,
+    "predicts": "AI will be smarter than the smartest human by next year.",
+    "targetYear": 2025,
+    "url": "https://fortune.com/2024/04/09/elon-musk-ai-smarter-than-humans-by-next-year/",
+    "checked": "2026-12-04"
+   },
+   {
+    "person": "Dario Amodei",
+    "saidYear": 2024,
+    "predicts": "\"Powerful AI\", smarter than a Nobel winner in most fields, could come as early as 2026.",
+    "targetYear": 2026,
+    "url": "https://darioamodei.com/essay/machines-of-loving-grace",
+    "checked": "2026-12-04"
+   },
+   {
+    "person": "AI 2027 authors (Kokotajlo, Alexander, Larsen, Lifland, Dean)",
+    "saidYear": 2025,
+    "predicts": "A detailed scenario in which superhuman AI arrives in 2027.",
+    "targetYear": 2027,
+    "url": "https://ai-2027.com/",
+    "checked": "2026-12-04"
+   },
+   {
+    "person": "Ray Kurzweil",
+    "saidYear": 2002,
+    "predicts": "A machine will pass a demanding Turing test by 2029 (his public bet with Mitch Kapor).",
+    "targetYear": 2029,
+    "url": "https://longbets.org/1/",
+    "checked": "2026-12-04"
+   },
+   {
+    "person": "Sam Altman",
+    "saidYear": 2024,
+    "predicts": "Superintelligence is possible \"in a few thousand days\", though it may take longer.",
+    "targetYear": 2030,
+    "targetYearHigh": 2033,
+    "approx": true,
+    "note": "Our reading of \"a few thousand days\" from September 2024 (about 2,000 to 3,000 days).",
+    "url": "https://ia.samaltman.com/",
+    "checked": "2026-12-04"
+   },
+   {
+    "person": "Demis Hassabis",
+    "saidYear": 2025,
+    "predicts": "AI that can match people at any task will arrive in five to ten years.",
+    "targetYear": 2030,
+    "targetYearHigh": 2035,
+    "url": "https://www.cnbc.com/2025/03/17/human-level-ai-will-be-here-in-5-to-10-years-deepmind-ceo-says.html",
+    "checked": "2026-12-04"
+   },
+   {
+    "person": "Yann LeCun",
+    "saidYear": 2024,
+    "predicts": "Human-level AI needs new \"world model\" designs and might be about ten years away.",
+    "targetYear": 2034,
+    "approx": true,
+    "note": "\"Might be 10 years out\", said in October 2024.",
+    "url": "https://techcrunch.com/2024/10/16/metas-ai-chief-says-world-models-are-key-to-human-level-ai-but-it-might-be-10-years-out/",
+    "checked": "2026-12-04"
+   },
+   {
+    "person": "Geoffrey Hinton",
+    "saidYear": 2023,
+    "predicts": "General-purpose AI might be fewer than 20 years away.",
+    "targetYear": 2043,
+    "note": "Read as \"by 2043 at the latest\".",
+    "url": "https://en.wikipedia.org/wiki/Geoffrey_Hinton",
+    "checked": "2026-12-04"
+   },
+   {
+    "person": "Ray Kurzweil",
+    "saidYear": 2005,
+    "predicts": "The \"singularity\", when machine intelligence far exceeds ours, around 2045.",
+    "targetYear": 2045,
+    "url": "https://en.wikipedia.org/wiki/The_Singularity_Is_Near",
+    "checked": "2026-12-04"
+   }
+  ]
+ }
+}

@@ -10,7 +10,7 @@ import epochCapacity from '../scripts/sources/epoch-capacity.mjs';
 import arena from '../scripts/sources/arena.mjs';
 import hn, { makeMatcher } from '../scripts/sources/hn.mjs';
 import labs, { parseFeed } from '../scripts/sources/labs-rss.mjs';
-import arxiv from '../scripts/sources/arxiv.mjs';
+import arxiv, { weekQuery } from '../scripts/sources/arxiv.mjs';
 
 const fx = { fixtures: true, out: 'tmp/test-none' };
 const NOW = new Date('2026-12-04T19:00:00Z');
@@ -122,4 +122,5 @@ test('arXiv: announced papers counted once (new + cross-lists), weekly total', a
   assert.equal(r.data.latestAnnouncement.byType.cross, 214);
   assert.equal(r.data.latestAnnouncement.count, 512);
   assert.equal(r.data.weekSubmitted.count, 2861);
+  assert.match(weekQuery(new Date()), /max_results=1$/, 'max_results=0 makes the arXiv API fail');
 });

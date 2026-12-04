@@ -1,0 +1,27 @@
+{
+ "dataset": "agi_date",
+ "source": "Metaculus community forecasts",
+ "sourceUrl": "https://www.metaculus.com/questions/3479/",
+ "license": "Metaculus terms of use (see SOURCES.md)",
+ "staleAfterHours": 30,
+ "fetchedAt": "2026-12-04T18:20:38.850Z",
+ "dataAsOf": null,
+ "status": "needs-token",
+ "note": "Needs a Metaculus API token (METACULUS_TOKEN). Without it Metaculus shows no forecast numbers.",
+ "data": {
+  "questions": [
+   {
+    "id": 3479,
+    "label": "When will weakly general AI arrive?",
+    "url": "https://www.metaculus.com/questions/3479/",
+    "series": []
+   },
+   {
+    "id": 5121,
+    "label": "When will general AI (a stronger test) arrive?",
+    "url": "https://www.metaculus.com/questions/5121/",
+    "series": []
+   }
+  ]
+ }
+}

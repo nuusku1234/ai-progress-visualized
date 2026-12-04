@@ -1,0 +1,37 @@
+{
+ "dataset": "meter",
+ "source": "Computed from METR, Epoch AI and Metaculus data",
+ "sourceUrl": "https://metr.org/time-horizons/",
+ "license": "",
+ "staleAfterHours": 72,
+ "fetchedAt": "2026-12-04T18:20:53.197Z",
+ "dataAsOf": "2026-11-20",
+ "status": "ok",
+ "note": "",
+ "data": {
+  "value": 66.1546020818033,
+  "components": [
+   {
+    "id": "horizon",
+    "label": "METR time horizon",
+    "input": 1044.780145,
+    "score": 59.4
+   },
+   {
+    "id": "eci",
+    "label": "Epoch Capabilities Index (top model)",
+    "input": 172.87,
+    "score": 72.9
+   }
+  ],
+  "missing": [
+   "Metaculus chance of weakly general AI before 2030 (needs the Metaculus token)"
+  ],
+  "inputs": {
+   "horizonModel": "Claude Mythos Preview Early",
+   "horizonDate": "2026-04-07",
+   "eciModel": "Claude Fable 5.2",
+   "eciDate": "2026-11-09"
+  }
+ }
+}

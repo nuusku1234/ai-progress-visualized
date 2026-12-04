@@ -1,0 +1,3272 @@
+{
+ "dataset": "epoch_benchmarks",
+ "source": "Epoch AI, Benchmarking Hub",
+ "sourceUrl": "https://epoch.ai/benchmarks",
+ "license": "CC BY 4.0",
+ "staleAfterHours": 72,
+ "fetchedAt": "2026-12-04T18:19:39.139Z",
+ "dataAsOf": "2026-12-01",
+ "status": "ok",
+ "note": "",
+ "data": {
+  "saturationMargin": 0.02,
+  "benchmarks": [
+   {
+    "id": "hle",
+    "label": "Humanity's Last Exam",
+    "about": "Expert-written questions across many fields, built to be hard for AI.",
+    "ceiling": 1,
+    "randomBaseline": 0.048,
+    "saturated": false,
+    "best": {
+     "model": "GPT-6 Astra",
+     "org": "OpenAI",
+     "date": "2026-09-03",
+     "value": 0.5479999999999999
+    },
+    "lastDate": "2026-10-07",
+    "points": [
+     {
+      "model": "Gemini 1.5 Pro (Sept 2024)",
+      "org": "Google DeepMind",
+      "date": "2024-09-24",
+      "value": 0.046
+     },
+     {
+      "model": "Claude 3.5 Sonnet (Oct 2024)",
+      "org": "Anthropic",
+      "date": "2024-10-22",
+      "value": 0.0408
+     },
+     {
+      "model": "GPT-4o (Nov 2024)",
+      "org": "OpenAI",
+      "date": "2024-11-20",
+      "value": 0.027200000000000002
+     },
+     {
+      "model": "Amazon Nova Pro",
+      "org": "Amazon",
+      "date": "2024-12-03",
+      "value": 0.044000000000000004
+     },
+     {
+      "model": "Amazon Nova Lite",
+      "org": "Amazon",
+      "date": "2024-12-03",
+      "value": 0.0364
+     },
+     {
+      "model": "o1",
+      "org": "OpenAI",
+      "date": "2024-12-17",
+      "value": 0.0796
+     },
+     {
+      "model": "Gemini 2.0 Flash Thinking Exp",
+      "org": "Google DeepMind,Google",
+      "date": "2025-01-21",
+      "value": 0.06559999999999999
+     },
+     {
+      "model": "Claude 3.7 Sonnet",
+      "org": "Anthropic",
+      "date": "2025-02-24",
+      "value": 0.0804
+     },
+     {
+      "model": "GPT-4.5 Preview (Feb 2025)",
+      "org": "OpenAI",
+      "date": "2025-02-27",
+      "value": 0.054400000000000004
+     },
+     {
+      "model": "o1 Pro",
+      "org": "OpenAI",
+      "date": "2025-03-19",
+      "value": 0.0812
+     },
+     {
+      "model": "Gemini 2.5 Pro Exp (Mar 2025)",
+      "org": "Google DeepMind",
+      "date": "2025-03-25",
+      "value": 0.1816
+     },
+     {
+      "model": "Llama 4 Maverick",
+      "org": "Meta AI",
+      "date": "2025-04-05",
+      "value": 0.056799999999999996
+     },
+     {
+      "model": "GPT-4.1",
+      "org": "OpenAI",
+      "date": "2025-04-14",
+      "value": 0.054000000000000006
+     },
+     {
+      "model": "o3 (high)",
+      "org": "OpenAI",
+      "date": "2025-04-16",
+      "value": 0.20320000000000002
+     },
+     {
+      "model": "o3 (medium)",
+      "org": "OpenAI",
+      "date": "2025-04-16",
+      "value": 0.192
+     },
+     {
+      "model": "o4-mini (high)",
+      "org": "OpenAI",
+      "date": "2025-04-16",
+      "value": 0.1808
+     },
+     {
+      "model": "o4-mini (medium)",
+      "org": "OpenAI",
+      "date": "2025-04-16",
+      "value": 0.1428
+     },
+     {
+      "model": "Gemini 2.5 Flash Preview (Apr 2025)",
+      "org": "Google DeepMind",
+      "date": "2025-04-17",
+      "value": 0.1208
+     },
+     {
+      "model": "Gemini 2.5 Pro Preview (Jun 2025)",
+      "org": "Google DeepMind",
+      "date": "2025-05-06",
+      "value": 0.17800000000000002
+     },
+     {
+      "model": "Mistral Medium 3",
+      "org": "Mistral AI",
+      "date": "2025-05-07",
+      "value": 0.0452
+     },
+     {
+      "model": "Gemini 2.5 Flash (May 2025)",
+      "org": "Google DeepMind",
+      "date": "2025-05-20",
+      "value": 0.10960000000000002
+     },
+     {
+      "model": "Claude Opus 4",
+      "org": "Anthropic",
+      "date": "2025-05-22",
+      "value": 0.1072
+     },
+     {
+      "model": "Claude Sonnet 4",
+      "org": "Anthropic",
+      "date": "2025-05-22",
+      "value": 0.0776
+     },
+     {
+      "model": "Claude Opus 4",
+      "org": "Anthropic",
+      "date": "2025-05-22",
+      "value": 0.0668
+     },
+     {
+      "model": "Claude Sonnet 4",
+      "org": "Anthropic",
+      "date": "2025-05-22",
+      "value": 0.0552
+     },
+     {
+      "model": "Gemini 2.5 Pro Preview (Jun 2025)",
+      "org": "Google DeepMind",
+      "date": "2025-06-05",
+      "value": 0.2164
+     },
+     {
+      "model": "GLM-4.5-Air",
+      "org": "Z.ai (Zhipu AI),Tsinghua University",
+      "date": "2025-07-20",
+      "value": 0.0812
+     },
+     {
+      "model": "GLM-4.5",
+      "org": "Z.ai (Zhipu AI),Tsinghua University",
+      "date": "2025-08-03",
+      "value": 0.08320000000000001
+     },
+     {
+      "model": "Claude Opus 4.1",
+      "org": "Anthropic",
+      "date": "2025-08-05",
+      "value": 0.1152
+     },
+     {
+      "model": "Claude Opus 4.1",
+      "org": "Anthropic",
+      "date": "2025-08-05",
+      "value": 0.0792
+     },
+     {
+      "model": "GPT-5 (high)",
+      "org": "OpenAI",
+      "date": "2025-08-07",
+      "value": 0.2532
+     },
+     {
+      "model": "GPT-5",
+      "org": "OpenAI",
+      "date": "2025-08-07",
+      "value": 0.2532
+     },
+     {
+      "model": "GPT-5 mini",
+      "org": "OpenAI",
+      "date": "2025-08-07",
+      "value": 0.19440000000000002
+     },
+     {
+      "model": "Claude Sonnet 4.5",
+      "org": "Anthropic",
+      "date": "2025-09-29",
+      "value": 0.13720000000000002
+     },
+     {
+      "model": "Claude Sonnet 4.5",
+      "org": "Anthropic",
+      "date": "2025-09-29",
+      "value": 0.0752
+     },
+     {
+      "model": "GPT-5 Pro",
+      "org": "OpenAI",
+      "date": "2025-10-07",
+      "value": 0.3164
+     },
+     {
+      "model": "GPT-5.1",
+      "org": "OpenAI",
+      "date": "2025-11-13",
+      "value": 0.2368
+     },
+     {
+      "model": "GPT-5.1 (no thinking)",
+      "org": "OpenAI",
+      "date": "2025-11-13",
+      "value": 0.068
+     },
+     {
+      "model": "Gemini 3 Pro Preview",
+      "org": "Google DeepMind",
+      "date": "2025-11-18",
+      "value": 0.37520000000000003
+     },
+     {
+      "model": "Claude Opus 4.5",
+      "org": "Anthropic",
+      "date": "2025-11-24",
+      "value": 0.252
+     },
+     {
+      "model": "Claude Opus 4.5",
+      "org": "Anthropic",
+      "date": "2025-11-24",
+      "value": 0.1416
+     },
+     {
+      "model": "GPT-5.2",
+      "org": "OpenAI",
+      "date": "2025-12-11",
+      "value": 0.278
+     },
+     {
+      "model": "Kimi K2.5",
+      "org": "Moonshot",
+      "date": "2026-01-27",
+      "value": 0.24370000000000003
+     },
+     {
+      "model": "Claude Opus 4.6 (max)",
+      "org": "Anthropic",
+      "date": "2026-02-05",
+      "value": 0.3444
+     },
+     {
+      "model": "Claude Opus 4.6 (no thinking)",
+      "org": "Anthropic",
+      "date": "2026-02-05",
+      "value": 0.19
+     },
+     {
+      "model": "Gemini 3.1 Pro Preview",
+      "org": "Google DeepMind",
+      "date": "2026-02-19",
+      "value": 0.4644
+     },
+     {
+      "model": "Gemini 3.1 Flash-Lite",
+      "org": "Google",
+      "date": "2026-03-03",
+      "value": 0.0864
+     },
+     {
+      "model": "GPT-5.4 Pro",
+      "org": "OpenAI",
+      "date": "2026-03-05",
+      "value": 0.44320000000000004
+     },
+     {
+      "model": "GPT-5.4 (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-03-05",
+      "value": 0.3624
+     },
+     {
+      "model": "Muse Spark",
+      "org": "Meta AI",
+      "date": "2026-04-08",
+      "value": 0.4056
+     },
+     {
+      "model": "Claude Opus 4.7",
+      "org": "Anthropic",
+      "date": "2026-04-16",
+      "value": 0.36200000000000004
+     },
+     {
+      "model": "Claude Fable 5.1 (xhigh)",
+      "org": "Anthropic",
+      "date": "2026-09-01",
+      "value": 0.465
+     },
+     {
+      "model": "Gemini 3.8 Flash",
+      "org": "Google DeepMind",
+      "date": "2026-09-02",
+      "value": 0.44520000000000004
+     },
+     {
+      "model": "GPT-6 Astra",
+      "org": "OpenAI",
+      "date": "2026-09-03",
+      "value": 0.5479999999999999
+     },
+     {
+      "model": "Claude Sonnet 5.5 (xhigh)",
+      "org": "Anthropic",
+      "date": "2026-09-28",
+      "value": 0.4612
+     },
+     {
+      "model": "Claude Haiku 5.5",
+      "org": "Anthropic",
+      "date": "2026-10-07",
+      "value": 0.3012
+     }
+    ],
+    "records": [
+     {
+      "model": "Gemini 1.5 Pro (Sept 2024)",
+      "org": "Google DeepMind",
+      "date": "2024-09-24",
+      "value": 0.046
+     },
+     {
+      "model": "o1",
+      "org": "OpenAI",
+      "date": "2024-12-17",
+      "value": 0.0796
+     },
+     {
+      "model": "Claude 3.7 Sonnet",
+      "org": "Anthropic",
+      "date": "2025-02-24",
+      "value": 0.0804
+     },
+     {
+      "model": "o1 Pro",
+      "org": "OpenAI",
+      "date": "2025-03-19",
+      "value": 0.0812
+     },
+     {
+      "model": "Gemini 2.5 Pro Exp (Mar 2025)",
+      "org": "Google DeepMind",
+      "date": "2025-03-25",
+      "value": 0.1816
+     },
+     {
+      "model": "o3 (high)",
+      "org": "OpenAI",
+      "date": "2025-04-16",
+      "value": 0.20320000000000002
+     },
+     {
+      "model": "Gemini 2.5 Pro Preview (Jun 2025)",
+      "org": "Google DeepMind",
+      "date": "2025-06-05",
+      "value": 0.2164
+     },
+     {
+      "model": "GPT-5 (high)",
+      "org": "OpenAI",
+      "date": "2025-08-07",
+      "value": 0.2532
+     },
+     {
+      "model": "GPT-5 Pro",
+      "org": "OpenAI",
+      "date": "2025-10-07",
+      "value": 0.3164
+     },
+     {
+      "model": "Gemini 3 Pro Preview",
+      "org": "Google DeepMind",
+      "date": "2025-11-18",
+      "value": 0.37520000000000003
+     },
+     {
+      "model": "Gemini 3.1 Pro Preview",
+      "org": "Google DeepMind",
+      "date": "2026-02-19",
+      "value": 0.4644
+     },
+     {
+      "model": "Claude Fable 5.1 (xhigh)",
+      "org": "Anthropic",
+      "date": "2026-09-01",
+      "value": 0.465
+     },
+     {
+      "model": "GPT-6 Astra",
+      "org": "OpenAI",
+      "date": "2026-09-03",
+      "value": 0.5479999999999999
+     }
+    ]
+   },
+   {
+    "id": "rli",
+    "label": "Remote Labor Index",
+    "about": "Real paid freelance projects; the score is the share an AI completes well enough to be accepted.",
+    "ceiling": 1,
+    "randomBaseline": 0,
+    "saturated": false,
+    "best": {
+     "model": "Claude Fable 5.2",
+     "org": "Anthropic",
+     "date": "2026-11-09",
+     "value": 0.41250000000000003
+    },
+    "lastDate": "2026-11-10",
+    "points": [
+     {
+      "model": "Gemini 2.5 Pro Preview (Jun 2025)",
+      "org": "Google DeepMind",
+      "date": "2025-06-05",
+      "value": 0.0083
+     },
+     {
+      "model": "GPT-5",
+      "org": "OpenAI",
+      "date": "2025-08-07",
+      "value": 0.0167
+     },
+     {
+      "model": "Claude Sonnet 4.5",
+      "org": "Anthropic",
+      "date": "2025-09-29",
+      "value": 0.020800000000000003
+     },
+     {
+      "model": "Gemini 3 Pro Preview",
+      "org": "Google DeepMind",
+      "date": "2025-11-18",
+      "value": 0.0125
+     },
+     {
+      "model": "Claude Opus 4.5",
+      "org": "Anthropic",
+      "date": "2025-11-24",
+      "value": 0.0375
+     },
+     {
+      "model": "GPT-5.2 (medium)",
+      "org": "OpenAI",
+      "date": "2025-12-11",
+      "value": 0.025
+     },
+     {
+      "model": "GPT-5.2",
+      "org": "OpenAI",
+      "date": "2025-12-11",
+      "value": 0.020800000000000003
+     },
+     {
+      "model": "Claude Opus 4.6",
+      "org": "Anthropic",
+      "date": "2026-02-05",
+      "value": 0.0417
+     },
+     {
+      "model": "GPT-5.5",
+      "org": "OpenAI",
+      "date": "2026-04-23",
+      "value": 0.0625
+     },
+     {
+      "model": "Claude Opus 4.8",
+      "org": "Anthropic",
+      "date": "2026-05-28",
+      "value": 0.0833
+     },
+     {
+      "model": "Claude Fable 5",
+      "org": "Anthropic",
+      "date": "2026-06-09",
+      "value": 0.161
+     },
+     {
+      "model": "Claude Fable 5",
+      "org": "Anthropic",
+      "date": "2026-06-09",
+      "value": 0.1583
+     },
+     {
+      "model": "Gemini 3.7 Flash",
+      "org": "Google DeepMind",
+      "date": "2026-08-13",
+      "value": 0.05
+     },
+     {
+      "model": "Claude Fable 5.1",
+      "org": "Anthropic",
+      "date": "2026-09-01",
+      "value": 0.17920000000000003
+     },
+     {
+      "model": "Gemini 3.8 Flash",
+      "org": "Google DeepMind",
+      "date": "2026-09-02",
+      "value": 0.058300000000000005
+     },
+     {
+      "model": "GPT-6 Astra",
+      "org": "OpenAI",
+      "date": "2026-09-03",
+      "value": 0.20829999999999999
+     },
+     {
+      "model": "DeepSeek V4.1 Flash",
+      "org": "DeepSeek",
+      "date": "2026-09-09",
+      "value": 0.0958
+     },
+     {
+      "model": "Claude Opus 5.5",
+      "org": "Anthropic",
+      "date": "2026-09-22",
+      "value": 0.2125
+     },
+     {
+      "model": "Gemini 4 Argon",
+      "org": "Google DeepMind",
+      "date": "2026-10-13",
+      "value": 0.17079999999999998
+     },
+     {
+      "model": "Claude Fable 5.2",
+      "org": "Anthropic",
+      "date": "2026-11-09",
+      "value": 0.41250000000000003
+     },
+     {
+      "model": "Gemini 4 Carbon",
+      "org": "Google DeepMind",
+      "date": "2026-11-10",
+      "value": 0.2
+     }
+    ],
+    "records": [
+     {
+      "model": "Gemini 2.5 Pro Preview (Jun 2025)",
+      "org": "Google DeepMind",
+      "date": "2025-06-05",
+      "value": 0.0083
+     },
+     {
+      "model": "GPT-5",
+      "org": "OpenAI",
+      "date": "2025-08-07",
+      "value": 0.0167
+     },
+     {
+      "model": "Claude Sonnet 4.5",
+      "org": "Anthropic",
+      "date": "2025-09-29",
+      "value": 0.020800000000000003
+     },
+     {
+      "model": "Claude Opus 4.5",
+      "org": "Anthropic",
+      "date": "2025-11-24",
+      "value": 0.0375
+     },
+     {
+      "model": "Claude Opus 4.6",
+      "org": "Anthropic",
+      "date": "2026-02-05",
+      "value": 0.0417
+     },
+     {
+      "model": "GPT-5.5",
+      "org": "OpenAI",
+      "date": "2026-04-23",
+      "value": 0.0625
+     },
+     {
+      "model": "Claude Opus 4.8",
+      "org": "Anthropic",
+      "date": "2026-05-28",
+      "value": 0.0833
+     },
+     {
+      "model": "Claude Fable 5",
+      "org": "Anthropic",
+      "date": "2026-06-09",
+      "value": 0.161
+     },
+     {
+      "model": "Claude Fable 5.1",
+      "org": "Anthropic",
+      "date": "2026-09-01",
+      "value": 0.17920000000000003
+     },
+     {
+      "model": "GPT-6 Astra",
+      "org": "OpenAI",
+      "date": "2026-09-03",
+      "value": 0.20829999999999999
+     },
+     {
+      "model": "Claude Opus 5.5",
+      "org": "Anthropic",
+      "date": "2026-09-22",
+      "value": 0.2125
+     },
+     {
+      "model": "Claude Fable 5.2",
+      "org": "Anthropic",
+      "date": "2026-11-09",
+      "value": 0.41250000000000003
+     }
+    ]
+   },
+   {
+    "id": "critpt",
+    "label": "CritPt (physics research)",
+    "about": "Unpublished research-level physics problems.",
+    "ceiling": 1,
+    "randomBaseline": 0,
+    "saturated": false,
+    "best": {
+     "model": "Gemini 4 Carbon (high)",
+     "org": "Google DeepMind",
+     "date": "2026-11-10",
+     "value": 0.36
+    },
+    "lastDate": "2026-11-10",
+    "points": [
+     {
+      "model": "Llama 3.1-8B",
+      "org": "Meta AI",
+      "date": "2024-07-23",
+      "value": 0
+     },
+     {
+      "model": "Llama 3.1-405B",
+      "org": "Meta AI",
+      "date": "2024-07-23",
+      "value": 0
+     },
+     {
+      "model": "Llama 3.2 11B",
+      "org": "Meta AI",
+      "date": "2024-09-24",
+      "value": 0
+     },
+     {
+      "model": "Claude 3.5 Haiku (Oct 2024)",
+      "org": "Anthropic",
+      "date": "2024-10-22",
+      "value": 0
+     },
+     {
+      "model": "GPT-4o (Nov 2024)",
+      "org": "OpenAI",
+      "date": "2024-11-20",
+      "value": 0
+     },
+     {
+      "model": "Amazon Nova Micro",
+      "org": "Amazon",
+      "date": "2024-12-03",
+      "value": 0
+     },
+     {
+      "model": "Llama 3.3 70B",
+      "org": "Meta AI",
+      "date": "2024-12-06",
+      "value": 0
+     },
+     {
+      "model": "Phi-4",
+      "org": "Microsoft Research",
+      "date": "2024-12-12",
+      "value": 0
+     },
+     {
+      "model": "DeepSeek-V3",
+      "org": "DeepSeek",
+      "date": "2024-12-26",
+      "value": 0
+     },
+     {
+      "model": "DeepSeek-R1",
+      "org": "DeepSeek",
+      "date": "2025-01-20",
+      "value": 0.011000000000000001
+     },
+     {
+      "model": "o3-mini (high)",
+      "org": "OpenAI",
+      "date": "2025-01-31",
+      "value": 0.00285714285714286
+     },
+     {
+      "model": "Phi-4 Mini",
+      "org": "Microsoft",
+      "date": "2025-02-27",
+      "value": 0
+     },
+     {
+      "model": "Reka Flash 3",
+      "org": "Reka AI",
+      "date": "2025-03-10",
+      "value": 0
+     },
+     {
+      "model": "Gemma 3 27B",
+      "org": "Google DeepMind",
+      "date": "2025-03-12",
+      "value": 0
+     },
+     {
+      "model": "Gemma 3 12B",
+      "org": "Google DeepMind",
+      "date": "2025-03-12",
+      "value": 0
+     },
+     {
+      "model": "Cohere Command A",
+      "org": "Cohere",
+      "date": "2025-03-13",
+      "value": 0
+     },
+     {
+      "model": "Mistral Small 3.1",
+      "org": "Mistral AI",
+      "date": "2025-03-17",
+      "value": 0
+     },
+     {
+      "model": "DeepSeek-V3 (Mar 2025)",
+      "org": "DeepSeek",
+      "date": "2025-03-24",
+      "value": 0
+     },
+     {
+      "model": "Llama 4 Scout",
+      "org": "Meta AI",
+      "date": "2025-04-05",
+      "value": 0
+     },
+     {
+      "model": "Llama 4 Maverick",
+      "org": "Meta AI",
+      "date": "2025-04-05",
+      "value": 0
+     },
+     {
+      "model": "Llama 4 Maverick",
+      "org": "Meta AI",
+      "date": "2025-04-06",
+      "value": 0
+     },
+     {
+      "model": "GPT-4.1 nano",
+      "org": "OpenAI",
+      "date": "2025-04-14",
+      "value": 0
+     },
+     {
+      "model": "GPT-4.1 mini",
+      "org": "OpenAI",
+      "date": "2025-04-14",
+      "value": 0
+     },
+     {
+      "model": "o3 (high)",
+      "org": "OpenAI",
+      "date": "2025-04-16",
+      "value": 0.0114285714285714
+     },
+     {
+      "model": "o4-mini (high)",
+      "org": "OpenAI",
+      "date": "2025-04-16",
+      "value": 0.006
+     },
+     {
+      "model": "Qwen3-8B",
+      "org": "Alibaba",
+      "date": "2025-04-28",
+      "value": 0
+     },
+     {
+      "model": "Qwen3-32B",
+      "org": "Alibaba",
+      "date": "2025-04-29",
+      "value": 0.00285714285714286
+     },
+     {
+      "model": "Qwen3-14B",
+      "org": "Alibaba",
+      "date": "2025-04-29",
+      "value": 0
+     },
+     {
+      "model": "Claude Opus 4",
+      "org": "Anthropic",
+      "date": "2025-05-22",
+      "value": 0.003
+     },
+     {
+      "model": "Claude Sonnet 4",
+      "org": "Anthropic",
+      "date": "2025-05-22",
+      "value": 0.00285714285714286
+     },
+     {
+      "model": "Gemini 2.5 Pro (Jun 2025)",
+      "org": "Google DeepMind",
+      "date": "2025-06-17",
+      "value": 0.02
+     },
+     {
+      "model": "Gemini 2.5 Flash (Jun 2025)",
+      "org": "Google DeepMind",
+      "date": "2025-06-17",
+      "value": 0.011000000000000001
+     },
+     {
+      "model": "Mistral Small 3.2",
+      "org": "Mistral AI",
+      "date": "2025-06-20",
+      "value": 0
+     },
+     {
+      "model": "Qwen3-235B-A22B-Thinking-2507",
+      "org": "Alibaba",
+      "date": "2025-07-25",
+      "value": 0
+     },
+     {
+      "model": "Qwen3-30B-A3B-Thinking (Jul 2025)",
+      "org": "Alibaba",
+      "date": "2025-07-30",
+      "value": 0.00285714285714286
+     },
+     {
+      "model": "gpt-oss-20b",
+      "org": "OpenAI",
+      "date": "2025-08-05",
+      "value": 0.0142857142857143
+     },
+     {
+      "model": "gpt-oss-120b",
+      "org": "OpenAI",
+      "date": "2025-08-05",
+      "value": 0.0114285714285714
+     },
+     {
+      "model": "gpt-oss-120b (low)",
+      "org": "OpenAI",
+      "date": "2025-08-05",
+      "value": 0
+     },
+     {
+      "model": "gpt-oss-20b",
+      "org": "OpenAI",
+      "date": "2025-08-05",
+      "value": 0
+     },
+     {
+      "model": "GPT-5 (high)",
+      "org": "OpenAI",
+      "date": "2025-08-07",
+      "value": 0.126
+     },
+     {
+      "model": "GPT-5 (minimal)",
+      "org": "OpenAI",
+      "date": "2025-08-07",
+      "value": 0
+     },
+     {
+      "model": "GPT-5 mini",
+      "org": "OpenAI",
+      "date": "2025-08-07",
+      "value": 0
+     },
+     {
+      "model": "GPT-5 mini (high)",
+      "org": "OpenAI",
+      "date": "2025-08-07",
+      "value": 0
+     },
+     {
+      "model": "Mistral Medium 3.1",
+      "org": "Mistral AI",
+      "date": "2025-08-12",
+      "value": 0
+     },
+     {
+      "model": "Gemma 3 270M",
+      "org": "Google DeepMind",
+      "date": "2025-08-14",
+      "value": 0
+     },
+     {
+      "model": "nvidia-nemotron-nano-9b-v2",
+      "org": "",
+      "date": "2025-08-18",
+      "value": 0
+     },
+     {
+      "model": "Magistral Medium 1.2",
+      "org": "Mistral AI",
+      "date": "2025-09-18",
+      "value": 0.00285714285714286
+     },
+     {
+      "model": "Magistral Small 1.2",
+      "org": "Mistral AI",
+      "date": "2025-09-18",
+      "value": 0.00285714285714286
+     },
+     {
+      "model": "DeepSeek-V3.1-Terminus",
+      "org": "DeepSeek",
+      "date": "2025-09-22",
+      "value": 0.0171428571428571
+     },
+     {
+      "model": "DeepSeek-V3.2-Exp",
+      "org": "DeepSeek",
+      "date": "2025-09-29",
+      "value": 0.0285714285714286
+     },
+     {
+      "model": "Claude Sonnet 4.5",
+      "org": "Anthropic",
+      "date": "2025-09-29",
+      "value": 0.0114285714285714
+     },
+     {
+      "model": "GLM-4.6",
+      "org": "Z.ai (Zhipu AI),Tsinghua University",
+      "date": "2025-09-30",
+      "value": 0.0114285714285714
+     },
+     {
+      "model": "granite-4.0-micro",
+      "org": "",
+      "date": "2025-10-02",
+      "value": 0
+     },
+     {
+      "model": "Claude Haiku 4.5",
+      "org": "Anthropic",
+      "date": "2025-10-15",
+      "value": 0
+     },
+     {
+      "model": "granite-4.0-350m",
+      "org": "",
+      "date": "2025-10-28",
+      "value": 0
+     },
+     {
+      "model": "GPT-5.1",
+      "org": "OpenAI",
+      "date": "2025-11-13",
+      "value": 0.0485714285714286
+     },
+     {
+      "model": "Gemini 3 Pro Preview",
+      "org": "Google DeepMind",
+      "date": "2025-11-18",
+      "value": 0.069
+     },
+     {
+      "model": "Cogito v2.1 (671B)",
+      "org": "Deep Cogito",
+      "date": "2025-11-19",
+      "value": 0
+     },
+     {
+      "model": "Nova 2.0 Pro Preview (medium)",
+      "org": "Amazon",
+      "date": "2025-12-02",
+      "value": 0
+     },
+     {
+      "model": "Mistral Large 3",
+      "org": "Mistral AI",
+      "date": "2025-12-02",
+      "value": 0
+     },
+     {
+      "model": "Nova 2.0 Pro Preview (none)",
+      "org": "Amazon",
+      "date": "2025-12-02",
+      "value": 0
+     },
+     {
+      "model": "Nova 2.0 Pro Preview (low)",
+      "org": "Amazon",
+      "date": "2025-12-02",
+      "value": 0
+     },
+     {
+      "model": "Devstral Small 2",
+      "org": "Mistral AI",
+      "date": "2025-12-09",
+      "value": 0
+     },
+     {
+      "model": "GLM-4.7",
+      "org": "Z.ai (Zhipu AI)",
+      "date": "2025-12-22",
+      "value": 0.0171020408163265
+     },
+     {
+      "model": "Kimi K2.5",
+      "org": "Moonshot",
+      "date": "2026-01-27",
+      "value": 0.0314285714285714
+     },
+     {
+      "model": "Solar Pro 3",
+      "org": "Upstage",
+      "date": "2026-01-27",
+      "value": 0
+     },
+     {
+      "model": "qwen3-coder-next",
+      "org": "",
+      "date": "2026-02-02",
+      "value": 0
+     },
+     {
+      "model": "GPT-5.3 Codex (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-02-05",
+      "value": 0.168571428571429
+     },
+     {
+      "model": "Gemini 3 Deep Think",
+      "org": "Google DeepMind",
+      "date": "2026-02-12",
+      "value": 0.257142857142857
+     },
+     {
+      "model": "Qwen3.5 397B-A17B",
+      "org": "Alibaba",
+      "date": "2026-02-13",
+      "value": 0.00857142857142857
+     },
+     {
+      "model": "Claude Sonnet 4.6 (max)",
+      "org": "Anthropic",
+      "date": "2026-02-17",
+      "value": 0.0314285714285714
+     },
+     {
+      "model": "Gemini 3.1 Pro Preview",
+      "org": "Google DeepMind",
+      "date": "2026-02-19",
+      "value": 0.177142857142857
+     },
+     {
+      "model": "Qwen3.5-122B-A10B",
+      "org": "Alibaba",
+      "date": "2026-02-24",
+      "value": 0.00857142857142857
+     },
+     {
+      "model": "Qwen3.5-35B-A3B",
+      "org": "Alibaba",
+      "date": "2026-02-24",
+      "value": 0.00571428571428571
+     },
+     {
+      "model": "Qwen3.5 9B",
+      "org": "Alibaba",
+      "date": "2026-02-24",
+      "value": 0.00571428571428571
+     },
+     {
+      "model": "Qwen3.5 9B",
+      "org": "Alibaba",
+      "date": "2026-02-24",
+      "value": 0.00285714285714286
+     },
+     {
+      "model": "Qwen3.5-4B",
+      "org": "Alibaba",
+      "date": "2026-02-24",
+      "value": 0
+     },
+     {
+      "model": "Qwen3.5-2B",
+      "org": "Alibaba",
+      "date": "2026-02-24",
+      "value": 0
+     },
+     {
+      "model": "Qwen3.5-0.8B",
+      "org": "Alibaba",
+      "date": "2026-02-24",
+      "value": 0
+     },
+     {
+      "model": "Qwen3.5-0.8B",
+      "org": "Alibaba",
+      "date": "2026-02-24",
+      "value": 0
+     },
+     {
+      "model": "Gemini 3.1 Flash-Lite",
+      "org": "Google",
+      "date": "2026-03-03",
+      "value": 0.0114285714285714
+     },
+     {
+      "model": "GPT-5.4 Pro (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-03-05",
+      "value": 0.3
+     },
+     {
+      "model": "GPT-5.4 (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-03-05",
+      "value": 0.23428571430000003
+     },
+     {
+      "model": "Nemotron 3 Super",
+      "org": "Nvidia",
+      "date": "2026-03-11",
+      "value": 0.0314285714285714
+     },
+     {
+      "model": "GPT-5.4 mini (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-03-17",
+      "value": 0.1
+     },
+     {
+      "model": "GPT-5.4 nano (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-03-17",
+      "value": 0.0925306122448979
+     },
+     {
+      "model": "MiniMax-M2.7",
+      "org": "MiniMax",
+      "date": "2026-03-18",
+      "value": 0.00571428571428571
+     },
+     {
+      "model": "Qwen 3.6 Plus (2026-04-02)",
+      "org": "Alibaba",
+      "date": "2026-03-31",
+      "value": 0.0285714285714286
+     },
+     {
+      "model": "Trinity Large Thinking",
+      "org": "Arcee AI",
+      "date": "2026-04-01",
+      "value": 0.00857142857142857
+     },
+     {
+      "model": "Gemma 4 31B IT",
+      "org": "Google DeepMind",
+      "date": "2026-04-02",
+      "value": 0.0142857142857143
+     },
+     {
+      "model": "Gemma 4 26B A4B",
+      "org": "Google DeepMind",
+      "date": "2026-04-02",
+      "value": 0
+     },
+     {
+      "model": "GLM-5.1",
+      "org": "Z.ai (Zhipu AI)",
+      "date": "2026-04-07",
+      "value": 0.0457142857142857
+     },
+     {
+      "model": "Muse Spark",
+      "org": "Meta AI",
+      "date": "2026-04-08",
+      "value": 0.11330612244898002
+     },
+     {
+      "model": "Qwen3.6 35B-A3B",
+      "org": "Alibaba",
+      "date": "2026-04-14",
+      "value": 0.00285714285714286
+     },
+     {
+      "model": "Qwen3.6 35B-A3B",
+      "org": "Alibaba",
+      "date": "2026-04-14",
+      "value": 0
+     },
+     {
+      "model": "Claude Opus 4.7 (max)",
+      "org": "Anthropic",
+      "date": "2026-04-16",
+      "value": 0.12
+     },
+     {
+      "model": "Grok 4.3 Beta",
+      "org": "xAI",
+      "date": "2026-04-17",
+      "value": 0.08
+     },
+     {
+      "model": "Grok 4.3 Beta",
+      "org": "xAI",
+      "date": "2026-04-17",
+      "value": 0
+     },
+     {
+      "model": "Grok 4.3 (no thinking)",
+      "org": "xAI",
+      "date": "2026-04-17",
+      "value": 0
+     },
+     {
+      "model": "Kimi K2.6",
+      "org": "Moonshot",
+      "date": "2026-04-20",
+      "value": 0.08
+     },
+     {
+      "model": "Qwen3.6 27B",
+      "org": "Alibaba",
+      "date": "2026-04-22",
+      "value": 0.00857142857142857
+     },
+     {
+      "model": "GPT-5.5 Pro (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-04-23",
+      "value": 0.305714285714286
+     },
+     {
+      "model": "GPT-5.5 (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-04-23",
+      "value": 0.271428571428571
+     },
+     {
+      "model": "GPT-5.5 (high)",
+      "org": "OpenAI",
+      "date": "2026-04-23",
+      "value": 0.254285714285714
+     },
+     {
+      "model": "GPT-5.5 (medium)",
+      "org": "OpenAI",
+      "date": "2026-04-23",
+      "value": 0.18571428571428603
+     },
+     {
+      "model": "GPT-5.5 (low)",
+      "org": "OpenAI",
+      "date": "2026-04-23",
+      "value": 0.08
+     },
+     {
+      "model": "GPT-5.5 (no thinking)",
+      "org": "OpenAI",
+      "date": "2026-04-23",
+      "value": 0.0142857142857143
+     },
+     {
+      "model": "DeepSeek v4 Pro (max)",
+      "org": "DeepSeek",
+      "date": "2026-04-24",
+      "value": 0.128571428571429
+     },
+     {
+      "model": "DeepSeek v4 Pro (high)",
+      "org": "DeepSeek",
+      "date": "2026-04-24",
+      "value": 0.1
+     },
+     {
+      "model": "DeepSeek v4 Flash (max)",
+      "org": "DeepSeek",
+      "date": "2026-04-24",
+      "value": 0.0714285714285714
+     },
+     {
+      "model": "DeepSeek v4 Flash (high)",
+      "org": "DeepSeek",
+      "date": "2026-04-24",
+      "value": 0.0342857142857143
+     },
+     {
+      "model": "Mistral Medium 3.5",
+      "org": "Mistral AI",
+      "date": "2026-04-28",
+      "value": 0
+     },
+     {
+      "model": "Granite 4.1 30B",
+      "org": "IBM",
+      "date": "2026-04-29",
+      "value": 0
+     },
+     {
+      "model": "GPT-5.5 Instant",
+      "org": "OpenAI",
+      "date": "2026-05-05",
+      "value": 0
+     },
+     {
+      "model": "Ring-2.6-1T",
+      "org": "Ant Group",
+      "date": "2026-05-14",
+      "value": 0.0371428571428571
+     },
+     {
+      "model": "Qwen3.7 Max",
+      "org": "Alibaba",
+      "date": "2026-05-19",
+      "value": 0.134285714285714
+     },
+     {
+      "model": "Gemini 3.5 Flash",
+      "org": "Google DeepMind",
+      "date": "2026-05-19",
+      "value": 0.131428571428571
+     },
+     {
+      "model": "Command A+",
+      "org": "Cohere,Cohere Labs (formerly Cohere for AI)",
+      "date": "2026-05-20",
+      "value": 0.00285714285714286
+     },
+     {
+      "model": "Claude Opus 4.8",
+      "org": "Anthropic",
+      "date": "2026-05-28",
+      "value": 0.20857142857142902
+     },
+     {
+      "model": "Grok Build 0.1",
+      "org": "xAI",
+      "date": "2026-05-29",
+      "value": 0.0914285714285714
+     },
+     {
+      "model": "Step 3.7 Flash",
+      "org": "StepFun",
+      "date": "2026-05-29",
+      "value": 0.022857142857142902
+     },
+     {
+      "model": "MiniMax-M3",
+      "org": "MiniMax",
+      "date": "2026-06-01",
+      "value": 0.0371428571428571
+     },
+     {
+      "model": "Qwen3.7 Plus",
+      "org": "Alibaba",
+      "date": "2026-06-02",
+      "value": 0.0914285714285714
+     },
+     {
+      "model": "Nemotron 3 Ultra",
+      "org": "Nvidia",
+      "date": "2026-06-04",
+      "value": 0.0314285714285714
+     },
+     {
+      "model": "Claude Fable 5 (max)",
+      "org": "Anthropic",
+      "date": "2026-06-09",
+      "value": 0.2857142857
+     },
+     {
+      "model": "Kimi K2.7 Code",
+      "org": "Moonshot",
+      "date": "2026-06-12",
+      "value": 0.1
+     },
+     {
+      "model": "GLM-5.2",
+      "org": "Z.ai (Zhipu AI)",
+      "date": "2026-06-16",
+      "value": 0.20857142857142902
+     },
+     {
+      "model": "GLM-5.2",
+      "org": "Z.ai (Zhipu AI)",
+      "date": "2026-06-16",
+      "value": 0.0314285714285714
+     },
+     {
+      "model": "Claude Sonnet 5 (max)",
+      "org": "Anthropic",
+      "date": "2026-06-30",
+      "value": 0.168571428571429
+     },
+     {
+      "model": "Claude Sonnet 5 (xhigh)",
+      "org": "Anthropic",
+      "date": "2026-06-30",
+      "value": 0.154285714285714
+     },
+     {
+      "model": "Claude Sonnet 5 (medium)",
+      "org": "Anthropic",
+      "date": "2026-06-30",
+      "value": 0.0857142857142857
+     },
+     {
+      "model": "Claude Sonnet 5 (low)",
+      "org": "Anthropic",
+      "date": "2026-06-30",
+      "value": 0.0457142857142857
+     },
+     {
+      "model": "Claude Sonnet 5 (high)",
+      "org": "Anthropic",
+      "date": "2026-06-30",
+      "value": 0.0114285714285714
+     },
+     {
+      "model": "Grok 4.5 (high)",
+      "org": "xAI",
+      "date": "2026-07-08",
+      "value": 0.154285714285714
+     },
+     {
+      "model": "GPT-5.6 Sol (max)",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "value": 0.322857142857143
+     },
+     {
+      "model": "GPT-5.6 Terra (max)",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "value": 0.3
+     },
+     {
+      "model": "GPT-5.6 Sol (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "value": 0.285714285714286
+     },
+     {
+      "model": "GPT-5.6 Terra (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "value": 0.271428571428571
+     },
+     {
+      "model": "GPT-5.6 Sol (high)",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "value": 0.257142857142857
+     },
+     {
+      "model": "GPT-5.6 Terra (high)",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "value": 0.228571428571429
+     },
+     {
+      "model": "GPT-5.6 Sol (medium)",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "value": 0.228571428571429
+     },
+     {
+      "model": "GPT-5.6 Luna (max)",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "value": 0.205714285714286
+     },
+     {
+      "model": "GPT-5.6 Luna (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "value": 0.205714285714286
+     },
+     {
+      "model": "GPT-5.6 Terra (medium)",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "value": 0.174285714285714
+     },
+     {
+      "model": "GPT-5.6 Luna (high)",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "value": 0.165714285714286
+     },
+     {
+      "model": "Muse Spark 1.1 (xhigh)",
+      "org": "Meta AI",
+      "date": "2026-07-09",
+      "value": 0.151428571428571
+     },
+     {
+      "model": "Muse Spark 1.1",
+      "org": "Meta AI",
+      "date": "2026-07-09",
+      "value": 0.151
+     },
+     {
+      "model": "GPT-5.6 Sol (low)",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "value": 0.148571428571429
+     },
+     {
+      "model": "GPT-5.6 Terra (low)",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "value": 0.0942857142857143
+     },
+     {
+      "model": "GPT-5.6 Sol (none)",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "value": 0.0514285714285714
+     },
+     {
+      "model": "GPT-5.6 Luna (medium)",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "value": 0.0485714285714286
+     },
+     {
+      "model": "GPT-5.6 Luna (low)",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "value": 0.0257142857142857
+     },
+     {
+      "model": "GPT-5.6 Terra (none)",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "value": 0.02
+     },
+     {
+      "model": "GPT-5.6 Luna (none)",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "value": 0.00285714285714286
+     },
+     {
+      "model": "Inkling Small",
+      "org": "Thinking Machines",
+      "date": "2026-07-15",
+      "value": 0.08285714285714291
+     },
+     {
+      "model": "Inkling (xhigh)",
+      "org": "Thinking Machines",
+      "date": "2026-07-15",
+      "value": 0.0542857142857143
+     },
+     {
+      "model": "Kimi K3 (max)",
+      "org": "Moonshot",
+      "date": "2026-07-16",
+      "value": 0.234
+     },
+     {
+      "model": "Kimi K3 (low)",
+      "org": "Moonshot",
+      "date": "2026-07-16",
+      "value": 0.0314285714285714
+     },
+     {
+      "model": "Gemini 3.6 Flash",
+      "org": "Google DeepMind",
+      "date": "2026-07-21",
+      "value": 0.105714285714286
+     },
+     {
+      "model": "Gemini 3.5 Flash-Lite",
+      "org": "Google DeepMind",
+      "date": "2026-07-21",
+      "value": 0
+     },
+     {
+      "model": "Claude Opus 5 (max)",
+      "org": "Anthropic",
+      "date": "2026-07-24",
+      "value": 0.291428571428571
+     },
+     {
+      "model": "Claude Opus 5 (high)",
+      "org": "Anthropic",
+      "date": "2026-07-24",
+      "value": 0.282857142857143
+     },
+     {
+      "model": "Claude Opus 5 (xhigh)",
+      "org": "Anthropic",
+      "date": "2026-07-24",
+      "value": 0.277142857142857
+     },
+     {
+      "model": "Claude Opus 5 (medium)",
+      "org": "Anthropic",
+      "date": "2026-07-24",
+      "value": 0.268571428571429
+     },
+     {
+      "model": "Claude Opus 5 (low)",
+      "org": "Anthropic",
+      "date": "2026-07-24",
+      "value": 0.231428571428571
+     },
+     {
+      "model": "DeepSeek V4 Flash 0731 (max)",
+      "org": "DeepSeek",
+      "date": "2026-07-31",
+      "value": 0.165714285714286
+     },
+     {
+      "model": "Qwen3.8 Max",
+      "org": "Alibaba",
+      "date": "2026-08-02",
+      "value": 0.2
+     },
+     {
+      "model": "Muse Spark 1.2 (xhigh)",
+      "org": "Meta AI",
+      "date": "2026-08-05",
+      "value": 0.177142857142857
+     },
+     {
+      "model": "Muse Glimmer (high)",
+      "org": "Meta AI",
+      "date": "2026-08-10",
+      "value": 0.0257142857142857
+     },
+     {
+      "model": "Grok 4.6 (xhigh)",
+      "org": "xAI",
+      "date": "2026-08-12",
+      "value": 0.197142857142857
+     },
+     {
+      "model": "Grok 4.6 (medium)",
+      "org": "xAI",
+      "date": "2026-08-12",
+      "value": 0.177142857142857
+     },
+     {
+      "model": "Grok 4.6 (high)",
+      "org": "xAI",
+      "date": "2026-08-12",
+      "value": 0.171428571428571
+     },
+     {
+      "model": "Grok 4.6 (low)",
+      "org": "xAI",
+      "date": "2026-08-12",
+      "value": 0.0571428571428571
+     },
+     {
+      "model": "DeepSeek V4 Pro 0813 (high)",
+      "org": "DeepSeek",
+      "date": "2026-08-13",
+      "value": 0.18571428571428603
+     },
+     {
+      "model": "DeepSeek V4 Pro 0813 (max)",
+      "org": "DeepSeek",
+      "date": "2026-08-13",
+      "value": 0.18
+     },
+     {
+      "model": "Gemini 3.7 Flash (high)",
+      "org": "Google DeepMind",
+      "date": "2026-08-13",
+      "value": 0.142857142857143
+     },
+     {
+      "model": "Gemini 3.7 Flash (medium)",
+      "org": "Google DeepMind",
+      "date": "2026-08-13",
+      "value": 0.0942857142857143
+     },
+     {
+      "model": "Gemini 3.7 Flash (low)",
+      "org": "Google DeepMind",
+      "date": "2026-08-13",
+      "value": 0.0571428571428571
+     },
+     {
+      "model": "DeepSeek V4 Pro 0813 (none)",
+      "org": "DeepSeek",
+      "date": "2026-08-13",
+      "value": 0
+     },
+     {
+      "model": "GLM-5.3 (max)",
+      "org": "Z.ai (Zhipu AI)",
+      "date": "2026-08-14",
+      "value": 0.191428571428571
+     },
+     {
+      "model": "GLM-5.3 (low)",
+      "org": "Z.ai (Zhipu AI)",
+      "date": "2026-08-14",
+      "value": 0.145714285714286
+     },
+     {
+      "model": "Qwen3.8 27B (xhigh)",
+      "org": "Alibaba",
+      "date": "2026-08-14",
+      "value": 0.0542857142857143
+     },
+     {
+      "model": "Qwen3.8 27B (no thinking)",
+      "org": "Alibaba",
+      "date": "2026-08-14",
+      "value": 0.00285714285714286
+     },
+     {
+      "model": "Qwen3.8 27B (medium)",
+      "org": "Alibaba",
+      "date": "2026-08-14",
+      "value": 0
+     },
+     {
+      "model": "Qwen3.8 27B (low)",
+      "org": "Alibaba",
+      "date": "2026-08-14",
+      "value": 0
+     },
+     {
+      "model": "GLM-5.3-Flash",
+      "org": "Z.ai (Zhipu AI)",
+      "date": "2026-08-20",
+      "value": 0.154285714285714
+     },
+     {
+      "model": "GLM-5.3-Flash (max)",
+      "org": "Z.ai (Zhipu AI)",
+      "date": "2026-08-20",
+      "value": 0.154285714285714
+     },
+     {
+      "model": "Claude Fable 5.1 (xhigh)",
+      "org": "Anthropic",
+      "date": "2026-09-01",
+      "value": 0.311428571428571
+     },
+     {
+      "model": "Claude Fable 5.1 (high)",
+      "org": "Anthropic",
+      "date": "2026-09-01",
+      "value": 0.302857142857143
+     },
+     {
+      "model": "Claude Fable 5.1 (max)",
+      "org": "Anthropic",
+      "date": "2026-09-01",
+      "value": 0.297142857142857
+     },
+     {
+      "model": "Claude Fable 5.1 (medium)",
+      "org": "Anthropic",
+      "date": "2026-09-01",
+      "value": 0.291428571428571
+     },
+     {
+      "model": "Claude Fable 5.1 (low)",
+      "org": "Anthropic",
+      "date": "2026-09-01",
+      "value": 0.277142857142857
+     },
+     {
+      "model": "Qwen3.8 Max (0902)",
+      "org": "Alibaba",
+      "date": "2026-09-01",
+      "value": 0.177142857142857
+     },
+     {
+      "model": "Muse Spark 1.3 (xhigh)",
+      "org": "Meta AI",
+      "date": "2026-09-02",
+      "value": 0.26
+     },
+     {
+      "model": "Muse Spark 1.3 (max)",
+      "org": "Meta AI",
+      "date": "2026-09-02",
+      "value": 0.248571428571429
+     },
+     {
+      "model": "Gemini 3.8 Flash (high)",
+      "org": "Google DeepMind",
+      "date": "2026-09-02",
+      "value": 0.182857142857143
+     },
+     {
+      "model": "Gemini 3.8 Flash (medium)",
+      "org": "Google DeepMind",
+      "date": "2026-09-02",
+      "value": 0.122857142857143
+     },
+     {
+      "model": "Gemini 3.8 Flash (low)",
+      "org": "Google DeepMind",
+      "date": "2026-09-02",
+      "value": 0.04
+     },
+     {
+      "model": "GPT-6 Astra (max)",
+      "org": "OpenAI",
+      "date": "2026-09-03",
+      "value": 0.317142857142857
+     },
+     {
+      "model": "GPT-6 Astra (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-09-03",
+      "value": 0.314285714285714
+     },
+     {
+      "model": "GPT-6 Astra (medium)",
+      "org": "OpenAI",
+      "date": "2026-09-03",
+      "value": 0.291428571428571
+     },
+     {
+      "model": "GPT-6 Astra (high)",
+      "org": "OpenAI",
+      "date": "2026-09-03",
+      "value": 0.288571428571429
+     },
+     {
+      "model": "GPT-6 Astra (low)",
+      "org": "OpenAI",
+      "date": "2026-09-03",
+      "value": 0.262857142857143
+     },
+     {
+      "model": "GPT-6 Astra (none)",
+      "org": "OpenAI",
+      "date": "2026-09-03",
+      "value": 0.197142857142857
+     },
+     {
+      "model": "Mercury 2.5",
+      "org": "Inception Labs",
+      "date": "2026-09-08",
+      "value": 0
+     },
+     {
+      "model": "DeepSeek V4.1 Flash (max)",
+      "org": "DeepSeek",
+      "date": "2026-09-09",
+      "value": 0.142857142857143
+     },
+     {
+      "model": "DeepSeek V4.1 Flash (none)",
+      "org": "DeepSeek",
+      "date": "2026-09-09",
+      "value": 0.00285714285714286
+     },
+     {
+      "model": "Step 5 Preview",
+      "org": "StepFun",
+      "date": "2026-09-18",
+      "value": 0.20857142857142902
+     },
+     {
+      "model": "MiMo-V2.6 Pro",
+      "org": "Xiaomi Corp",
+      "date": "2026-09-21",
+      "value": 0.265714285714286
+     },
+     {
+      "model": "Grok 4.7 (high)",
+      "org": "xAI",
+      "date": "2026-09-21",
+      "value": 0.18
+     },
+     {
+      "model": "Grok 4.7 (xhigh)",
+      "org": "xAI",
+      "date": "2026-09-21",
+      "value": 0.177142857142857
+     },
+     {
+      "model": "Grok 4.7 (low)",
+      "org": "xAI",
+      "date": "2026-09-21",
+      "value": 0.134285714285714
+     },
+     {
+      "model": "MiMo-V2.6 Flash",
+      "org": "Xiaomi Corp",
+      "date": "2026-09-21",
+      "value": 0.12
+     },
+     {
+      "model": "Claude Opus 5.5 (max)",
+      "org": "Anthropic",
+      "date": "2026-09-22",
+      "value": 0.317142857142857
+     },
+     {
+      "model": "Claude Opus 5.5 (xhigh)",
+      "org": "Anthropic",
+      "date": "2026-09-22",
+      "value": 0.317142857142857
+     },
+     {
+      "model": "GPT-6 Sol (max)",
+      "org": "OpenAI",
+      "date": "2026-09-22",
+      "value": 0.308571428571429
+     },
+     {
+      "model": "Claude Opus 5.5 (high)",
+      "org": "Anthropic",
+      "date": "2026-09-22",
+      "value": 0.308571428571429
+     },
+     {
+      "model": "GPT-6 Sol (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-09-22",
+      "value": 0.28
+     },
+     {
+      "model": "Claude Opus 5.5 (medium)",
+      "org": "Anthropic",
+      "date": "2026-09-22",
+      "value": 0.277142857142857
+     },
+     {
+      "model": "GPT-6 Sol (high)",
+      "org": "OpenAI",
+      "date": "2026-09-22",
+      "value": 0.254285714285714
+     },
+     {
+      "model": "GPT-6 Sol (medium)",
+      "org": "OpenAI",
+      "date": "2026-09-22",
+      "value": 0.245714285714286
+     },
+     {
+      "model": "GPT-6 Luna (max)",
+      "org": "OpenAI",
+      "date": "2026-09-22",
+      "value": 0.19428571428571403
+     },
+     {
+      "model": "Claude Opus 5.5 (low)",
+      "org": "Anthropic",
+      "date": "2026-09-22",
+      "value": 0.177142857142857
+     },
+     {
+      "model": "GPT-6 Luna (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-09-22",
+      "value": 0.174285714285714
+     },
+     {
+      "model": "GPT-6 Sol (low)",
+      "org": "OpenAI",
+      "date": "2026-09-22",
+      "value": 0.162857142857143
+     },
+     {
+      "model": "GPT-6 Luna (high)",
+      "org": "OpenAI",
+      "date": "2026-09-22",
+      "value": 0.154285714285714
+     },
+     {
+      "model": "GPT-6 Luna (medium)",
+      "org": "OpenAI",
+      "date": "2026-09-22",
+      "value": 0.105714285714286
+     },
+     {
+      "model": "GPT-6 Sol (none)",
+      "org": "OpenAI",
+      "date": "2026-09-22",
+      "value": 0.04
+     },
+     {
+      "model": "GPT-6 Luna (low)",
+      "org": "OpenAI",
+      "date": "2026-09-22",
+      "value": 0.0257142857142857
+     },
+     {
+      "model": "GPT-6 Luna (none)",
+      "org": "OpenAI",
+      "date": "2026-09-22",
+      "value": 0.0114285714285714
+     },
+     {
+      "model": "Claude Sonnet 5.5 (max)",
+      "org": "Anthropic",
+      "date": "2026-09-28",
+      "value": 0.314285714285714
+     },
+     {
+      "model": "Claude Sonnet 5.5 (xhigh)",
+      "org": "Anthropic",
+      "date": "2026-09-28",
+      "value": 0.311428571428571
+     },
+     {
+      "model": "Claude Sonnet 5.5 (high)",
+      "org": "Anthropic",
+      "date": "2026-09-28",
+      "value": 0.245714285714286
+     },
+     {
+      "model": "Claude Sonnet 5.5 (medium)",
+      "org": "Anthropic",
+      "date": "2026-09-28",
+      "value": 0.168571428571429
+     },
+     {
+      "model": "Claude Sonnet 5.5 (low)",
+      "org": "Anthropic",
+      "date": "2026-09-28",
+      "value": 0.114285714285714
+     },
+     {
+      "model": "GPT-6.1 Sol (max)",
+      "org": "OpenAI",
+      "date": "2026-09-29",
+      "value": 0.317142857142857
+     },
+     {
+      "model": "GPT-6.1 Sol (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-09-29",
+      "value": 0.317142857142857
+     },
+     {
+      "model": "GPT-6.1 Sol (high)",
+      "org": "OpenAI",
+      "date": "2026-09-29",
+      "value": 0.3
+     },
+     {
+      "model": "GPT-6.1 Sol (medium)",
+      "org": "OpenAI",
+      "date": "2026-09-29",
+      "value": 0.277142857142857
+     },
+     {
+      "model": "GPT-6.1 Sol (low)",
+      "org": "OpenAI",
+      "date": "2026-09-29",
+      "value": 0.248571428571429
+     },
+     {
+      "model": "Beam 1.0",
+      "org": "Reflection",
+      "date": "2026-10-05",
+      "value": 0.131428571428571
+     },
+     {
+      "model": "Mistral Large 4 Preview",
+      "org": "Mistral AI",
+      "date": "2026-10-06",
+      "value": 0.105714285714286
+     },
+     {
+      "model": "Claude Haiku 5.5 (xhigh)",
+      "org": "Anthropic",
+      "date": "2026-10-07",
+      "value": 0.225714285714286
+     },
+     {
+      "model": "Claude Haiku 5.5 (max)",
+      "org": "Anthropic",
+      "date": "2026-10-07",
+      "value": 0.188571428571429
+     },
+     {
+      "model": "Claude Haiku 5.5 (high)",
+      "org": "Anthropic",
+      "date": "2026-10-07",
+      "value": 0.18571428571428603
+     },
+     {
+      "model": "Claude Haiku 5.5 (medium)",
+      "org": "Anthropic",
+      "date": "2026-10-07",
+      "value": 0.128571428571429
+     },
+     {
+      "model": "Claude Haiku 5.5 (low)",
+      "org": "Anthropic",
+      "date": "2026-10-07",
+      "value": 0.0914285714285714
+     },
+     {
+      "model": "Muse Wonder (max)",
+      "org": "Meta AI",
+      "date": "2026-10-12",
+      "value": 0.282857142857143
+     },
+     {
+      "model": "Gemini 4 Argon (high)",
+      "org": "Google DeepMind",
+      "date": "2026-10-13",
+      "value": 0.271428571428571
+     },
+     {
+      "model": "Gemini 4 Argon (medium)",
+      "org": "Google DeepMind",
+      "date": "2026-10-13",
+      "value": 0.231428571428571
+     },
+     {
+      "model": "Muse Spark Open (xhigh)",
+      "org": "Meta AI",
+      "date": "2026-10-15",
+      "value": 0.148571428571429
+     },
+     {
+      "model": "DeepSeek V4.1 Flash 1017 (max)",
+      "org": "DeepSeek",
+      "date": "2026-10-17",
+      "value": 0.24
+     },
+     {
+      "model": "DeepSeek V4.1 Flash 1017 (none)",
+      "org": "DeepSeek",
+      "date": "2026-10-17",
+      "value": 0.00285714285714286
+     },
+     {
+      "model": "Kimi K3.1 Pro",
+      "org": "Moonshot",
+      "date": "2026-10-23",
+      "value": 0.245714285714286
+     },
+     {
+      "model": "GPT-6.1 Terra (max)",
+      "org": "OpenAI",
+      "date": "2026-10-26",
+      "value": 0.28
+     },
+     {
+      "model": "GPT-6.1 Terra (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-10-26",
+      "value": 0.265714285714286
+     },
+     {
+      "model": "GPT-6.1 Terra (high)",
+      "org": "OpenAI",
+      "date": "2026-10-26",
+      "value": 0.257142857142857
+     },
+     {
+      "model": "GPT-6.1 Terra (medium)",
+      "org": "OpenAI",
+      "date": "2026-10-26",
+      "value": 0.214285714285714
+     },
+     {
+      "model": "GPT-6.1 Terra (low)",
+      "org": "OpenAI",
+      "date": "2026-10-26",
+      "value": 0.151428571428571
+     },
+     {
+      "model": "GPT-6.1 Terra (none)",
+      "org": "OpenAI",
+      "date": "2026-10-26",
+      "value": 0.0485714285714286
+     },
+     {
+      "model": "Mistral Large 4 (medium)",
+      "org": "Mistral AI",
+      "date": "2026-10-29",
+      "value": 0.111428571428571
+     },
+     {
+      "model": "Mistral Large 4 (high)",
+      "org": "Mistral AI",
+      "date": "2026-10-29",
+      "value": 0.1
+     },
+     {
+      "model": "Claude Fable 5.2 (xhigh)",
+      "org": "Anthropic",
+      "date": "2026-11-09",
+      "value": 0.35714285714285704
+     },
+     {
+      "model": "Claude Fable 5.2 (max)",
+      "org": "Anthropic",
+      "date": "2026-11-09",
+      "value": 0.354285714285714
+     },
+     {
+      "model": "Claude Fable 5.2 (high)",
+      "org": "Anthropic",
+      "date": "2026-11-09",
+      "value": 0.32857142857142907
+     },
+     {
+      "model": "Claude Fable 5.2 (medium)",
+      "org": "Anthropic",
+      "date": "2026-11-09",
+      "value": 0.308571428571429
+     },
+     {
+      "model": "Claude Fable 5.2 (low)",
+      "org": "Anthropic",
+      "date": "2026-11-09",
+      "value": 0.294285714285714
+     },
+     {
+      "model": "Gemini 4 Carbon (high)",
+      "org": "Google DeepMind",
+      "date": "2026-11-10",
+      "value": 0.36
+     }
+    ],
+    "records": [
+     {
+      "model": "Llama 3.1-8B",
+      "org": "Meta AI",
+      "date": "2024-07-23",
+      "value": 0
+     },
+     {
+      "model": "DeepSeek-R1",
+      "org": "DeepSeek",
+      "date": "2025-01-20",
+      "value": 0.011000000000000001
+     },
+     {
+      "model": "o3 (high)",
+      "org": "OpenAI",
+      "date": "2025-04-16",
+      "value": 0.0114285714285714
+     },
+     {
+      "model": "Gemini 2.5 Pro (Jun 2025)",
+      "org": "Google DeepMind",
+      "date": "2025-06-17",
+      "value": 0.02
+     },
+     {
+      "model": "GPT-5 (high)",
+      "org": "OpenAI",
+      "date": "2025-08-07",
+      "value": 0.126
+     },
+     {
+      "model": "GPT-5.3 Codex (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-02-05",
+      "value": 0.168571428571429
+     },
+     {
+      "model": "Gemini 3 Deep Think",
+      "org": "Google DeepMind",
+      "date": "2026-02-12",
+      "value": 0.257142857142857
+     },
+     {
+      "model": "GPT-5.4 Pro (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-03-05",
+      "value": 0.3
+     },
+     {
+      "model": "GPT-5.5 Pro (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-04-23",
+      "value": 0.305714285714286
+     },
+     {
+      "model": "GPT-5.6 Sol (max)",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "value": 0.322857142857143
+     },
+     {
+      "model": "Claude Fable 5.2 (xhigh)",
+      "org": "Anthropic",
+      "date": "2026-11-09",
+      "value": 0.35714285714285704
+     },
+     {
+      "model": "Gemini 4 Carbon (high)",
+      "org": "Google DeepMind",
+      "date": "2026-11-10",
+      "value": 0.36
+     }
+    ]
+   },
+   {
+    "id": "frontiermath",
+    "label": "FrontierMath (tiers 1-3)",
+    "about": "Hard, original math problems written by mathematicians; Epoch runs it itself.",
+    "ceiling": 0.95,
+    "randomBaseline": 0,
+    "saturated": true,
+    "best": {
+     "model": "Claude Fable 5.2 (max)",
+     "org": "Anthropic",
+     "date": "2026-11-09",
+     "value": 0.9508771929824561
+    },
+    "lastDate": "2026-12-01",
+    "points": [
+     {
+      "model": "GPT-3.5 Turbo (Jan 2024)",
+      "org": "OpenAI",
+      "date": "2024-01-25",
+      "value": 0
+     },
+     {
+      "model": "GPT-4 Turbo (Apr 2024)",
+      "org": "OpenAI",
+      "date": "2024-04-09",
+      "value": 0.007017543859649123
+     },
+     {
+      "model": "GPT-4o mini",
+      "org": "OpenAI",
+      "date": "2024-07-18",
+      "value": 0.007017543859649123
+     },
+     {
+      "model": "GPT-4o (Aug 2024)",
+      "org": "OpenAI",
+      "date": "2024-08-06",
+      "value": 0.0035087719298245615
+     },
+     {
+      "model": "o1 (high)",
+      "org": "OpenAI",
+      "date": "2024-12-17",
+      "value": 0.14736842105263157
+     },
+     {
+      "model": "o1 (low)",
+      "org": "OpenAI",
+      "date": "2024-12-17",
+      "value": 0.08421052631578947
+     },
+     {
+      "model": "o1 (medium)",
+      "org": "OpenAI",
+      "date": "2024-12-17",
+      "value": 0.10175438596491228
+     },
+     {
+      "model": "o3-mini (medium)",
+      "org": "OpenAI",
+      "date": "2025-01-31",
+      "value": 0.10526315789473684
+     },
+     {
+      "model": "o3-mini",
+      "org": "OpenAI",
+      "date": "2025-01-31",
+      "value": 0.03859649122807018
+     },
+     {
+      "model": "o3-mini (high)",
+      "org": "OpenAI",
+      "date": "2025-01-31",
+      "value": 0.18596491228070175
+     },
+     {
+      "model": "GPT-4.1 mini",
+      "org": "OpenAI",
+      "date": "2025-04-14",
+      "value": 0.06666666666666667
+     },
+     {
+      "model": "GPT-4.1",
+      "org": "OpenAI",
+      "date": "2025-04-14",
+      "value": 0.05964912280701754
+     },
+     {
+      "model": "o3 (high)",
+      "org": "OpenAI",
+      "date": "2025-04-16",
+      "value": 0.3333333333333333
+     },
+     {
+      "model": "o3 (medium)",
+      "org": "OpenAI",
+      "date": "2025-04-16",
+      "value": 0.2982456140350877
+     },
+     {
+      "model": "o3 (low)",
+      "org": "OpenAI",
+      "date": "2025-04-16",
+      "value": 0.19298245614035087
+     },
+     {
+      "model": "o4-mini (low)",
+      "org": "OpenAI",
+      "date": "2025-04-16",
+      "value": 0.16140350877192983
+     },
+     {
+      "model": "o4-mini (medium)",
+      "org": "OpenAI",
+      "date": "2025-04-16",
+      "value": 0.28771929824561404
+     },
+     {
+      "model": "o4-mini (high)",
+      "org": "OpenAI",
+      "date": "2025-04-16",
+      "value": 0.36140350877192984
+     },
+     {
+      "model": "Gemini 2.5 Pro (Jun 2025)",
+      "org": "Google DeepMind",
+      "date": "2025-06-17",
+      "value": 0.24561403508771928
+     },
+     {
+      "model": "Claude Opus 4.1",
+      "org": "Anthropic",
+      "date": "2025-08-05",
+      "value": 0.12631578947368421
+     },
+     {
+      "model": "GPT-5 (low)",
+      "org": "OpenAI",
+      "date": "2025-08-07",
+      "value": 0.3719298245614035
+     },
+     {
+      "model": "GPT-5 mini (minimal)",
+      "org": "OpenAI",
+      "date": "2025-08-07",
+      "value": 0.05964912280701754
+     },
+     {
+      "model": "GPT-5 (minimal)",
+      "org": "OpenAI",
+      "date": "2025-08-07",
+      "value": 0.1824561403508772
+     },
+     {
+      "model": "GPT-5 mini (low)",
+      "org": "OpenAI",
+      "date": "2025-08-07",
+      "value": 0.1824561403508772
+     },
+     {
+      "model": "GPT-5 nano (minimal)",
+      "org": "OpenAI",
+      "date": "2025-08-07",
+      "value": 0.017543859649122806
+     },
+     {
+      "model": "GPT-5 nano (low)",
+      "org": "OpenAI",
+      "date": "2025-08-07",
+      "value": 0.05964912280701754
+     },
+     {
+      "model": "GPT-5 mini (high)",
+      "org": "OpenAI",
+      "date": "2025-08-07",
+      "value": 0.4666666666666667
+     },
+     {
+      "model": "GPT-5 nano (high)",
+      "org": "OpenAI",
+      "date": "2025-08-07",
+      "value": 0.2
+     },
+     {
+      "model": "GPT-5 (high)",
+      "org": "OpenAI",
+      "date": "2025-08-07",
+      "value": 0.5543859649122806
+     },
+     {
+      "model": "Qwen3-Max-Instruct",
+      "org": "Alibaba",
+      "date": "2025-09-24",
+      "value": 0.18947368421052632
+     },
+     {
+      "model": "Claude Sonnet 4.5 (32k thinking)",
+      "org": "Anthropic",
+      "date": "2025-09-29",
+      "value": 0.23859649122807017
+     },
+     {
+      "model": "GPT-5 Pro",
+      "org": "OpenAI",
+      "date": "2025-10-07",
+      "value": 0.5578947368421052
+     },
+     {
+      "model": "Claude Opus 4.5 (32k thinking)",
+      "org": "Anthropic",
+      "date": "2025-11-24",
+      "value": 0.34385964912280703
+     },
+     {
+      "model": "GPT-5.2 Pro",
+      "org": "OpenAI",
+      "date": "2025-12-11",
+      "value": 0.74
+     },
+     {
+      "model": "GPT-5.2 (xhigh)",
+      "org": "OpenAI",
+      "date": "2025-12-11",
+      "value": 0.674
+     },
+     {
+      "model": "Gemini 3 Flash Preview",
+      "org": "Google DeepMind",
+      "date": "2025-12-17",
+      "value": 0.512280701754386
+     },
+     {
+      "model": "Claude Opus 4.6 (max)",
+      "org": "Anthropic",
+      "date": "2026-02-05",
+      "value": 0.6596491228070176
+     },
+     {
+      "model": "Qwen3.5 397B-A17B",
+      "org": "Alibaba",
+      "date": "2026-02-13",
+      "value": 0.312280701754386
+     },
+     {
+      "model": "Qwen3.5 397B-A17B",
+      "org": "Alibaba",
+      "date": "2026-02-13",
+      "value": 0.29473684210526313
+     },
+     {
+      "model": "Grok 4.20",
+      "org": "xAI",
+      "date": "2026-02-17",
+      "value": 0.44912280701754387
+     },
+     {
+      "model": "Gemini 3.1 Pro Preview",
+      "org": "Google DeepMind",
+      "date": "2026-02-19",
+      "value": 0.5964912280701754
+     },
+     {
+      "model": "Qwen3.5 Flash",
+      "org": "Alibaba",
+      "date": "2026-02-25",
+      "value": 0.1824561403508772
+     },
+     {
+      "model": "Qwen3.5 Flash",
+      "org": "Alibaba",
+      "date": "2026-02-25",
+      "value": 0.09473684210526316
+     },
+     {
+      "model": "Gemini 3.1 Flash-Lite",
+      "org": "Google",
+      "date": "2026-03-03",
+      "value": 0.22456140350877193
+     },
+     {
+      "model": "Gemini 3.1 Flash-Lite",
+      "org": "Google",
+      "date": "2026-03-03",
+      "value": 0.2771929824561403
+     },
+     {
+      "model": "Gemini 3.1 Flash-Lite",
+      "org": "Google",
+      "date": "2026-03-03",
+      "value": 0.21403508771929824
+     },
+     {
+      "model": "GPT-5.4 Pro (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-03-05",
+      "value": 0.8245614035087719
+     },
+     {
+      "model": "GPT-5.4 (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-03-05",
+      "value": 0.7859649122807018
+     },
+     {
+      "model": "GPT-5.4 nano (no thinking)",
+      "org": "OpenAI",
+      "date": "2026-03-17",
+      "value": 0.0456140350877193
+     },
+     {
+      "model": "GPT-5.4 mini (none)",
+      "org": "OpenAI",
+      "date": "2026-03-17",
+      "value": 0.17192982456140352
+     },
+     {
+      "model": "GPT-5.4 nano (low)",
+      "org": "OpenAI",
+      "date": "2026-03-17",
+      "value": 0.20350877192982456
+     },
+     {
+      "model": "GPT-5.4 mini (low)",
+      "org": "OpenAI",
+      "date": "2026-03-17",
+      "value": 0.24561403508771928
+     },
+     {
+      "model": "GPT-5.4 nano (high)",
+      "org": "OpenAI",
+      "date": "2026-03-17",
+      "value": 0.44912280701754387
+     },
+     {
+      "model": "GPT-5.4 mini (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-03-17",
+      "value": 0.512280701754386
+     },
+     {
+      "model": "Qwen 3.6 Plus (2026-04-02)",
+      "org": "Alibaba",
+      "date": "2026-03-31",
+      "value": 0.3824561403508772
+     },
+     {
+      "model": "Qwen 3.6 Plus (2026-04-02)",
+      "org": "Alibaba",
+      "date": "2026-03-31",
+      "value": 0.32280701754385965
+     },
+     {
+      "model": "GLM-5.1",
+      "org": "Z.ai (Zhipu AI)",
+      "date": "2026-04-07",
+      "value": 0.3684210526315789
+     },
+     {
+      "model": "GLM-5.1",
+      "org": "Z.ai (Zhipu AI)",
+      "date": "2026-04-07",
+      "value": 0.24912280701754386
+     },
+     {
+      "model": "Qwen3.6 35B-A3B",
+      "org": "Alibaba",
+      "date": "2026-04-14",
+      "value": 0.20350877192982456
+     },
+     {
+      "model": "Qwen3.6 35B-A3B",
+      "org": "Alibaba",
+      "date": "2026-04-14",
+      "value": 0.17543859649122806
+     },
+     {
+      "model": "Claude Opus 4.7 (max)",
+      "org": "Anthropic",
+      "date": "2026-04-16",
+      "value": 0.7017543859649122
+     },
+     {
+      "model": "Grok 4.3 Beta",
+      "org": "xAI",
+      "date": "2026-04-17",
+      "value": 0.4280701754385965
+     },
+     {
+      "model": "Kimi K2.6",
+      "org": "Moonshot",
+      "date": "2026-04-20",
+      "value": 0.5719298245614035
+     },
+     {
+      "model": "Qwen3.6 27B",
+      "org": "Alibaba",
+      "date": "2026-04-22",
+      "value": 0.34035087719298246
+     },
+     {
+      "model": "Qwen3.6 27B",
+      "org": "Alibaba",
+      "date": "2026-04-22",
+      "value": 0.3508771929824561
+     },
+     {
+      "model": "GPT-5.5 Pro (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-04-23",
+      "value": 0.8771929824561403
+     },
+     {
+      "model": "GPT-5.5 (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-04-23",
+      "value": 0.8526315789473684
+     },
+     {
+      "model": "DeepSeek v4 Pro (max)",
+      "org": "DeepSeek",
+      "date": "2026-04-24",
+      "value": 0.45263157894736844
+     },
+     {
+      "model": "Qwen 3.6 Flash (2026-04-16)",
+      "org": "Alibaba",
+      "date": "2026-04-27",
+      "value": 0.17192982456140352
+     },
+     {
+      "model": "Qwen 3.6 Flash (2026-04-16)",
+      "org": "Alibaba",
+      "date": "2026-04-27",
+      "value": 0.22456140350877193
+     },
+     {
+      "model": "GPT-5.5 Instant",
+      "org": "OpenAI",
+      "date": "2026-05-05",
+      "value": 0.2631578947368421
+     },
+     {
+      "model": "Qwen3.7 Max",
+      "org": "Alibaba",
+      "date": "2026-05-19",
+      "value": 0.6456140350877193
+     },
+     {
+      "model": "Gemini 3.5 Flash",
+      "org": "Google DeepMind",
+      "date": "2026-05-19",
+      "value": 0.6280701754385964
+     },
+     {
+      "model": "Claude Opus 4.8",
+      "org": "Anthropic",
+      "date": "2026-05-28",
+      "value": 0.8
+     },
+     {
+      "model": "Qwen3.7 Plus",
+      "org": "Alibaba",
+      "date": "2026-06-02",
+      "value": 0.34385964912280703
+     },
+     {
+      "model": "Claude Fable 5 (max)",
+      "org": "Anthropic",
+      "date": "2026-06-09",
+      "value": 0.8701754385964913
+     },
+     {
+      "model": "Kimi K2.7 Code",
+      "org": "Moonshot",
+      "date": "2026-06-12",
+      "value": 0.5403508771929825
+     },
+     {
+      "model": "GLM-5.2",
+      "org": "Z.ai (Zhipu AI)",
+      "date": "2026-06-16",
+      "value": 0.4245614035087719
+     },
+     {
+      "model": "GLM-5.2",
+      "org": "Z.ai (Zhipu AI)",
+      "date": "2026-06-16",
+      "value": 0.5473684210526316
+     },
+     {
+      "model": "GLM-5.2",
+      "org": "Z.ai (Zhipu AI)",
+      "date": "2026-06-16",
+      "value": 0.592057761732852
+     },
+     {
+      "model": "Claude Sonnet 5 (max)",
+      "org": "Anthropic",
+      "date": "2026-06-30",
+      "value": 0.656140350877193
+     },
+     {
+      "model": "Grok 4.5 (high)",
+      "org": "xAI",
+      "date": "2026-07-08",
+      "value": 0.5719298245614035
+     },
+     {
+      "model": "GPT-5.6 Luna (none)",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "value": 0.39649122807017545
+     },
+     {
+      "model": "GPT-5.6 Luna (low)",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "value": 0.41403508771929826
+     },
+     {
+      "model": "GPT-5.6 Terra (max)",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "value": 0.8596491228070176
+     },
+     {
+      "model": "GPT-5.6 Luna (max)",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "value": 0.8210526315789474
+     },
+     {
+      "model": "GPT-5.6 Sol (max)",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "value": 0.8912280701754386
+     },
+     {
+      "model": "Inkling Small (xhigh)",
+      "org": "Thinking Machines",
+      "date": "2026-07-15",
+      "value": 0.4631578947368421
+     },
+     {
+      "model": "Inkling (xhigh)",
+      "org": "Thinking Machines",
+      "date": "2026-07-15",
+      "value": 0.3333333333333333
+     },
+     {
+      "model": "Kimi K3 (max)",
+      "org": "Moonshot",
+      "date": "2026-07-16",
+      "value": 0.721830985915493
+     },
+     {
+      "model": "Gemini 3.5 Flash-Lite",
+      "org": "Google DeepMind",
+      "date": "2026-07-21",
+      "value": 0.2596491228070175
+     },
+     {
+      "model": "Gemini 3.6 Flash",
+      "org": "Google DeepMind",
+      "date": "2026-07-21",
+      "value": 0.5894736842105263
+     },
+     {
+      "model": "Claude Opus 5 (max)",
+      "org": "Anthropic",
+      "date": "2026-07-24",
+      "value": 0.856140350877193
+     },
+     {
+      "model": "Qwen3.7 Flash",
+      "org": "Alibaba",
+      "date": "2026-07-27",
+      "value": 0.19298245614035087
+     },
+     {
+      "model": "Qwen3.7 Flash",
+      "org": "Alibaba",
+      "date": "2026-07-27",
+      "value": 0.19298245614035087
+     },
+     {
+      "model": "DeepSeek V4 Flash 0731 (max)",
+      "org": "DeepSeek",
+      "date": "2026-07-31",
+      "value": 0.5754385964912281
+     },
+     {
+      "model": "Qwen3.8 Max (xhigh)",
+      "org": "Alibaba",
+      "date": "2026-08-02",
+      "value": 0.7473684210526316
+     },
+     {
+      "model": "Grok 4.6 (xhigh)",
+      "org": "xAI",
+      "date": "2026-08-12",
+      "value": 0.6596491228070176
+     },
+     {
+      "model": "DeepSeek V4 Pro 0813 (max)",
+      "org": "DeepSeek",
+      "date": "2026-08-13",
+      "value": 0.6456140350877193
+     },
+     {
+      "model": "Gemini 3.7 Flash (high)",
+      "org": "Google DeepMind",
+      "date": "2026-08-13",
+      "value": 0.7157894736842105
+     },
+     {
+      "model": "GLM-5.3 (max)",
+      "org": "Z.ai (Zhipu AI)",
+      "date": "2026-08-14",
+      "value": 0.6877192982456141
+     },
+     {
+      "model": "GLM-5.3-Flash (max)",
+      "org": "Z.ai (Zhipu AI)",
+      "date": "2026-08-20",
+      "value": 0.5578947368421052
+     },
+     {
+      "model": "Qwen3.8 Max (0902) (xhigh)",
+      "org": "Alibaba",
+      "date": "2026-09-01",
+      "value": 0.656140350877193
+     },
+     {
+      "model": "Claude Fable 5.1 (max)",
+      "org": "Anthropic",
+      "date": "2026-09-01",
+      "value": 0.9017543859649123
+     },
+     {
+      "model": "Muse Spark 1.3 (max)",
+      "org": "Meta AI",
+      "date": "2026-09-02",
+      "value": 0.7403508771929824
+     },
+     {
+      "model": "Muse Spark 1.3 (xhigh)",
+      "org": "Meta AI",
+      "date": "2026-09-02",
+      "value": 0.743859649122807
+     },
+     {
+      "model": "Gemini 3.8 Flash (high)",
+      "org": "Google DeepMind",
+      "date": "2026-09-02",
+      "value": 0.6842105263157895
+     },
+     {
+      "model": "GPT-6 Astra (max)",
+      "org": "OpenAI",
+      "date": "2026-09-03",
+      "value": 0.9368421052631579
+     },
+     {
+      "model": "DeepSeek V4.1 Flash (max)",
+      "org": "DeepSeek",
+      "date": "2026-09-09",
+      "value": 0.6736842105263158
+     },
+     {
+      "model": "Grok 4.7 (xhigh)",
+      "org": "xAI",
+      "date": "2026-09-21",
+      "value": 0.5298245614035088
+     },
+     {
+      "model": "GPT-6 Luna (max)",
+      "org": "OpenAI",
+      "date": "2026-09-22",
+      "value": 0.7894736842105263
+     },
+     {
+      "model": "GPT-6 Sol (max)",
+      "org": "OpenAI",
+      "date": "2026-09-22",
+      "value": 0.8982456140350877
+     },
+     {
+      "model": "Claude Opus 5.5 (max)",
+      "org": "Anthropic",
+      "date": "2026-09-22",
+      "value": 0.9122807017543859
+     },
+     {
+      "model": "Claude Sonnet 5.5 (max)",
+      "org": "Anthropic",
+      "date": "2026-09-28",
+      "value": 0.887719298245614
+     },
+     {
+      "model": "GPT-6.1 Sol (max)",
+      "org": "OpenAI",
+      "date": "2026-09-29",
+      "value": 0.9368421052631579
+     },
+     {
+      "model": "Mistral Large 4 Preview (high)",
+      "org": "Mistral AI",
+      "date": "2026-10-06",
+      "value": 0.5859649122807018
+     },
+     {
+      "model": "Claude Haiku 5.5 (max)",
+      "org": "Anthropic",
+      "date": "2026-10-07",
+      "value": 0.7508771929824561
+     },
+     {
+      "model": "Muse Wonder (max)",
+      "org": "Meta AI",
+      "date": "2026-10-12",
+      "value": 0.8210526315789474
+     },
+     {
+      "model": "Gemini 4 Argon (high)",
+      "org": "Google DeepMind",
+      "date": "2026-10-13",
+      "value": 0.8596491228070176
+     },
+     {
+      "model": "Muse Spark Open (xhigh)",
+      "org": "Meta AI",
+      "date": "2026-10-15",
+      "value": 0.6982456140350877
+     },
+     {
+      "model": "DeepSeek V4.1 Flash 1017 (max)",
+      "org": "DeepSeek",
+      "date": "2026-10-17",
+      "value": 0.712280701754386
+     },
+     {
+      "model": "Kimi K3.1 Pro (Together, max)",
+      "org": "Moonshot",
+      "date": "2026-10-23",
+      "value": 0.7824561403508772
+     },
+     {
+      "model": "GPT-6.1 Terra (max)",
+      "org": "OpenAI",
+      "date": "2026-10-26",
+      "value": 0.9087719298245615
+     },
+     {
+      "model": "Muse Ember (max)",
+      "org": "Meta AI",
+      "date": "2026-11-09",
+      "value": 0.7263157894736842
+     },
+     {
+      "model": "Claude Fable 5.2 (max)",
+      "org": "Anthropic",
+      "date": "2026-11-09",
+      "value": 0.9508771929824561
+     },
+     {
+      "model": "Gemini 4 Carbon (high)",
+      "org": "Google DeepMind",
+      "date": "2026-11-10",
+      "value": 0.9052631578947369
+     },
+     {
+      "model": "Gemini 4 Hydrogen (xhigh)",
+      "org": "Google DeepMind",
+      "date": "2026-11-12",
+      "value": 0.8807017543859649
+     },
+     {
+      "model": "Qwen4-Max (xhigh)",
+      "org": "Alibaba",
+      "date": "2026-11-16",
+      "value": 0.7859649122807018
+     },
+     {
+      "model": "GPT-6.2 Sol (max)",
+      "org": "OpenAI",
+      "date": "2026-11-17",
+      "value": 0.9263157894736842
+     },
+     {
+      "model": "GPT-6.2 Astra (max)",
+      "org": "OpenAI",
+      "date": "2026-11-17",
+      "value": 0.9263157894736842
+     },
+     {
+      "model": "Gemini 4 Neon (xhigh)",
+      "org": "Google DeepMind",
+      "date": "2026-11-18",
+      "value": 0.9122807017543859
+     },
+     {
+      "model": "Inkling 2 Mini (xhigh)",
+      "org": "Thinking Machines",
+      "date": "2026-11-20",
+      "value": 0.4105263157894737
+     },
+     {
+      "model": "GLM-5.4 (max)",
+      "org": "Z.ai (Zhipu AI)",
+      "date": "2026-11-23",
+      "value": 0.6736842105263158
+     },
+     {
+      "model": "Amazon Ergo",
+      "org": "Amazon",
+      "date": "2026-12-01",
+      "value": 0.6982456140350877
+     }
+    ],
+    "records": [
+     {
+      "model": "GPT-3.5 Turbo (Jan 2024)",
+      "org": "OpenAI",
+      "date": "2024-01-25",
+      "value": 0
+     },
+     {
+      "model": "GPT-4 Turbo (Apr 2024)",
+      "org": "OpenAI",
+      "date": "2024-04-09",
+      "value": 0.007017543859649123
+     },
+     {
+      "model": "o1 (high)",
+      "org": "OpenAI",
+      "date": "2024-12-17",
+      "value": 0.14736842105263157
+     },
+     {
+      "model": "o3-mini (high)",
+      "org": "OpenAI",
+      "date": "2025-01-31",
+      "value": 0.18596491228070175
+     },
+     {
+      "model": "o4-mini (high)",
+      "org": "OpenAI",
+      "date": "2025-04-16",
+      "value": 0.36140350877192984
+     },
+     {
+      "model": "GPT-5 (high)",
+      "org": "OpenAI",
+      "date": "2025-08-07",
+      "value": 0.5543859649122806
+     },
+     {
+      "model": "GPT-5 Pro",
+      "org": "OpenAI",
+      "date": "2025-10-07",
+      "value": 0.5578947368421052
+     },
+     {
+      "model": "GPT-5.2 Pro",
+      "org": "OpenAI",
+      "date": "2025-12-11",
+      "value": 0.74
+     },
+     {
+      "model": "GPT-5.4 Pro (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-03-05",
+      "value": 0.8245614035087719
+     },
+     {
+      "model": "GPT-5.5 Pro (xhigh)",
+      "org": "OpenAI",
+      "date": "2026-04-23",
+      "value": 0.8771929824561403
+     },
+     {
+      "model": "GPT-5.6 Sol (max)",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "value": 0.8912280701754386
+     },
+     {
+      "model": "Claude Fable 5.1 (max)",
+      "org": "Anthropic",
+      "date": "2026-09-01",
+      "value": 0.9017543859649123
+     },
+     {
+      "model": "GPT-6 Astra (max)",
+      "org": "OpenAI",
+      "date": "2026-09-03",
+      "value": 0.9368421052631579
+     },
+     {
+      "model": "Claude Fable 5.2 (max)",
+      "org": "Anthropic",
+      "date": "2026-11-09",
+      "value": 0.9508771929824561
+     }
+    ]
+   }
+  ]
+ }
+}
