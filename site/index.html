@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{TAGLINE}}">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script defer src="vendor/echarts.common.min.js"></script>
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#trends">Skip to the charts</a>
+<header class="masthead">
+  <div class="wrap">
+    <p class="kicker"><span class="pulse" aria-hidden="true"></span> live dashboard</p>
+    <h1>{{TITLE}}</h1>
+    <p class="tagline">{{TAGLINE}}</p>
+    <p class="since" id="since-last-visit" hidden></p>
+  </div>
+</header>
+
+<main>
+<!-- 1. Live tickers -->
+<section class="band" id="tickers" aria-labelledby="tickers-h">
+  <div class="wrap">
+    <h2 id="tickers-h">Right now</h2>
+    <p class="explain">The first three numbers creep up second by second. They are <strong>trend estimates</strong>: each starts at the last real measurement and grows at the rate of its trend line below. The real measurement and its date are shown under each one.</p>
+    <div class="tickers" id="ticker-grid">
+      <div class="ticker card" data-ticker="horizon" data-dataset="metr_horizon">
+        <p class="t-label">Task length AI agents can finish half the time</p>
+        <p class="t-value mono" aria-live="off">…</p>
+        <p class="t-tag">trend estimate</p>
+        <p class="t-measured"></p>
+      </div>
+      <div class="ticker card" data-ticker="compute" data-dataset="epoch_compute">
+        <p class="t-label">Computing power used to train the largest AI model</p>
+        <p class="t-value mono" aria-live="off">…</p>
+        <p class="t-tag">trend estimate</p>
+        <p class="t-measured"></p>
+      </div>
+      <div class="ticker card" data-ticker="eci" data-dataset="epoch_eci">
+        <p class="t-label">Top score on Epoch's Capabilities Index</p>
+        <p class="t-value mono" aria-live="off">…</p>
+        <p class="t-tag">trend estimate</p>
+        <p class="t-measured"></p>
+      </div>
+      <div class="ticker card live" data-ticker="arxiv" data-dataset="arxiv">
+        <p class="t-label">New AI papers announced on arXiv</p>
+        <p class="t-value mono">…</p>
+        <p class="t-tag t-real">real count</p>
+        <p class="t-measured"></p>
+      </div>
+      <button class="ticker card meter" id="meter-card" data-dataset="meter" type="button" aria-expanded="false" aria-controls="meter-detail">
+        <span class="t-label">Singularity meter <em>(just for fun)</em></span>
+        <span class="gauge" aria-hidden="true"><span class="gauge-fill"></span></span>
+        <span class="t-value mono">…</span>
+        <span class="t-tag t-fun">playful composite, not a forecast</span>
+        <span class="t-measured">Tap to see the formula</span>
+      </button>
+    </div>
+    <div class="meter-detail card" id="meter-detail" hidden></div>
+  </div>
+</section>
+
+<!-- 2. Trend charts -->
+<section class="band" id="trends" aria-labelledby="trends-h">
+  <div class="wrap">
+    <h2 id="trends-h">Trends</h2>
+    <div class="grid">
+      <article class="card chart-card" data-dataset="metr_horizon" id="card-metr">
+        <h3>How long a task can AI agents finish?</h3>
+        <p class="explain">METR gives AI agents software tasks and times how long each takes a skilled person. The chart shows the task length an agent finishes half the time. That length has doubled about every <span data-fill="metr-doubling">…</span>, which is why the line is straight on this scale.</p>
+        <div class="chart" id="chart-metr" role="img" aria-label="Chart of METR 50% time horizon by model release date, log scale"></div>
+        <p class="method" data-fill="metr-method"></p>
+        <footer class="meta"></footer>
+      </article>
+
+      <article class="card chart-card" data-dataset="epoch_eci" id="card-eci">
+        <h3>One score for overall capability</h3>
+        <p class="explain">Epoch AI combines many benchmark results into one Capabilities Index, so models tested on different benchmarks can be compared. Each dot is a model; the bright line marks the best score so far, which has risen about <span data-fill="eci-rate">…</span> points a year.</p>
+        <div class="chart" id="chart-eci" role="img" aria-label="Chart of Epoch Capabilities Index scores by model release date"></div>
+        <footer class="meta"></footer>
+      </article>
+
+      <article class="card chart-card" data-dataset="epoch_compute" id="card-compute">
+        <h3>Computing power used to train AI</h3>
+        <p class="explain">Training compute is the total number of calculations used to train a model. For the biggest models it has grown about <span data-fill="compute-rate">…</span> times a year since 2018. Bright dots are models that were among the largest when they came out.</p>
+        <div class="chart" id="chart-compute" role="img" aria-label="Chart of training compute of notable AI models over time, log scale"></div>
+        <footer class="meta"></footer>
+      </article>
+
+      <article class="card chart-card" data-dataset="epoch_benchmarks" id="card-bench">
+        <h3>The benchmark race</h3>
+        <p class="explain">Each line is the best score any model had reached by that date on a hard test. When the best score nears what the test allows, the test is <strong>saturated</strong>: it no longer tells strong models apart.</p>
+        <div class="chart" id="chart-bench" role="img" aria-label="Chart of best scores over time on several benchmarks"></div>
+        <ul class="bench-list" id="bench-list"></ul>
+        <footer class="meta"></footer>
+      </article>
+
+      <article class="card chart-card" data-dataset="epoch_capacity" id="card-capacity">
+        <h3>AI data centers and computing capacity</h3>
+        <p class="explain">The chart shows all AI chip computing power sold since 2022, by chip maker, counted in H100-equivalents (chips scaled to one Nvidia H100). It grew <span data-fill="capacity-growth">…</span> times in the last year. Below are the largest known AI data centers.</p>
+        <div class="chart" id="chart-capacity" role="img" aria-label="Stacked chart of cumulative AI chip compute sold by chip maker"></div>
+        <div class="table-wrap"><table class="dc-table" id="dc-table"><caption class="sr-only">Largest AI data centers</caption><thead><tr><th scope="col">Data center</th><th scope="col">Owner</th><th scope="col" class="num">H100-eq.</th><th scope="col" class="num">Power</th></tr></thead><tbody></tbody></table></div>
+        <footer class="meta"></footer>
+      </article>
+
+      <article class="card chart-card" data-dataset="arena" id="card-arena">
+        <h3>Which AI do people prefer?</h3>
+        <p class="explain">On Arena, people compare two anonymous AI answers and vote for the better one. The rating ranks models by how often they win; the top 10 are shown.</p>
+        <ol class="arena-list" id="arena-list"></ol>
+        <footer class="meta"></footer>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Forecasts -->
+<section class="band" id="forecasts" aria-labelledby="forecasts-h">
+  <div class="wrap">
+    <h2 id="forecasts-h">Forecasts</h2>
+    <div class="grid">
+      <article class="card" data-dataset="forecasts" id="card-odds">
+        <h3>Forecast odds</h3>
+        <p class="explain">Forecasters on Metaculus estimate answers to questions about AI, and the site combines their guesses into one community forecast. Nobody bets money there. The change column shows the move over the last 7 days.</p>
+        <div id="odds"></div>
+        <footer class="meta"></footer>
+      </article>
+
+      <article class="card chart-card" data-dataset="agi_date" id="card-agi">
+        <h3>When will AGI arrive? How the forecast moved</h3>
+        <p class="explain">The Metaculus community's median date for the first "weakly general" AI system, and for a stronger "general AI" test, as it changed over the years. A falling line means forecasters expect it sooner.</p>
+        <div class="chart" id="chart-agi" role="img" aria-label="Chart of the Metaculus community median AGI date over time"></div>
+        <footer class="meta"></footer>
+      </article>
+
+      <article class="card chart-card wide" data-dataset="predictions" id="card-predictions">
+        <h3>Famous predictions</h3>
+        <p class="explain">When well-known people said human-level AI or superintelligence would arrive. Each line runs from the year they said it to the year they predicted. Predicted years that have already passed are dimmed.</p>
+        <div class="chart tall" id="chart-predictions" role="img" aria-label="Timeline of famous AGI predictions"></div>
+        <ul class="pred-list" id="pred-list"></ul>
+        <footer class="meta"></footer>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Feed and releases -->
+<section class="band" id="news" aria-labelledby="news-h">
+  <div class="wrap">
+    <h2 id="news-h">News and releases</h2>
+    <div class="grid news-grid">
+      <article class="card" data-dataset="feed" id="card-feed">
+        <h3>Breakthrough feed</h3>
+        <p class="explain">Popular AI stories on Hacker News and new posts from official lab blogs, checked every hour. Titles link to the original.</p>
+        <ol class="feed" id="feed"></ol>
+        <footer class="meta"></footer>
+      </article>
+      <div class="stack">
+        <article class="card" data-dataset="lab_releases" id="card-labs">
+          <h3>Latest model from each lab</h3>
+          <p class="explain">The newest model from each major lab in Epoch AI's records, and how long ago it came out. Each row says which list dated it.</p>
+          <ul class="labs" id="labs"></ul>
+          <footer class="meta"></footer>
+        </article>
+        <article class="card" data-dataset="arxiv" id="card-arxiv">
+          <h3>New AI papers</h3>
+          <p class="explain">Papers in arXiv's AI, machine learning and language categories, each counted once. arXiv announces new papers on weekday evenings, US time, so weekends add none.</p>
+          <div class="arxiv" id="arxiv"></div>
+          <div class="chart short" id="chart-arxiv" role="img" aria-label="Bar chart of AI papers announced per day"></div>
+          <footer class="meta"></footer>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Milestones -->
+<section class="band" id="milestones" aria-labelledby="milestones-h">
+  <div class="wrap">
+    <h2 id="milestones-h">Milestones</h2>
+    <article class="card" data-dataset="milestones" id="card-milestones">
+      <p class="explain">Turning points in AI, from Turing's 1950 paper to today. Select one to read more. New entries are proposed by a weekly bot and added only after a person approves them.</p>
+      <ol class="timeline" id="timeline"></ol>
+      <div class="milestone-detail" id="milestone-detail" aria-live="polite"></div>
+      <footer class="meta"></footer>
+    </article>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p><strong>Where the data comes from.</strong> Every number on this page comes from a published source and is linked on its card: METR (CC BY 4.0), Epoch AI (CC BY 4.0), Arena (CC BY 4.0), Metaculus, Hacker News, arXiv and official lab blogs. Data is fetched on a schedule and saved with the site; your browser only loads files from this site.</p>
+    <p><strong>Privacy.</strong> No cookies, no tracking, no ads. To highlight what is new since your last visit, this page stores a few numbers in your own browser; nothing is sent anywhere.</p>
+    <p class="small">Trend estimates are extrapolations, not measurements. Forecasts are community opinions, not facts. Thank you to arXiv for use of its open access interoperability.</p>
+  </div>
+</footer>
+</body>
+</html>
