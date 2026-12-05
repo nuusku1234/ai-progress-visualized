@@ -4,11 +4,17 @@
 //   milestones.json    from content/milestones.yaml (owner-editable)
 //   predictions.json   from content/predictions.yaml (owner-editable)
 //   meter.json         the playful "singularity meter"
+//   impact.json        estimated impact (automatic), scored items for the page (version 1.1, E6)
+//   impact_history.json  what the impact scores need to remember (news pool, final scores); not loaded by the page
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { parseArgs, readYaml, readJsonIfExists, normalizeUrl } from './lib/util.mjs';
 import { runDataset } from './lib/dataset.mjs';
 import { meterComponents, meterValue } from '../site/js/trends.js';
+import { scoreImpact } from './lib/impact.mjs';
+
+export const IMPACT_HISTORY_META = { dataset: 'impact_history', source: 'Computed from Epoch AI, METR, Hacker News and official lab blogs', sourceUrl: 'https://epoch.ai/data/ai-models', license: 'Titles and links only; Epoch AI data CC BY 4.0', staleAfterHours: 72 };
+const IMPACT_META = { dataset: 'impact', source: 'Computed from Epoch AI, METR, Hacker News and official lab blogs', sourceUrl: 'https://epoch.ai/data/ai-models', license: 'Titles and links only; Epoch AI data CC BY 4.0', staleAfterHours: 72 };
 
 const DAY = 86400000;
 
@@ -133,7 +139,7 @@ export async function derive(args, { log = console.log, now = new Date() } = {})
     }).map((p) => ({ ...p, measured: measured[p.id] || null }));
     if (!parts.length) throw new Error('no meter inputs yet');
     const missing = [];
-    if (agi === null) missing.push('Metaculus chance of weakly general AI before 2030 (needs the Metaculus token)');
+    if (agi === null) missing.push(`Metaculus chance of weakly general AI before 2030 (${forecasts?.status === 'needs-access' ? 'the Metaculus token works, but its account tier does not include community forecasts' : 'needs the Metaculus token'})`);
     return {
       ...inputStatus(metr, eci),
       dataAsOf: [metr?.dataAsOf, eci?.dataAsOf].filter(Boolean).sort().pop() || null,
@@ -144,6 +150,27 @@ export async function derive(args, { log = console.log, now = new Date() } = {})
         inputs: { horizonModel: metr?.data?.lastMeasured?.model, horizonDate: metr?.data?.lastMeasured?.date, eciModel: eci?.data?.top?.model, eciDate: eci?.data?.top?.date },
       },
     };
+  }, { log, now }));
+
+  // Estimated impact (automatic). Scores with whatever signal sources are available; items scored while a
+  // source is missing or not fresh say so, and none of them is made final until all sources are fresh.
+  const benchmarks = load(dir, 'epoch_benchmarks');
+  const prevHistory = load(dir, 'impact_history');
+  let impact = null;
+  try {
+    impact = scoreImpact({ hn, lab_posts: labPosts, epoch_compute: compute, epoch_eci: eci, epoch_benchmarks: benchmarks, metr_horizon: metr }, prevHistory?.data || null, { now });
+  } catch (e) {
+    impact = { error: e };
+  }
+  const fewer = impact.page ? [...impact.page.inputs.missing, ...impact.page.inputs.notFresh] : [];
+  const impactStatus = fewer.length ? { status: 'stale', note: `Scored with fewer signals: ${fewer.join(', ')} not available or not fresh. Affected items are marked; none becomes final until all sources are fresh.` } : { status: 'ok', note: '' };
+  results.push(await runDataset(dir, IMPACT_HISTORY_META, async () => {
+    if (impact.error) throw impact.error;
+    return { dataAsOf: now.toISOString().slice(0, 10), data: impact.history };
+  }, { log, now }));
+  results.push(await runDataset(dir, IMPACT_META, async () => {
+    if (impact.error) throw impact.error;
+    return { ...impactStatus, dataAsOf: impact.page.items.reduce((m, i) => (i.date > m ? i.date : m), '') || null, data: impact.page };
   }, { log, now }));
 
   return results;

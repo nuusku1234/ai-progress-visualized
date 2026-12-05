@@ -9,32 +9,58 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { ROOT, parseArgs, readYaml, readJsonIfExists, normalizeUrl } from './lib/util.mjs';
 import { CANDIDATES_DIR, candidatesFileYaml, taskList, lineTitle } from './lib/milestone-approval.mjs';
+import { IMPACT } from '../site/js/impact.js';
+// (version 1.1) Candidates now come from data/impact.json; feed.json and lab_releases.json are no longer read here.
 
 const DAY = 86400000;
 
-export function gatherCandidates({ feed, labReleases, existing, cfg, now }) {
-  const cutoff = now.getTime() - cfg.lookbackDays * DAY;
-  const known = new Set(existing.map((m) => normalizeUrl(m.url)));
-  const signal = new RegExp(`\\b(${cfg.signalWords.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})\\b`, 'i');
+/**
+ * Version 1.1 (E7): candidates come from the automatic impact scores (data/impact.json).
+ * A candidate qualifies when its score is at least 5 while provisional (dated in the last week), or at
+ * least 4 once final (made final in the last week, i.e. 90 days after the item's date). So an item can be
+ * proposed at most twice: when new, and again when final. At most cfg.maxCandidates, highest first.
+ */
+export function qualifies(item, cfg) {
+  return item.final ? item.score >= cfg.minFinalScore : item.score >= cfg.minProvisionalScore;
+}
+
+/**
+ * A final item counts only when it was made final at the usual time, about 90 days after its date. Items
+ * that were already old when first scored (the one-time backfill, or a model Epoch lists months late) are
+ * final at once and are not proposed, so the first run after the backfill does not propose a whole year.
+ */
+export function finalOnTime(item) {
+  if (!item.finalizedAt) return false;
+  return (Date.parse(item.finalizedAt) - Date.parse(item.date)) / DAY <= IMPACT.provisionalDays + FINAL_SLACK_DAYS;
+}
+const FINAL_SLACK_DAYS = 14;
+
+export function gatherCandidates({ impact, existing, cfg, now }) {
+  const cutoff = new Date(now.getTime() - cfg.lookbackDays * DAY).toISOString().slice(0, 10);
+  const known = new Set(existing.map((m) => normalizeUrl(m.url) + ' ' + String(m.title).toLowerCase()));
+  const knownUrls = new Set(existing.map((m) => normalizeUrl(m.url)));
   const out = [];
-  for (const lab of labReleases?.data?.labs || []) {
-    const m = lab.latestModel;
-    if (!m || Date.parse(m.date) < cutoff) continue;
-    out.push({ kind: 'release', title: `${lab.lab} releases ${m.model}`, url: m.datedByUrl, date: m.date, source: m.datedBy,
-      why: `New model from ${lab.lab}, dated ${m.date} by ${m.datedBy}.`, score: 1000 });
+  for (const it of impact?.data?.items || []) {
+    if (!qualifies(it, cfg)) continue;
+    const fresh = it.final ? (it.finalizedAt || '') >= cutoff && finalOnTime(it) : it.date >= cutoff;
+    if (!fresh) continue;
+    // Items without their own page link to Epoch's model list, so those are matched by title too.
+    if (/epoch\.ai\//.test(it.url) ? known.has(normalizeUrl(it.url) + ' ' + it.title.toLowerCase()) : knownUrls.has(normalizeUrl(it.url))) continue;
+    out.push({
+      kind: 'impact',
+      title: it.title,
+      url: it.url,
+      date: it.date,
+      source: it.org ? `${it.org}, impact score` : 'impact score',
+      lab: it.org || '',
+      model: it.model || '',
+      score: it.score,
+      final: it.final,
+      why: `Impact score ${it.score} of 7 (${it.final ? 'final' : 'provisional'}): ${it.parts.map((p) => `${p.label} (+${p.points})`).join('; ') || 'no signals beyond the base'}.`,
+      rank: it.score * 100 + (it.raw || 0),
+    });
   }
-  for (const it of feed?.data?.items || []) {
-    if (Date.parse(it.publishedAt) < cutoff || known.has(normalizeUrl(it.url))) continue;
-    if (it.kind === 'lab') {
-      const hit = it.title.match(signal);
-      out.push({ kind: 'lab-post', title: it.title, url: it.url, date: it.publishedAt.slice(0, 10), source: `${it.source} (official blog)`,
-        why: hit ? `Official ${it.source} post with the signal word "${hit[0]}".` : `Official ${it.source} post.`, score: hit ? 950 : 200 });
-    } else {
-      out.push({ kind: 'hn', title: it.title, url: it.url, date: it.publishedAt.slice(0, 10), source: `Hacker News (${it.points} points)`,
-        why: `Popular on Hacker News: ${it.points} points, ${it.comments} comments.`, score: Math.min(900, it.points) });
-    }
-  }
-  return out.sort((a, b) => b.score - a.score).slice(0, cfg.maxCandidates).map((c, i) => ({ ...c, n: i + 1 }));
+  return out.sort((a, b) => b.rank - a.rank).slice(0, cfg.maxCandidates).map((c, i) => ({ ...c, n: i + 1 }));
 }
 
 export function buildPrompt(cands, maxPicks) {
@@ -78,12 +104,12 @@ const STUB_REPLY = (cands) => JSON.stringify({ picks: cands.slice(0, 2).map((c) 
  * The pull-request description: a task list the owner edits (fix run 1, C4).
  * With model picks, their sentences are pre-filled on the "Sentence:" lines (still unticked: the owner decides).
  */
-export function prBody({ cands, picks, usedModel, modelError, today }) {
+export function prBody({ cands, picks, usedModel, modelError, today, siteTitle = '' }) {
   const sentences = Object.fromEntries((usedModel ? picks : []).map((p) => [p.n, p.sentence]));
   const lines = [
-    `Weekly milestone candidates, ${today}.`,
+    `Weekly milestone candidates${siteTitle ? ` for ${siteTitle}` : ''}, ${today}. Each was picked by its automatic impact score (at least 5 of 7 while provisional, at least 4 once final), highest first.`,
     '',
-    '**To approve (phone or computer):** edit this description. For each candidate worth keeping, open its link to check it, change `[ ]` to `[x]`, and if you like write one plain sentence after `Sentence:`. Save, then merge. A ticked candidate without a sentence uses its title. If nothing is ticked, nothing is added. If none qualify, close this pull request instead.',
+    '**To approve (phone or computer):** edit this description. For each candidate worth keeping, open its link to check it, change `[ ]` to `[x]`, and if you like write one plain sentence after `Sentence:`. Save, then merge. A ticked candidate without a sentence gets one made from its title (for example "Mistral releases Crash Dynamics."). If nothing is ticked, nothing is added. If none is worth keeping, close this pull request instead.',
     '',
     usedModel
       ? `_An AI model suggested sentences for ${picks.length} candidates, from the title only. Check them before ticking._`
@@ -95,7 +121,7 @@ export function prBody({ cands, picks, usedModel, modelError, today }) {
     '',
     '### Why each is a candidate',
     '',
-    ...cands.map((c) => `${c.n}. ${lineTitle(c.title)}: ${c.date}, ${c.source}. ${c.why}`),
+    ...cands.map((c) => `${c.n}. **Score ${c.score ?? '–'}** ${lineTitle(c.title)}: ${c.date}. ${c.why}`),
     '',
     '_Opened by the weekly milestone bot. It never merges; the owner decides. When you merge, only the ticked lines under "Candidates" are read._',
   ];
@@ -109,16 +135,16 @@ function git(...a) {
 async function main() {
   const args = parseArgs();
   const cfg = readYaml('config/milestone-bot.yaml');
-  const feed = readJsonIfExists(path.join(args.out, 'feed.json'));
-  const labReleases = readJsonIfExists(path.join(args.out, 'lab_releases.json'));
-  if (!feed && !labReleases) throw new Error(`No feed or lab release data in ${args.out}`);
+  const impact = readJsonIfExists(path.join(args.out, 'impact.json'));
+  if (!impact?.data) throw new Error(`No impact scores in ${args.out}`);
   const existing = readYaml('content/milestones.yaml').milestones;
-  // With fixtures, "this week" is the week before the newest fixture item.
-  const now = args.fixtures ? new Date(feed.data.items[0].publishedAt) : new Date();
+  const siteTitle = readYaml('config/site.yaml').title;
+  // With fixtures, "this week" is the week before the newest scored item.
+  const now = args.fixtures ? new Date(`${impact.data.items.reduce((m, i) => (i.date > m ? i.date : m), '')}T23:59:59Z`) : new Date();
   const today = new Date().toISOString().slice(0, 10);
-  const cands = gatherCandidates({ feed, labReleases, existing, cfg, now });
-  console.log(`Found ${cands.length} candidates.`);
-  if (!cands.length) return console.log('Nothing to propose this week.');
+  const cands = gatherCandidates({ impact, existing, cfg, now });
+  console.log(`Found ${cands.length} candidates (impact score at least ${cfg.minProvisionalScore} provisional or ${cfg.minFinalScore} final).`);
+  if (!cands.length) return console.log('No candidate qualifies this week: no pull request opened.');
 
   let picks = [];
   let usedModel = false;
@@ -142,7 +168,7 @@ async function main() {
   }
 
   const title = `Milestone candidates for the week of ${today}`;
-  const body = prBody({ cands, picks, usedModel, modelError, today });
+  const body = prBody({ cands, picks, usedModel, modelError, today, siteTitle });
   const candFile = `${CANDIDATES_DIR}/${today}.yaml`;
   const candYaml = candidatesFileYaml(cands, today);
 

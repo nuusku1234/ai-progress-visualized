@@ -1,0 +1,24 @@
+{
+  "_note": "SYNTHETIC inputs for the impact-score tests (version 1.1, E6). Shaped like the real data files; names are made up. Never shown on the page.",
+  "hn": { "status": "ok", "data": { "items": [
+    { "id": "hn-1", "title": "Model X 2 is out and it beats everything", "url": "https://news.test/x2", "discussionUrl": "https://news.ycombinator.com/item?id=1", "points": 1500, "publishedAt": "2026-06-02T10:00:00.000Z" },
+    { "id": "hn-2", "title": "AI startup CEO leaves after a board fight", "url": "https://news.test/drama", "discussionUrl": "https://news.ycombinator.com/item?id=2", "points": 4000, "publishedAt": "2026-06-03T10:00:00.000Z" },
+    { "id": "hn-3", "title": "Trying Zeta-9 for a week", "url": "https://news.test/zeta", "discussionUrl": "https://news.ycombinator.com/item?id=3", "points": 400, "publishedAt": "2026-06-05T10:00:00.000Z" }
+  ] } },
+  "lab_posts": { "status": "ok", "data": { "items": [
+    { "id": "lab-https://labx.test/model-x-2", "title": "Introducing Model X 2", "url": "https://labx.test/model-x-2", "source": "Lab X", "publishedAt": "2026-06-01T15:00:00.000Z" },
+    { "id": "lab-https://labx.test/office", "title": "Our new office in Paris", "url": "https://labx.test/office", "source": "Lab X", "publishedAt": "2026-06-04T15:00:00.000Z" }
+  ] } },
+  "epoch_compute": { "status": "ok", "data": { "recentModels": [
+    { "model": "Model X 2", "org": "Lab X", "date": "2026-06-01" },
+    { "model": "Zeta-9 Pro", "org": "Lab Z", "date": "2026-06-04" }
+  ] } },
+  "epoch_eci": { "status": "ok", "data": {
+    "models": [ { "model": "Model X 2", "org": "Lab X", "date": "2026-06-01", "value": 170 } ],
+    "records": [ { "model": "Model X 2", "org": "Lab X", "date": "2026-06-01", "value": 170 } ]
+  } },
+  "epoch_benchmarks": { "status": "ok", "data": { "benchmarks": [] } },
+  "metr_horizon": { "status": "ok", "data": { "models": [
+    { "id": "th2:x2", "name": "Model X 2", "date": "2026-06-01", "p50Minutes": 900, "isSota": true, "series": "th2" }
+  ] } }
+}

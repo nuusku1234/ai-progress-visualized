@@ -117,29 +117,42 @@ test('seed milestones and predictions: counts, fields, https sources', () => {
   }
 });
 
-test('milestone bot: candidates, strict model-reply parsing, task-list description in both modes', () => {
+test('milestone bot (v1.1): only high impact scores, at most 5, highest first, score shown', () => {
   const cfg = readYaml('config/milestone-bot.yaml');
+  assert.equal(cfg.maxCandidates, 5);
   const now = new Date('2026-12-04T12:00:00Z');
-  const feed = { data: { items: [
-    { kind: 'lab', title: 'Introducing Model X', url: 'https://lab.test/x', source: 'Lab', publishedAt: '2026-12-03T00:00:00.000Z' },
-    { kind: 'hn', title: 'Some story', url: 'https://news.test/s', source: 'Hacker News', points: 300, comments: 10, publishedAt: '2026-12-02T00:00:00.000Z' },
-    { kind: 'hn', title: 'Too old', url: 'https://news.test/o', source: 'Hacker News', points: 900, comments: 10, publishedAt: '2026-11-01T00:00:00.000Z' },
+  const item = (id, score, extra = {}) => ({ id, title: `Item ${id}`, url: `https://lab.test/${id}`, date: '2026-12-02', org: 'Lab', score, raw: score, final: false, parts: [{ label: 'signal', points: 1 }], ...extra });
+  const impact = { data: { items: [
+    item('a', 5), item('b', 6), item('c', 4), // provisional: only 5 and up qualify
+    item('d', 4, { final: true, date: '2026-09-01', finalizedAt: '2026-12-01' }), // final 4, made final this week
+    item('e', 5, { final: true, date: '2026-06-01', finalizedAt: '2026-09-01' }), // final long ago: not again
+    item('f', 5, { date: '2026-11-01' }), // provisional but older than a week
+    item('g', 5), item('h', 5), item('i', 5), item('j', 5), // more than 5 qualify
+    item('k', 7, { url: 'https://example.com/known' }), // already on the timeline
   ] } };
-  const cands = gatherCandidates({ feed, labReleases: null, existing: [], cfg, now });
-  assert.equal(cands.length, 2);
-  assert.equal(cands[0].title, 'Introducing Model X');
+  const cands = gatherCandidates({ impact, existing: [{ url: 'https://example.com/known', title: 'x' }], cfg, now });
+  assert.equal(cands.length, 5);
+  assert.equal(cands[0].title, 'Item b', 'highest score first');
+  assert.ok(cands.every((c) => (c.final ? c.score >= 4 : c.score >= 5)));
+  assert.ok(!cands.some((c) => ['Item c', 'Item e', 'Item f', 'Item k'].includes(c.title)));
+  const d = gatherCandidates({ impact: { data: { items: [impact.data.items[3]] } }, existing: [], cfg, now });
+  assert.equal(d[0].title, 'Item d', 'a final score of 4 made final this week qualifies');
+  assert.equal(gatherCandidates({ impact: { data: { items: [item('z', 4)] } }, existing: [], cfg, now }).length, 0, 'none qualify: no candidates (no pull request)');
+  const backfilled = item('y', 6, { final: true, date: '2026-02-01', finalizedAt: '2026-12-03' });
+  assert.equal(gatherCandidates({ impact: { data: { items: [backfilled] } }, existing: [], cfg, now }).length, 0, 'an item made final at once (backfill) is not proposed');
   const picks = parseModelReply('```json\n{"picks":[{"n":1,"title":"Model X","sentence":"Lab releases Model X.","why":"major release"},{"n":99,"sentence":"invented"}]}\n```', cands, 5);
   assert.equal(picks.length, 1, 'unknown candidate numbers are ignored');
   assert.throws(() => parseModelReply('OK', cands, 5), 'a non-JSON reply (as the retired endpoint gives) fails, so the bot falls back');
-  const plain = prBody({ cands, picks: [], usedModel: false, modelError: 'off', today: '2026-12-04' });
-  assert.match(plain, /^- \[ \] Introducing Model X — https:\/\/lab\.test\/x\n  Sentence:$/m);
-  assert.match(plain, /^- \[ \] Some story — https:\/\/news\.test\/s\n  Sentence:$/m);
-  // With model picks, the sentence is pre-filled but the box stays unticked: the owner decides.
+  const plain = prBody({ cands, picks: [], usedModel: false, modelError: 'off', today: '2026-12-04', siteTitle: 'AI Progress, Visualized' });
+  assert.match(plain, /^Weekly milestone candidates for AI Progress, Visualized, 2026-12-04\./);
+  assert.match(plain, /^- \[ \] Item b — https:\/\/lab\.test\/b\n  Sentence:$/m);
+  assert.match(plain, /^1\. \*\*Score 6\*\* Item b: 2026-12-02\. Impact score 6 of 7 \(provisional\)/m);
   const withModel = prBody({ cands, picks, usedModel: true, modelError: '', today: '2026-12-04' });
-  assert.match(withModel, /^- \[ \] Introducing Model X — https:\/\/lab\.test\/x\n  Sentence: Lab releases Model X\.$/m);
+  assert.match(withModel, /^- \[ \] Item b — https:\/\/lab\.test\/b\n  Sentence: Lab releases Model X\.$/m);
   // An untouched description adds nothing.
   const file = YAML.parse(candidatesFileYaml(cands, '2026-12-04'));
-  assert.equal(file.candidates.length, 2);
+  assert.equal(file.candidates.length, 5);
+  assert.equal(file.candidates[0].score, 6);
   assert.equal(parseApproval(plain, file.candidates).approved.length, 0);
 });
 

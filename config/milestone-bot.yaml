@@ -1,6 +1,10 @@
 # Weekly milestone bot. It never merges anything: it opens a pull request, and the owner merges it (or closes it).
 lookbackDays: 7
-maxCandidates: 15   # candidates listed in the pull request
+maxCandidates: 5    # candidates listed in the pull request, highest impact score first
+# Only items with a high automatic impact score are proposed (data/impact.json; formula in DECISIONS.md):
+minProvisionalScore: 5   # an item younger than 90 days (provisional score), dated in the last week
+minFinalScore: 4         # an item whose score became final (90 days after its date) in the last week
+# If none qualifies, no pull request is opened that week.
 maxPicks: 5         # milestones the AI may pick
 # AI summaries. The decided free option was GitHub Models through the Actions token, but GitHub retired
 # GitHub Models on July 30, 2026 (https://docs.github.com/en/github-models). Every other option needs an
@@ -11,5 +15,5 @@ model:
   enabled: false
   endpoint: https://models.github.ai/inference/chat/completions
   name: openai/gpt-4.1-mini
-# Words that make an official post more likely to be a real milestone (used to rank candidates).
+# Words that made an official post more likely to be a real milestone (version 1 ranking; not used since 1.1).
 signalWords: [introducing, launch, launches, released, release, announcing, new model, open-source, open weights, record, breakthrough, state-of-the-art, beats, solves, gold, first]

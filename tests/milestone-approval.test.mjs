@@ -4,7 +4,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import YAML from 'yaml';
-import { parseApproval, cleanTitle, titleAsSentence, lineTitle } from '../scripts/lib/milestone-approval.mjs';
+import { parseApproval, cleanTitle, titleAsSentence, lineTitle, fallbackSentence, labShort } from '../scripts/lib/milestone-approval.mjs';
 import { plan } from '../scripts/milestone-merge.mjs';
 
 const F = 'tests/fixtures/milestone-approval/';
@@ -34,9 +34,9 @@ test('two ticked: one with the owner\'s sentence, one using its cleaned-up title
     addedBy: 'owner, approved in pull request #12',
   });
   assert.equal(added[1].title, 'Introducing Mistral Crash Dynamics');
-  assert.equal(added[1].text, 'Introducing Mistral Crash Dynamics.');
+  assert.equal(added[1].text, 'Mistral releases Crash Dynamics.', 'opener dropped, lab named');
   assert.equal(added[1].date, '2026-12-03', 'date comes from the candidates file');
-  assert.match(added[1].addedBy, /sentence from the title/);
+  assert.match(added[1].addedBy, /sentence made from the title/);
   assert.equal(p.result.skipped.length, 0);
   // The rest of the file is untouched: the new text starts with the old text.
   assert.ok(p.newText.startsWith(milestonesText));
@@ -94,4 +94,16 @@ test('title clean-up', () => {
   assert.equal(cleanTitle('  "quoted title."  '), 'Quoted title');
   assert.equal(titleAsSentence('Did AI rediscover an attack?'), 'Did AI rediscover an attack?');
   assert.equal(lineTitle('A — B'), 'A - B', 'the separator never appears inside a title');
+});
+
+test('v1.1 fallback sentence: openers dropped, lab named, model items, plain titles kept', () => {
+  assert.equal(labShort('Mistral AI'), 'Mistral');
+  assert.equal(labShort('Google AI blog (official blog)'), 'Google');
+  assert.equal(labShort('OpenAI'), 'OpenAI');
+  assert.equal(fallbackSentence({ title: 'Introducing Mistral Crash Dynamics.', source: 'Mistral AI (official blog)' }), 'Mistral releases Crash Dynamics.');
+  assert.equal(fallbackSentence({ title: 'Announcing MedGemma 2: Our most capable open model', source: 'Google Research (official blog)' }), 'Google Research releases MedGemma 2.');
+  assert.equal(fallbackSentence({ title: 'GPT-6 Astra (OpenAI)', lab: 'OpenAI', model: 'GPT-6 Astra' }), 'OpenAI releases GPT-6 Astra.');
+  assert.equal(fallbackSentence({ title: 'Meet Gemini 4 Argon', lab: 'Google DeepMind', model: 'Gemini 4 Argon' }), 'Google DeepMind releases Gemini 4 Argon.');
+  assert.equal(fallbackSentence({ title: 'A model disproved a conjecture in geometry', source: 'Hacker News (900 points)' }), 'A model disproved a conjecture in geometry.');
+  assert.equal(fallbackSentence({ title: 'Introducing something', source: 'Hacker News (900 points)' }), 'Introducing something.', 'no lab known: title kept');
 });

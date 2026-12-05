@@ -39,11 +39,37 @@ export function titleAsSentence(t) {
   return /[.!?]$/.test(s) ? s : `${s}.`;
 }
 
+// Openers that announce rather than say what happened (version 1.1, E7).
+const OPENER = /^(introducing|announcing|presenting|unveiling|launching|meet|say hello to|welcome|new:|now available:|today,? we(?:'re| are) (?:introducing|releasing|launching|announcing))\s+/i;
+
+/** A lab's short name for a sentence: "Mistral AI" -> "Mistral", "Google AI blog" -> "Google", "OpenAI" stays. */
+export function labShort(lab) {
+  return String(lab || '').replace(/\s*\((official )?blog\)$/i, '').replace(/\s+(AI\s+)?blog$/i, '').replace(/^(.+\S)\s+AI$/, '$1').trim();
+}
+
+/**
+ * The sentence used when the owner ticks a candidate but writes none (version 1.1, E7): an opener such as
+ * "Introducing" is dropped and the lab is named, e.g. "Introducing Mistral Crash Dynamics." from
+ * Mistral AI -> "Mistral releases Crash Dynamics." A model item without a post -> "{Lab} releases {model}."
+ * Anything else falls back to the cleaned-up title.
+ */
+export function fallbackSentence(c) {
+  const lab = labShort(c.lab || (/\(official blog\)$/.test(c.source || '') ? c.source : ''));
+  if (c.model && lab && !OPENER.test(cleanTitle(c.title))) return `${lab} releases ${c.model}.`;
+  let t = cleanTitle(c.title);
+  if (!lab || !OPENER.test(t)) return titleAsSentence(t);
+  t = t.replace(OPENER, '').replace(/:\s.*$/, '').replace(/[.!?]+$/, '').trim(); // drop "Our most capable …" subtitles
+  const first = lab.split(' ')[0];
+  if (t.toLowerCase().startsWith(`${first.toLowerCase()} `) && t.split(' ').length > 2) t = t.slice(first.length + 1);
+  if (!t) return titleAsSentence(c.title);
+  return `${lab} releases ${t}.`;
+}
+
 export function candidatesFileYaml(cands, today) {
   const doc = {
     note: 'Written by the weekly milestone bot. Read by the "Add approved milestones" workflow when this pull request is merged, then removed. Do not edit.',
     created: today,
-    candidates: cands.map((c) => ({ n: c.n, title: lineTitle(c.title), url: c.url, date: String(c.date), source: c.source })),
+    candidates: cands.map((c) => ({ n: c.n, title: lineTitle(c.title), url: c.url, date: String(c.date), source: c.source, ...(c.lab ? { lab: c.lab } : {}), ...(c.model ? { model: c.model } : {}), ...(c.score ? { score: c.score } : {}) })),
   };
   return YAML.stringify(doc, { lineWidth: 0 });
 }
@@ -121,7 +147,7 @@ export function parseApproval(body, candidates, existing = []) {
     approved.push({
       candidate: match,
       title: title.length > 80 ? `${title.slice(0, 77).replace(/\s+\S*$/, '')}…` : title,
-      sentence: sentence ? (/[.!?]$/.test(sentence) ? sentence : `${sentence}.`) : titleAsSentence(it.title),
+      sentence: sentence ? (/[.!?]$/.test(sentence) ? sentence : `${sentence}.`) : fallbackSentence({ ...match, title: it.title }),
       usedTitle: !sentence,
     });
   }
@@ -140,7 +166,7 @@ export function milestonesAddition(approved, { today, prNumber }) {
     `    text: ${yamlStr(a.sentence)}`,
     `    url: ${a.candidate.url}`,
     `    checked: ${today}`,
-    `    addedBy: ${yamlStr(`owner, approved in pull request #${prNumber}${a.usedTitle ? ' (sentence from the title)' : ''}`)}`,
+    `    addedBy: ${yamlStr(`owner, approved in pull request #${prNumber}${a.usedTitle ? ' (sentence made from the title)' : ''}`)}`,
   ].join('\n')).join('\n') + '\n';
 }
 
@@ -149,7 +175,7 @@ export function resultComment(result) {
   const out = [];
   if (result.approved.length) {
     out.push(`Added ${result.approved.length} milestone${result.approved.length === 1 ? '' : 's'} to the timeline (it updates within about an hour):`, '');
-    for (const a of result.approved) out.push(`- **${a.title}** (${a.candidate.date}): ${a.sentence}${a.usedTitle ? ' _(no sentence was written, so the title was used)_' : ''}`);
+    for (const a of result.approved) out.push(`- **${a.title}** (${a.candidate.date}): ${a.sentence}${a.usedTitle ? ' _(no sentence was written, so one was made from the title)_' : ''}`);
   } else {
     out.push(result.skipped.length ? 'Nothing was added.' : 'Nothing was added: no candidate was ticked.');
   }
