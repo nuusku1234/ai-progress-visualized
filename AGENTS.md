@@ -8,17 +8,19 @@ paid APIs or trackers. Cost: €0/month.
 
 | Path | What it is |
 |---|---|
-| `site/` | The page: `index.html` (all visible text), `styles.css`, `js/` (app, formatting, trend math, ticker text, `speed.js` hero/ladder/projections, `impact.js` impact formula and rubric) |
+| `site/` | The page: `index.html` (all visible text), `styles.css`, `circuit.svg` (background), `js/` (app, formatting, trend math, ticker text, `speed.js` hero/ladder/projections/live counters/doubling picture, `impact.js` impact formula, real-advance rules and rubric) |
 | `scripts/sources/*.mjs` | One fetcher per source. Each exports `datasets`, `getRaw(args)`, `parse(raw)` |
 | `scripts/run-jobs.mjs` | Runs a group of fetchers (`hourly`, `daily`, `all`) then `derive.mjs` |
 | `scripts/derive.mjs` | Builds feed, lab releases, milestones, predictions, meter and the impact timeline (`scripts/lib/impact.mjs`) from other data files |
 | `scripts/impact-backfill.mjs` | One-time: fetches about 12 months of Hacker News and lab-feed news into `data/impact_history.json`, then derives |
 | `scripts/build.mjs` | Copies `site/` + `data/` + ECharts into `dist/` |
-| `scripts/milestone-bot.mjs` | Weekly: opens a pull request whose description is a task list of milestone candidates |
+| `scripts/milestone-bot.mjs` | Weekly: opens a pull request whose description is a task list of milestone candidates. Started by hand with "catchup" ticked: the one-time catch-up since July 2025 |
 | `scripts/milestone-merge.mjs` | On merge of that pull request: adds the ticked candidates to `content/milestones.yaml`, comments on the pull request |
 | `scripts/commit-data.sh` | Used by workflows: commit `data/` only if it changed, then push |
+| `scripts/publish.mjs` | `npm run publish`: the owner's way to send local commits to GitHub safely (merges the bot's data first) |
+| `scripts/word-count.mjs` | `npm run words`: visible words and writing rules |
 | `config/*.yaml` | Owner-editable settings: site title, forecast questions, labs, feed, benchmarks, bot |
-| `content/*.yaml` | Hand-checked lists: milestones, famous predictions (every entry has a source URL and date) |
+| `content/*.yaml` | Hand-checked lists: milestones, famous predictions, expert forecasts (every entry has a source URL and date) |
 | `schema/` | JSON Schemas every data file must pass |
 | `data/` | Fetched data (committed). Shared header: `dataset, source, sourceUrl, license, fetchedAt, dataAsOf, status, note, staleAfterHours, data` |
 | `tests/` | `node:test` unit tests; `tests/fixtures/` holds raw samples of every source |
@@ -33,10 +35,13 @@ npm run data:fixtures       # run every fetcher on saved samples into tmp/fixtur
 npm run data:all            # fetch every source live into data/
 npm run build               # build dist/ from data/
 npm run serve               # http://localhost:4173
-npm run bot:dry-run         # preview the milestone pull request (add --fixtures for offline)
+npm run bot:dry-run         # preview the milestone pull request (add --fixtures for offline; --catchup for the one-time catch-up)
 node scripts/milestone-merge.mjs --dry-run --body <description.md> --candidates <file.yaml>   # preview what merging adds
-npm run check:links         # check every link in content/ and config/labs.yaml
-npm run check:browser       # Playwright: console errors, screenshots, weight, hosts (--report-dir reports/v1.1)
+npm run check:links         # check every link in content/ and config/labs.yaml (--out file)
+npm run check:browser       # Playwright: console errors, screenshots, weight, hosts, CPU, background contrast (--report-dir reports/v1.2)
+npm run words               # visible word count and writing-rule check (titles <= 8 words, sentences <= 20, banned words)
+npm run publish             # owner: fetch, merge GitHub's main, settle data-only conflicts, test, build, push (--no-push to stop before pushing)
+node scripts/publish-drill.mjs   # test npm run publish on throwaway copies with a fake remote (never pushes)
 node scripts/impact-backfill.mjs [--fixtures --out dir]   # one-time impact backfill (already done 2026-12-05)
 ```
 
@@ -54,6 +59,6 @@ Any fetcher alone: `node scripts/sources/arxiv.mjs [--fixtures] [--out dir]`.
 - Only secret: optional `METACULUS_TOKEN` (GitHub Actions secret, read from env). Never in code, logs, data or the site.
 - A failing source keeps its last good data, gets status `stale`, and the workflow ends failed so GitHub emails the owner.
 - Exact dependency versions; few dependencies; nothing installed globally.
-- Plain words, American spelling, no hype.
+- Plain words, American spelling, no hype. On the page (version 1.2): card title at most 8 words, one sentence at most 20 words, details in a collapsed "How we know"; no FLOP, H100-equivalent, TH1.1/TH2, log, logarithmic, extrapolation, composite, benchmark, index, provisional or notable in visible text (`npm run words`).
 - Record every lasting choice in `DECISIONS.md` (dated, with reason). Keep `CONTINUATION_BRIEF.md` current.
 - Git: small local commits as `git -c user.name=Claude -c user.email=noreply@anthropic.com commit`. Never force, reset, clean, rebase, stash or gc. Do not push.

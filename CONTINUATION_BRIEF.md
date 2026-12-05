@@ -1,5 +1,16 @@
 # Continuation brief
 
+## 2026-12-05, version 1.2 ("visual first, few words")
+
+- Prompt: `docs/prompts/V1_2_PROMPT.md`. Report: `reports/v1.2/report.md`. Started from `main` at `4fcff48` (fast-forward pull from `origin`); 7+ local commits as "Claude", **nothing pushed**. The owner sends them with `npm run publish`.
+- **Page order now:** hero → "Right now, as you read" (live counters + meter) → big curves (doubling picture, METR chart with staircase, compute, chips) → ability (capabilities score, hardest tests, Arena) → impact → what's next → news, experts, labs, arXiv → milestones → footer. Every card: short title, one sentence, "How we know" (`<details class="how">`). Keep to the writing rules (AGENTS.md); check with `npm run words` (1,006 visible words now, 3,926 before).
+- **Impact:** only real advances are drawn (`classifyItem` in `site/js/impact.js`; rules in decision 58). Finals were re-scored once by `upgradeFinal` (idempotent). Known weak spots (report section 5): topic words let some lab posts in that are not results (a data release, a tool post); a few real results from personal blogs stay at 2; "Qwen 4" news is not matched to Qwen4-Max.
+- **Live counters:** rates in `site/js/speed.js`, tests in `tests/live.test.mjs`. If METR publishes a new measurement, the countdown and doubling picture re-anchor on it automatically.
+- **Catch-up milestones (F7):** not run on GitHub yet. Owner: Actions → "Weekly milestone candidates" → Run workflow → tick catchup. Preview: `node scripts/milestone-bot.mjs --dry-run --catchup`.
+- **Publish helper:** `npm run publish`; drill `node scripts/publish-drill.mjs` (5 cases, never pushes). Never run the push yourself.
+- `npm test`: 67 pass (53 before). Browser check: `node scripts/browser-check.mjs --drill-dist tmp/v12-dist-drill --report-dir reports/v1.2` (drill data: copy `data/` to `tmp/drill-data`, run `node scripts/run-jobs.mjs hourly --fixtures --break arxiv --out tmp/drill-data`, build with `--data tmp/drill-data --out tmp/v12-dist-drill`). Link check: `npm run check:links -- --out reports/v1.2/link-check.md` (Metaculus answers scripts with 403; known).
+- New gotchas: `npm run check:links` writes `reports/v1/link-check.md` unless `--out` is given. The untracked file `dfds` in the folder looks like saved `git status` output, not part of the project; left alone and not committed.
+
 ## 2026-12-05, version 1.1 ("make the speed graspable")
 
 - Prompt: `docs/prompts/V1_1_PROMPT.md`. Report: `reports/v1.1/report.md`. Still local on `main`, no remote, nothing pushed.

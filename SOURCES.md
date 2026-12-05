@@ -28,6 +28,7 @@ User-Agent for all requests: `ai-progress-visualized/1.1 (static open-source das
 | arXiv API | https://export.arxiv.org/api/query?search_query=…&max_results=1 | N3 papers this week | As above | Continuous | Hourly, 1 request 3.5 s after the RSS | ok (after fix: `max_results=0` returns HTTP 500) |
 | Hand-checked: milestones | 24 URLs in `content/milestones.yaml` (Wikipedia, arXiv, lab pages, nobelprize.org, METR) | N4 timeline | Links only, own-words sentences | Weekly bot proposes additions | Link check (`npm run check:links`) | all opened and checked 2026-12-04 |
 | Hand-checked: famous predictions | 12 URLs in `content/predictions.yaml` | F4 predictions | Links only, own-words summaries | By hand | Link check | all opened and checked 2026-12-04 |
+| Hand-checked: expert forecasts (version 1.2) | 5 URLs in `content/experts.yaml`: ai-2027.com, leap.forecastingresearch.org, metaculus.com/questions/5121, aiimpacts.org (ESPAI 2024 paper PDF), 80000hours.org | F5 "What the experts expect" card | Links only, own-words sentences | By hand (owner-editable) | Link check | all opened and checked 2026-12-05; Metaculus answers scripts with HTTP 403 (Cloudflare), the question is confirmed through the Metaculus API |
 
 ## Lab pages without a feed (link only, nothing fetched)
 
@@ -47,6 +48,10 @@ Their models still appear in N2 through Epoch's lists.
 | Epoch AI's METR mirror (`metr_time_horizons_external.csv` in Epoch's benchmark zip) | Same Time Horizon 1.1 data as METR's YAML (newest model dated 2026-04-07); no TH2 values. Checked 2026-12-04 (fix run 1). |
 | Epoch's SWE-bench Verified data | Last evaluation April 2026. |
 | Anthropic, Meta, xAI, DeepSeek RSS | No working feed (404 or HTML). No scraping. |
+| Epoch AI GATE model (expert forecasts, version 1.2) | Epoch says the model's outputs are not its own forecasts. Checked 2026-12-05. |
+| Epoch AI trends pages (expert forecasts, version 1.2) | The same Epoch data this page already charts. |
+| METR time-horizons page (expert forecasts, version 1.2) | Says it is no longer actively updated; its data is already on the page. |
+| Epoch AI company data (lab revenue counter, version 1.2) | Not fetched; would be a new source. On the later list. |
 
 ## Free-tier limits that matter
 
