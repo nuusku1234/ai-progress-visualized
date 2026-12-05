@@ -301,11 +301,12 @@ try {
     try {
       const { ctx, page, errors } = await openPage(browser, 'http://localhost:4181/', { width: 1440, height: 900 });
       const badge = await page.locator('#card-arxiv .badge.stale').count();
-      const tickerStale = await page.locator('#counters .stale, #counters .badge.stale').count();
+      const counterStale = await page.locator('#counters .stale, #counters .badge.stale').count();
       await page.locator('#card-arxiv').scrollIntoViewIfNeeded();
       await page.locator('#card-arxiv').screenshot({ path: path.join(OUT, 'stale-state.png') });
-      report.drill = { arxivStaleBadge: badge, tickerStaleMarks: tickerStale, consoleErrors: errors };
+      report.drill = { arxivStaleBadge: badge, counterStaleMarks: counterStale, consoleErrors: errors };
       if (!badge) problems.push('drill: arXiv card shows no stale badge');
+      if (!counterStale) problems.push('drill: the papers counter shows no stale badge');
       if (errors.length) problems.push(`drill: console errors: ${errors.join(' | ')}`);
       await ctx.close();
     } finally { s2.kill(); }

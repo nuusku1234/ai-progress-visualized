@@ -246,9 +246,11 @@ function renderHero(D) {
 }
 
 // ---------------------------------------------------------------- F1: live counters
-function counterCard({ id, value, label, tag, howHtml, extra = '' }) {
-  return `<article class="card counter" id="counter-${id}"><p class="c-value mono" aria-live="off">${esc(value)}</p>${extra}
-    <p class="c-label">${esc(label)}</p><p class="c-tag">${esc(tag)}</p>
+function counterCard({ id, value, label, tag, howHtml, extra = '', ds = null }) {
+  // A counter whose source failed or is late keeps running on the last good data, marked Stale.
+  const stale = ds && isStale(ds) ? ` <span class="badge stale" title="${esc(ds.status === 'stale' || ds.status === 'error' ? ds.note || 'Last update failed' : 'Older than expected')}. Running on the last good data.">Stale</span>` : '';
+  return `<article class="card counter${stale ? ' is-stale' : ''}" id="counter-${id}"><p class="c-value mono" aria-live="off">${esc(value)}</p>${extra}
+    <p class="c-label">${esc(label)}</p><p class="c-tag">${esc(tag)}${stale}</p>
     <details class="how"><summary>How we know</summary><div class="how-body">${howHtml}</div></details></article>`;
 }
 const pad = (n) => String(n).padStart(2, '0');
@@ -265,24 +267,24 @@ function renderCounters(D) {
   const chipHow = chips ? `<p>Rate: ${fmtInt(chips.sold)} chips sold in the four quarters from ${esc(fmtDate(chips.from))} to ${esc(fmtDate(chips.to))}, all chip makers. That is ${fmtInt(chips.perYear)} a year, or ${chips.perSecond.toFixed(2)} a second.</p>
     <p>Chips are counted by computing power in units of one Nvidia H100 ("H100-equivalents"): a newer, faster chip counts as more than one. Sales are not the same as chips switched on.</p><p>The counter grows at that steady rate; it is not a live feed of sales. Source: ${capSrc}.</p>` : '';
   if (chips) {
-    cards.push(counterCard({ id: 'chips-open', value: '0', label: 'AI chips sold since you opened this page', tag: "at last year's pace", howHtml: chipHow }));
-    cards.push(counterCard({ id: 'chips-today', value: '0', label: 'AI chips sold so far today', tag: "at last year's pace", howHtml: `<p>Counted from midnight UTC.</p>${chipHow}` }));
+    cards.push(counterCard({ id: 'chips-open', value: '0', label: 'AI chips sold since you opened this page', tag: "at last year's pace", howHtml: chipHow, ds: D.epoch_capacity }));
+    cards.push(counterCard({ id: 'chips-today', value: '0', label: 'AI chips sold so far today', tag: "at last year's pace", howHtml: `<p>Counted from midnight UTC.</p>${chipHow}`, ds: D.epoch_capacity }));
   }
   if (papers) {
-    cards.push(counterCard({ id: 'papers', value: '0', label: 'New AI research papers so far today', tag: "at last week's pace",
+    cards.push(counterCard({ id: 'papers', value: '0', label: 'New AI research papers so far today', tag: "at last week's pace", ds: D.arxiv,
       extra: '<span class="c-bar" aria-hidden="true"><span class="c-bar-fill"></span></span>',
       howHtml: `<p>Rate: ${fmtInt(papers.count)} papers submitted to arXiv's AI, machine learning and language categories from ${esc(fmtDate(papers.from))} to ${esc(fmtDate(papers.to))}: about ${fmtInt(papers.perDay)} a day, one every ${(86400 / papers.perDay / 60).toFixed(1)} minutes. Counted from midnight UTC. The bar fills until the next paper at that pace.</p>
         <p>The counter runs at that average pace; arXiv itself announces papers in batches on weekday evenings, US time. Source: <a href="${esc(D.arxiv.sourceUrl)}" rel="noopener">arXiv</a>.</p>` }));
   }
   if (doubling) {
     const range = metrDoublingRange(D.metr_horizon.data.fit);
-    cards.push(counterCard({ id: 'doubling', value: clock(doubling.msLeft), label: "Until AI's work length doubles again", tag: 'if this pace continues',
+    cards.push(counterCard({ id: 'doubling', value: clock(doubling.msLeft), label: "Until AI's work length doubles again", tag: 'if this pace continues', ds: D.metr_horizon,
       howHtml: `<p>Last measured: AI agents finish, half the time, tasks that take a skilled person ${esc(plainMinutes(doubling.last.value))} (${esc(doubling.last.model)}, released ${esc(fmtDate(doubling.last.date))}; METR, ${esc(doubling.last.series)} tasks).</p>
         <p>METR's trend doubles that length every ${Math.round(doubling.doublingDays)} days${range ? ` (95% range ${Math.round(range.low)} to ${Math.round(range.high)} days)` : ''}. Counting whole doublings from that measurement, the next one falls on <span data-fill="doubling-date">${esc(fmtDate(new Date(doubling.at).toISOString()))}</span>, at about <span data-fill="doubling-len">${esc(plainMinutes(doubling.minutes))}</span>. When it passes, the countdown rolls to the next one.</p>
         <p>This is the trend continued, not a measurement. Source: <a href="${esc(D.metr_horizon.data.series.find((s) => s.id === D.metr_horizon.data.primarySeries)?.url || D.metr_horizon.sourceUrl)}" rel="noopener">METR</a>.</p>` }));
   }
   if (model) {
-    cards.push(counterCard({ id: 'model', value: clock(opened - model.atMs), label: 'Since the newest model from a top AI lab', tag: `${model.model} (${model.lab})`,
+    cards.push(counterCard({ id: 'model', value: clock(opened - model.atMs), label: 'Since the newest model from a top AI lab', tag: `${model.model} (${model.lab})`, ds: D.lab_releases,
       howHtml: `<p>${esc(model.model)} from ${esc(model.lab)}, dated ${esc(fmtDate(model.date))} by <a href="${esc(model.datedByUrl)}" rel="noopener">${esc(model.datedBy)}</a>. Only the date is known, so the clock counts from midnight UTC that day. Labs: the ${(D.lab_releases.data.labs || []).length} in "Newest model from each lab" below.</p>` }));
   }
   // The singularity meter stays (a toy).
@@ -294,7 +296,7 @@ function renderCounters(D) {
       const when = p.measured ? `<br><span class="small">${esc(p.measured.model)}, ${esc(fmtDate(p.measured.date))}${age > MAX_TICKING_AGE_DAYS ? `, over ${MAX_TICKING_AGE_DAYS} days ago` : ''}</span>` : '';
       return `<tr><td>${esc(p.label)}${when}</td><td class="num">${esc(input)}</td><td class="num">${p.score.toFixed(1)}</td></tr>`;
     }).join('');
-    cards.push(counterCard({ id: 'meter', value: `${m.value.toFixed(1)} / 100`, label: 'How close to the singularity? Just for fun', tag: 'a toy, not a forecast',
+    cards.push(counterCard({ id: 'meter', value: `${m.value.toFixed(1)} / 100`, label: 'How close to the singularity? Just for fun', tag: 'a toy, not a forecast', ds: D.meter,
       extra: `<span class="gauge" aria-hidden="true"><span class="gauge-fill" style="transform:scaleX(${(m.value / 100).toFixed(3)})"></span></span>`,
       howHtml: `<p><strong>This is a toy, not a forecast.</strong> It squeezes a few real measurements onto one 0–100 scale. The ends of the scale are arbitrary, so 100 does not mean "singularity reached". Every part uses the last real measurement, never a trend estimate.</p>
         <table class="mini"><thead><tr><th>Part</th><th class="num">Measured</th><th class="num">Score</th></tr></thead><tbody>${rows}</tbody>
