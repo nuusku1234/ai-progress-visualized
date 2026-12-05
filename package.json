@@ -18,7 +18,9 @@
     "serve": "node scripts/serve.mjs 4173 dist",
     "bot:dry-run": "node scripts/milestone-bot.mjs --dry-run",
     "check:links": "node scripts/check-links.mjs",
-    "check:browser": "node scripts/browser-check.mjs"
+    "check:browser": "node scripts/browser-check.mjs",
+    "words": "node scripts/word-count.mjs",
+    "publish": "node scripts/publish.mjs"
   },
   "dependencies": {
     "ajv": "8.20.0",

@@ -2,6 +2,7 @@
 // Copies site/, the chart library and the data files; fills in the title from config/site.yaml.
 import fs from 'node:fs';
 import path from 'node:path';
+import { createRequire } from 'node:module';
 import { ROOT, readYaml } from './lib/util.mjs';
 import { validateDataset } from './lib/dataset.mjs';
 
@@ -35,7 +36,9 @@ fs.writeFileSync(indexPath, fs.readFileSync(indexPath, 'utf8').replaceAll('{{TIT
 // Chart library (Apache-2.0): ship its license and notice with it.
 const vendor = path.join(outDir, 'vendor');
 fs.mkdirSync(vendor, { recursive: true });
-const ec = path.join(ROOT, 'node_modules', 'echarts');
+// Found the way Node finds packages, so a copy of the project inside another folder still builds.
+let ec = path.dirname(createRequire(import.meta.url).resolve('echarts'));
+while (path.basename(ec) !== 'echarts' && path.dirname(ec) !== ec) ec = path.dirname(ec);
 fs.copyFileSync(path.join(ec, 'dist', 'echarts.common.min.js'), path.join(vendor, 'echarts.common.min.js'));
 for (const f of ['LICENSE', 'NOTICE']) if (fs.existsSync(path.join(ec, f))) fs.copyFileSync(path.join(ec, f), path.join(vendor, `echarts-${f}.txt`));
 
