@@ -4,10 +4,10 @@
  "sourceUrl": "https://www.metaculus.com/",
  "license": "Metaculus terms of use (see SOURCES.md)",
  "staleAfterHours": 6,
- "fetchedAt": "2026-12-04T18:20:38.850Z",
+ "fetchedAt": "2026-12-05T08:14:02.492Z",
  "dataAsOf": null,
- "status": "needs-token",
- "note": "Needs a Metaculus API token (METACULUS_TOKEN). Without it Metaculus shows no forecast numbers.",
+ "status": "needs-access",
+ "note": "The Metaculus token works, but its account tier does not include community forecasts (Metaculus hides them by default). Access must be granted by Metaculus.",
  "data": {
   "platform": "Metaculus",
   "questions": [
@@ -15,58 +15,131 @@
     "id": 3479,
     "label": "When will weakly general AI arrive?",
     "kind": "date",
-    "url": "https://www.metaculus.com/questions/3479/"
+    "url": "https://www.metaculus.com/questions/3479/",
+    "state": "open",
+    "closes": "2200-01-01"
    },
    {
     "id": 5121,
     "label": "When will general AI (a stronger test) arrive?",
     "kind": "date",
-    "url": "https://www.metaculus.com/questions/5121/"
+    "url": "https://www.metaculus.com/questions/5121/",
+    "state": "open",
+    "closes": "2080-01-01"
    },
    {
     "id": 384,
     "label": "Human-machine intelligence parity before 2040?",
     "kind": "binary",
-    "url": "https://www.metaculus.com/questions/384/"
+    "url": "https://www.metaculus.com/questions/384/",
+    "state": "open",
+    "closes": "2035-01-01"
    },
    {
     "id": 3648,
     "label": "Will an AI pass the Kurzweil-Kapor Turing test bet before 2030?",
     "kind": "binary",
-    "url": "https://www.metaculus.com/questions/3648/"
+    "url": "https://www.metaculus.com/questions/3648/",
+    "state": "open",
+    "closes": "2029-12-31"
    },
    {
     "id": 11861,
     "label": "When will an AI first pass a long, informed, adversarial Turing test?",
     "kind": "date",
-    "url": "https://www.metaculus.com/questions/11861/"
+    "url": "https://www.metaculus.com/questions/11861/",
+    "state": "open",
+    "closes": "2060-01-01"
    },
    {
     "id": 9062,
     "label": "Months from weak AGI to the first superintelligence",
     "kind": "numeric",
-    "url": "https://www.metaculus.com/questions/9062/"
+    "url": "https://www.metaculus.com/questions/9062/",
+    "state": "open",
+    "closes": "2150-01-01"
    },
    {
     "id": 45465,
     "label": "Open-weights model with \"Mythos-level\" cyber skills before July 2027?",
     "kind": "binary",
-    "url": "https://www.metaculus.com/questions/45465/"
+    "url": "https://www.metaculus.com/questions/45465/",
+    "state": "open",
+    "closes": "2027-06-30"
    },
    {
     "id": 46082,
     "label": "Will Safe Superintelligence (SSI) release a model in 2026?",
     "kind": "binary",
-    "url": "https://www.metaculus.com/questions/46082/"
+    "url": "https://www.metaculus.com/questions/46082/",
+    "state": "open",
+    "closes": "2026-12-31"
    },
    {
     "id": 19356,
     "label": "When will AI push world output growth above 30% a year?",
     "kind": "date",
-    "url": "https://www.metaculus.com/questions/19356/"
+    "url": "https://www.metaculus.com/questions/19356/",
+    "state": "open",
+    "closes": "2050-01-01"
    }
   ],
-  "skipped": [],
+  "skipped": [
+   {
+    "id": 3479,
+    "label": "When will weakly general AI arrive?",
+    "url": "https://www.metaculus.com/questions/3479/",
+    "reason": "no community forecast visible (the account tier hides it)"
+   },
+   {
+    "id": 5121,
+    "label": "When will general AI (a stronger test) arrive?",
+    "url": "https://www.metaculus.com/questions/5121/",
+    "reason": "no community forecast visible (the account tier hides it)"
+   },
+   {
+    "id": 384,
+    "label": "Human-machine intelligence parity before 2040?",
+    "url": "https://www.metaculus.com/questions/384/",
+    "reason": "no community forecast visible (the account tier hides it)"
+   },
+   {
+    "id": 3648,
+    "label": "Will an AI pass the Kurzweil-Kapor Turing test bet before 2030?",
+    "url": "https://www.metaculus.com/questions/3648/",
+    "reason": "no community forecast visible (the account tier hides it)"
+   },
+   {
+    "id": 11861,
+    "label": "When will an AI first pass a long, informed, adversarial Turing test?",
+    "url": "https://www.metaculus.com/questions/11861/",
+    "reason": "no community forecast visible (the account tier hides it)"
+   },
+   {
+    "id": 9062,
+    "label": "Months from weak AGI to the first superintelligence",
+    "url": "https://www.metaculus.com/questions/9062/",
+    "reason": "no community forecast visible (the account tier hides it)"
+   },
+   {
+    "id": 45465,
+    "label": "Open-weights model with \"Mythos-level\" cyber skills before July 2027?",
+    "url": "https://www.metaculus.com/questions/45465/",
+    "reason": "no community forecast visible (the account tier hides it)"
+   },
+   {
+    "id": 46082,
+    "label": "Will Safe Superintelligence (SSI) release a model in 2026?",
+    "url": "https://www.metaculus.com/questions/46082/",
+    "reason": "no community forecast visible (the account tier hides it)"
+   },
+   {
+    "id": 19356,
+    "label": "When will AI push world output growth above 30% a year?",
+    "url": "https://www.metaculus.com/questions/19356/",
+    "reason": "no community forecast visible (the account tier hides it)"
+   }
+  ],
   "history": {}
  }
 }

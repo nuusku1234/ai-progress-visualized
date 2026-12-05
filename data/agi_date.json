@@ -4,10 +4,10 @@
  "sourceUrl": "https://www.metaculus.com/questions/3479/",
  "license": "Metaculus terms of use (see SOURCES.md)",
  "staleAfterHours": 30,
- "fetchedAt": "2026-12-04T18:20:38.850Z",
+ "fetchedAt": "2026-12-05T08:14:02.492Z",
  "dataAsOf": null,
- "status": "needs-token",
- "note": "Needs a Metaculus API token (METACULUS_TOKEN). Without it Metaculus shows no forecast numbers.",
+ "status": "needs-access",
+ "note": "The Metaculus token works, but its account tier does not include community forecasts (Metaculus hides them by default). Access must be granted by Metaculus.",
  "data": {
   "questions": [
    {

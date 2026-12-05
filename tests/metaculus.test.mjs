@@ -3,7 +3,7 @@
 // are only used in this test and never shown on the page.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import mc, { scale, unscale, cdfAt, parseQuestion, agiHistory } from '../scripts/sources/metaculus.mjs';
+import mc, { scale, unscale, cdfAt, parseQuestion, agiHistory, NO_CP, questionState } from '../scripts/sources/metaculus.mjs';
 import { readFixture } from '../scripts/lib/util.mjs';
 
 const NOW = new Date('2026-12-04T12:00:00Z');
@@ -21,7 +21,7 @@ test('without a token: needs-token state, questions listed, no numbers', async (
 test('the real no-token sample has no forecast numbers (why the token is needed)', () => {
   const post = readFixture('metaculus/post_3479_no_token.json', 'json');
   assert.equal(post.question.aggregations.recency_weighted.latest, null);
-  assert.equal(parseQuestion({ id: 3479, label: 'x', kind: 'date' }, post, NOW, null).skipped, 'no community forecast visible (token may lack access)');
+  assert.equal(parseQuestion({ id: 3479, label: 'x', kind: 'date' }, post, NOW, null).skipped, NO_CP);
 });
 
 test('scale and unscale are inverse, for linear and log date scales', () => {
@@ -82,4 +82,19 @@ test('AGI history: one point per month', () => {
   const series = agiHistory(synthetic('date', h, null));
   assert.equal(series.length, 2);
   assert.equal(series[0].median, '2031-06-01');
+});
+
+test('v1.1 E9: a working token on the default "Restricted" tier gives needs-access, not a failure', async () => {
+  // A real answer fetched with this project's token on 2026-12-05 (account fields removed).
+  const post = readFixture('metaculus/post_46082_restricted_token.json', 'json');
+  assert.equal(post.question.aggregations.recency_weighted.latest, null, 'the gateway hides the community forecast');
+  assert.deepEqual(questionState(post), { state: 'open', closes: '2026-12-31' });
+  const raw = await mc.getRaw({ fixtures: false, out: 'tmp/test-none' }, {});
+  const posts = Object.fromEntries(raw.cfg.questions.map((q) => [q.id, post]));
+  const r = mc.parse({ ...raw, token: true, posts, errors: [] }, { now: NOW });
+  assert.equal(r.forecasts.status, 'needs-access');
+  assert.equal(r.agi_date.status, 'needs-access');
+  assert.ok(r.forecasts.data.questions.every((q) => q.value === undefined && q.state === 'open'));
+  // A real failure still fails: every request failed.
+  assert.throws(() => mc.parse({ ...raw, token: true, posts: {}, errors: ['x'] }, { now: NOW }));
 });

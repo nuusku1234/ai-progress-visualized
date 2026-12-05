@@ -1,5 +1,8 @@
 // Metaculus community forecasts. Needs the optional METACULUS_TOKEN (a GitHub Actions secret).
 // Without it, both datasets are written with status "needs-token" and no numbers.
+// With a token whose account tier hides community forecasts (Metaculus' default "Restricted" tier sets
+// every aggregation to null; see https://www.metaculus.com/api/), both are written with status
+// "needs-access": not a failure, so the hourly job does not email the owner every hour.
 // The token is read from the environment only and is never logged or written anywhere.
 import path from 'node:path';
 import { httpGet, readFixture, readYaml, readJsonIfExists, sleep } from '../lib/util.mjs';
@@ -63,6 +66,16 @@ export function cdfAt(cdf, x) {
   return cdf[i] + (cdf[i + 1] - cdf[i]) * (pos - i);
 }
 
+export const NO_CP = 'no community forecast visible (the account tier hides it)';
+
+/** Open / closed / resolved, and the scheduled close date, as Metaculus reports them (always returned). */
+export function questionState(post) {
+  if (!post) return { state: 'unknown' };
+  const q = post.question || {};
+  const state = post.resolved ? 'resolved' : q.status || post.status || 'unknown';
+  return { state, closes: (q.scheduled_close_time || post.scheduled_close_time || '').slice(0, 10) || null };
+}
+
 const agg = (q) => q?.aggregations?.recency_weighted || null;
 const center = (e) => (e ? (Array.isArray(e.centers) ? e.centers[0] : Array.isArray(e.means) ? e.means[0] : null) : null);
 const toIso = (t) => (typeof t === 'number' ? new Date(t * 1000).toISOString() : t ? new Date(t).toISOString() : null);
@@ -102,7 +115,7 @@ export function parseQuestion(q, post, now, ourHistory) {
   const a = agg(question);
   const latest = a?.latest;
   const x = center(latest);
-  if (x === null) return { ...base, skipped: 'no community forecast visible (token may lack access)' };
+  if (x === null) return { ...base, skipped: NO_CP };
   const value = displayValue(q.kind, x, question.scaling);
   // 7-day change: from Metaculus' own history when given, else from our stored daily snapshots.
   const weekAgoSec = now.getTime() / 1000 - 7 * 86400;
@@ -181,6 +194,17 @@ export function parse(raw, { now = new Date() } = {}) {
     const r = parseQuestion(q, post, now, prevHist[q.id]);
     if (r.skipped) skipped.push({ id: q.id, label: q.label, url: r.url, reason: r.skipped });
     else questions.push(r);
+  }
+  // Every question was fetched, none failed, and all came back without a community forecast: the account's
+  // API tier hides them (checked live 2026-12-05). Show the questions and why, without failing the job.
+  const tierHidden = skipped.filter((x) => x.reason === NO_CP);
+  if (!questions.length && tierHidden.length && !skipped.some((x) => x.reason === 'request failed')) {
+    const note = 'The Metaculus token works, but its account tier does not include community forecasts (Metaculus hides them by default). Access must be granted by Metaculus.';
+    const listed = cfg.questions.map((q) => ({ id: q.id, label: q.label, kind: q.kind, url: `${SITE}${q.id}/`, ...questionState(raw.posts[q.id]) }));
+    return {
+      forecasts: { status: 'needs-access', note, dataAsOf: null, data: { platform: cfg.platform, questions: listed, skipped, history: prevHist } },
+      agi_date: { status: 'needs-access', note, dataAsOf: null, data: { questions: agiQs.map((q) => ({ id: q.id, label: q.label, url: `${SITE}${q.id}/`, series: [] })) } },
+    };
   }
   if (!questions.length) throw new Error(`No usable Metaculus questions (${skipped.map((s) => `${s.id}: ${s.reason}`).join('; ')})`);
   // Our own daily snapshot per question, for 7-day changes when Metaculus gives no history.
