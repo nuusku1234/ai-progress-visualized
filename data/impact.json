@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-05T21:06:27.219Z",
+ "fetchedAt": "2026-12-05T21:10:42.073Z",
  "dataAsOf": "2026-12-05",
  "status": "ok",
  "note": "",
@@ -3696,7 +3696,7 @@
     "category": "research",
     "rule": "Research result: the title states one (\"disproved\"), from a lab",
     "score": 3,
-    "raw": 3.23,
+    "raw": 3.24,
     "final": false,
     "parts": [
      {
@@ -3704,8 +3704,8 @@
       "points": 2
      },
      {
-      "label": "248 points on Hacker News",
-      "points": 0.23
+      "label": "251 points on Hacker News",
+      "points": 0.24
      }
     ],
     "firstScore": 1,

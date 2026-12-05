@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-05T18:49:21.248Z",
+ "fetchedAt": "2026-12-05T21:10:33.159Z",
  "dataAsOf": "2026-12-05T17:22:31.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 67,
+  "checked": 64,
   "items": [
    {
     "id": "hn-50762585",
@@ -18,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50762585",
     "source": "Hacker News",
     "site": "an.dywa.ng",
-    "points": 970,
-    "comments": 654,
+    "points": 975,
+    "comments": 658,
     "publishedAt": "2026-12-04T16:00:11.000Z"
    },
    {
@@ -29,8 +29,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50754860",
     "source": "Hacker News",
     "site": "drawsolve.com",
-    "points": 861,
-    "comments": 478,
+    "points": 865,
+    "comments": 480,
     "publishedAt": "2026-12-04T00:55:48.000Z"
    },
    {
@@ -40,8 +40,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50768834",
     "source": "Hacker News",
     "site": "echo.ls",
-    "points": 782,
-    "comments": 396,
+    "points": 788,
+    "comments": 406,
     "publishedAt": "2026-12-05T00:32:42.000Z"
    },
    {
@@ -51,8 +51,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50757517",
     "source": "Hacker News",
     "site": "noemamag.com",
-    "points": 659,
-    "comments": 444,
+    "points": 673,
+    "comments": 458,
     "publishedAt": "2026-12-04T07:24:44.000Z"
    },
    {
@@ -63,19 +63,19 @@
     "source": "Hacker News",
     "site": "reddit.com",
     "points": 610,
-    "comments": 344,
+    "comments": 347,
     "publishedAt": "2026-12-04T13:35:38.000Z"
    },
    {
-    "id": "hn-50751970",
-    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50751970",
+    "id": "hn-50775641",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
     "source": "Hacker News",
-    "site": "axel-labs.com",
-    "points": 404,
-    "comments": 106,
-    "publishedAt": "2026-12-03T20:30:54.000Z"
+    "site": "anthropic.com",
+    "points": 573,
+    "comments": 471,
+    "publishedAt": "2026-12-05T17:22:31.000Z"
    },
    {
     "id": "hn-50764475",
@@ -84,7 +84,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50764475",
     "source": "Hacker News",
     "site": "spectrum.ieee.org",
-    "points": 395,
+    "points": 398,
     "comments": 234,
     "publishedAt": "2026-12-04T18:03:19.000Z"
    },
@@ -95,8 +95,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50756365",
     "source": "Hacker News",
     "site": "futurism.com",
-    "points": 365,
-    "comments": 341,
+    "points": 367,
+    "comments": 345,
     "publishedAt": "2026-12-04T04:14:12.000Z"
    },
    {
@@ -107,19 +107,8 @@
     "source": "Hacker News",
     "site": "theguardian.com",
     "points": 267,
-    "comments": 150,
+    "comments": 151,
     "publishedAt": "2026-12-04T13:52:04.000Z"
-   },
-   {
-    "id": "hn-50752383",
-    "title": "Redmond WA Police secretly implemented AI mass surveillance",
-    "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50752383",
-    "source": "Hacker News",
-    "site": "eastsidewatch.com",
-    "points": 263,
-    "comments": 242,
-    "publishedAt": "2026-12-03T20:58:47.000Z"
    },
    {
     "id": "hn-50769342",
@@ -128,20 +117,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50769342",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 248,
-    "comments": 154,
+    "points": 251,
+    "comments": 155,
     "publishedAt": "2026-12-05T01:56:13.000Z"
-   },
-   {
-    "id": "hn-50775641",
-    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
-    "source": "Hacker News",
-    "site": "anthropic.com",
-    "points": 241,
-    "comments": 194,
-    "publishedAt": "2026-12-05T17:22:31.000Z"
    },
    {
     "id": "hn-50767519",
@@ -155,13 +133,24 @@
     "publishedAt": "2026-12-04T22:01:24.000Z"
    },
    {
+    "id": "hn-50774578",
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "url": "https://mistral.ai/products/vibe/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
+    "source": "Hacker News",
+    "site": "mistral.ai",
+    "points": 224,
+    "comments": 79,
+    "publishedAt": "2026-12-05T15:38:36.000Z"
+   },
+   {
     "id": "hn-50754549",
     "title": "Personal Finance in Claude",
     "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
     "discussionUrl": "https://news.ycombinator.com/item?id=50754549",
     "source": "Hacker News",
     "site": "claude.com",
-    "points": 212,
+    "points": 213,
     "comments": 211,
     "publishedAt": "2026-12-04T00:23:05.000Z"
    },
@@ -172,8 +161,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50767641",
     "source": "Hacker News",
     "site": "wsj.com",
-    "points": 210,
-    "comments": 177,
+    "points": 211,
+    "comments": 179,
     "publishedAt": "2026-12-04T22:12:40.000Z"
    },
    {
@@ -183,8 +172,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773686",
     "source": "Hacker News",
     "site": "reddit.com",
-    "points": 146,
-    "comments": 72,
+    "points": 151,
+    "comments": 75,
     "publishedAt": "2026-12-05T14:04:26.000Z"
    },
    {
@@ -194,20 +183,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50765708",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 125,
-    "comments": 50,
+    "points": 126,
+    "comments": 52,
     "publishedAt": "2026-12-04T19:33:25.000Z"
-   },
-   {
-    "id": "hn-50774578",
-    "title": "Mistral Vibe: The coding agent for chonky codebases",
-    "url": "https://mistral.ai/products/vibe/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
-    "source": "Hacker News",
-    "site": "mistral.ai",
-    "points": 124,
-    "comments": 45,
-    "publishedAt": "2026-12-05T15:38:36.000Z"
    }
   ]
  }
