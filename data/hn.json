@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-05T08:14:26.667Z",
+ "fetchedAt": "2026-12-05T12:36:50.159Z",
  "dataAsOf": "2026-12-05T01:56:13.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 72,
+  "checked": 78,
   "items": [
    {
     "id": "hn-50762585",
@@ -18,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50762585",
     "source": "Hacker News",
     "site": "an.dywa.ng",
-    "points": 869,
-    "comments": 599,
+    "points": 922,
+    "comments": 630,
     "publishedAt": "2026-12-04T16:00:11.000Z"
    },
    {
@@ -29,9 +29,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50754860",
     "source": "Hacker News",
     "site": "drawsolve.com",
-    "points": 850,
-    "comments": 466,
+    "points": 853,
+    "comments": 470,
     "publishedAt": "2026-12-04T00:55:48.000Z"
+   },
+   {
+    "id": "hn-50768834",
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "url": "https://echo.ls/dots-cwc/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50768834",
+    "source": "Hacker News",
+    "site": "echo.ls",
+    "points": 654,
+    "comments": 318,
+    "publishedAt": "2026-12-05T00:32:42.000Z"
    },
    {
     "id": "hn-50760520",
@@ -40,8 +51,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50760520",
     "source": "Hacker News",
     "site": "reddit.com",
-    "points": 590,
-    "comments": 329,
+    "points": 604,
+    "comments": 338,
     "publishedAt": "2026-12-04T13:35:38.000Z"
    },
    {
@@ -51,31 +62,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50757517",
     "source": "Hacker News",
     "site": "noemamag.com",
-    "points": 564,
-    "comments": 383,
+    "points": 603,
+    "comments": 407,
     "publishedAt": "2026-12-04T07:24:44.000Z"
-   },
-   {
-    "id": "hn-50742477",
-    "title": "A fictional, and simplified, account of an AI-enabled attack",
-    "url": "https://ai-killchain.airwars.org",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50742477",
-    "source": "Hacker News",
-    "site": "ai-killchain.airwars.org",
-    "points": 546,
-    "comments": 456,
-    "publishedAt": "2026-12-03T08:18:38.000Z"
-   },
-   {
-    "id": "hn-50768834",
-    "title": "My OpenAI Dot made a discovery without me asking",
-    "url": "https://echo.ls/dots-cwc/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50768834",
-    "source": "Hacker News",
-    "site": "echo.ls",
-    "points": 509,
-    "comments": 212,
-    "publishedAt": "2026-12-05T00:32:42.000Z"
    },
    {
     "id": "hn-50751970",
@@ -89,26 +78,26 @@
     "publishedAt": "2026-12-03T20:30:54.000Z"
    },
    {
-    "id": "hn-50756365",
-    "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-    "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50756365",
-    "source": "Hacker News",
-    "site": "futurism.com",
-    "points": 362,
-    "comments": 337,
-    "publishedAt": "2026-12-04T04:14:12.000Z"
-   },
-   {
     "id": "hn-50764475",
     "title": "Claude still falls for old jailbreak exploits",
     "url": "https://spectrum.ieee.org/anthropic-ipo-security",
     "discussionUrl": "https://news.ycombinator.com/item?id=50764475",
     "source": "Hacker News",
     "site": "spectrum.ieee.org",
-    "points": 348,
-    "comments": 203,
+    "points": 373,
+    "comments": 221,
     "publishedAt": "2026-12-04T18:03:19.000Z"
+   },
+   {
+    "id": "hn-50756365",
+    "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+    "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50756365",
+    "source": "Hacker News",
+    "site": "futurism.com",
+    "points": 364,
+    "comments": 337,
+    "publishedAt": "2026-12-04T04:14:12.000Z"
    },
    {
     "id": "hn-50752383",
@@ -128,7 +117,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50760716",
     "source": "Hacker News",
     "site": "theguardian.com",
-    "points": 259,
+    "points": 263,
     "comments": 148,
     "publishedAt": "2026-12-04T13:52:04.000Z"
    },
@@ -139,31 +128,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50745210",
     "source": "Hacker News",
     "site": "ruxytrace.com",
-    "points": 248,
-    "comments": 128,
+    "points": 251,
+    "comments": 129,
     "publishedAt": "2026-12-03T13:20:42.000Z"
-   },
-   {
-    "id": "hn-50754549",
-    "title": "Personal Finance in Claude",
-    "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50754549",
-    "source": "Hacker News",
-    "site": "claude.com",
-    "points": 211,
-    "comments": 208,
-    "publishedAt": "2026-12-04T00:23:05.000Z"
-   },
-   {
-    "id": "hn-50767641",
-    "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-    "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50767641",
-    "source": "Hacker News",
-    "site": "wsj.com",
-    "points": 184,
-    "comments": 134,
-    "publishedAt": "2026-12-04T22:12:40.000Z"
    },
    {
     "id": "hn-50769342",
@@ -172,20 +139,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50769342",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 179,
-    "comments": 104,
+    "points": 215,
+    "comments": 136,
     "publishedAt": "2026-12-05T01:56:13.000Z"
    },
    {
-    "id": "hn-50745806",
-    "title": "Mistral Crash Dynamics, aka Crashtral",
-    "url": "https://mistral.ai/news/mistral-crash-dynamics/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50745806",
+    "id": "hn-50754549",
+    "title": "Personal Finance in Claude",
+    "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50754549",
     "source": "Hacker News",
-    "site": "mistral.ai",
-    "points": 175,
-    "comments": 17,
-    "publishedAt": "2026-12-03T14:02:25.000Z"
+    "site": "claude.com",
+    "points": 212,
+    "comments": 208,
+    "publishedAt": "2026-12-04T00:23:05.000Z"
    },
    {
     "id": "hn-50767519",
@@ -194,9 +161,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50767519",
     "source": "Hacker News",
     "site": "newscientist.com",
-    "points": 173,
-    "comments": 25,
+    "points": 206,
+    "comments": 40,
     "publishedAt": "2026-12-04T22:01:24.000Z"
+   },
+   {
+    "id": "hn-50767641",
+    "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+    "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50767641",
+    "source": "Hacker News",
+    "site": "wsj.com",
+    "points": 200,
+    "comments": 155,
+    "publishedAt": "2026-12-04T22:12:40.000Z"
+   },
+   {
+    "id": "hn-50745806",
+    "title": "Mistral Crash Dynamics, aka Crashtral",
+    "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50745806",
+    "source": "Hacker News",
+    "site": "mistral.ai",
+    "points": 176,
+    "comments": 17,
+    "publishedAt": "2026-12-03T14:02:25.000Z"
    },
    {
     "id": "hn-50765708",
@@ -205,8 +194,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50765708",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 118,
-    "comments": 45,
+    "points": 121,
+    "comments": 48,
     "publishedAt": "2026-12-04T19:33:25.000Z"
    },
    {
@@ -216,8 +205,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50749819",
     "source": "Hacker News",
     "site": "finance.yahoo.com",
-    "points": 116,
-    "comments": 102,
+    "points": 117,
+    "comments": 103,
     "publishedAt": "2026-12-03T17:59:50.000Z"
    }
   ]

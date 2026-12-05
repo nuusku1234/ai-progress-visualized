@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-05T08:51:49.405Z",
+ "fetchedAt": "2026-12-05T12:36:58.194Z",
  "dataAsOf": "2026-12-04",
  "status": "ok",
  "note": "",
@@ -9185,7 +9185,7 @@
       "points": 0.5
      },
      {
-      "label": "175 points on Hacker News",
+      "label": "176 points on Hacker News",
       "points": 0.14
      }
     ],
@@ -9204,7 +9204,7 @@
     "final": false,
     "parts": [
      {
-      "label": "850 points on Hacker News",
+      "label": "853 points on Hacker News",
       "points": 0.55
      }
     ],
@@ -9219,12 +9219,12 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50762585",
     "org": "",
     "score": 2,
-    "raw": 1.56,
+    "raw": 1.57,
     "final": false,
     "parts": [
      {
-      "label": "879 points on Hacker News",
-      "points": 0.56
+      "label": "922 points on Hacker News",
+      "points": 0.57
      }
     ],
     "firstScore": 2,

@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-05T08:46:43.965Z",
+ "fetchedAt": "2026-12-05T12:36:58.194Z",
  "dataAsOf": "2026-12-05",
  "status": "ok",
  "note": "",
@@ -10240,7 +10240,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50745210",
     "source": "Hacker News",
     "date": "2026-12-03T13:20:42.000Z",
-    "points": 249
+    "points": 251
    },
    {
     "id": "lab-https://openai.com/business/customer-stories/intuit",
@@ -10266,7 +10266,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50745806",
     "source": "Hacker News",
     "date": "2026-12-03T14:02:25.000Z",
-    "points": 175
+    "points": 176
    },
    {
     "id": "lab-https://huggingface.co/blog/allenai/molmo3",
@@ -10300,7 +10300,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50749819",
     "source": "Hacker News",
     "date": "2026-12-03T17:59:50.000Z",
-    "points": 116
+    "points": 117
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
@@ -10354,7 +10354,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50754549",
     "source": "Hacker News",
     "date": "2026-12-04T00:23:05.000Z",
-    "points": 211
+    "points": 212
    },
    {
     "id": "hn-50754860",
@@ -10364,7 +10364,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50754860",
     "source": "Hacker News",
     "date": "2026-12-04T00:55:48.000Z",
-    "points": 850
+    "points": 853
    },
    {
     "id": "hn-50756365",
@@ -10374,7 +10374,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50756365",
     "source": "Hacker News",
     "date": "2026-12-04T04:14:12.000Z",
-    "points": 362
+    "points": 364
    },
    {
     "id": "hn-50757517",
@@ -10384,7 +10384,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50757517",
     "source": "Hacker News",
     "date": "2026-12-04T07:24:44.000Z",
-    "points": 569
+    "points": 603
    },
    {
     "id": "hn-50760520",
@@ -10394,7 +10394,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50760520",
     "source": "Hacker News",
     "date": "2026-12-04T13:35:38.000Z",
-    "points": 595
+    "points": 604
    },
    {
     "id": "hn-50760716",
@@ -10404,7 +10404,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50760716",
     "source": "Hacker News",
     "date": "2026-12-04T13:52:04.000Z",
-    "points": 259
+    "points": 263
    },
    {
     "id": "lab-https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
@@ -10430,7 +10430,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50762585",
     "source": "Hacker News",
     "date": "2026-12-04T16:00:11.000Z",
-    "points": 879
+    "points": 922
    },
    {
     "id": "lab-https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
@@ -10448,7 +10448,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50764475",
     "source": "Hacker News",
     "date": "2026-12-04T18:03:19.000Z",
-    "points": 350
+    "points": 373
    },
    {
     "id": "hn-50765708",
@@ -10458,7 +10458,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50765708",
     "source": "Hacker News",
     "date": "2026-12-04T19:33:25.000Z",
-    "points": 119
+    "points": 121
    },
    {
     "id": "hn-50767519",
@@ -10468,7 +10468,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50767519",
     "source": "Hacker News",
     "date": "2026-12-04T22:01:24.000Z",
-    "points": 180
+    "points": 206
    },
    {
     "id": "hn-50767641",
@@ -10478,7 +10478,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50767641",
     "source": "Hacker News",
     "date": "2026-12-04T22:12:40.000Z",
-    "points": 187
+    "points": 200
    },
    {
     "id": "hn-50768834",
@@ -10488,7 +10488,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50768834",
     "source": "Hacker News",
     "date": "2026-12-05T00:32:42.000Z",
-    "points": 534
+    "points": 654
    },
    {
     "id": "hn-50769342",
@@ -10498,7 +10498,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50769342",
     "source": "Hacker News",
     "date": "2026-12-05T01:56:13.000Z",
-    "points": 184
+    "points": 215
    }
   ],
   "finals": [
