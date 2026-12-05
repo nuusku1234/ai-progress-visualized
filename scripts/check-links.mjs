@@ -1,4 +1,4 @@
-// Checks every link in content/milestones.yaml, content/predictions.yaml and config/labs.yaml.
+// Checks every link in content/milestones.yaml, content/predictions.yaml, content/experts.yaml and config/labs.yaml.
 // Prints a table and writes it to reports/v1/link-check.md. Exit code 1 if any link fails.
 // Usage: node scripts/check-links.mjs [--out file]
 import fs from 'node:fs';
@@ -11,6 +11,7 @@ const outFile = outArg > 0 ? process.argv[outArg + 1] : path.join(ROOT, 'reports
 const links = [];
 for (const m of readYaml('content/milestones.yaml').milestones) links.push({ list: 'milestone', label: `${m.date} ${m.title}`, url: m.url });
 for (const p of readYaml('content/predictions.yaml').predictions) links.push({ list: 'prediction', label: `${p.person} (${p.saidYear})`, url: p.url });
+for (const x of readYaml('content/experts.yaml').experts) links.push({ list: 'expert forecast', label: x.name, url: x.url });
 const labs = readYaml('config/labs.yaml');
 for (const l of [...labs.labs, ...(labs.extraFeeds || [])]) {
   if (l.site) links.push({ list: 'lab page', label: l.name, url: l.site });

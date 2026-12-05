@@ -15,7 +15,7 @@
 //     scored again when a feed still lists the post); everything older than RETAIN_DAYS is dropped.
 import { createHash } from 'node:crypto';
 import { normalizeUrl } from './util.mjs';
-import { IMPACT, scoreSignals } from '../../site/js/impact.js';
+import { IMPACT, scoreSignals, classifyItem, researchPoints } from '../../site/js/impact.js';
 
 const DAY = 86400000;
 export const RETAIN_DAYS = 400; // a little over the 12 months shown
@@ -192,7 +192,10 @@ function describe(it, now) {
   if (hn.length) sources.push('hn');
   const m = it.model;
   if (m && (m.notable || m.eciListed || m.eciRecord || m.benchListed || m.benchmarkRecords.size || m.metrMeasured)) sources.push('records');
+  const lead0 = lab[0] || hn[0] || null;
+  const cls = classifyItem({ kind: m ? 'model' : 'news', title: m ? m.model : lead0.title, url: lead0?.url || '', labPost: lead0?.kind === 'lab', hnPoints: hn[0]?.points || 0, nowYear: Number(String(lead0?.date || now.toISOString()).slice(0, 4)) });
   const signals = {
+    research: cls.category === 'research' ? { primary: cls.primary } : null,
     metrRecord: !!m?.metrRecord,
     eciRecord: !!m?.eciRecord,
     benchmarkRecords: m ? [...m.benchmarkRecords].sort() : [],
@@ -212,6 +215,8 @@ function describe(it, now) {
     org: m ? m.org : lead.kind === 'lab' ? lead.source : '',
     discussionUrl: hn[0]?.discussionUrl || null,
     newsIds: it.news.map((n) => n.id),
+    category: cls.category,
+    rule: cls.rule,
     signals,
     age: ageDays(date, now),
   };
@@ -225,7 +230,7 @@ function describe(it, now) {
 export function scoreImpact(D, prev, { now = new Date(), backfill = null } = {}) {
   const from = new Date(now.getTime() - RETAIN_DAYS * DAY).toISOString().slice(0, 10);
   const inputs = inputState(D);
-  const finals = new Map((prev?.finals || []).filter((f) => f.date >= from).map((f) => [f.id, f]));
+  const finals = new Map((prev?.finals || []).filter((f) => f.date >= from).map((f) => [f.id, upgradeFinal(f, now)]));
   const score1 = {}; // date -> short keys of final items that scored 1
   for (const [d, ks] of Object.entries(prev?.finalScore1 || {})) if (d >= from) score1[d] = [...ks];
   const done1 = new Set(Object.values(score1).flat());
@@ -260,18 +265,48 @@ export function scoreImpact(D, prev, { now = new Date(), backfill = null } = {})
 
   const showFrom = new Date(now.getTime() - SHOW_DAYS * DAY).toISOString().slice(0, 10);
   const all = [...finalList, ...out].filter((i) => i.date >= showFrom);
-  const drawn = all.filter((i) => i.score >= SHOW_MIN_SCORE).sort((a, b) => (a.date < b.date ? -1 : 1));
+  // Version 1.2 (F2): only real advances (new models, records, research results) reach the page.
+  const real = all.filter((i) => i.category === 'model' || i.category === 'research');
+  const drawn = real.filter((i) => i.score >= SHOW_MIN_SCORE).sort((a, b) => (a.date < b.date ? -1 : 1));
   const counts = {};
-  for (const i of all) counts[i.score] = (counts[i.score] || 0) + 1;
-  for (const [d, ks] of Object.entries(score1)) if (d >= showFrom) counts[1] = (counts[1] || 0) + ks.length;
+  for (const i of real) counts[i.score] = (counts[i.score] || 0) + 1;
+  const excluded = {};
+  for (const i of all) if (!real.includes(i)) excluded[i.category || 'other'] = (excluded[i.category || 'other'] || 0) + 1;
+  let minor = 0; // final items that scored 1, kept only as keys (not classified)
+  for (const [d, ks] of Object.entries(score1)) if (d >= showFrom) minor += ks.length;
+  // Every news item still in the pool, with the score and class of the item it belongs to (for the news feed).
+  const newsIndex = {};
+  for (const i of [...finalList, ...out]) for (const id of i.newsIds || []) newsIndex[id] = { score: i.score, category: i.category, rule: i.rule, item: pageTitle(i).title };
   const page = {
-    items: drawn.map((i) => ({ id: i.id, date: i.date, ...pageTitle(i), url: i.url, discussionUrl: i.discussionUrl, org: i.org, ...(i.model ? { model: i.model } : {}), ...(i.finalizedAt ? { finalizedAt: i.finalizedAt } : {}), score: i.score, raw: i.raw, final: i.final, parts: i.parts, firstScore: i.firstScore, day30Score: i.day30Score, ...(i.missing?.length ? { missing: i.missing } : {}) })),
+    items: drawn.map((i) => ({ id: i.id, date: i.date, ...pageTitle(i), url: i.url, discussionUrl: i.discussionUrl, org: i.org, ...(i.model ? { model: i.model } : {}), ...(i.finalizedAt ? { finalizedAt: i.finalizedAt } : {}), category: i.category, rule: i.rule, score: i.score, raw: i.raw, final: i.final, parts: i.parts, firstScore: i.firstScore, day30Score: i.day30Score, ...(i.rescoredIn ? { rescoredIn: i.rescoredIn } : {}), ...(i.missing?.length ? { missing: i.missing } : {}) })),
     counts,
+    excluded,
+    minor,
     showFrom,
     inputs,
     backfill: history.backfill,
   };
-  return { history, page };
+  return { history, page, newsIndex };
+}
+
+/**
+ * Version 1.2 (F2): final items scored before the "real advance" rules get their class, and a research result
+ * gets the research part it would have today. The score changes once (marked rescoredIn: '1.2'); later runs
+ * find the class already set and change nothing, so this is safe to run on any copy of the history.
+ */
+export function upgradeFinal(f, now = new Date()) {
+  if (f.category) return f;
+  const isModel = String(f.id).startsWith('model:') || f.kind === 'model';
+  const hnPart = (f.parts || []).find((p) => / points on Hacker News$/.test(p.label));
+  const hnPoints = hnPart ? Number(hnPart.label.match(/^(\d+)/)?.[1] || 0) : 0;
+  const cls = classifyItem({ kind: isModel ? 'model' : 'news', title: isModel ? f.model || f.title : f.title, url: f.url, labPost: !isModel && !!f.org, hnPoints, nowYear: Number(String(f.date).slice(0, 4)) });
+  const out = { ...f, category: cls.category, rule: cls.rule };
+  if (cls.category !== 'research' || (f.parts || []).some((p) => /^Research result/.test(p.label))) return out;
+  const recordsPts = (f.parts || []).find((p) => /^New record/.test(p.label))?.points || 0;
+  const part = researchPoints({ primary: cls.primary }, recordsPts);
+  if (!part) return out;
+  const raw = Math.round((f.raw + part.points) * 100) / 100;
+  return { ...out, parts: [...f.parts.slice(0, recordsPts ? 1 : 0), part, ...f.parts.slice(recordsPts ? 1 : 0)], raw, score: Math.max(IMPACT.min, Math.min(IMPACT.max, Math.round(raw))), scoreBefore: f.score, rescoredIn: '1.2' };
 }
 
 /**

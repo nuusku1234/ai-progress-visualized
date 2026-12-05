@@ -29,7 +29,12 @@ function inputStatus(...files) {
 
 const titleKey = (t) => String(t).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().slice(0, 70);
 
-export function buildFeed(hn, labPosts, cfg, now = new Date()) {
+/**
+ * Version 1.2 (F6): each item carries the impact score and class of the impact item it belongs to
+ * (newsIndex from scoreImpact), and the list is sorted by that score, then by recency. The page shows the
+ * top items that are real advances first and the rest behind "Show all news".
+ */
+export function buildFeed(hn, labPosts, cfg, now = new Date(), newsIndex = {}) {
   const labCutoff = now.getTime() - cfg.labPosts.lookbackDays * DAY;
   const perLab = {};
   const labs = (labPosts?.data?.items || [])
@@ -49,8 +54,12 @@ export function buildFeed(hn, labPosts, cfg, now = new Date()) {
     seenTitle.add(t);
     out.push(it);
   }
-  out.sort((a, b) => (a.publishedAt < b.publishedAt ? 1 : -1));
-  return out.slice(0, cfg.maxItems);
+  const withImpact = out.map((it) => {
+    const x = newsIndex[it.id];
+    return { ...it, impact: x ? { score: x.score, real: x.category === 'model' || x.category === 'research', rule: x.rule } : { score: 1, real: false, rule: 'Not scored yet' } };
+  });
+  withImpact.sort((a, b) => b.impact.score - a.impact.score || (a.publishedAt < b.publishedAt ? 1 : -1));
+  return withImpact.slice(0, cfg.maxItems);
 }
 
 export function buildLabReleases(labsCfg, eci, compute, labPosts, now = new Date()) {
@@ -94,15 +103,28 @@ export async function derive(args, { log = console.log, now = new Date() } = {})
   const compute = load(dir, 'epoch_compute');
   const metr = load(dir, 'metr_horizon');
   const forecasts = load(dir, 'forecasts');
+  const benchmarks = load(dir, 'epoch_benchmarks');
   const feedCfg = readYaml('config/feed.yaml');
   const labsCfg = readYaml('config/labs.yaml');
   const results = [];
 
+  // Estimated impact (automatic). Scores with whatever signal sources are available; items scored while a
+  // source is missing or not fresh say so, and none of them is made final until all sources are fresh.
+  const prevHistory = load(dir, 'impact_history');
+  let impact = null;
+  try {
+    impact = scoreImpact({ hn, lab_posts: labPosts, epoch_compute: compute, epoch_eci: eci, epoch_benchmarks: benchmarks, metr_horizon: metr }, prevHistory?.data || null, { now });
+  } catch (e) {
+    impact = { error: e };
+  }
+  const fewer = impact.page ? [...impact.page.inputs.missing, ...impact.page.inputs.notFresh] : [];
+  const impactStatus = fewer.length ? { status: 'stale', note: `Scored with fewer signals: ${fewer.join(', ')} not available or not fresh. Affected items are marked; none becomes final until all sources are fresh.` } : { status: 'ok', note: '' };
   results.push(await runDataset(dir, { dataset: 'feed', source: 'Hacker News and official lab blogs', sourceUrl: 'https://news.ycombinator.com/', staleAfterHours: 4 }, async () => {
     if (!hn && !labPosts) throw new Error('no feed inputs yet');
-    const items = buildFeed(hn, labPosts, feedCfg, now);
-    return { ...inputStatus(hn, labPosts), dataAsOf: items[0]?.publishedAt || null, data: { items } };
+    const items = buildFeed(hn, labPosts, feedCfg, now, impact.newsIndex || {});
+    return { ...inputStatus(hn, labPosts), dataAsOf: items.reduce((m, i) => (i.publishedAt > m ? i.publishedAt : m), '') || null, data: { items } };
   }, { log, now }));
+
 
   results.push(await runDataset(dir, { dataset: 'lab_releases', source: 'Epoch AI model data and official lab blogs', sourceUrl: 'https://epoch.ai/data/ai-models', license: 'CC BY 4.0 (Epoch AI)', staleAfterHours: 72 }, async () => {
     if (!eci && !compute) throw new Error('no Epoch model data yet');
@@ -123,6 +145,13 @@ export async function derive(args, { log = console.log, now = new Date() } = {})
     validateEntries(p.predictions, ['person', 'saidYear', 'predicts', 'targetYear', 'url'], 'prediction');
     const items = p.predictions.map((e) => ({ ...e, saidYear: Number(e.saidYear), targetYear: Number(e.targetYear) })).sort((a, b) => a.targetYear - b.targetYear);
     return { dataAsOf: String(Math.max(...items.map((i) => i.saidYear))), data: { items } };
+  }, { log, now }));
+
+  results.push(await runDataset(dir, { dataset: 'experts', source: 'Hand-checked list (content/experts.yaml)', sourceUrl: 'https://80000hours.org/2025/03/when-do-experts-expect-agi-to-arrive/', staleAfterHours: 8760 }, async () => {
+    const x = readYaml('content/experts.yaml');
+    validateEntries(x.experts, ['name', 'publisher', 'year', 'says', 'why', 'url', 'checked'], 'expert forecast');
+    const items = x.experts.map((e) => ({ name: e.name, publisher: e.publisher, year: Number(e.year), says: e.says, why: e.why, view: e.view || '', url: e.url, checked: String(e.checked) }));
+    return { dataAsOf: items.map((i) => i.checked).sort().pop(), data: { items } };
   }, { log, now }));
 
   results.push(await runDataset(dir, { dataset: 'meter', source: 'Computed from METR, Epoch AI and Metaculus data', sourceUrl: 'https://metr.org/time-horizons/', staleAfterHours: 72 }, async () => {
@@ -152,18 +181,6 @@ export async function derive(args, { log = console.log, now = new Date() } = {})
     };
   }, { log, now }));
 
-  // Estimated impact (automatic). Scores with whatever signal sources are available; items scored while a
-  // source is missing or not fresh say so, and none of them is made final until all sources are fresh.
-  const benchmarks = load(dir, 'epoch_benchmarks');
-  const prevHistory = load(dir, 'impact_history');
-  let impact = null;
-  try {
-    impact = scoreImpact({ hn, lab_posts: labPosts, epoch_compute: compute, epoch_eci: eci, epoch_benchmarks: benchmarks, metr_horizon: metr }, prevHistory?.data || null, { now });
-  } catch (e) {
-    impact = { error: e };
-  }
-  const fewer = impact.page ? [...impact.page.inputs.missing, ...impact.page.inputs.notFresh] : [];
-  const impactStatus = fewer.length ? { status: 'stale', note: `Scored with fewer signals: ${fewer.join(', ')} not available or not fresh. Affected items are marked; none becomes final until all sources are fresh.` } : { status: 'ok', note: '' };
   results.push(await runDataset(dir, IMPACT_HISTORY_META, async () => {
     if (impact.error) throw impact.error;
     return { dataAsOf: now.toISOString().slice(0, 10), data: impact.history };

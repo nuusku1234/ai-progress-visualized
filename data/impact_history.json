@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-05T12:36:58.194Z",
+ "fetchedAt": "2026-12-05T13:02:39.699Z",
  "dataAsOf": "2026-12-05",
  "status": "ok",
  "note": "",
@@ -10524,7 +10524,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:kaiju large",
@@ -10548,7 +10550,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:kaiju small",
@@ -10572,7 +10576,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:kaiju medium",
@@ -10596,7 +10602,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:meta s generative ads model",
@@ -10620,7 +10628,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:gpt 5.1",
@@ -10644,7 +10654,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:0.6",
@@ -10668,7 +10680,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:grok 4.1",
@@ -10692,7 +10706,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:p1 235b a22b",
@@ -10716,7 +10732,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:gemini 3 pro",
@@ -10755,7 +10773,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 5,
     "day30Score": 5,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:gemini 3 deep think",
@@ -10783,7 +10803,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:olmo 3",
@@ -10807,7 +10829,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:claude opus 4.5",
@@ -10845,7 +10869,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 4,
     "day30Score": 4,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:deepseekmath v2",
@@ -10869,7 +10895,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:sima 2",
@@ -10893,7 +10921,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-46178347",
@@ -10919,7 +10949,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "lab-https://mistral.ai/news/devstral-2-vibe-cli/",
@@ -10950,7 +10982,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-46205632",
@@ -10976,7 +11010,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-46206457",
@@ -11002,7 +11038,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "finance",
+    "rule": "Excluded: finance (\"$\")"
    },
    {
     "id": "hn-46223311",
@@ -11028,7 +11066,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "product",
+    "rule": "Excluded: product or how-to (\"api\")"
    },
    {
     "id": "model:gpt 5.2",
@@ -11074,7 +11114,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 5,
     "day30Score": 5,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "lab-https://openai.com/index/disney-sora-agreement",
@@ -11105,7 +11147,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "business",
+    "rule": "Excluded: business (\"company\")"
    },
    {
     "id": "model:nemotron 3 nano 30b a3b",
@@ -11140,7 +11184,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-46273466",
@@ -11166,7 +11212,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"i\")"
    },
    {
     "id": "model:gpt image 1.5",
@@ -11201,7 +11249,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-46284266",
@@ -11227,7 +11277,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "finance",
+    "rule": "Excluded: finance (\"profit\")"
    },
    {
     "id": "hn-46294574",
@@ -11253,7 +11305,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "lab-https://openai.com/index/developers-can-now-submit-apps-to-chatgpt",
@@ -11284,7 +11338,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "product",
+    "rule": "Excluded: product or how-to (\"apps\")"
    },
    {
     "id": "lab-https://mistral.ai/news/mistral-ocr-3/",
@@ -11315,7 +11371,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-46301851",
@@ -11341,7 +11399,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-46302267",
@@ -11367,7 +11427,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "business",
+    "rule": "Excluded: business (\"ceo\")"
    },
    {
     "id": "hn-46319826",
@@ -11393,7 +11455,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:glm 4.7",
@@ -11417,7 +11481,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-46355548",
@@ -11443,7 +11509,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:minimax m2.1",
@@ -11467,7 +11535,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-46379183",
@@ -11493,7 +11563,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "finance",
+    "rule": "Excluded: finance (\"$\")"
    },
    {
     "id": "model:hyperclova x seed 32b think",
@@ -11517,7 +11589,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:a.x k1",
@@ -11541,7 +11615,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:vaetki",
@@ -11565,7 +11641,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:k exaone",
@@ -11589,7 +11667,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:solar open 100b",
@@ -11613,7 +11693,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-46449643",
@@ -11639,7 +11721,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-46515696",
@@ -11665,7 +11749,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"i\")"
    },
    {
     "id": "lab-https://openai.com/index/introducing-chatgpt-health",
@@ -11696,7 +11782,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-46545077",
@@ -11722,7 +11810,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-46545620",
@@ -11748,7 +11838,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "product",
+    "rule": "Excluded: product or how-to (\"how to\")"
    },
    {
     "id": "hn-46574276",
@@ -11774,7 +11866,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"hype\")"
    },
    {
     "id": "hn-46589675",
@@ -11800,7 +11894,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-46590280",
@@ -11826,7 +11922,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-46593022",
@@ -11852,7 +11950,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-46605490",
@@ -11878,7 +11978,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-46622328",
@@ -11904,7 +12006,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-46633488",
@@ -11930,7 +12034,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-46712678",
@@ -11956,7 +12062,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"debt\")"
    },
    {
     "id": "lab-https://openai.com/index/scaling-postgresql",
@@ -11987,7 +12095,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "finance",
+    "rule": "Excluded: finance (\"million\")"
    },
    {
     "id": "hn-46723384",
@@ -12013,7 +12123,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "policy",
+    "rule": "Excluded: policy, law or government (\"banned\")"
    },
    {
     "id": "model:qwen3 max thinking",
@@ -12037,7 +12149,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-46771564",
@@ -12063,7 +12177,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:kimi k2.5",
@@ -12097,7 +12213,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "lab-https://openai.com/index/retiring-gpt-4o-and-older-models",
@@ -12128,7 +12246,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "product",
+    "rule": "Excluded: product or how-to (\"in chatgpt\")"
    },
    {
     "id": "hn-46810282",
@@ -12154,7 +12274,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:qwen3 coder next",
@@ -12178,7 +12300,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-46862170",
@@ -12204,7 +12328,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:gpt 5.3 codex",
@@ -12250,7 +12376,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 4,
     "day30Score": 4,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:claude opus 4.6",
@@ -12286,7 +12414,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 4,
     "day30Score": 4,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "lab-https://openai.com/index/introducing-openai-frontier",
@@ -12317,7 +12447,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-46903558",
@@ -12343,7 +12475,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"my\")"
    },
    {
     "id": "model:glm 5",
@@ -12378,7 +12512,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-46978710",
@@ -12404,7 +12540,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: a question, not a result"
    },
    {
     "id": "model:seedance 2.0",
@@ -12428,7 +12566,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-46985151",
@@ -12454,7 +12594,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-46987559",
@@ -12480,7 +12622,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-46988596",
@@ -12506,7 +12650,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-46990729",
@@ -12532,7 +12678,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"me\")"
    },
    {
     "id": "hn-46991240",
@@ -12558,7 +12706,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-46991394",
@@ -12584,7 +12734,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:qwen3.5 397b a17b",
@@ -12608,7 +12760,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "lab-https://openai.com/index/new-result-theoretical-physics",
@@ -12623,9 +12777,13 @@
      "lab-https://openai.com/index/new-result-theoretical-physics",
      "hn-47006594"
     ],
-    "score": 2,
-    "raw": 1.95,
+    "score": 4,
+    "raw": 3.95,
     "parts": [
+     {
+      "label": "Research result, from a lab or a paper",
+      "points": 2
+     },
      {
       "label": "Covered by 2 independent source types (official lab blog, Hacker News)",
       "points": 0.5
@@ -12639,7 +12797,11 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "research",
+    "rule": "Research result: a science or math topic (\"physics\") from a lab",
+    "scoreBefore": 2,
+    "rescoredIn": "1.2"
    },
    {
     "id": "model:doubao seed 2.0 pro",
@@ -12663,7 +12825,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-47009949",
@@ -12689,7 +12853,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"me\")"
    },
    {
     "id": "hn-47028013",
@@ -12715,7 +12881,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"i\")"
    },
    {
     "id": "model:grok 4.20",
@@ -12739,7 +12907,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-47050488",
@@ -12765,7 +12935,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-47055979",
@@ -12791,7 +12963,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-47058219",
@@ -12817,7 +12991,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:gemini 3.1 pro",
@@ -12855,7 +13031,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-47076966",
@@ -12881,7 +13059,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-47086181",
@@ -12907,7 +13087,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-47088037",
@@ -12933,7 +13115,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-47106686",
@@ -12959,7 +13143,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"i\")"
    },
    {
     "id": "hn-47115805",
@@ -12985,7 +13171,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-47120899",
@@ -13011,7 +13199,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:qwen3.5 35b a3b",
@@ -13035,7 +13225,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:qwen3.5 122b a10b",
@@ -13059,7 +13251,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-47145963",
@@ -13085,7 +13279,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-47156925",
@@ -13111,7 +13307,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "product",
+    "rule": "Excluded: product or how-to (\"api\")"
    },
    {
     "id": "hn-47186677",
@@ -13137,7 +13335,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"i\")"
    },
    {
     "id": "hn-47189650",
@@ -13163,7 +13363,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-47190997",
@@ -13189,7 +13391,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "product",
+    "rule": "Excluded: product or how-to (\"subscription\")"
    },
    {
     "id": "hn-47193478",
@@ -13215,7 +13419,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "product",
+    "rule": "Excluded: product or how-to (\"how to\")"
    },
    {
     "id": "hn-47200420",
@@ -13241,7 +13447,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"should\")"
    },
    {
     "id": "model:swe 1.6",
@@ -13265,7 +13473,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-47225130",
@@ -13291,7 +13501,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:gemini 3.0 flash lite",
@@ -13315,7 +13527,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-47230710",
@@ -13329,9 +13543,13 @@
     "newsIds": [
      "hn-47230710"
     ],
-    "score": 2,
-    "raw": 1.54,
+    "score": 4,
+    "raw": 3.54,
     "parts": [
+     {
+      "label": "Research result, from a lab or a paper",
+      "points": 2
+     },
      {
       "label": "841 points on Hacker News",
       "points": 0.54
@@ -13341,7 +13559,11 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "research",
+    "rule": "Research result: a paper with 841 Hacker News points",
+    "scoreBefore": 2,
+    "rescoredIn": "1.2"
    },
    {
     "id": "hn-47249343",
@@ -13367,7 +13589,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-47255662",
@@ -13393,7 +13617,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "policy",
+    "rule": "Excluded: policy, law or government (\"military\")"
    },
    {
     "id": "model:gpt 5.4",
@@ -13436,7 +13662,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 5,
     "day30Score": 5,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-47282777",
@@ -13462,7 +13690,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"i\")"
    },
    {
     "id": "model:nemotron 3 super",
@@ -13486,7 +13716,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-47340079",
@@ -13512,7 +13744,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-47356968",
@@ -13538,7 +13772,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-47363754",
@@ -13564,7 +13800,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"i\")"
    },
    {
     "id": "lab-https://mistral.ai/news/mistral-small-4/",
@@ -13595,7 +13833,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "lab-https://mistral.ai/news/forge/",
@@ -13626,7 +13866,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:mimo v2 pro",
@@ -13650,7 +13892,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:composer 2",
@@ -13674,7 +13918,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "lab-https://openai.com/index/openai-to-acquire-astral",
@@ -13705,7 +13951,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-47438723",
@@ -13731,7 +13979,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-47460525",
@@ -13757,7 +14007,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-47490070",
@@ -13783,7 +14035,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-47495527",
@@ -13809,7 +14063,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "lab-https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression/",
@@ -13840,7 +14096,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-47508745",
@@ -13866,7 +14124,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: a question, not a result"
    },
    {
     "id": "hn-47554773",
@@ -13892,7 +14152,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:qwen3.5 omni plus",
@@ -13916,7 +14178,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:qwen3.5 omni flash",
@@ -13940,7 +14204,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "lab-https://deepmind.google/blog/ai-pointer/",
@@ -13971,7 +14237,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-47566865",
@@ -13997,7 +14265,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:qwen 3.6 plus",
@@ -14021,7 +14291,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-47584540",
@@ -14047,7 +14319,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "drama",
+    "rule": "Excluded: drama or controversy (\"leaked\")"
    },
    {
     "id": "hn-47586778",
@@ -14073,7 +14347,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "drama",
+    "rule": "Excluded: drama or controversy (\"leak\")"
    },
    {
     "id": "hn-47597085",
@@ -14099,7 +14375,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "product",
+    "rule": "Excluded: product or how-to (\"guide\")"
    },
    {
     "id": "lab-https://openai.com/index/openai-acquires-tbpn",
@@ -14130,7 +14408,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "business",
+    "rule": "Excluded: business (\"acquires\")"
    },
    {
     "id": "hn-47624645",
@@ -14156,7 +14436,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-47633396",
@@ -14182,7 +14464,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "product",
+    "rule": "Excluded: product or how-to (\"subscriptions\")"
    },
    {
     "id": "model:molmoact 2",
@@ -14206,7 +14490,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-47648828",
@@ -14232,7 +14518,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-47655408",
@@ -14258,7 +14546,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"i\")"
    },
    {
     "id": "hn-47660925",
@@ -14284,7 +14574,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:glm 5.1",
@@ -14308,7 +14600,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:claude mythos preview",
@@ -14348,7 +14642,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 4,
     "day30Score": 4,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-47679121",
@@ -14374,7 +14670,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:muse spark",
@@ -14409,7 +14707,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:exaone 4.5",
@@ -14433,7 +14733,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "lab-https://openai.com/index/axios-developer-tool-compromise",
@@ -14464,7 +14766,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "lab-https://deepmind.google/blog/gemini-robotics-er-1-6/",
@@ -14495,7 +14799,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:gpt 5.4 cyber",
@@ -14519,7 +14825,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-47768133",
@@ -14545,7 +14853,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:gemini flash 3.1 tts",
@@ -14569,7 +14879,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:claude opus 4.7",
@@ -14610,7 +14922,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 4,
     "day30Score": 4,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "lab-https://openai.com/index/introducing-gpt-rosalind",
@@ -14641,7 +14955,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-47792764",
@@ -14667,7 +14983,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-47806725",
@@ -14693,7 +15011,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-47807006",
@@ -14719,7 +15039,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:kimi k2.6",
@@ -14753,7 +15075,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:gpt image 2",
@@ -14777,7 +15101,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "lab-https://openai.com/index/introducing-chatgpt-images-2-0",
@@ -14809,7 +15135,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-47851948",
@@ -14835,7 +15163,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:mimo v2.5",
@@ -14859,7 +15189,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "lab-https://openai.com/index/introducing-openai-privacy-filter",
@@ -14890,7 +15222,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "lab-https://openai.com/index/introducing-workspace-agents-in-chatgpt",
@@ -14921,7 +15255,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "product",
+    "rule": "Excluded: product or how-to (\"in chatgpt\")"
    },
    {
     "id": "model:gpt 5.5",
@@ -14969,7 +15305,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 5,
     "day30Score": 5,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:tencent hy3 preview",
@@ -14993,7 +15331,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-47878905",
@@ -15019,7 +15359,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:deepseek v4 pro",
@@ -15053,7 +15395,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:deepseek v4 flash",
@@ -15088,7 +15432,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-47884971",
@@ -15114,7 +15460,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-47892019",
@@ -15140,7 +15488,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"i\")"
    },
    {
     "id": "hn-47892074",
@@ -15166,7 +15516,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "finance",
+    "rule": "Excluded: finance (\"$\")"
    },
    {
     "id": "hn-47903126",
@@ -15192,7 +15544,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "product",
+    "rule": "Excluded: product or how-to (\"with chatgpt\")"
    },
    {
     "id": "hn-47911524",
@@ -15218,7 +15572,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-47913650",
@@ -15244,7 +15600,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"should\")"
    },
    {
     "id": "hn-47921248",
@@ -15270,7 +15628,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "business",
+    "rule": "Excluded: business (\"deal\")"
    },
    {
     "id": "hn-47927903",
@@ -15296,7 +15656,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:mistral medium 3.5",
@@ -15331,7 +15693,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-47963204",
@@ -15357,7 +15721,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "lab-https://openai.com/index/delivering-low-latency-voice-ai-at-scale",
@@ -15388,7 +15754,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48019219",
@@ -15414,7 +15782,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "lab-https://deepmind.google/blog/alphaevolve-impact/",
@@ -15445,7 +15815,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48037128",
@@ -15471,7 +15843,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"i\")"
    },
    {
     "id": "hn-48053203",
@@ -15497,7 +15871,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"slop\")"
    },
    {
     "id": "hn-48071262",
@@ -15523,7 +15899,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "product",
+    "rule": "Excluded: product or how-to (\"with chatgpt\")"
    },
    {
     "id": "hn-48085821",
@@ -15549,7 +15927,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:tml interaction small",
@@ -15573,7 +15953,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-48100433",
@@ -15599,7 +15981,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"why\")"
    },
    {
     "id": "hn-48111896",
@@ -15625,7 +16009,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "lab-https://openai.com/index/work-with-codex-from-anywhere",
@@ -15656,7 +16042,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "product",
+    "rule": "Excluded: product or how-to (\"with codex\")"
    },
    {
     "id": "hn-48153379",
@@ -15682,7 +16070,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"i\")"
    },
    {
     "id": "lab-https://openai.com/index/malta-chatgpt-plus-partnership",
@@ -15713,7 +16103,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "business",
+    "rule": "Excluded: business (\"partner\")"
    },
    {
     "id": "model:composer 2.5",
@@ -15737,7 +16129,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-48182754",
@@ -15763,7 +16157,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "policy",
+    "rule": "Excluded: policy, law or government (\"lawsuit\")"
    },
    {
     "id": "model:gemini 3.5 flash",
@@ -15802,7 +16198,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-48188183",
@@ -15828,7 +16226,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "lab-https://openai.com/index/advancing-content-provenance",
@@ -15859,7 +16259,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48194352",
@@ -15885,7 +16287,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"i\")"
    },
    {
     "id": "lab-https://openai.com/index/model-disproves-discrete-geometry-conjecture",
@@ -15900,9 +16304,13 @@
      "lab-https://openai.com/index/model-disproves-discrete-geometry-conjecture",
      "hn-48212493"
     ],
-    "score": 2,
-    "raw": 2.18,
+    "score": 4,
+    "raw": 4.18,
     "parts": [
+     {
+      "label": "Research result, from a lab or a paper",
+      "points": 2
+     },
      {
       "label": "Covered by 2 independent source types (official lab blog, Hacker News)",
       "points": 0.5
@@ -15916,7 +16324,11 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "research",
+    "rule": "Research result: the title states one (\"disproved\"), from a lab",
+    "scoreBefore": 2,
+    "rescoredIn": "1.2"
    },
    {
     "id": "hn-48219992",
@@ -15942,7 +16354,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48222383",
@@ -15968,7 +16382,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48234413",
@@ -15994,7 +16410,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48256953",
@@ -16020,7 +16438,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48272984",
@@ -16046,7 +16466,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48292224",
@@ -16072,7 +16494,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"i\")"
    },
    {
     "id": "hn-48295679",
@@ -16098,7 +16522,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48296649",
@@ -16124,7 +16550,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48296794",
@@ -16150,7 +16578,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"i\")"
    },
    {
     "id": "hn-48299753",
@@ -16176,7 +16606,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:claude opus 4.8",
@@ -16214,7 +16646,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 5,
     "day30Score": 5,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-48323101",
@@ -16240,7 +16674,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:minimax m3",
@@ -16264,7 +16700,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "lab-https://openai.com/index/openai-frontier-models-and-codex-are-now-available-on-aws",
@@ -16295,7 +16733,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "product",
+    "rule": "Excluded: product or how-to (\"now available\")"
    },
    {
     "id": "hn-48364055",
@@ -16321,7 +16761,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: a question, not a result"
    },
    {
     "id": "model:qwen3.7 plus",
@@ -16345,7 +16787,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:mai image 2.5",
@@ -16369,7 +16813,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:mai code 1 flash",
@@ -16393,7 +16839,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-48387270",
@@ -16419,7 +16867,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48389360",
@@ -16445,7 +16895,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:nemotron 3 ultra",
@@ -16469,7 +16921,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-48392004",
@@ -16495,7 +16949,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48421442",
@@ -16521,7 +16977,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48427643",
@@ -16547,7 +17005,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48434312",
@@ -16573,7 +17033,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"i\")"
    },
    {
     "id": "hn-48450142",
@@ -16599,7 +17061,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:claude fable 5",
@@ -16641,7 +17105,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 5,
     "day30Score": 5,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:claude mythos 5",
@@ -16676,7 +17142,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-48465675",
@@ -16702,7 +17170,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48467896",
@@ -16728,7 +17198,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48470248",
@@ -16754,7 +17226,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48498573",
@@ -16780,7 +17254,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48500012",
@@ -16806,7 +17282,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48511908",
@@ -16832,7 +17310,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48519092",
@@ -16858,7 +17338,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "business",
+    "rule": "Excluded: business (\"ceo\")"
    },
    {
     "id": "hn-48542100",
@@ -16884,7 +17366,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: a question, not a result"
    },
    {
     "id": "hn-48569278",
@@ -16910,7 +17394,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "marketing",
+    "rule": "Excluded: marketing (\"brand\")"
    },
    {
     "id": "hn-48600093",
@@ -16936,7 +17422,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "policy",
+    "rule": "Excluded: policy, law or government (\"ban\")"
    },
    {
     "id": "hn-47775633",
@@ -16963,7 +17451,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "lab-https://openai.com/index/daybreak-securing-the-world",
@@ -16994,7 +17484,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "lab-https://mistral.ai/news/ocr-4/",
@@ -17025,7 +17517,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "lab-https://openai.com/index/openai-broadcom-jalapeno-inference-chip",
@@ -17056,7 +17550,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48663324",
@@ -17082,7 +17578,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48664814",
@@ -17108,7 +17606,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "lab-https://openai.com/index/previewing-gpt-5-6-sol",
@@ -17139,7 +17639,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48690101",
@@ -17165,7 +17667,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "policy",
+    "rule": "Excluded: policy, law or government (\"government\")"
    },
    {
     "id": "hn-48696585",
@@ -17179,9 +17683,13 @@
     "newsIds": [
      "hn-48696585"
     ],
-    "score": 2,
-    "raw": 1.53,
+    "score": 4,
+    "raw": 3.53,
     "parts": [
+     {
+      "label": "Research result, from a lab or a paper",
+      "points": 2
+     },
      {
       "label": "797 points on Hacker News",
       "points": 0.53
@@ -17191,7 +17699,11 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "research",
+    "rule": "Research result: a paper with 797 Hacker News points",
+    "scoreBefore": 2,
+    "rescoredIn": "1.2"
    },
    {
     "id": "model:solar open2 250b",
@@ -17215,7 +17727,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-48709670",
@@ -17241,7 +17755,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:longcat 2.0",
@@ -17265,7 +17781,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-48721903",
@@ -17291,7 +17809,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48734373",
@@ -17317,7 +17837,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48736605",
@@ -17343,7 +17865,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:tencent hy3",
@@ -17367,7 +17891,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-48809877",
@@ -17393,7 +17919,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "lab-https://openai.com/index/introducing-gpt-live",
@@ -17424,7 +17952,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "lab-https://mistral.ai/news/robostral-navigate/",
@@ -17455,7 +17985,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48835111",
@@ -17481,7 +18013,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:gpt 5.6 sol",
@@ -17527,7 +18061,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 4,
     "day30Score": 4,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "lab-https://openai.com/index/chatgpt-for-your-most-ambitious-work",
@@ -17558,7 +18094,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "business",
+    "rule": "Excluded: business (\"partner\")"
    },
    {
     "id": "lab-https://openai.com/index/gpt-5-6",
@@ -17589,7 +18127,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48865019",
@@ -17615,7 +18155,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "policy",
+    "rule": "Excluded: policy, law or government (\"sues\")"
    },
    {
     "id": "hn-48883275",
@@ -17641,7 +18183,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48886741",
@@ -17667,7 +18211,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48889637",
@@ -17693,7 +18239,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:inkling",
@@ -17717,7 +18265,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:kimi k3",
@@ -17752,7 +18302,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:qwen 3.8 max",
@@ -17792,7 +18344,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-48973869",
@@ -17806,9 +18360,13 @@
     "newsIds": [
      "hn-48973869"
     ],
-    "score": 2,
-    "raw": 1.53,
+    "score": 3,
+    "raw": 2.78,
     "parts": [
+     {
+      "label": "Research result",
+      "points": 1.25
+     },
      {
       "label": "803 points on Hacker News",
       "points": 0.53
@@ -17818,7 +18376,11 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "research",
+    "rule": "Research result: the title states one (\"counterexample\")",
+    "scoreBefore": 2,
+    "rescoredIn": "1.2"
    },
    {
     "id": "hn-48979269",
@@ -17844,7 +18406,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "lab-https://openai.com/index/hugging-face-model-evaluation-security-incident",
@@ -17875,7 +18439,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "business",
+    "rule": "Excluded: business (\"partner\")"
    },
    {
     "id": "hn-48993414",
@@ -17901,7 +18467,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-48996571",
@@ -17927,7 +18495,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "product",
+    "rule": "Excluded: product or how-to (\"in chatgpt\")"
    },
    {
     "id": "hn-49010345",
@@ -17941,9 +18511,13 @@
     "newsIds": [
      "hn-49010345"
     ],
-    "score": 2,
-    "raw": 1.62,
+    "score": 3,
+    "raw": 2.87,
     "parts": [
+     {
+      "label": "Research result",
+      "points": 1.25
+     },
      {
       "label": "1128 points on Hacker News",
       "points": 0.62
@@ -17953,7 +18527,11 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "research",
+    "rule": "Research result: the title states one (\"counterexample\")",
+    "scoreBefore": 2,
+    "rescoredIn": "1.2"
    },
    {
     "id": "hn-49020999",
@@ -17979,7 +18557,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"debt\")"
    },
    {
     "id": "hn-49023016",
@@ -18005,7 +18585,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "policy",
+    "rule": "Excluded: policy, law or government (\"government\")"
    },
    {
     "id": "model:claude opus 5",
@@ -18044,7 +18626,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 5,
     "day30Score": 5,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-49068738",
@@ -18070,7 +18654,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "lab-https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
@@ -18101,7 +18687,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:a.x k2",
@@ -18125,7 +18713,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "lab-https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6",
@@ -18156,7 +18746,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:k exaone 2.0",
@@ -18180,7 +18772,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-49119559",
@@ -18206,7 +18800,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-49154332",
@@ -18232,7 +18828,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"slop\")"
    },
    {
     "id": "hn-49161518",
@@ -18258,7 +18856,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-49167113",
@@ -18284,7 +18884,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"me\")"
    },
    {
     "id": "lab-https://mistral.ai/news/shieldstral/",
@@ -18315,7 +18917,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:seedrealtime",
@@ -18339,7 +18943,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:muse spark 1.2",
@@ -18363,7 +18969,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-49184755",
@@ -18389,7 +18997,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "business",
+    "rule": "Excluded: business (\"ceo\")"
    },
    {
     "id": "lab-https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/",
@@ -18420,7 +19030,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-49201970",
@@ -18446,7 +19058,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "business",
+    "rule": "Excluded: business (\"acquires\")"
    },
    {
     "id": "model:motif 3",
@@ -18470,7 +19084,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-49214008",
@@ -18496,7 +19112,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:qwen3.8 2.4t a95b",
@@ -18530,7 +19148,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-49234675",
@@ -18556,7 +19176,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"i\")"
    },
    {
     "id": "hn-49239751",
@@ -18582,7 +19204,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "lab-https://openai.com/index/responsible-ai-infrastructure-texas",
@@ -18613,7 +19237,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-49250836",
@@ -18639,7 +19265,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:gpt 5.6 cyber",
@@ -18674,7 +19302,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "lab-https://openai.com/index/testing-ads-in-chatgpt",
@@ -18705,7 +19335,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "product",
+    "rule": "Excluded: product or how-to (\"in chatgpt\")"
    },
    {
     "id": "hn-49257876",
@@ -18731,7 +19363,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-49271994",
@@ -18757,7 +19391,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: a question, not a result"
    },
    {
     "id": "hn-49274600",
@@ -18783,7 +19419,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-49285244",
@@ -18809,7 +19447,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-49289112",
@@ -18835,7 +19475,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:glm 5.3",
@@ -18870,7 +19512,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-49319556",
@@ -18896,7 +19540,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "product",
+    "rule": "Excluded: product or how-to (\"prompts\")"
    },
    {
     "id": "hn-49324087",
@@ -18922,7 +19568,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-49336573",
@@ -18948,7 +19596,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-49337392",
@@ -18974,7 +19624,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:gen 1.5",
@@ -18998,7 +19650,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-49371857",
@@ -19024,7 +19678,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-49411102",
@@ -19050,7 +19706,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "lab-https://openai.com/index/hugging-face-incident-and-the-road-ahead",
@@ -19081,7 +19739,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-49458161",
@@ -19107,7 +19767,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "finance",
+    "rule": "Excluded: finance (\"$\")"
    },
    {
     "id": "hn-49458418",
@@ -19133,7 +19795,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "business",
+    "rule": "Excluded: business (\"ceo\")"
    },
    {
     "id": "hn-49461817",
@@ -19159,7 +19823,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "model:tencent hy4 preview",
@@ -19183,7 +19849,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:claude fable 5.1",
@@ -19221,7 +19889,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 5,
     "day30Score": 5,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-49526069",
@@ -19247,7 +19917,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "opinion",
+    "rule": "Excluded: a question, not a result"
    },
    {
     "id": "model:muse spark 1.3",
@@ -19271,7 +19943,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:gemini 3.8 flash",
@@ -19311,7 +19985,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:gpt 6 astra",
@@ -19373,7 +20049,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 6,
     "day30Score": 6,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:weathernext 3",
@@ -19403,7 +20081,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "model:openevidence darwin",
@@ -19427,7 +20107,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records"
    },
    {
     "id": "hn-49563355",
@@ -19441,9 +20123,13 @@
     "newsIds": [
      "hn-49563355"
     ],
-    "score": 2,
-    "raw": 1.8,
+    "score": 3,
+    "raw": 3.05,
     "parts": [
+     {
+      "label": "Research result",
+      "points": 1.25
+     },
      {
       "label": "2301 points on Hacker News",
       "points": 0.8
@@ -19453,7 +20139,11 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "research",
+    "rule": "Research result: the title states one (\"discovery of\")",
+    "scoreBefore": 2,
+    "rescoredIn": "1.2"
    },
    {
     "id": "lab-https://openai.com/index/research-acceleration-view-inside-openai",
@@ -19484,7 +20174,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result"
    },
    {
     "id": "hn-49585644",
@@ -19510,7 +20202,9 @@
     "finalizedAt": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true
+    "scoredLate": true,
+    "category": "old",
+    "rule": "Excluded: an older item posted again (2025)"
    }
   ],
   "finalScore1": {

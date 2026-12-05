@@ -172,6 +172,20 @@
         }
       }
     },
+    "experts": {
+      "type": "object",
+      "required": ["items"],
+      "properties": {
+        "items": {
+          "type": "array", "minItems": 1, "maxItems": 7,
+          "items": {
+            "type": "object",
+            "required": ["name", "publisher", "year", "says", "url"],
+            "properties": { "year": { "type": "integer" }, "says": { "type": "string", "maxLength": 140 }, "url": { "type": "string", "pattern": "^https://" } }
+          }
+        }
+      }
+    },
     "predictions": {
       "type": "object",
       "required": ["items"],

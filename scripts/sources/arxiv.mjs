@@ -72,12 +72,19 @@ export function parse(raw) {
   if (today.date && today.count > 0) history[today.date] = today.count;
   const keep = Object.keys(history).sort().slice(-HISTORY_DAYS);
   const trimmed = Object.fromEntries(keep.map((k) => [k, history[k]]));
+  // Version 1.2 (F8): arXiv announces nothing on weekends and holidays, and its feed then lists 0 papers.
+  // A 0 is never the headline: the latest announcement stays the last day that had papers.
+  let latest = today;
+  if (!(today.count > 0)) {
+    const last = Object.keys(trimmed).sort().pop();
+    if (last) latest = { date: last, count: trimmed[last], byType: {}, quietDay: today.date };
+  }
   return {
     arxiv: {
-      dataAsOf: today.date,
+      dataAsOf: latest.date,
       data: {
         categories: CATS,
-        latestAnnouncement: today,
+        latestAnnouncement: latest,
         weekSubmitted: { from: raw.weekFrom, to: raw.weekTo, count: weekSubmitted },
         history: trimmed,
       },

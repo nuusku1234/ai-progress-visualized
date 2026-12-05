@@ -40,12 +40,13 @@ test('fixtures: a minor post, a record-setting release, a viral non-progress sto
   assert.ok(Math.abs(x.raw - (1 + 2 + 0.75 + 1 + Math.log10(15) / Math.log10(50))) < 0.01);
   assert.equal(x.final, false, 'new items are provisional');
   assert.match(x.parts[0].label, /METR task length, Epoch's Capabilities Index/);
-  // Viral non-progress story: 4,000 points only -> 1 + 0.94 = 1.94 -> 2.
-  const v = byTitle(page, 'AI startup CEO leaves after a board fight');
-  assert.equal(v.score, 2);
-  // Minor post: 1, so it is counted but not drawn.
+  // Viral non-progress story: 4,000 points only -> 1.94 -> 2, but version 1.2 (F2) keeps it off the page:
+  // it is not a model, a record or a research result. It is counted under its exclusion rule.
+  assert.equal(byTitle(page, 'AI startup CEO leaves after a board fight'), undefined);
+  assert.ok(page.excluded.business >= 1, 'excluded as business ("ceo")');
+  // Minor post: excluded too, and counted.
   assert.equal(byTitle(page, 'Our new office in Paris'), undefined);
-  assert.ok(page.counts[1] >= 1);
+  assert.ok(Object.values(page.excluded).reduce((a, b) => a + b, 0) >= 2);
   // A short model name in a title ("Zeta-9" for "Zeta-9 Pro") is matched when no other model shares it.
   const z = page.items.find((i) => i.model === 'Zeta-9 Pro');
   assert.ok(z.parts.some((p) => /Hacker News/.test(p.label)));
@@ -88,7 +89,7 @@ test('provisional -> re-scored at 30 days -> final at 90 days, then frozen', () 
   assert.equal(r4.history.finals.filter((x) => x.score === 1).length, 0);
   const keys1 = Object.values(r4.history.finalScore1).flat().length;
   assert.ok(keys1 >= 1);
-  assert.ok(r4.page.counts[1] >= 1);
+  assert.ok(r4.page.minor >= 1, 'counted as a minor item');
   const r5 = scoreImpact(D2, r4.history, { now: at('2026-09-11T12:00:00Z') });
   assert.equal(Object.values(r5.history.finalScore1).flat().length, keys1, 'not counted twice');
 });

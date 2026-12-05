@@ -1,0 +1,65 @@
+{
+ "dataset": "experts",
+ "source": "Hand-checked list (content/experts.yaml)",
+ "sourceUrl": "https://80000hours.org/2025/03/when-do-experts-expect-agi-to-arrive/",
+ "license": "",
+ "staleAfterHours": 8760,
+ "fetchedAt": "2026-12-05T13:05:18.440Z",
+ "dataAsOf": "2026-12-05",
+ "status": "ok",
+ "note": "",
+ "data": {
+  "items": [
+   {
+    "name": "AI 2027",
+    "publisher": "AI Futures Project",
+    "year": 2025,
+    "says": "A detailed scenario where AI takes over AI research by 2027; its authors now expect somewhat later.",
+    "why": "The most-discussed fast scenario, written by forecasters with a public track record; its page now notes that the authors' median dates are later than 2027 and links their updated model.",
+    "view": "faster",
+    "url": "https://ai-2027.com/",
+    "checked": "2026-12-05"
+   },
+   {
+    "name": "Longitudinal Expert AI Panel (LEAP)",
+    "publisher": "Forecasting Research Institute",
+    "year": 2026,
+    "says": "AI experts and top forecasters update predictions on AI progress and its effects every month.",
+    "why": "A standing panel with a published method that is asked the same questions month after month, so changes of view can be tracked (latest wave November 2026).",
+    "view": "middle",
+    "url": "https://leap.forecastingresearch.org/",
+    "checked": "2026-12-05"
+   },
+   {
+    "name": "Metaculus: when will general AI arrive?",
+    "publisher": "Metaculus community",
+    "year": 2020,
+    "says": "Thousands of forecasters keep a running estimate of when the first general AI system arrives.",
+    "why": "The longest-running public crowd forecast on this question, updated continuously; also used for this site's forecast cards (numbers pending API access).",
+    "view": "middle",
+    "url": "https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/",
+    "checked": "2026-12-05"
+   },
+   {
+    "name": "Survey of 1,580 AI researchers",
+    "publisher": "AI Impacts",
+    "year": 2026,
+    "says": "AI researchers put even odds on machines doing every task better and cheaper than people by 2042.",
+    "why": "The largest repeated survey of published AI researchers (2024 edition, paper released September 2026). Its 50% year for \"high-level machine intelligence\" moved from 2061 (2016 survey) to 2047 (2023) to 2042 (2024). It usually gives later dates than forecasters.",
+    "view": "slower",
+    "url": "https://aiimpacts.org/wp-content/uploads/2026/09/ESPAI2024.pdf",
+    "checked": "2026-12-05"
+   },
+   {
+    "name": "Shrinking AGI timelines: a review of expert forecasts",
+    "publisher": "80,000 Hours",
+    "year": 2025,
+    "says": "Compares five groups of forecasters and finds general AI before 2030 within the range of expert opinion.",
+    "why": "A plain-language side-by-side of the main forecasting groups (lab leaders, researchers, forecasters), last updated February 2026.",
+    "view": "middle",
+    "url": "https://80000hours.org/2025/03/when-do-experts-expect-agi-to-arrive/",
+    "checked": "2026-12-05"
+   }
+  ]
+ }
+}
