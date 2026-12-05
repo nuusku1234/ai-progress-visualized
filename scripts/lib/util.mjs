@@ -17,6 +17,7 @@ export function parseArgs(argv = process.argv.slice(2)) {
     if (a === '--fixtures') args.fixtures = true;
     else if (a === '--dry-run') args.dryRun = true;
     else if (a === '--stub-model') args.stubModel = true;
+    else if (a === '--catchup') args.catchup = true; // milestone bot: one-time catch-up (version 1.2)
     else if (a === '--out') args.out = argv[++i];
     else if (a === '--break') args.break = argv[++i]; // failure drill: make this source fail on purpose
     else args.rest.push(a);

@@ -63,6 +63,37 @@ export function gatherCandidates({ impact, existing, cfg, now }) {
   return out.sort((a, b) => b.rank - a.rank).slice(0, cfg.maxCandidates).map((c, i) => ({ ...c, n: i + 1 }));
 }
 
+/**
+ * Version 1.2 (F7): one-time catch-up. The timeline stopped in July 2025, so the owner can start a single
+ * pull request with the strongest items since then: impact score at least cfg.catchup.minScore, plus up to
+ * cfg.catchup.researchSlots research results scoring at least cfg.catchup.researchMinScore, at most
+ * cfg.catchup.max in all, highest first. Items already on the timeline are skipped. The impact data covers
+ * the last 12 months only, so nothing older than that can be proposed.
+ */
+export function gatherCatchup({ impact, existing, cfg }) {
+  const c = cfg.catchup;
+  const knownUrls = new Set(existing.map((m) => normalizeUrl(m.url)));
+  const known = new Set(existing.map((m) => normalizeUrl(m.url) + ' ' + String(m.title).toLowerCase()));
+  const fresh = (it) => it.date >= c.since && !(/epoch\.ai\//.test(it.url) ? known.has(normalizeUrl(it.url) + ' ' + it.title.toLowerCase()) : knownUrls.has(normalizeUrl(it.url)));
+  const rank = (a, b) => b.score - a.score || b.raw - a.raw || (a.date < b.date ? 1 : -1);
+  const items = (impact?.data?.items || []).filter(fresh);
+  const research = items.filter((it) => it.category === 'research' && it.score >= c.researchMinScore).sort(rank).slice(0, c.researchSlots);
+  const top = items.filter((it) => it.score >= c.minScore && !research.includes(it)).sort(rank).slice(0, c.max - research.length);
+  return [...top, ...research].sort(rank).map((it, i) => ({
+    kind: 'impact',
+    title: it.title,
+    url: it.url,
+    date: it.date,
+    source: it.org ? `${it.org}, impact score` : 'impact score',
+    lab: it.org || '',
+    model: it.model || '',
+    score: it.score,
+    final: it.final,
+    why: `Impact score ${it.score} of 7 (${it.final ? 'final' : 'may still change'}; ${it.category === 'research' ? 'research result' : 'new model'}): ${it.parts.map((p) => `${p.label} (+${p.points})`).join('; ') || 'no signals beyond the base'}.`,
+    n: i + 1,
+  }));
+}
+
 export function buildPrompt(cands, maxPicks) {
   const list = cands.map((c) => `${c.n}. [${c.date}] ${c.title} (source: ${c.source})`).join('\n');
   return [
@@ -104,10 +135,12 @@ const STUB_REPLY = (cands) => JSON.stringify({ picks: cands.slice(0, 2).map((c) 
  * The pull-request description: a task list the owner edits (fix run 1, C4).
  * With model picks, their sentences are pre-filled on the "Sentence:" lines (still unticked: the owner decides).
  */
-export function prBody({ cands, picks, usedModel, modelError, today, siteTitle = '' }) {
+export function prBody({ cands, picks, usedModel, modelError, today, siteTitle = '', catchup = null }) {
   const sentences = Object.fromEntries((usedModel ? picks : []).map((p) => [p.n, p.sentence]));
   const lines = [
-    `Weekly milestone candidates${siteTitle ? ` for ${siteTitle}` : ''}, ${today}. Each was picked by its automatic impact score (at least 5 of 7 while provisional, at least 4 once final), highest first.`,
+    catchup
+      ? `One-time catch-up of milestone candidates${siteTitle ? ` for ${siteTitle}` : ''}, ${today}: the strongest new models and research results since ${catchup.since} (impact score at least ${catchup.minScore}, plus up to ${catchup.researchSlots} research results scoring at least ${catchup.researchMinScore}), highest first. The impact data reaches back 12 months, so earlier items are not listed.`
+      : `Weekly milestone candidates${siteTitle ? ` for ${siteTitle}` : ''}, ${today}. Each was picked by its automatic impact score (at least 5 of 7 while provisional, at least 4 once final), highest first.`,
     '',
     '**To approve (phone or computer):** edit this description. For each candidate worth keeping, open its link to check it, change `[ ]` to `[x]`, and if you like write one plain sentence after `Sentence:`. Save, then merge. A ticked candidate without a sentence gets one made from its title (for example "Mistral releases Crash Dynamics."). If nothing is ticked, nothing is added. If none is worth keeping, close this pull request instead.',
     '',
@@ -142,9 +175,13 @@ async function main() {
   // With fixtures, "this week" is the week before the newest scored item.
   const now = args.fixtures ? new Date(`${impact.data.items.reduce((m, i) => (i.date > m ? i.date : m), '')}T23:59:59Z`) : new Date();
   const today = new Date().toISOString().slice(0, 10);
-  const cands = gatherCandidates({ impact, existing, cfg, now });
-  console.log(`Found ${cands.length} candidates (impact score at least ${cfg.minProvisionalScore} provisional or ${cfg.minFinalScore} final).`);
-  if (!cands.length) return console.log('No candidate qualifies this week: no pull request opened.');
+  // Catch-up mode: `--catchup`, or CATCHUP=true from the workflow's "Run workflow" checkbox.
+  const catchup = args.catchup || process.env.CATCHUP === 'true' ? cfg.catchup : null;
+  const cands = catchup ? gatherCatchup({ impact, existing, cfg }) : gatherCandidates({ impact, existing, cfg, now });
+  console.log(catchup
+    ? `Catch-up: found ${cands.length} candidates since ${catchup.since}.`
+    : `Found ${cands.length} candidates (impact score at least ${cfg.minProvisionalScore} provisional or ${cfg.minFinalScore} final).`);
+  if (!cands.length) return console.log(catchup ? 'No candidate qualifies: no pull request opened.' : 'No candidate qualifies this week: no pull request opened.');
 
   let picks = [];
   let usedModel = false;
@@ -167,15 +204,16 @@ async function main() {
     modelError = 'the model picked no milestones';
   }
 
-  const title = `Milestone candidates for the week of ${today}`;
-  const body = prBody({ cands, picks, usedModel, modelError, today, siteTitle });
-  const candFile = `${CANDIDATES_DIR}/${today}.yaml`;
+  const stamp = catchup ? `catchup-${today}` : today;
+  const title = catchup ? `Catch-up milestone candidates since ${catchup.since}` : `Milestone candidates for the week of ${today}`;
+  const body = prBody({ cands, picks, usedModel, modelError, today, siteTitle, catchup });
+  const candFile = `${CANDIDATES_DIR}/${stamp}.yaml`;
   const candYaml = candidatesFileYaml(cands, today);
 
   if (args.dryRun) {
-    const preview = `# Pull request preview (dry run)\n\n**Title:** ${title}\n\n**Branch:** milestone-bot/${today}\n\n## Description\n\n${body}\n\n## New file ${candFile}\n\n\`\`\`yaml\n${candYaml}\`\`\`\n`;
+    const preview = `# Pull request preview (dry run)\n\n**Title:** ${title}\n\n**Branch:** milestone-bot/${stamp}\n\n## Description\n\n${body}\n\n## New file ${candFile}\n\n\`\`\`yaml\n${candYaml}\`\`\`\n`;
     fs.mkdirSync(path.join(ROOT, 'tmp'), { recursive: true });
-    const file = path.join(ROOT, 'tmp', `milestone-pr-preview${args.stubModel ? '-stub' : ''}.md`);
+    const file = path.join(ROOT, 'tmp', `milestone-pr-preview${catchup ? '-catchup' : ''}${args.stubModel ? '-stub' : ''}.md`);
     fs.writeFileSync(file, preview);
     console.log(preview);
     console.log(`Saved to ${path.relative(ROOT, file)}. Nothing was changed.`);
@@ -183,7 +221,7 @@ async function main() {
   }
 
   // Real run (in GitHub Actions): branch, commit, push, open the pull request with the gh tool.
-  const branch = `milestone-bot/${today}`;
+  const branch = `milestone-bot/${stamp}`;
   git('checkout', '-b', branch);
   // The pull request adds only the candidates file. Milestones are added after the merge, from the
   // ticked lines in the description (scripts/milestone-merge.mjs, workflow milestone-approval.yml).

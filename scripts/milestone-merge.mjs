@@ -60,7 +60,7 @@ function main() {
   const event = JSON.parse(fs.readFileSync(process.env.GITHUB_EVENT_PATH, 'utf8'));
   const pr = event.pull_request;
   if (!pr?.merged) throw new Error('this pull request was not merged');
-  const m = String(pr.head?.ref || '').match(/^milestone-bot\/(\d{4}-\d{2}-\d{2})$/);
+  const m = String(pr.head?.ref || '').match(/^milestone-bot\/((?:catchup-)?\d{4}-\d{2}-\d{2})$/);
   if (!m) throw new Error(`not a milestone-bot branch: ${pr.head?.ref}`);
   const candFile = path.join(ROOT, CANDIDATES_DIR, `${m[1]}.yaml`);
   const comment = (text) => {

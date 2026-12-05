@@ -5,6 +5,13 @@ maxCandidates: 5    # candidates listed in the pull request, highest impact scor
 minProvisionalScore: 5   # an item younger than 90 days (provisional score), dated in the last week
 minFinalScore: 4         # an item whose score became final (90 days after its date) in the last week
 # If none qualifies, no pull request is opened that week.
+# One-time catch-up (version 1.2): started by hand with "Run workflow" and the "catchup" box ticked.
+catchup:
+  since: "2025-07-22"   # the day after the last milestone on the timeline (Math Olympiad gold, 2025-07-21)
+  minScore: 5           # strongest items: impact score 5 or more
+  researchMinScore: 3   # plus research results scoring at least 3 ...
+  researchSlots: 3      # ... up to this many of them
+  max: 10               # at most this many candidates in all
 maxPicks: 5         # milestones the AI may pick
 # AI summaries. The decided free option was GitHub Models through the Actions token, but GitHub retired
 # GitHub Models on July 30, 2026 (https://docs.github.com/en/github-models). Every other option needs an
