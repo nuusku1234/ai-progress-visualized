@@ -98,7 +98,7 @@ try {
 
     if (name === 'desktop-1440') {
       const odds = await page.locator('#card-odds').innerText();
-      await page.locator('#card-odds').screenshot({ path: path.join(OUT, /tier does not include/.test(odds) ? 'needs-access.png' : 'needs-token.png') });
+      await page.locator('#card-odds').screenshot({ path: path.join(OUT, /granted access/.test(odds) ? 'needs-access.png' : 'needs-token.png') });
       // Returning visitor: take the snapshot this visit stored, make it 2 days old with a few differences.
       const stored = JSON.parse(await page.evaluate(() => localStorage.getItem('ai-progress-visualized.lastVisit.v1')));
       stored.t = stored.t - 2 * 86400000;

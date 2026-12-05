@@ -4,7 +4,7 @@
  "sourceUrl": "https://metr.org/time-horizons/",
  "license": "",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-04T19:02:54.124Z",
+ "fetchedAt": "2026-12-05T08:37:58.509Z",
  "dataAsOf": "2026-11-20",
  "status": "ok",
  "note": "",
@@ -33,7 +33,7 @@
    }
   ],
   "missing": [
-   "Metaculus chance of weakly general AI before 2030 (needs the Metaculus token)"
+   "Metaculus chance of weakly general AI before 2030 (the Metaculus token works, but its account tier does not include community forecasts)"
   ],
   "inputs": {
    "horizonModel": "GPT-6 Astra",

@@ -140,7 +140,8 @@ try { if (window.localStorage.getItem(SCALE_KEY) === 'log') scale = 'log'; } cat
 const scaled = [];
 const scaleName = (s) => (s === 'log' ? 'steady-rate scale (each step is 10×)' : 'normal scale');
 /** y-axis name that always says which scale is shown. */
-const yName = (what, s) => ({ name: `${what}, ${scaleName(s)}`, nameLocation: 'end', nameGap: 10, nameTextStyle: { color: C.muted, fontSize: 11, align: 'left' } });
+// On narrow screens the scale goes on its own line, so the axis name is never cut off.
+const yName = (what, s) => ({ name: `${what}${window.innerWidth < 700 ? '\n' : ', '}${scaleName(s)}`, nameLocation: 'end', nameGap: 10, nameTextStyle: { color: C.muted, fontSize: 11, align: 'left', lineHeight: 14 } });
 function scaledChart(el, build) {
   const chart = baseChart(el, build(scale));
   if (chart) scaled.push({ chart, build, el });
@@ -670,7 +671,8 @@ function renderImpact(D) {
     const parts = i.parts.length ? i.parts.map((p) => `<li>${esc(p.label)}: +${p.points}</li>`).join('') : '<li>No signals beyond the base score of 1.</li>';
     const hist = i.final ? `Final score (made final ${esc(fmtDate(i.finalizedAt || i.date))}).` : `Provisional: re-scored on every update until 90 days after ${esc(fmtDate(i.date))}.`;
     const earlier = [i.firstScore !== undefined && i.firstScore !== i.score ? `first scored ${i.firstScore}` : '', i.day30Score !== null && i.day30Score !== undefined && i.day30Score !== i.score ? `${i.day30Score} at 30 days` : ''].filter(Boolean).join(', ');
-    detail.innerHTML = `<p><a href="${esc(i.url)}" rel="noopener"><strong>${esc(i.title)}</strong></a>${i.discussionUrl ? ` · <a href="${esc(i.discussionUrl)}" rel="noopener">Hacker News discussion</a>` : ''}</p>
+    const link = i.postTitle ? `<strong>${esc(i.title)}</strong> · Lab post: <a href="${esc(i.url)}" rel="noopener">${esc(i.postTitle)}</a>` : `<a href="${esc(i.url)}" rel="noopener"><strong>${esc(i.title)}</strong></a>`;
+    detail.innerHTML = `<p>${link}${i.discussionUrl ? ` · <a href="${esc(i.discussionUrl)}" rel="noopener">Hacker News discussion</a>` : ''}</p>
       <p>${esc(fmtDate(i.date))} · <strong>score ${i.score} of 7</strong> (total ${i.raw}) · ${hist}${earlier ? ` Earlier: ${esc(earlier)}.` : ''}</p>
       <ul class="parts"><li>Base: +${IMPACT.base}</li>${parts}</ul>${i.missing?.length ? `<p class="small">Based on fewer signals: ${esc(i.missing.join(', '))} not available or not fresh at the last update.</p>` : ''}`;
   };

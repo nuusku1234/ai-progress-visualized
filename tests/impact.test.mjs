@@ -33,8 +33,9 @@ test('fixtures: a minor post, a record-setting release, a viral non-progress sto
   const { page } = scoreImpact(inputs(), null, { now: at('2026-06-10T12:00:00Z') });
   // Big release: METR record + ECI record (2.25, capped at 2) + notable 0.75 + 3 source types 1.0
   // + 1,500 Hacker News points 0.69 = 5.44 -> 5. Its title is the lab's own post, matched by the model name.
-  const x = byTitle(page, 'Introducing Model X 2');
+  const x = byTitle(page, 'Model X 2 (Lab X)');
   assert.ok(x, 'the lab post and the Hacker News story are attached to the model');
+  assert.equal(x.postTitle, 'Introducing Model X 2', "the lab's own headline is kept as the post's title, not shown as ours");
   assert.equal(x.score, 5);
   assert.ok(Math.abs(x.raw - (1 + 2 + 0.75 + 1 + Math.log10(15) / Math.log10(50))) < 0.01);
   assert.equal(x.final, false, 'new items are provisional');
@@ -52,7 +53,8 @@ test('fixtures: a minor post, a record-setting release, a viral non-progress sto
 });
 
 test('matching: names as tokens, and a version is not a prefix match', () => {
-  assert.deepEqual(tokens('GPT‑6 Astra (Sep 2026)'), ['gpt-6', 'astra']);
+  assert.deepEqual(tokens('GPT‑6 Astra (Sep 2026)'), ['gpt', '6', 'astra']);
+  assert.deepEqual(tokens('Introducing GPT-5.3-Codex'), tokens('Introducing GPT-5.3 Codex'), 'hyphen and space agree');
   const D = inputs();
   D.hn.data.items = [{ id: 'hn-9', title: 'Model X 2.5 leaked', url: 'https://news.test/x25', points: 900, publishedAt: '2026-06-03T00:00:00.000Z' }];
   D.lab_posts.data.items = [];
@@ -64,7 +66,7 @@ test('matching: names as tokens, and a version is not a prefix match', () => {
 test('provisional -> re-scored at 30 days -> final at 90 days, then frozen', () => {
   const D = inputs();
   const r1 = scoreImpact(D, null, { now: at('2026-06-10T12:00:00Z') });
-  const id = byTitle(r1.page, 'Introducing Model X 2').id;
+  const id = byTitle(r1.page, 'Model X 2 (Lab X)').id;
   assert.equal(r1.history.provisional[id].firstScore, 5);
   const r2 = scoreImpact(D, r1.history, { now: at('2026-07-05T12:00:00Z') }); // 34 days old
   assert.equal(r2.history.provisional[id].day30Score, 5);
@@ -95,7 +97,7 @@ test('one signal source failing: scores still produced, marked as based on fewer
   const D = inputs();
   D.metr_horizon = { status: 'error', data: null };
   const r = scoreImpact(D, null, { now: at('2026-09-05T12:00:00Z') }); // old enough to be final, but METR is missing
-  const x = byTitle(r.page, 'Introducing Model X 2');
+  const x = byTitle(r.page, 'Model X 2 (Lab X)');
   assert.equal(x.score, 4, 'without the METR record: 1 + 1.0 + 0.75 + 1.0 + 0.69 = 4.44');
   assert.equal(x.final, false, 'not made final while a source is missing');
   assert.deepEqual(x.missing, ['METR']);
@@ -104,7 +106,7 @@ test('one signal source failing: scores still produced, marked as based on fewer
   const S = inputs();
   S.epoch_eci.status = 'stale';
   const r2 = scoreImpact(S, null, { now: at('2026-09-05T12:00:00Z') });
-  assert.deepEqual(byTitle(r2.page, 'Introducing Model X 2').missing, ["Epoch's Capabilities Index"]);
+  assert.deepEqual(byTitle(r2.page, 'Model X 2 (Lab X)').missing, ["Epoch's Capabilities Index"]);
 });
 
 test('impact files pass the schema', () => {

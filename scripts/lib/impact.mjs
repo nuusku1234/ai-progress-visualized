@@ -27,23 +27,26 @@ const MERGE_DAYS = 21; // two names for one model ("Gemini 3 Pro", "Gemini 3 Pro
 
 // ---------------------------------------------------------------- names
 const DASHES = /[‐-―−]/g;
-/** Model or title text as lowercase tokens; parentheses dropped ("GPT-4 (Mar 2023)" -> ["gpt-4"]). */
+/**
+ * Model or title text as lowercase tokens; parentheses dropped, hyphens split words, so Epoch's "GPT-5.3 Codex"
+ * and a title's "GPT-5.3-Codex" agree ("GPT-4 (Mar 2023)" -> ["gpt", "4"]). Decimals stay whole ("5.3").
+ */
 export function tokens(s) {
   return String(s || '')
     .toLowerCase()
     .replace(/\(.*?\)/g, ' ')
-    .replace(DASHES, '-')
-    .replace(/[^a-z0-9.+-]+/g, ' ')
+    .replace(DASHES, ' ')
+    .replace(/[^a-z0-9.+]+/g, ' ')
     .split(' ')
-    .map((t) => t.replace(/^[.+-]+|[.+-]+$/g, ''))
+    .map((t) => t.replace(/^[.+]+|[.+]+$/g, ''))
     .filter(Boolean);
 }
 export const nameKey = (s) => tokens(s).join(' ');
 
-/** A key is specific enough to look for in titles: two or more tokens, or one token with a digit (e.g. "o3"). */
+/** A key is specific enough to look for in titles: two or more tokens (with a number, or 5+ letters), or one token with a digit (e.g. "o3"). */
 function matchable(key) {
   const t = key.split(' ');
-  return t.length >= 2 ? t.join('').length >= 5 : /\d/.test(t[0]) && /[a-z]/.test(t[0]) && t[0].length >= 2;
+  return t.length >= 2 ? t.some((w) => /\d/.test(w)) || t.join('').length >= 5 : /\d/.test(t[0]) && /[a-z]/.test(t[0]) && t[0].length >= 2;
 }
 
 function containsSeq(hay, needle) {
@@ -262,13 +265,23 @@ export function scoreImpact(D, prev, { now = new Date(), backfill = null } = {})
   for (const i of all) counts[i.score] = (counts[i.score] || 0) + 1;
   for (const [d, ks] of Object.entries(score1)) if (d >= showFrom) counts[1] = (counts[1] || 0) + ks.length;
   const page = {
-    items: drawn.map((i) => ({ id: i.id, date: i.date, title: i.title, url: i.url, discussionUrl: i.discussionUrl, org: i.org, ...(i.model ? { model: i.model } : {}), ...(i.finalizedAt ? { finalizedAt: i.finalizedAt } : {}), score: i.score, raw: i.raw, final: i.final, parts: i.parts, firstScore: i.firstScore, day30Score: i.day30Score, ...(i.missing?.length ? { missing: i.missing } : {}) })),
+    items: drawn.map((i) => ({ id: i.id, date: i.date, ...pageTitle(i), url: i.url, discussionUrl: i.discussionUrl, org: i.org, ...(i.model ? { model: i.model } : {}), ...(i.finalizedAt ? { finalizedAt: i.finalizedAt } : {}), score: i.score, raw: i.raw, final: i.final, parts: i.parts, firstScore: i.firstScore, day30Score: i.day30Score, ...(i.missing?.length ? { missing: i.missing } : {}) })),
     counts,
     showFrom,
     inputs,
     backfill: history.backfill,
   };
   return { history, page };
+}
+
+/**
+ * A model item is named plainly, "Model (Lab)", so a lab's launch headline is never shown as our own words;
+ * the lab post it links to keeps its title as postTitle.
+ */
+function pageTitle(i) {
+  if (!i.model) return { title: i.title };
+  const title = `${i.model}${i.org ? ` (${i.org})` : ''}`;
+  return i.title && i.title !== title ? { title, postTitle: i.title } : { title };
 }
 
 function strip(it) {
