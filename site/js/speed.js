@@ -376,8 +376,16 @@ export function doublingSteps(metr, { maxSteps = 40 } = {}) {
       model = best.name;
     } else minutes = last.value * 2 ** k;
     const marks = [];
-    while (passed < HUMAN_MARKS.length && minutes >= HUMAN_MARKS[passed].minutes) marks.push(HUMAN_MARKS[passed++]);
-    steps.push({ k, date, minutes, projected: k > 0, model, marks: marks.map((m) => m.label) });
+    const reached = [];
+    while (passed < HUMAN_MARKS.length && minutes >= HUMAN_MARKS[passed].minutes) {
+      const mark = HUMAN_MARKS[passed++];
+      marks.push(mark);
+      // A measured mark keeps the date the first top model actually reached it (as the task ladder shows),
+      // which can fall between two squares.
+      const first = k <= 0 ? pts.find((p) => p.p50Minutes >= mark.minutes) : null;
+      reached.push(first ? { label: mark.label, date: first.date, model: first.name, minutes: first.p50Minutes } : { label: mark.label });
+    }
+    steps.push({ k, date, minutes, projected: k > 0, model, marks: marks.map((m) => m.label), reached });
     if (passed >= HUMAN_MARKS.length) break;
   }
   return steps;

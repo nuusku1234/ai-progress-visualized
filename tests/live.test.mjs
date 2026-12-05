@@ -68,6 +68,8 @@ test('doubling picture: measured best up to the last measurement, then doubling 
   assert.equal(s[0].date, '2025-06-15');
   assert.equal(s[0].minutes, 10); // only A measured by then
   assert.equal(s[1].minutes, 100); // 2025-09-23: B
+  // B passed a coffee break (15 min) and an hour; the labels keep B's own date, not the square's date.
+  assert.deepEqual(s[1].reached.map((r) => [r.label, r.date, r.model]), [['a coffee break', '2025-09-01', 'B'], ['an hour', '2025-09-01', 'B']]);
   assert.equal(s[2].minutes, 400); // 2026-01-01: C, the last measurement
   assert.equal(s[2].projected, false);
   assert.equal(s[3].minutes, 800);

@@ -264,7 +264,7 @@ function renderCounters(D) {
   const model = D.lab_releases?.data ? newestModel(D.lab_releases.data) : null;
   const cards = [];
   const capSrc = D.epoch_capacity ? `<a href="${esc(D.epoch_capacity.sourceUrl)}" rel="noopener">Epoch AI, AI chip sales (CC BY 4.0)</a>` : '';
-  const chipHow = chips ? `<p>Rate: ${fmtInt(chips.sold)} chips sold in the four quarters from ${esc(fmtDate(chips.from))} to ${esc(fmtDate(chips.to))}, all chip makers. That is ${fmtInt(chips.perYear)} a year, or ${chips.perSecond.toFixed(2)} a second.</p>
+  const chipHow = chips ? `<p>Rate: ${fmtInt(chips.sold)} chips sold in the four quarters from ${esc(fmtDate(chips.from))} to ${esc(fmtDate(chips.to))}, all chip makers. That is ${chips.perSecond.toFixed(2)} a second.</p>
     <p>Chips are counted by computing power in units of one Nvidia H100 ("H100-equivalents"): a newer, faster chip counts as more than one. Sales are not the same as chips switched on.</p><p>The counter grows at that steady rate; it is not a live feed of sales. Source: ${capSrc}.</p>` : '';
   if (chips) {
     cards.push(counterCard({ id: 'chips-open', value: '0', label: 'AI chips sold since you opened this page', tag: "at last year's pace", howHtml: chipHow, ds: D.epoch_capacity }));
@@ -362,7 +362,7 @@ function renderDoubling(D) {
   const rects = [...svg.querySelectorAll('rect')];
   // The human-scale marks, each with the step that first passed it.
   const marks = HUMAN_MARKS.filter((m) => m.id !== 'hour' && m.id !== 'workmonth').map((m) => ({ ...m, step: steps.find((s) => s.marks.includes(m.label)) })).filter((m) => m.step);
-  $('double-marks').innerHTML = marks.map((m) => `<li data-i="${steps.indexOf(m.step)}" class="${m.step.projected ? 'proj' : 'meas'}"><span class="mk-label">${esc(m.label.replace(/^an? /, '').replace(/^./, (c) => c.toUpperCase()))}</span> <span class="mk-when">${m.step.projected ? `~${yearOf(m.step.date)}` : esc(monthYear(m.step.date))}</span></li>`).join('');
+  $('double-marks').innerHTML = marks.map((m) => `<li data-i="${steps.indexOf(m.step)}" class="${m.step.projected ? 'proj' : 'meas'}"><span class="mk-label">${esc(m.label.replace(/^an? /, '').replace(/^./, (c) => c.toUpperCase()))}</span> <span class="mk-when">${m.step.projected ? `~${yearOf(m.step.date)}` : esc(monthYear(m.step.reached.find((r) => r.label === m.label)?.date || m.step.date))}</span></li>`).join('');
   const markEls = [...$('double-marks').querySelectorAll('li')];
   const now = $('double-now');
   const show = (n) => {
@@ -392,6 +392,7 @@ function renderDoubling(D) {
   const lastMeasuredStep = steps.filter((s) => !s.projected).pop();
   how('double-how', `<p>Each square's area is a task length: how long the task takes a skilled person, for tasks AI agents finish half the time. Squares are ${Math.round(d.fit.doublingDays)} days apart, METR's doubling time${metrDoublingRange(d.fit) ? ` (95% range ${Math.round(metrDoublingRange(d.fit).low)} to ${Math.round(metrDoublingRange(d.fit).high)} days)` : ''}.</p>
     <p><strong>Solid squares are measurements:</strong> the longest task any frontier model in METR's ${esc(d.series.find((s) => s.id === d.primarySeries)?.label || '')} series had been measured at by that date (${steps.filter((s) => !s.projected).map((s) => `${esc(monthYear(s.date))}: ${esc(s.model)}, ${esc(plainMinutes(s.minutes))}`).join('; ')}). Real progress came in uneven jumps.</p>
+    <p>The labels give the month a top model was first measured at that length: ${marks.filter((m) => !m.step.projected).map((m) => { const r = m.step.reached.find((x) => x.label === m.label); return r?.model ? `${esc(m.label)} (${esc(plainMinutes(m.minutes))}), ${esc(r.model)}, ${esc(monthYear(r.date))}` : ''; }).filter(Boolean).join('; ')}.</p>
     <p><strong>Dashed squares are not measured:</strong> each doubles the last measurement (${esc(plainMinutes(last.value))}, ${esc(last.model)}, ${esc(fmtDate(last.date))}) once more, if this pace continues. Work week = 40 hours, work month ≈ 167 hours, work year = 2,000 hours. METR's longest task today takes about ${fmtInt((d.series.find((s) => s.id === d.primarySeries)?.longestTaskMinutes || 0) / 60)} hours, so longer lengths could not be measured yet.</p>
     ${lastMeasuredStep ? '' : ''}`);
 }
@@ -433,7 +434,7 @@ function renderMetr(D) {
   scaledChart($('chart-metr'), build);
   // The work ladder as a staircase.
   const L = taskLadder(d);
-  const short = { minutes: '5 min', hour: '1 hour', workday: 'Workday', workweek: 'Work week', workmonth: 'Work month', workyear: 'Work year' };
+  const short = { minutes: 'Few minutes', hour: '1 hour', workday: 'Workday', workweek: 'Work week', workmonth: 'Work month', workyear: 'Work year' };
   $('stairs').innerHTML = L.rungs.map((r, i) => {
     const when = r.reached ? monthYear(r.reached.date) : `~${yearOf(r.projected.central)}`;
     return `<li class="stair ${r.reached ? 'reached' : 'projected'}" style="--i:${i + 1}"><span class="st-block"></span><span class="st-label">${esc(short[r.id] || r.label)}</span><span class="st-when mono">${esc(when)}</span></li>`;
