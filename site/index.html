@@ -14,10 +14,14 @@
 <script type="module" src="js/app.js"></script>
 </head>
 <body>
-<a class="skip" href="#trends">Skip to the charts</a>
+<!-- Version 1.2 (F9): circuit-board background. Decoration only; static when the visitor prefers less motion. -->
+<div class="circuit" aria-hidden="true">
+  <span class="trace t1"><span class="spark"></span></span><span class="trace t2"><span class="spark"></span></span><span class="trace t3"><span class="spark"></span></span><span class="trace t4"><span class="spark"></span></span><span class="trace t5"><span class="spark"></span></span>
+</div>
+<a class="skip" href="#curves">Skip to the charts</a>
 <header class="masthead">
   <div class="wrap">
-    <p class="kicker"><span class="pulse" aria-hidden="true"></span> live dashboard</p>
+    <p class="kicker"><span class="pulse" aria-hidden="true"></span> live</p>
     <h1>{{TITLE}}</h1>
     <p class="tagline">{{TAGLINE}}</p>
     <p class="since" id="since-last-visit" hidden></p>
@@ -25,239 +29,194 @@
 </header>
 
 <main>
-<!-- 0. Compared with 5 years ago (v1.1, E5) -->
+<!-- Hero: a few years, three numbers (E5, rewritten in 1.2) -->
 <section class="band hero" id="hero" aria-labelledby="hero-h">
   <div class="wrap">
-    <h2 id="hero-h">Compared with 5 years ago</h2>
-    <p class="explain">Each number compares the newest measurement with the closest one about five years earlier in the same series of measurements. Where no series reaches back five years, the longest one is used and its span is shown.</p>
+    <h2 id="hero-h">In just a few years</h2>
     <div class="hero-grid" id="hero-grid"></div>
   </div>
 </section>
 
-<!-- 1. Live tickers -->
-<section class="band" id="tickers" aria-labelledby="tickers-h">
+<!-- F1: live counters -->
+<section class="band" id="live" aria-labelledby="live-h">
   <div class="wrap">
-    <h2 id="tickers-h">Right now</h2>
-    <p class="explain">These numbers come from the charts below. While the last measurement is under 90 days old, the number keeps growing at its trend rate: a <strong>trend estimate</strong>. After that, it stops at the <strong>last measured</strong> value.</p>
-    <div class="tickers" id="ticker-grid">
-      <div class="ticker card" data-ticker="horizon" data-dataset="metr_horizon">
-        <p class="t-label">Task length AI agents can finish half the time</p>
-        <p class="t-value mono" aria-live="off">…</p>
-        <p class="t-tag">trend estimate</p>
-        <p class="t-measured"></p>
-      </div>
-      <div class="ticker card" data-ticker="compute" data-dataset="epoch_compute">
-        <p class="t-label">Computing power used to train the largest AI model</p>
-        <p class="t-value mono" aria-live="off">…</p>
-        <p class="t-tag">trend estimate</p>
-        <p class="t-measured"></p>
-      </div>
-      <div class="ticker card" data-ticker="eci" data-dataset="epoch_eci">
-        <p class="t-label">Top score on Epoch's Capabilities Index</p>
-        <p class="t-value mono" aria-live="off">…</p>
-        <p class="t-tag">trend estimate</p>
-        <p class="t-measured"></p>
-      </div>
-      <div class="ticker card live" data-ticker="arxiv" data-dataset="arxiv">
-        <p class="t-label">New AI papers announced on arXiv</p>
-        <p class="t-value mono">…</p>
-        <p class="t-tag t-real">real count</p>
-        <p class="t-measured"></p>
-      </div>
-      <button class="ticker card meter" id="meter-card" data-dataset="meter" type="button" aria-expanded="false" aria-controls="meter-detail">
-        <span class="t-label">Singularity meter <em>(just for fun)</em></span>
-        <span class="gauge" aria-hidden="true"><span class="gauge-fill"></span></span>
-        <span class="t-value mono">…</span>
-        <span class="t-tag t-fun">playful composite, not a forecast</span>
-        <span class="t-measured">Tap to see the formula</span>
-      </button>
-    </div>
-    <div class="meter-detail card" id="meter-detail" hidden></div>
+    <h2 id="live-h">Right now, as you read</h2>
+    <div class="counters" id="counters"></div>
   </div>
 </section>
 
-<!-- 1b. In human terms (v1.1, E3) -->
-<section class="band" id="human" aria-labelledby="human-h">
+<!-- The big curves: F4 doubling picture, task length with its ladder, computing power, chips -->
+<section class="band" id="curves" aria-labelledby="curves-h">
   <div class="wrap">
-    <h2 id="human-h">In human terms</h2>
+    <h2 id="curves-h">The big curves</h2>
     <div class="grid">
-      <article class="card" data-dataset="metr_horizon" id="card-ladder">
-        <h3>How long a task can AI agents finish? A ladder of human work</h3>
-        <p class="explain">Each rung is a length of work for a skilled person. A rung counts as reached when an AI agent first finished such tasks half the time in METR's measurements. Rungs not reached yet show when the trend line would reach them if the trend holds.</p>
-        <ol class="ladder" id="ladder"></ol>
-        <p class="method" id="ladder-method"></p>
-        <footer class="meta"></footer>
-      </article>
-      <article class="card" data-dataset="epoch_compute" id="card-compute-scale">
-        <h3>Training compute, made into time</h3>
-        <p class="explain">Training compute is the number of calculations used to train a model. To make the gap tangible, imagine the largest training run of an earlier year took one second.</p>
-        <div id="compute-scale"></div>
-        <footer class="meta"></footer>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- 2. Trend charts -->
-<section class="band" id="trends" aria-labelledby="trends-h">
-  <div class="wrap">
-    <h2 id="trends-h">Trends</h2>
-    <div class="grid">
-      <article class="card chart-card" data-dataset="metr_horizon" id="card-metr">
-        <h3>How long a task can AI agents finish?</h3>
-        <p class="explain">METR gives AI agents software and research tasks and times how long each takes a skilled person. The chart shows the task length an agent finishes half the time. That length has doubled about every <span data-fill="metr-doubling">…</span>.</p>
-        <p class="rate" data-fill="metr-rate"></p>
-        <div class="scale-switch" role="group" aria-label="Chart scale"><button type="button" data-scale="linear" aria-pressed="true">Normal scale</button><button type="button" data-scale="log" aria-pressed="false">Steady-rate scale</button></div>
-        <p class="scale-note">Normal scale shows real sizes, so steady growth looks flat for years and then shoots up. Steady-rate scale gives every tenfold step the same height, so a steady growth rate looks like a straight line.</p>
-        <div class="chart" id="chart-metr" role="img" aria-label="Chart of METR 50% time horizon by model release date"></div>
-        <p class="method" data-fill="metr-method"></p>
-        <footer class="meta"></footer>
+      <article class="card wide" data-dataset="metr_horizon" id="card-double">
+        <h3>Doubling, again and again</h3>
+        <p class="lead" data-fill="double-lead"></p>
+        <div class="double" id="double">
+          <div class="double-stage"><svg id="double-svg" viewBox="0 0 400 400" role="img" aria-label="Squares that double in size with each step, from May 2024 to 2028"></svg></div>
+          <div class="double-side">
+            <p class="double-now mono" id="double-now" aria-live="off"></p>
+            <ol class="double-marks" id="double-marks"></ol>
+            <button type="button" class="pill" id="double-play">Play again</button>
+          </div>
+        </div>
+        <details class="how"><summary>How we know</summary><div class="how-body" id="double-how"></div><footer class="meta"></footer></details>
       </article>
 
-      <article class="card chart-card" data-dataset="epoch_eci" id="card-eci">
-        <h3>One score for overall capability</h3>
-        <p class="explain">Epoch AI combines many benchmark results into one Capabilities Index, so models tested on different benchmarks can be compared. Each dot is a model; the bright line marks the best score so far, which has risen about <span data-fill="eci-rate">…</span> points a year.</p>
-        <p class="rate" data-fill="eci-rate-line"></p>
-        <div class="chart" id="chart-eci" role="img" aria-label="Chart of Epoch Capabilities Index scores by model release date"></div>
-        <footer class="meta"></footer>
+      <article class="card wide chart-card" data-dataset="metr_horizon" id="card-metr">
+        <h3>How long a task can AI finish alone?</h3>
+        <p class="lead" data-fill="metr-lead"></p>
+        <div class="scale-switch" role="group" aria-label="Chart scale"><button type="button" data-scale="linear" aria-pressed="true">Real size</button><button type="button" data-scale="log" aria-pressed="false">Each step ×10</button></div>
+        <div class="metr-split">
+          <div class="chart big" id="chart-metr" role="img" aria-label="Chart of the length of tasks AI agents can finish, by model release date"></div>
+          <ol class="stairs" id="stairs" aria-label="Ladder of human work: when AI reached each length"></ol>
+        </div>
+        <details class="how"><summary>How we know</summary><div class="how-body" id="metr-how"></div><footer class="meta"></footer></details>
       </article>
 
       <article class="card chart-card" data-dataset="epoch_compute" id="card-compute">
         <h3>Computing power used to train AI</h3>
-        <p class="explain">Training compute is the total number of calculations used to train a model. For the biggest models it has grown about <span data-fill="compute-rate">…</span> times a year since 2018. Bright dots are models that were among the largest when they came out.</p>
-        <p class="rate" data-fill="compute-rate-line"></p>
-        <div class="scale-switch" role="group" aria-label="Chart scale"><button type="button" data-scale="linear" aria-pressed="true">Normal scale</button><button type="button" data-scale="log" aria-pressed="false">Steady-rate scale</button></div>
-        <p class="scale-note">Normal scale shows real sizes, so steady growth looks flat for years and then shoots up. Steady-rate scale gives every tenfold step the same height, so a steady growth rate looks like a straight line.</p>
-        <div class="chart" id="chart-compute" role="img" aria-label="Chart of training compute of notable AI models over time"></div>
-        <footer class="meta"></footer>
-      </article>
-
-      <article class="card chart-card" data-dataset="epoch_benchmarks" id="card-bench">
-        <h3>The benchmark race</h3>
-        <p class="explain">Each line is the best score any model had reached by that date on a hard test. When the best score nears what the test allows, the test is <strong>saturated</strong>: it no longer tells strong models apart.</p>
-        <div class="chart" id="chart-bench" role="img" aria-label="Chart of best scores over time on several benchmarks"></div>
-        <ul class="bench-list" id="bench-list"></ul>
-        <footer class="meta"></footer>
+        <p class="lead" data-fill="compute-lead"></p>
+        <div class="scale-switch" role="group" aria-label="Chart scale"><button type="button" data-scale="linear" aria-pressed="true">Real size</button><button type="button" data-scale="log" aria-pressed="false">Each step ×10</button></div>
+        <div class="chart big" id="chart-compute" role="img" aria-label="Chart of computing power used to train AI models over time"></div>
+        <details class="how"><summary>How we know</summary><div class="how-body" id="compute-how"></div><footer class="meta"></footer></details>
       </article>
 
       <article class="card chart-card" data-dataset="epoch_capacity" id="card-capacity">
-        <h3>AI data centers and computing capacity</h3>
-        <p class="explain">The chart shows all AI chip computing power sold since 2022, by chip maker, counted in H100-equivalents (chips scaled to one Nvidia H100). It grew <span data-fill="capacity-growth">…</span> times in the last year. Below are the largest known AI data centers.</p>
-        <p class="rate" data-fill="capacity-rate-line"></p>
-        <div class="scale-switch" role="group" aria-label="Chart scale"><button type="button" data-scale="linear" aria-pressed="true">Normal scale</button><button type="button" data-scale="log" aria-pressed="false">Steady-rate scale</button></div>
-        <p class="scale-note">Normal scale shows real sizes, so steady growth looks flat for years and then shoots up. Steady-rate scale gives every tenfold step the same height, so a steady growth rate looks like a straight line.</p>
-        <div class="chart" id="chart-capacity" role="img" aria-label="Chart of cumulative AI chip compute sold by chip maker"></div>
-        <div class="table-wrap"><table class="dc-table" id="dc-table"><caption class="sr-only">Largest AI data centers</caption><thead><tr><th scope="col">Data center</th><th scope="col">Owner</th><th scope="col" class="num">H100-eq.</th><th scope="col" class="num">Power</th></tr></thead><tbody></tbody></table></div>
-        <footer class="meta"></footer>
-      </article>
-
-      <article class="card chart-card" data-dataset="arena" id="card-arena">
-        <h3>Which AI do people prefer?</h3>
-        <p class="explain">On Arena, people compare two anonymous AI answers and vote for the better one. The rating ranks models by how often they win; the top 10 are shown.</p>
-        <ol class="arena-list" id="arena-list"></ol>
-        <footer class="meta"></footer>
+        <h3>AI chips sold, by maker</h3>
+        <p class="lead" data-fill="capacity-lead"></p>
+        <div class="scale-switch" role="group" aria-label="Chart scale"><button type="button" data-scale="linear" aria-pressed="true">Real size</button><button type="button" data-scale="log" aria-pressed="false">Each step ×10</button></div>
+        <div class="chart big" id="chart-capacity" role="img" aria-label="Chart of AI chip computing power sold since 2022, by chip maker"></div>
+        <details class="how"><summary>How we know</summary><div class="how-body" id="capacity-how"></div><footer class="meta"></footer></details>
       </article>
     </div>
   </div>
 </section>
 
-<!-- 2b. If the trend holds (v1.1, E4) -->
-<section class="band" id="projections" aria-labelledby="projections-h">
+<!-- Capability and tests -->
+<section class="band" id="ability" aria-labelledby="ability-h">
   <div class="wrap">
-    <h2 id="projections-h">If the trend holds</h2>
-    <article class="card" id="card-projections">
-      <p class="explain"><strong>These are not forecasts.</strong> Each line asks one question: if a measured trend kept its fitted rate, when would it reach this point? Trends can bend: growth can slow when computing power, energy or training data run short, or speed up with a new method.</p>
-      <ul class="projections" id="projections-list"></ul>
+    <h2 id="ability-h">How capable is AI?</h2>
+    <div class="grid">
+      <article class="card chart-card" data-dataset="epoch_eci" id="card-eci">
+        <h3>One score for overall AI ability</h3>
+        <p class="lead" data-fill="eci-lead"></p>
+        <div class="chart big" id="chart-eci" role="img" aria-label="Chart of overall AI ability scores by model release date"></div>
+        <details class="how"><summary>How we know</summary><div class="how-body" id="eci-how"></div><footer class="meta"></footer></details>
+      </article>
+
+      <article class="card chart-card" data-dataset="epoch_benchmarks" id="card-bench">
+        <h3>The hardest tests, falling fast</h3>
+        <p class="lead" data-fill="bench-lead"></p>
+        <div class="chart big" id="chart-bench" role="img" aria-label="Chart of best scores over time on several hard AI tests"></div>
+        <details class="how"><summary>How we know</summary><div class="how-body"><ul class="bench-list" id="bench-list"></ul><p data-fill="bench-how"></p></div><footer class="meta"></footer></details>
+      </article>
+
+      <article class="card" data-dataset="arena" id="card-arena">
+        <h3>Which AI do people prefer?</h3>
+        <p class="lead">The top five in blind votes between two AI answers.</p>
+        <ol class="arena-list" id="arena-list"></ol>
+        <details class="how"><summary>How we know</summary><div class="how-body"><p>On Arena, people compare two anonymous AI answers and vote for the better one. The rating ranks models by how often they win, with style differences taken into account (the "text, style control" board, overall category).</p><ol class="arena-list" id="arena-more" start="6"></ol></div><footer class="meta"></footer></details>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Impact timeline (E6, F2) -->
+<section class="band" id="impact" aria-labelledby="impact-h">
+  <div class="wrap">
+    <h2 id="impact-h">The biggest advances this year</h2>
+    <article class="card chart-card wide" data-dataset="impact" id="card-impact">
+      <p class="lead">Each dot is a new AI model or research result. Bigger dot, bigger step.</p>
+      <div class="toggle-row"><label class="toggle"><input type="checkbox" id="impact-all"> Show smaller advances</label></div>
+      <div class="chart tall" id="chart-impact" role="img" aria-label="Timeline of new AI models and research results by estimated impact score, last 12 months"></div>
+      <div class="impact-detail" id="impact-detail" aria-live="polite" hidden></div>
+      <h4 class="sub-h">Highest scores</h4>
+      <ol class="impact-top" id="impact-top"></ol>
+      <details class="how"><summary>How we know</summary><div class="how-body" id="impact-how"></div><footer class="meta"></footer></details>
     </article>
   </div>
 </section>
 
-<!-- 3. Forecasts -->
-<section class="band" id="forecasts" aria-labelledby="forecasts-h">
+<!-- What's next -->
+<section class="band" id="next" aria-labelledby="next-h">
   <div class="wrap">
-    <h2 id="forecasts-h">Forecasts</h2>
+    <h2 id="next-h">What happens next?</h2>
     <div class="grid">
+      <article class="card wide" id="card-projections" data-dataset="metr_horizon">
+        <h3>If this pace continues</h3>
+        <ul class="projections" id="projections-list"></ul>
+        <p class="lead small-lead">Trends can bend. These are not forecasts.</p>
+        <details class="how"><summary>How we know</summary><div class="how-body" id="projections-how"></div></details>
+      </article>
+
       <article class="card" data-dataset="forecasts" id="card-odds">
-        <h3>Forecast odds</h3>
-        <p class="explain">Forecasters on Metaculus estimate answers to questions about AI, and the site combines their guesses into one community forecast. Nobody bets money there. The change column shows the move over the last 7 days.</p>
+        <h3>What forecasters expect</h3>
         <div id="odds"></div>
-        <footer class="meta"></footer>
+        <details class="how"><summary>How we know</summary><div class="how-body" id="odds-how"></div><footer class="meta"></footer></details>
       </article>
 
       <article class="card chart-card" data-dataset="agi_date" id="card-agi">
-        <h3>When will AGI arrive? How the forecast moved</h3>
-        <p class="explain">The Metaculus community's median date for the first "weakly general" AI system, and for a stronger "general AI" test, as it changed over the years. A falling line means forecasters expect it sooner.</p>
-        <div class="chart" id="chart-agi" role="img" aria-label="Chart of the Metaculus community median AGI date over time"></div>
-        <footer class="meta"></footer>
+        <h3>When will AGI arrive?</h3>
+        <p class="lead" id="agi-lead">How forecasters' expected date has moved over the years.</p>
+        <div class="chart" id="chart-agi" role="img" aria-label="Chart of the forecasters' expected AGI date over time"></div>
+        <details class="how"><summary>How we know</summary><div class="how-body" id="agi-how"></div><footer class="meta"></footer></details>
       </article>
 
       <article class="card chart-card wide" data-dataset="predictions" id="card-predictions">
         <h3>Famous predictions</h3>
-        <p class="explain">When well-known people said human-level AI or superintelligence would arrive. Each line runs from the year they said it to the year they predicted. Predicted years that have already passed are dimmed.</p>
-        <div class="chart tall" id="chart-predictions" role="img" aria-label="Timeline of famous AGI predictions"></div>
-        <ul class="pred-list" id="pred-list"></ul>
-        <footer class="meta"></footer>
+        <p class="lead">When well-known voices said human-level AI would arrive.</p>
+        <div class="chart tall" id="chart-predictions" role="img" aria-label="Timeline of famous predictions of human-level AI"></div>
+        <details class="how"><summary>How we know</summary><div class="how-body"><p>Each line runs from the year a person said it to the year they predicted. Predicted years that have passed are dimmed.</p><ul class="pred-list" id="pred-list"></ul></div><footer class="meta"></footer></details>
       </article>
     </div>
   </div>
 </section>
 
-<!-- 3b. Estimated impact (v1.1, E6) -->
-<section class="band" id="impact" aria-labelledby="impact-h">
-  <div class="wrap">
-    <h2 id="impact-h">Estimated impact (automatic)</h2>
-    <article class="card chart-card wide" data-dataset="impact" id="card-impact">
-      <p class="explain">A formula scores each item from evidence such as records broken, independent coverage and attention. It measures evidence and attention, not true long-term importance. It works best for model releases and records; breakthroughs outside the tracked measures may score too low.</p>
-      <p class="small" id="impact-legend"></p>
-      <div class="chart tall" id="chart-impact" role="img" aria-label="Timeline of AI news and releases by estimated impact score, last 12 months"></div>
-      <div class="impact-detail" id="impact-detail" aria-live="polite"></div>
-      <h4 class="sub-h">Highest scores in the last 12 months <span class="small">(* provisional)</span></h4>
-      <ol class="impact-top" id="impact-top"></ol>
-      <details class="formula-box" id="impact-how"><summary>How the score works</summary><div id="impact-formula"></div></details>
-      <footer class="meta"></footer>
-    </article>
-  </div>
-</section>
-
-<!-- 4. Feed and releases -->
+<!-- News, experts and labs -->
 <section class="band" id="news" aria-labelledby="news-h">
   <div class="wrap">
-    <h2 id="news-h">News and releases</h2>
-    <div class="grid news-grid">
+    <h2 id="news-h">News and labs</h2>
+    <div class="grid">
       <article class="card" data-dataset="feed" id="card-feed">
-        <h3>Breakthrough feed</h3>
-        <p class="explain">Popular AI stories on Hacker News and new posts from official lab blogs, checked every hour. Titles link to the original.</p>
+        <h3>Latest AI news</h3>
+        <p class="lead">Real advances first, biggest first.</p>
         <ol class="feed" id="feed"></ol>
-        <footer class="meta"></footer>
+        <button type="button" class="pill" id="feed-more" aria-expanded="false" aria-controls="feed-rest" hidden>Show all news</button>
+        <ol class="feed" id="feed-rest" hidden></ol>
+        <details class="how"><summary>How we know</summary><div class="how-body" id="feed-how"></div><footer class="meta"></footer></details>
       </article>
-      <div class="stack">
-        <article class="card" data-dataset="lab_releases" id="card-labs">
-          <h3>Latest model from each lab</h3>
-          <p class="explain">The newest model from each major lab in Epoch AI's records, and how long ago it came out. Each row says which list dated it.</p>
-          <ul class="labs" id="labs"></ul>
-          <footer class="meta"></footer>
-        </article>
-        <article class="card" data-dataset="arxiv" id="card-arxiv">
-          <h3>New AI papers</h3>
-          <p class="explain">Papers in arXiv's AI, machine learning and language categories, each counted once. arXiv announces new papers on weekday evenings, US time, so weekends add none.</p>
-          <div class="arxiv" id="arxiv"></div>
-          <div class="chart short" id="chart-arxiv" role="img" aria-label="Bar chart of AI papers announced per day"></div>
-          <footer class="meta"></footer>
-        </article>
-      </div>
+      <article class="card" data-dataset="experts" id="card-experts">
+        <h3>What the experts expect</h3>
+        <p class="lead">Serious forecasts, faster and slower views.</p>
+        <ul class="experts" id="experts"></ul>
+        <details class="how"><summary>How we know</summary><div class="how-body" id="experts-how"></div><footer class="meta"></footer></details>
+      </article>
+      <article class="card" data-dataset="lab_releases" id="card-labs">
+        <h3>Newest model from each lab</h3>
+        <ul class="labs" id="labs"></ul>
+        <details class="how"><summary>How we know</summary><div class="how-body" id="labs-how"></div><footer class="meta"></footer></details>
+      </article>
+      <article class="card" data-dataset="arxiv" id="card-arxiv">
+        <h3>New AI research papers</h3>
+        <div class="arxiv" id="arxiv"></div>
+        <div class="chart short" id="chart-arxiv" role="img" aria-label="Bar chart of AI papers announced per day"></div>
+        <details class="how"><summary>How we know</summary><div class="how-body" id="arxiv-how"></div><footer class="meta"></footer></details>
+      </article>
     </div>
   </div>
 </section>
 
-<!-- 5. Milestones -->
+<!-- Milestones -->
 <section class="band" id="milestones" aria-labelledby="milestones-h">
   <div class="wrap">
     <h2 id="milestones-h">Milestones</h2>
     <article class="card" data-dataset="milestones" id="card-milestones">
-      <p class="explain">Turning points in AI, from Turing's 1950 paper to today. Select one to read more. New entries are proposed by a weekly bot and added only after a person approves them.</p>
+      <p class="lead">Turning points in AI since 1950. Tap one to read more.</p>
       <ol class="timeline" id="timeline"></ol>
       <div class="milestone-detail" id="milestone-detail" aria-live="polite"></div>
-      <footer class="meta"></footer>
+      <details class="how"><summary>How we know</summary><div class="how-body"><p>A hand-checked list: every entry has a source that was opened and checked. A weekly bot proposes new entries by impact score, and a person approves each one before it is added.</p></div><footer class="meta"></footer></details>
     </article>
   </div>
 </section>
@@ -265,9 +224,13 @@
 
 <footer class="site-foot">
   <div class="wrap">
-    <p><strong>Where the data comes from.</strong> Every number on this page comes from a published source and is linked on its card: METR, Epoch AI (CC BY 4.0), Arena (CC BY 4.0), Metaculus, Hacker News, arXiv and official lab blogs. Data is fetched on a schedule and saved with the site; your browser only loads files from this site.</p>
-    <p><strong>Privacy.</strong> No cookies, no tracking, no ads. To highlight what is new since your last visit, this page stores a few numbers in your own browser; nothing is sent anywhere.</p>
-    <p class="small">Trend estimates and "if the trend holds" dates are extrapolations, not measurements or forecasts. Forecasts are community opinions, not facts. Impact scores come from a published formula, not from a person's judgment. Thank you to arXiv for use of its open access interoperability.</p>
+    <p>Real data from METR, Epoch AI, Arena, Metaculus, arXiv, Hacker News and AI lab blogs. No cookies, no tracking.</p>
+    <details class="how"><summary>How we know</summary><div class="how-body">
+      <p><strong>Where the data comes from.</strong> Every number on this page is computed from a published source, named under its card: METR, Epoch AI (CC BY 4.0), Arena (CC BY 4.0), Metaculus, Hacker News, arXiv and official lab blogs. Data is fetched on a schedule and saved with the site; your browser only loads files from this site.</p>
+      <p><strong>Estimates are labelled.</strong> Counters run at a rate measured from the data ("at last year's pace"). "If this pace continues" dates continue a measured trend; they are not measurements or forecasts. Forecasts are people's opinions, not facts. Impact scores come from a published formula, not a person's judgment.</p>
+      <p><strong>Privacy.</strong> No cookies, no tracking, no ads. To mark what is new since your last visit and to remember your chart choice, this page stores a few values in your own browser; nothing is sent anywhere.</p>
+      <p>Thank you to arXiv for use of its open access interoperability.</p>
+    </div></details>
   </div>
 </footer>
 </body>

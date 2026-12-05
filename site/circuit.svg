@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360">
+<!-- Version 1.2 (F9): a tile of a circuit board, drawn faintly behind the page. Decoration only. -->
+<defs>
+  <filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6"/></filter>
+</defs>
+<g fill="none" stroke="#4fe3ff" stroke-linecap="round" stroke-linejoin="round">
+  <g stroke-opacity=".18" stroke-width="1">
+    <path d="M0 40 H70 L90 60 H150"/>
+    <path d="M150 60 V20 H230 L250 0"/>
+    <path d="M0 120 H40 L60 100 H118"/>
+    <path d="M202 100 H260 L280 120 H360"/>
+    <path d="M160 142 V200 L180 220 H240 L260 240 V300"/>
+    <path d="M118 128 H80 L60 148 V230 L40 250 H0"/>
+    <path d="M202 128 H300 L320 148 V210 H360"/>
+    <path d="M300 0 V60 L320 80 H360"/>
+    <path d="M0 300 H90 L110 280 H200 L220 300 H290 L310 320 V360"/>
+    <path d="M110 280 V250 H150"/>
+    <path d="M30 360 V330 L50 310 H90"/>
+    <path d="M240 240 H330 L350 260 V300 H360"/>
+    <path d="M190 360 V340 H260"/>
+  </g>
+  <!-- chip with pins -->
+  <g stroke-opacity=".28">
+    <rect x="118" y="86" width="84" height="56" rx="5"/>
+    <rect x="128" y="96" width="64" height="36" rx="3" stroke-opacity=".14"/>
+    <path d="M128 86 V80 M140 86 V80 M152 86 V80 M164 86 V80 M176 86 V80 M188 86 V80 M128 142 V148 M140 142 V148 M152 142 V148 M164 142 V148 M176 142 V148 M188 142 V148" stroke-opacity=".22"/>
+    <rect x="150" y="250" width="44" height="44" rx="4"/>
+    <path d="M156 250 V245 M166 250 V245 M176 250 V245 M186 250 V245 M156 294 V299 M166 294 V299 M176 294 V299 M186 294 V299" stroke-opacity=".2"/>
+    <rect x="276" y="168" width="34" height="24" rx="3" stroke-opacity=".2"/>
+  </g>
+  <g filter="url(#g)" stroke-opacity=".35" stroke-width="2">
+    <rect x="118" y="86" width="84" height="56" rx="5"/>
+  </g>
+</g>
+<g fill="#4fe3ff" fill-opacity=".35">
+  <circle cx="150" cy="60" r="2.2"/><circle cx="118" cy="100" r="2"/><circle cx="202" cy="100" r="2"/>
+  <circle cx="300" cy="60" r="2.2"/><circle cx="60" cy="230" r="2.2"/><circle cx="240" cy="220" r="2"/>
+  <circle cx="290" cy="300" r="2.2"/><circle cx="90" cy="310" r="2"/><circle cx="330" cy="240" r="2"/>
+  <circle cx="260" cy="340" r="2"/><circle cx="320" cy="210" r="2"/>
+</g>
+</svg>

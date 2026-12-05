@@ -274,3 +274,111 @@ export function projections({ metr, compute }) {
   }
   return out;
 }
+
+// ---------------------------------------------------------------- version 1.2 (F1): live counters
+// Honest rate counters, like a world-population clock: each grows at a rate measured from a data file,
+// from zero when the page opens or from midnight UTC. Pure functions; the page only animates them.
+export const SECONDS_PER_YEAR = YEAR_DAYS * 86400;
+const midnightUtc = (ms) => Math.floor(ms / DAY_MS) * DAY_MS;
+
+/** AI chip sales over the latest four quarters (all chip makers), as a rate. Units: H100-equivalents. */
+export function chipRate(capacity) {
+  const q = capacity?.quarters || [];
+  if (q.length < 5) return null;
+  const last = q[q.length - 1];
+  const yearAgo = q[q.length - 5];
+  const days = (dateOf(last.date) - dateOf(yearAgo.date)) / DAY_MS;
+  const sold = last.total - yearAgo.total;
+  return { from: yearAgo.date, to: last.date, days, sold, perYear: (sold * YEAR_DAYS) / days, perSecond: sold / (days * 86400) };
+}
+
+/** New AI papers per second at the pace of the past 7 days of arXiv submissions. */
+export function paperRate(arxiv) {
+  const w = arxiv?.weekSubmitted;
+  if (!w?.count) return null;
+  const days = w.from && w.to ? Math.max(1, (dateOf(w.to) - dateOf(w.from)) / DAY_MS) : 7;
+  return { from: w.from, to: w.to, days, count: w.count, perDay: w.count / days, perSecond: w.count / (days * 86400) };
+}
+
+/**
+ * The next doubling of METR's trend, counted from the last measurement: the first date after now that is a
+ * whole number of doubling times after it, and the task length the trend gives there.
+ */
+export function nextDoubling(metr, nowMs) {
+  const last = metr?.lastMeasured;
+  const dd = metr?.fit?.doublingDays;
+  if (!last || !dd) return null;
+  const start = dateOf(last.date).getTime();
+  const k = Math.max(1, Math.floor((nowMs - start) / (dd * DAY_MS)) + 1);
+  const at = start + k * dd * DAY_MS;
+  return { at, k, minutes: last.value * 2 ** k, last, doublingDays: dd, msLeft: at - nowMs };
+}
+
+/** The newest model from the major labs on this page (from lab_releases), and when it came out. */
+export function newestModel(labReleases) {
+  const labs = labReleases?.labs || [];
+  let best = null;
+  for (const l of labs) if (l.latestModel && (!best || l.latestModel.date > best.date)) best = { ...l.latestModel, lab: l.lab };
+  return best && { ...best, atMs: dateOf(best.date).getTime() };
+}
+
+/** Days, hours, minutes and seconds of a duration in milliseconds. */
+export function dhms(ms) {
+  const s = Math.max(0, Math.floor(ms / 1000));
+  return { d: Math.floor(s / 86400), h: Math.floor((s % 86400) / 3600), m: Math.floor((s % 3600) / 60), s: s % 60 };
+}
+
+/** Counter values at a moment: openedMs is when the page opened. */
+export function counterValues({ chips, papers }, nowMs, openedMs) {
+  return {
+    chipsSinceOpen: chips ? chips.perSecond * Math.max(0, nowMs - openedMs) / 1000 : null,
+    chipsToday: chips ? chips.perSecond * (nowMs - midnightUtc(nowMs)) / 1000 : null,
+    papersToday: papers ? papers.perSecond * (nowMs - midnightUtc(nowMs)) / 1000 : null,
+  };
+}
+
+// ---------------------------------------------------------------- version 1.2 (F4): feel the exponential
+// Human-scale marks for the doubling picture (minutes of a skilled person's work).
+export const HUMAN_MARKS = [
+  { id: 'coffee', label: 'a coffee break', minutes: 15 },
+  { id: 'hour', label: 'an hour', minutes: 60 },
+  { id: 'workday', label: 'a workday', minutes: 8 * 60 },
+  { id: 'workweek', label: 'a work week', minutes: 40 * 60 },
+  { id: 'workmonth', label: 'a work month', minutes: 10000 },
+  { id: 'workyear', label: 'a work year', minutes: 2000 * 60 },
+];
+
+/**
+ * Steps one doubling time apart, anchored on METR's last measurement (as the live countdown is):
+ *   - up to that measurement, each step shows the longest task any frontier model in METR's newest series
+ *     had been measured at by that date (real measurements, so the steps are uneven);
+ *   - after it, each step doubles the last measurement: "if this pace continues".
+ * From the first step after METR's first frontier model to the first step at or past a work year.
+ * Each step names the human-scale marks it passed.
+ */
+export function doublingSteps(metr, { maxSteps = 40 } = {}) {
+  const fit = metr?.fit;
+  const last = metr?.lastMeasured;
+  if (!fit || !last) return [];
+  const dd = fit.doublingDays;
+  const pts = seriesFrontier(metr, metr.primarySeries);
+  if (!pts.length) return [];
+  const firstK = Math.ceil((dateOf(pts[0].date) - dateOf(last.date)) / DAY_MS / dd);
+  const steps = [];
+  let passed = 0;
+  for (let k = firstK; steps.length < maxSteps; k++) {
+    const date = addDays(last.date, k * dd);
+    let minutes;
+    let model = null;
+    if (k <= 0) {
+      const best = pts.filter((p) => p.date <= date).reduce((a, b) => (!a || b.p50Minutes > a.p50Minutes ? b : a), null);
+      minutes = best.p50Minutes;
+      model = best.name;
+    } else minutes = last.value * 2 ** k;
+    const marks = [];
+    while (passed < HUMAN_MARKS.length && minutes >= HUMAN_MARKS[passed].minutes) marks.push(HUMAN_MARKS[passed++]);
+    steps.push({ k, date, minutes, projected: k > 0, model, marks: marks.map((m) => m.label) });
+    if (passed >= HUMAN_MARKS.length) break;
+  }
+  return steps;
+}
