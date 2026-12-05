@@ -4,12 +4,57 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-05T12:36:58.194Z",
- "dataAsOf": "2026-12-05T01:56:13.000Z",
+ "fetchedAt": "2026-12-05T18:49:29.775Z",
+ "dataAsOf": "2026-12-05T17:22:31.000Z",
  "status": "ok",
  "note": "",
  "data": {
   "items": [
+   {
+    "id": "hn-50775641",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
+    "source": "Hacker News",
+    "site": "anthropic.com",
+    "points": 241,
+    "comments": 194,
+    "publishedAt": "2026-12-05T17:22:31.000Z",
+    "kind": "hn"
+   },
+   {
+    "id": "hn-50774578",
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "url": "https://mistral.ai/products/vibe/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
+    "source": "Hacker News",
+    "site": "mistral.ai",
+    "points": 124,
+    "comments": 45,
+    "publishedAt": "2026-12-05T15:38:36.000Z",
+    "kind": "hn"
+   },
+   {
+    "id": "hn-50773686",
+    "title": "Claude refuses to share information on Dario Amodei's wife",
+    "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50773686",
+    "source": "Hacker News",
+    "site": "reddit.com",
+    "points": 146,
+    "comments": 72,
+    "publishedAt": "2026-12-05T14:04:26.000Z",
+    "kind": "hn"
+   },
+   {
+    "id": "lab-https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-05T09:00:00.000Z",
+    "kind": "lab"
+   },
    {
     "id": "hn-50769342",
     "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
@@ -17,8 +62,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50769342",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 215,
-    "comments": 136,
+    "points": 248,
+    "comments": 154,
     "publishedAt": "2026-12-05T01:56:13.000Z",
     "kind": "hn"
    },
@@ -29,8 +74,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50768834",
     "source": "Hacker News",
     "site": "echo.ls",
-    "points": 654,
-    "comments": 318,
+    "points": 782,
+    "comments": 396,
     "publishedAt": "2026-12-05T00:32:42.000Z",
     "kind": "hn"
    },
@@ -41,8 +86,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50767641",
     "source": "Hacker News",
     "site": "wsj.com",
-    "points": 200,
-    "comments": 155,
+    "points": 210,
+    "comments": 177,
     "publishedAt": "2026-12-04T22:12:40.000Z",
     "kind": "hn"
    },
@@ -53,8 +98,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50767519",
     "source": "Hacker News",
     "site": "newscientist.com",
-    "points": 206,
-    "comments": 40,
+    "points": 238,
+    "comments": 51,
     "publishedAt": "2026-12-04T22:01:24.000Z",
     "kind": "hn"
    },
@@ -65,8 +110,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50765708",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 121,
-    "comments": 48,
+    "points": 125,
+    "comments": 50,
     "publishedAt": "2026-12-04T19:33:25.000Z",
     "kind": "hn"
    },
@@ -77,8 +122,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50764475",
     "source": "Hacker News",
     "site": "spectrum.ieee.org",
-    "points": 373,
-    "comments": 221,
+    "points": 395,
+    "comments": 234,
     "publishedAt": "2026-12-04T18:03:19.000Z",
     "kind": "hn"
    },
@@ -98,8 +143,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50762585",
     "source": "Hacker News",
     "site": "an.dywa.ng",
-    "points": 922,
-    "comments": 630,
+    "points": 970,
+    "comments": 654,
     "publishedAt": "2026-12-04T16:00:11.000Z",
     "kind": "hn"
    },
@@ -128,8 +173,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50760716",
     "source": "Hacker News",
     "site": "theguardian.com",
-    "points": 263,
-    "comments": 148,
+    "points": 267,
+    "comments": 150,
     "publishedAt": "2026-12-04T13:52:04.000Z",
     "kind": "hn"
    },
@@ -140,8 +185,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50760520",
     "source": "Hacker News",
     "site": "reddit.com",
-    "points": 604,
-    "comments": 338,
+    "points": 610,
+    "comments": 344,
     "publishedAt": "2026-12-04T13:35:38.000Z",
     "kind": "hn"
    },
@@ -152,8 +197,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50757517",
     "source": "Hacker News",
     "site": "noemamag.com",
-    "points": 603,
-    "comments": 407,
+    "points": 659,
+    "comments": 444,
     "publishedAt": "2026-12-04T07:24:44.000Z",
     "kind": "hn"
    },
@@ -164,8 +209,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50756365",
     "source": "Hacker News",
     "site": "futurism.com",
-    "points": 364,
-    "comments": 337,
+    "points": 365,
+    "comments": 341,
     "publishedAt": "2026-12-04T04:14:12.000Z",
     "kind": "hn"
    },
@@ -176,8 +221,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50754860",
     "source": "Hacker News",
     "site": "drawsolve.com",
-    "points": 853,
-    "comments": 470,
+    "points": 861,
+    "comments": 478,
     "publishedAt": "2026-12-04T00:55:48.000Z",
     "kind": "hn"
    },
@@ -189,7 +234,7 @@
     "source": "Hacker News",
     "site": "claude.com",
     "points": 212,
-    "comments": 208,
+    "comments": 211,
     "publishedAt": "2026-12-04T00:23:05.000Z",
     "kind": "hn"
    },
@@ -219,7 +264,7 @@
     "source": "Hacker News",
     "site": "eastsidewatch.com",
     "points": 263,
-    "comments": 241,
+    "comments": 242,
     "publishedAt": "2026-12-03T20:58:47.000Z",
     "kind": "hn"
    },
@@ -231,7 +276,7 @@
     "source": "Hacker News",
     "site": "axel-labs.com",
     "points": 404,
-    "comments": 105,
+    "comments": 106,
     "publishedAt": "2026-12-03T20:30:54.000Z",
     "kind": "hn"
    },
@@ -243,18 +288,6 @@
     "site": "https://blog.google/technology/ai/",
     "publishedAt": "2026-12-03T18:00:00.000Z",
     "kind": "lab"
-   },
-   {
-    "id": "hn-50749819",
-    "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
-    "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50749819",
-    "source": "Hacker News",
-    "site": "finance.yahoo.com",
-    "points": 117,
-    "comments": 103,
-    "publishedAt": "2026-12-03T17:59:50.000Z",
-    "kind": "hn"
    },
    {
     "id": "lab-https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
@@ -299,36 +332,6 @@
     "source": "Google AI blog",
     "site": "https://blog.google/technology/ai/",
     "publishedAt": "2026-12-03T14:00:00.000Z",
-    "kind": "lab"
-   },
-   {
-    "id": "hn-50745210",
-    "title": "Transferring human thoughts into Qwen",
-    "url": "https://ruxytrace.com/research/thought-transfer/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50745210",
-    "source": "Hacker News",
-    "site": "ruxytrace.com",
-    "points": 251,
-    "comments": 129,
-    "publishedAt": "2026-12-03T13:20:42.000Z",
-    "kind": "hn"
-   },
-   {
-    "id": "lab-https://mistral.ai/news/mistral-crash-dynamics/",
-    "title": "Introducing Mistral Crash Dynamics.",
-    "url": "https://mistral.ai/news/mistral-crash-dynamics/",
-    "source": "Mistral AI",
-    "site": "https://mistral.ai/news",
-    "publishedAt": "2026-12-03T12:00:09.000Z",
-    "kind": "lab"
-   },
-   {
-    "id": "lab-https://openai.com/index/how-we-measure-alignment",
-    "title": "How we measure alignment",
-    "url": "https://openai.com/index/how-we-measure-alignment",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-03T12:00:00.000Z",
     "kind": "lab"
    }
   ]

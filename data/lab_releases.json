@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0 (Epoch AI)",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-05T08:14:52.424Z",
+ "fetchedAt": "2026-12-05T18:49:29.775Z",
  "dataAsOf": "2026-11-20",
  "status": "ok",
  "note": "",
@@ -21,9 +21,9 @@
      "daysAgo": 18
     },
     "latestPost": {
-     "title": "Expanding AI access for California’s public servants",
-     "url": "https://openai.com/index/expanding-ai-access-california-government",
-     "publishedAt": "2026-12-04T16:00:00.000Z"
+     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "publishedAt": "2026-12-05T09:00:00.000Z"
     }
    },
    {

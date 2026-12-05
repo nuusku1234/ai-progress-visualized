@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-05T12:36:50.159Z",
- "dataAsOf": "2026-12-05T01:56:13.000Z",
+ "fetchedAt": "2026-12-05T18:49:21.248Z",
+ "dataAsOf": "2026-12-05T17:22:31.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 78,
+  "checked": 67,
   "items": [
    {
     "id": "hn-50762585",
@@ -18,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50762585",
     "source": "Hacker News",
     "site": "an.dywa.ng",
-    "points": 922,
-    "comments": 630,
+    "points": 970,
+    "comments": 654,
     "publishedAt": "2026-12-04T16:00:11.000Z"
    },
    {
@@ -29,8 +29,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50754860",
     "source": "Hacker News",
     "site": "drawsolve.com",
-    "points": 853,
-    "comments": 470,
+    "points": 861,
+    "comments": 478,
     "publishedAt": "2026-12-04T00:55:48.000Z"
    },
    {
@@ -40,20 +40,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50768834",
     "source": "Hacker News",
     "site": "echo.ls",
-    "points": 654,
-    "comments": 318,
+    "points": 782,
+    "comments": 396,
     "publishedAt": "2026-12-05T00:32:42.000Z"
-   },
-   {
-    "id": "hn-50760520",
-    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50760520",
-    "source": "Hacker News",
-    "site": "reddit.com",
-    "points": 604,
-    "comments": 338,
-    "publishedAt": "2026-12-04T13:35:38.000Z"
    },
    {
     "id": "hn-50757517",
@@ -62,9 +51,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50757517",
     "source": "Hacker News",
     "site": "noemamag.com",
-    "points": 603,
-    "comments": 407,
+    "points": 659,
+    "comments": 444,
     "publishedAt": "2026-12-04T07:24:44.000Z"
+   },
+   {
+    "id": "hn-50760520",
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50760520",
+    "source": "Hacker News",
+    "site": "reddit.com",
+    "points": 610,
+    "comments": 344,
+    "publishedAt": "2026-12-04T13:35:38.000Z"
    },
    {
     "id": "hn-50751970",
@@ -74,7 +74,7 @@
     "source": "Hacker News",
     "site": "axel-labs.com",
     "points": 404,
-    "comments": 105,
+    "comments": 106,
     "publishedAt": "2026-12-03T20:30:54.000Z"
    },
    {
@@ -84,8 +84,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50764475",
     "source": "Hacker News",
     "site": "spectrum.ieee.org",
-    "points": 373,
-    "comments": 221,
+    "points": 395,
+    "comments": 234,
     "publishedAt": "2026-12-04T18:03:19.000Z"
    },
    {
@@ -95,9 +95,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50756365",
     "source": "Hacker News",
     "site": "futurism.com",
-    "points": 364,
-    "comments": 337,
+    "points": 365,
+    "comments": 341,
     "publishedAt": "2026-12-04T04:14:12.000Z"
+   },
+   {
+    "id": "hn-50760716",
+    "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+    "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50760716",
+    "source": "Hacker News",
+    "site": "theguardian.com",
+    "points": 267,
+    "comments": 150,
+    "publishedAt": "2026-12-04T13:52:04.000Z"
    },
    {
     "id": "hn-50752383",
@@ -107,30 +118,8 @@
     "source": "Hacker News",
     "site": "eastsidewatch.com",
     "points": 263,
-    "comments": 241,
+    "comments": 242,
     "publishedAt": "2026-12-03T20:58:47.000Z"
-   },
-   {
-    "id": "hn-50760716",
-    "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-    "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50760716",
-    "source": "Hacker News",
-    "site": "theguardian.com",
-    "points": 263,
-    "comments": 148,
-    "publishedAt": "2026-12-04T13:52:04.000Z"
-   },
-   {
-    "id": "hn-50745210",
-    "title": "Transferring human thoughts into Qwen",
-    "url": "https://ruxytrace.com/research/thought-transfer/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50745210",
-    "source": "Hacker News",
-    "site": "ruxytrace.com",
-    "points": 251,
-    "comments": 129,
-    "publishedAt": "2026-12-03T13:20:42.000Z"
    },
    {
     "id": "hn-50769342",
@@ -139,9 +128,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50769342",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 215,
-    "comments": 136,
+    "points": 248,
+    "comments": 154,
     "publishedAt": "2026-12-05T01:56:13.000Z"
+   },
+   {
+    "id": "hn-50775641",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
+    "source": "Hacker News",
+    "site": "anthropic.com",
+    "points": 241,
+    "comments": 194,
+    "publishedAt": "2026-12-05T17:22:31.000Z"
+   },
+   {
+    "id": "hn-50767519",
+    "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50767519",
+    "source": "Hacker News",
+    "site": "newscientist.com",
+    "points": 238,
+    "comments": 51,
+    "publishedAt": "2026-12-04T22:01:24.000Z"
    },
    {
     "id": "hn-50754549",
@@ -151,19 +162,8 @@
     "source": "Hacker News",
     "site": "claude.com",
     "points": 212,
-    "comments": 208,
+    "comments": 211,
     "publishedAt": "2026-12-04T00:23:05.000Z"
-   },
-   {
-    "id": "hn-50767519",
-    "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50767519",
-    "source": "Hacker News",
-    "site": "newscientist.com",
-    "points": 206,
-    "comments": 40,
-    "publishedAt": "2026-12-04T22:01:24.000Z"
    },
    {
     "id": "hn-50767641",
@@ -172,20 +172,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50767641",
     "source": "Hacker News",
     "site": "wsj.com",
-    "points": 200,
-    "comments": 155,
+    "points": 210,
+    "comments": 177,
     "publishedAt": "2026-12-04T22:12:40.000Z"
    },
    {
-    "id": "hn-50745806",
-    "title": "Mistral Crash Dynamics, aka Crashtral",
-    "url": "https://mistral.ai/news/mistral-crash-dynamics/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50745806",
+    "id": "hn-50773686",
+    "title": "Claude refuses to share information on Dario Amodei's wife",
+    "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50773686",
     "source": "Hacker News",
-    "site": "mistral.ai",
-    "points": 176,
-    "comments": 17,
-    "publishedAt": "2026-12-03T14:02:25.000Z"
+    "site": "reddit.com",
+    "points": 146,
+    "comments": 72,
+    "publishedAt": "2026-12-05T14:04:26.000Z"
    },
    {
     "id": "hn-50765708",
@@ -194,20 +194,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50765708",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 121,
-    "comments": 48,
+    "points": 125,
+    "comments": 50,
     "publishedAt": "2026-12-04T19:33:25.000Z"
    },
    {
-    "id": "hn-50749819",
-    "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
-    "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50749819",
+    "id": "hn-50774578",
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "url": "https://mistral.ai/products/vibe/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
     "source": "Hacker News",
-    "site": "finance.yahoo.com",
-    "points": 117,
-    "comments": 103,
-    "publishedAt": "2026-12-03T17:59:50.000Z"
+    "site": "mistral.ai",
+    "points": 124,
+    "comments": 45,
+    "publishedAt": "2026-12-05T15:38:36.000Z"
    }
   ]
  }

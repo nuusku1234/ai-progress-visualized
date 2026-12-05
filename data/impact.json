@@ -4,8 +4,8 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-05T12:36:58.194Z",
- "dataAsOf": "2026-12-04",
+ "fetchedAt": "2026-12-05T18:49:29.775Z",
+ "dataAsOf": "2026-12-05",
  "status": "ok",
  "note": "",
  "data": {
@@ -9204,7 +9204,7 @@
     "final": false,
     "parts": [
      {
-      "label": "853 points on Hacker News",
+      "label": "861 points on Hacker News",
       "points": 0.55
      }
     ],
@@ -9219,21 +9219,40 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50762585",
     "org": "",
     "score": 2,
-    "raw": 1.57,
+    "raw": 1.58,
     "final": false,
     "parts": [
      {
-      "label": "922 points on Hacker News",
-      "points": 0.57
+      "label": "970 points on Hacker News",
+      "points": 0.58
      }
     ],
     "firstScore": 2,
     "day30Score": null
+   },
+   {
+    "id": "hn-50768834",
+    "date": "2026-12-05",
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "url": "https://echo.ls/dots-cwc/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50768834",
+    "org": "",
+    "score": 2,
+    "raw": 1.53,
+    "final": false,
+    "parts": [
+     {
+      "label": "782 points on Hacker News",
+      "points": 0.53
+     }
+    ],
+    "firstScore": 1,
+    "day30Score": null
    }
   ],
   "counts": {
-   "1": 3235,
-   "2": 385,
+   "1": 3238,
+   "2": 386,
    "3": 26,
    "4": 7,
    "5": 8,
