@@ -8,7 +8,12 @@
 //   needs-token.png, since-last-visit.png, and (with --drill-dist dir) stale-state.png.
 //   Fix run 1 adds tickers-390-fresh.png and tickers-390-old.png: the trend tickers with the clock set to
 //   2026-11-20 (every measurement under 90 days old) and to today (older measurements are held).
-//   Version 1.1 adds, at 390 and 1440 px: hero, ladder, compute-scale, projections and impact cards, the
+//   Version 1.2 (--report-dir reports/v1.2): every section at 390 and 1440 px (section-{id}-{w}.png), the charts in
+//   both scales ({card}-real-{w}.png, {card}-x10-{w}.png), the impact chart by default and with everything shown,
+//   the live counters three seconds apart (counters-{w}-a/b.png), the doubling visual's start and end states,
+//   the background, a CPU check of the background animation, and text contrast against its brightest pixel.
+//   The ticker screenshots of fix run 1 and the version 1.1 card screenshots are gone with those sections.
+//   (Older notes:) Version 1.1 added, at 390 and 1440 px: hero, ladder, compute-scale, projections and impact cards, the
 //   METR, compute and capacity charts in both scales ({card}-normal-{w}.png, {card}-steady-{w}.png), the
 //   impact detail after selecting a top item, and needs-access.png (Metaculus token without forecasts).
 // Usage: node scripts/browser-check.mjs [--dist dist] [--drill-dist tmp/dist-drill] [--report-dir reports/v1]
@@ -71,6 +76,19 @@ const contrast = (() => {
   }
   return rows;
 })();
+// Text colors against a given background luminance (used for the brightest pixel of the circuit background).
+const contrastAgainst = (bgL) => {
+  const css = fs.readFileSync(path.join(ROOT, 'site', 'styles.css'), 'utf8');
+  const v = Object.fromEntries([...css.matchAll(/--([\w-]+):\s*(#[0-9a-f]{6})/gi)].map((m) => [m[1], m[2]]));
+  const lum = (hex) => {
+    const c = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((x) => (x <= 0.03928 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4));
+    return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
+  };
+  return ['text', 'muted', 'dim', 'cyan', 'violet', 'green', 'amber', 'red'].filter((f) => v[f]).map((fg) => {
+    const [x, y] = [lum(v[fg]), bgL].sort((p, q) => q - p);
+    return { fg, ratio: Math.round(((x + 0.05) / (y + 0.05)) * 100) / 100 };
+  });
+};
 const minContrast = contrast.reduce((m, r) => (r.ratio < m.ratio ? r : m));
 if (minContrast.ratio < 4.5) problems.push(`contrast ${minContrast.fg} on ${minContrast.bg} is ${minContrast.ratio} (< 4.5)`);
 
@@ -98,7 +116,7 @@ try {
 
     if (name === 'desktop-1440') {
       const odds = await page.locator('#card-odds').innerText();
-      await page.locator('#card-odds').screenshot({ path: path.join(OUT, /granted access/.test(odds) ? 'needs-access.png' : 'needs-token.png') });
+      await page.locator('#card-odds').screenshot({ path: path.join(OUT, /Needs access/.test(odds) ? 'needs-access.png' : 'needs-token.png') });
       // Returning visitor: take the snapshot this visit stored, make it 2 days old with a few differences.
       const stored = JSON.parse(await page.evaluate(() => localStorage.getItem('ai-progress-visualized.lastVisit.v1')));
       stored.t = stored.t - 2 * 86400000;
@@ -116,8 +134,8 @@ try {
     await ctx.close();
   }
 
-  // Version 1.1: new sections and both chart scales, at both widths. The scale choice must survive a reload.
-  report.v11 = {};
+  // Version 1.2: every section at both widths, both chart scales, the impact toggle. The scale choice must survive a reload.
+  report.v12 = {};
   for (const [w, viewport] of [['390', { width: 390, height: 844 }], ['1440', { width: 1440, height: 900 }]]) {
     const { ctx, page, errors } = await openPage(browser, base, viewport);
     const shot = async (sel, file) => {
@@ -125,42 +143,156 @@ try {
       await el.scrollIntoViewIfNeeded();
       await el.screenshot({ path: path.join(OUT, `${file}-${w}.png`) });
     };
-    for (const [sel, file] of [['#hero', 'hero'], ['#card-ladder', 'ladder'], ['#card-compute-scale', 'compute-scale'], ['#card-projections', 'projections'], ['#card-impact', 'impact']]) await shot(sel, file);
+    const sections = await page.evaluate(() => [...document.querySelectorAll('main > section')].map((s) => s.id));
+    for (const id of sections) await shot(`#${id}`, `section-${id}`);
+    await shot('body > footer', 'section-footer');
     const scales = {};
-    for (const [scale, file] of [['linear', 'normal'], ['log', 'steady']]) {
+    for (const [scale, file] of [['linear', 'real'], ['log', 'x10']]) {
       await page.locator(`#card-metr .scale-switch button[data-scale="${scale}"]`).click();
       await page.waitForTimeout(600);
       for (const c of ['metr', 'compute', 'capacity']) await shot(`#card-${c}`, `${c}-${file}`);
-      scales[scale] = await page.evaluate(() => [...document.querySelectorAll('.chart-card .axis-scale, .scale-switch button[aria-pressed="true"]')].map((e) => e.textContent.trim()));
+      scales[scale] = await page.evaluate(() => [...document.querySelectorAll('.scale-switch button[aria-pressed="true"]')].map((e) => e.textContent.trim()));
     }
-    const top = page.locator('#impact-top button').nth(1);
-    if (await top.count()) {
-      await top.click();
-      await shot('#impact-detail', 'impact-detail');
-    }
+    // Impact: score 3 and up by default, everything after the toggle.
+    const dots = async () => page.evaluate(() => {
+      const ch = window.echarts?.getInstanceByDom(document.getElementById('chart-impact'));
+      return ch ? ch.getOption().series.reduce((n, s) => n + (s.data?.length || 0), 0) : null;
+    });
+    const impactDefault = await dots();
+    await shot('#card-impact', 'impact');
+    await page.locator('#impact-all').check();
+    await page.waitForTimeout(400);
+    const impactAll = await dots();
+    await shot('#card-impact', 'impact-all');
+    await page.locator('#impact-all').uncheck();
+    const top = page.locator('#impact-top button').first();
+    if (await top.count()) { await top.click(); await shot('#impact-detail', 'impact-detail'); }
+    // Every "How we know" opened once, for the skeptic read.
+    const how = await page.evaluate(() => [...document.querySelectorAll('details.how')].map((d) => { d.open = true; const card = d.closest('.card, section, footer'); return { card: card?.id || card?.tagName, words: d.innerText.split(/\s+/).filter(Boolean).length }; }));
+    if (w === '1440') report.howWeKnow = how;
     const stored = await page.evaluate(() => { try { return localStorage.getItem('ai-progress-visualized.scale.v1'); } catch { return null; } });
     await page.reload({ waitUntil: 'load' });
     await page.waitForSelector('html[data-ready="true"]', { timeout: 20000 });
     const afterReload = await page.locator('#card-capacity .scale-switch button[data-scale="log"]').getAttribute('aria-pressed');
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
-    report.v11[w] = { scales, storedScale: stored, logPressedAfterReload: afterReload, horizontalOverflowPx: overflow, consoleErrors: errors };
-    if (stored !== 'log' || afterReload !== 'true') problems.push(`v1.1 ${w}: scale choice not remembered (${stored}, ${afterReload})`);
-    if (errors.length) problems.push(`v1.1 ${w}: console errors: ${errors.join(' | ')}`);
-    if (overflow > 0) problems.push(`v1.1 ${w}: steady-rate page is ${overflow}px wider than the screen`);
+    report.v12[w] = { sections, scales, impactDots: { default: impactDefault, all: impactAll }, storedScale: stored, logPressedAfterReload: afterReload, horizontalOverflowPx: overflow, consoleErrors: errors };
+    if (stored !== 'log' || afterReload !== 'true') problems.push(`v1.2 ${w}: scale choice not remembered (${stored}, ${afterReload})`);
+    if (!(impactAll > impactDefault)) problems.push(`v1.2 ${w}: impact toggle shows no extra dots (${impactDefault} -> ${impactAll})`);
+    if (errors.length) problems.push(`v1.2 ${w}: console errors: ${errors.join(' | ')}`);
+    if (overflow > 0) problems.push(`v1.2 ${w}: page is ${overflow}px wider than the screen`);
     await page.evaluate(() => { try { localStorage.removeItem('ai-progress-visualized.scale.v1'); } catch { /* fine */ } });
     await ctx.close();
   }
 
-  // C2: ticker states at 390 px. Fresh = the day METR published its newest data; old = today.
-  report.tickers = {};
-  for (const [name, clockTime] of [['fresh', '2026-11-20T12:00:00Z'], ['old', null]]) {
-    const { ctx, page, errors } = await openPage(browser, base, { width: 390, height: 844 }, { clockTime });
-    const modes = await page.evaluate(() => Object.fromEntries([...document.querySelectorAll('.ticker[data-mode]')].map((c) => [c.dataset.ticker, { mode: c.dataset.mode, value: c.querySelector('.t-value').textContent, tag: c.querySelector('.t-tag').textContent, line: c.querySelector('.t-measured').textContent, estimate: c.querySelector('.t-estimate')?.textContent || null }])));
-    report.tickers[name] = { clock: clockTime || 'now', modes, consoleErrors: errors };
-    await page.locator('#ticker-grid').screenshot({ path: path.join(OUT, `tickers-390-${name}.png`) });
-    if (errors.length) problems.push(`tickers-${name}: console errors: ${errors.join(' | ')}`);
-    if (name === 'fresh' && Object.values(modes).some((m) => m.mode !== 'ticking')) problems.push('tickers-fresh: a ticker is not ticking');
-    if (name === 'old' && Object.values(modes).some((m) => m.mode === 'held' && !/^If the trend held: about .+ today \(not measured\)\.$/.test(m.estimate || ''))) problems.push('tickers-old: held ticker without its estimate line');
+  // F1 live counters and F4 doubling visual, with motion on (as most visitors see them).
+  for (const [w, viewport] of [['390', { width: 390, height: 844 }], ['1440', { width: 1440, height: 900 }]]) {
+    const ctx = await browser.newContext({ viewport, deviceScaleFactor: 1, reducedMotion: 'no-preference' });
+    const page = await ctx.newPage();
+    const errors = [];
+    page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
+    page.on('pageerror', (e) => errors.push(String(e)));
+    await page.goto(base, { waitUntil: 'load' });
+    await page.waitForSelector('html[data-ready="true"]', { timeout: 20000 });
+    const read = () => page.evaluate(() => [...document.querySelectorAll('#counters .c-value')].map((e) => e.textContent.trim()));
+    await page.locator('#counters').scrollIntoViewIfNeeded();
+    const a = await read();
+    await page.locator('#counters').screenshot({ path: path.join(OUT, `counters-${w}-a.png`) });
+    await page.waitForTimeout(3000);
+    const b = await read();
+    await page.locator('#counters').screenshot({ path: path.join(OUT, `counters-${w}-b.png`) });
+    const moved = a.map((v, i) => v !== b[i]);
+    report.counters = report.counters || {};
+    report.counters[w] = { first: a, threeSecondsLater: b, moved };
+    if (moved.filter(Boolean).length < 3) problems.push(`counters ${w}: fewer than 3 counters moved in 3 seconds`);
+
+    // Doubling: start state right after it scrolls into view, end state after it has played.
+    await page.locator('#card-double').scrollIntoViewIfNeeded();
+    await page.waitForTimeout(150);
+    const start = await page.evaluate(() => document.querySelectorAll('#double-svg .on').length);
+    await page.locator('#card-double').screenshot({ path: path.join(OUT, `doubling-${w}-start.png`) });
+    await page.waitForTimeout(12000);
+    const end = await page.evaluate(() => ({ on: document.querySelectorAll('#double-svg .on').length, all: document.querySelectorAll('#double-svg rect, #double-svg .sq').length }));
+    await page.locator('#card-double').screenshot({ path: path.join(OUT, `doubling-${w}-end.png`) });
+    report.doubling = report.doubling || {};
+    report.doubling[w] = { startOn: start, endOn: end.on, squares: end.all };
+    if (!(end.on > start)) problems.push(`doubling ${w}: did not play (${start} -> ${end.on})`);
+    if (errors.length) problems.push(`motion ${w}: console errors: ${errors.join(' | ')}`);
+
+    if (w === '1440') {
+      // F9 CPU check: over 5 idle seconds at the top of the page, count layouts and style work, and list what
+      // every running animation changes (it must be transform or opacity only).
+      await page.evaluate(() => window.scrollTo(0, 0));
+      await page.waitForTimeout(500);
+      await page.screenshot({ path: path.join(OUT, 'background-1440.png') });
+      const cdp = await ctx.newCDPSession(page);
+      await cdp.send('Performance.enable');
+      const m = async () => Object.fromEntries((await cdp.send('Performance.getMetrics')).metrics.map((x) => [x.name, x.value]));
+      const m0 = await m();
+      await page.waitForTimeout(5000);
+      const m1 = await m();
+      const props = await page.evaluate(() => [...new Set(document.getAnimations().flatMap((an) => (an.effect?.getKeyframes?.() || []).flatMap((k) => Object.keys(k).filter((p) => !['offset', 'easing', 'composite', 'computedOffset'].includes(p)))))]);
+      const animCount = await page.evaluate(() => document.getAnimations().length);
+      report.cpu = {
+        seconds: 5,
+        layouts: m1.LayoutCount - m0.LayoutCount,
+        styleRecalcs: m1.RecalcStyleCount - m0.RecalcStyleCount,
+        taskSeconds: Math.round((m1.TaskDuration - m0.TaskDuration) * 1000) / 1000,
+        scriptSeconds: Math.round((m1.ScriptDuration - m0.ScriptDuration) * 1000) / 1000,
+        runningAnimations: animCount,
+        animatedProperties: props,
+      };
+      if (props.some((p) => !['transform', 'opacity'].includes(p))) problems.push(`background: animations change ${props.join(', ')}`);
+      // Background contrast: hide every bit of content, find the brightest background pixel, check text against it.
+      await page.addStyleTag({ content: 'header, main, footer, .skip { visibility: hidden !important; }' });
+      await page.waitForTimeout(300);
+      const png = (await page.screenshot()).toString('base64');
+      const brightest = await page.evaluate(async (b64) => {
+        const img = new Image();
+        img.src = `data:image/png;base64,${b64}`;
+        await img.decode();
+        const c = document.createElement('canvas');
+        c.width = img.width; c.height = img.height;
+        const g = c.getContext('2d');
+        g.drawImage(img, 0, 0);
+        const px = g.getImageData(0, 0, c.width, c.height).data;
+        const lin = (x) => { x /= 255; return x <= 0.03928 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4; };
+        let best = 0, rgb = [0, 0, 0];
+        for (let i = 0; i < px.length; i += 4) {
+          const L = 0.2126 * lin(px[i]) + 0.7152 * lin(px[i + 1]) + 0.0722 * lin(px[i + 2]);
+          if (L > best) { best = L; rgb = [px[i], px[i + 1], px[i + 2]]; }
+        }
+        return { L: best, rgb };
+      }, png);
+      // Cards have solid backgrounds, so only text outside cards (header, section titles, footer, every
+      // "How we know" opened) sits on the circuit. Check each of those text colors against the brightest pixel.
+      await page.addStyleTag({ content: 'header, main, footer, .skip { visibility: visible !important; }' });
+      const outside = await page.evaluate(() => {
+        for (const d of document.querySelectorAll('details')) d.open = true;
+        const seen = new Map();
+        const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+        let n;
+        while ((n = w.nextNode())) {
+          const el = n.parentElement;
+          if (!n.textContent.trim() || el.closest('.card, .circuit, [hidden], .skip')) continue;
+          const c = getComputedStyle(el).color;
+          if (!seen.has(c)) seen.set(c, `${el.tagName.toLowerCase()}${el.className ? '.' + el.className : ''}`);
+        }
+        return [...seen].map(([color, example]) => ({ color, example }));
+      });
+      const lumRgb = (str) => {
+        const m = str.match(/[\d.]+/g).map(Number);
+        const [r, g, b] = m.slice(0, 3).map((x) => x / 255).map((x) => (x <= 0.03928 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4));
+        return { L: 0.2126 * r + 0.7152 * g + 0.0722 * b, alpha: m.length > 3 ? m[3] : 1 };
+      };
+      const rows = outside.filter((o) => lumRgb(o.color).alpha > 0).map((o) => {
+        const [x, y] = [lumRgb(o.color).L, brightest.L].sort((p, q) => q - p);
+        return { ...o, ratio: Math.round(((x + 0.05) / (y + 0.05)) * 100) / 100 };
+      });
+      // The title is drawn with a gradient (white, cyan, violet); its darkest end is violet.
+      rows.push({ color: 'violet (end of the title gradient)', example: 'h1', ratio: contrastAgainst(brightest.L).find((r) => r.fg === 'violet').ratio });
+      report.backgroundContrast = { brightestPixel: brightest.rgb, textOutsideCards: rows, everyPaletteColor: contrastAgainst(brightest.L) };
+      for (const r of rows) if (r.ratio < 4.5) problems.push(`background: ${r.example} text (${r.color}) on the brightest background pixel is ${r.ratio} (< 4.5)`);
+    }
     await ctx.close();
   }
 
@@ -169,7 +301,7 @@ try {
     try {
       const { ctx, page, errors } = await openPage(browser, 'http://localhost:4181/', { width: 1440, height: 900 });
       const badge = await page.locator('#card-arxiv .badge.stale').count();
-      const tickerStale = await page.locator('#tickers .stale, #tickers .badge.stale').count();
+      const tickerStale = await page.locator('#counters .stale, #counters .badge.stale').count();
       await page.locator('#card-arxiv').scrollIntoViewIfNeeded();
       await page.locator('#card-arxiv').screenshot({ path: path.join(OUT, 'stale-state.png') });
       report.drill = { arxivStaleBadge: badge, tickerStaleMarks: tickerStale, consoleErrors: errors };

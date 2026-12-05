@@ -46,8 +46,10 @@ a:hover { color: #9cf0ff; }
 /* Header */
 .masthead { padding: 40px 0 8px; }
 .kicker { margin: 0 0 6px; font: 600 12px/1 var(--mono); letter-spacing: .18em; text-transform: uppercase; color: var(--cyan); display: flex; align-items: center; gap: 8px; }
-.pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 0 rgba(99, 240, 167, .6); animation: pulse 2.4s infinite; }
-@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(99, 240, 167, .55); } 70% { box-shadow: 0 0 0 9px rgba(99, 240, 167, 0); } 100% { box-shadow: 0 0 0 0 rgba(99, 240, 167, 0); } }
+.pulse { position: relative; width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
+/* The ring grows and fades with transform and opacity only (no box-shadow animation). */
+.pulse::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: rgba(99, 240, 167, .55); animation: pulse 2.4s infinite; }
+@keyframes pulse { 0% { transform: scale(1); opacity: .9; } 70% { transform: scale(3.2); opacity: 0; } 100% { transform: scale(3.2); opacity: 0; } }
 h1 { margin: 0; font: 700 clamp(30px, 6vw, 54px)/1.05 var(--sans); letter-spacing: -0.02em;
   background: linear-gradient(90deg, #ffffff 0%, var(--cyan) 55%, var(--violet) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .tagline { margin: 10px 0 0; color: var(--muted); max-width: 62ch; }
@@ -323,13 +325,13 @@ h3 { font-size: 20px; }
 
 /* F9: circuit-board background. Static drawing plus a few sparks; motion uses transform and opacity only. */
 .circuit { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden;
-  background-image: url("circuit.svg"); background-size: 360px 360px; background-repeat: repeat; opacity: .45; }
+  background-image: url("circuit.svg"); background-size: 360px 360px; background-repeat: repeat; opacity: .38; }
 .trace { position: absolute; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(79, 227, 255, .16) 15%, rgba(79, 227, 255, .16) 85%, transparent); }
 .trace.t1 { top: 11.4%; } .trace.t2 { top: 37.2%; } .trace.t3 { top: 61.9%; } .trace.t4 { top: 83.1%; } .trace.t5 { top: 24.6%; }
-.spark { position: absolute; left: 0; top: -1px; width: 70px; height: 3px; border-radius: 3px; background: linear-gradient(90deg, transparent, rgba(79, 227, 255, .95), transparent); box-shadow: 0 0 10px rgba(79, 227, 255, .8); opacity: 0; will-change: transform, opacity; animation: spark 9s linear infinite; }
+.spark { position: absolute; left: 0; top: -1px; width: 70px; height: 3px; border-radius: 3px; background: linear-gradient(90deg, transparent, rgba(79, 227, 255, .8), transparent); box-shadow: 0 0 6px rgba(79, 227, 255, .45); opacity: 0; will-change: transform, opacity; animation: spark 9s linear infinite; }
 .t2 .spark { animation-delay: 2.7s; animation-duration: 12s; }
 .t3 .spark { animation-delay: 5.1s; }
 .t4 .spark { animation-delay: 1.4s; animation-duration: 14s; }
 .t5 .spark { animation-delay: 7.3s; animation-duration: 11s; }
-@keyframes spark { 0% { transform: translateX(-80px); opacity: 0; } 8% { opacity: .9; } 70% { opacity: .9; } 100% { transform: translateX(100vw); opacity: 0; } }
+@keyframes spark { 0% { transform: translateX(-80px); opacity: 0; } 8% { opacity: .5; } 70% { opacity: .5; } 100% { transform: translateX(100vw); opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .spark { display: none; } }

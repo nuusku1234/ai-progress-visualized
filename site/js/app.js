@@ -311,15 +311,17 @@ meter             = average of the scores that are available</div>` }));
   const bar = $('counter-papers')?.querySelector('.c-bar-fill');
   let next = doubling;
   const int = new Intl.NumberFormat('en-US', { maximumFractionDigits: 0 });
+  // Write a number only when it changes, so the page lays out once a second or so, not every frame.
+  const put = (id, text) => { const el = val(id); if (el && el.textContent !== text) el.textContent = text; };
   const tick = () => {
     const t = Date.now();
     const v = counterValues({ chips, papers }, t, opened);
     if (chips) {
-      val('chips-open').textContent = int.format(Math.floor(v.chipsSinceOpen));
-      val('chips-today').textContent = int.format(Math.floor(v.chipsToday));
+      put('chips-open', int.format(Math.floor(v.chipsSinceOpen)));
+      put('chips-today', int.format(Math.floor(v.chipsToday)));
     }
     if (papers) {
-      val('papers').textContent = int.format(Math.floor(v.papersToday));
+      put('papers', int.format(Math.floor(v.papersToday)));
       if (bar) bar.style.transform = `scaleX(${(v.papersToday % 1).toFixed(4)})`;
     }
     if (next) {
@@ -328,9 +330,9 @@ meter             = average of the scores that are available</div>` }));
         fill('doubling-date', fmtDate(new Date(next.at).toISOString()));
         fill('doubling-len', plainMinutes(next.minutes));
       }
-      val('doubling').textContent = clock(next.at - t);
+      put('doubling', clock(next.at - t));
     }
-    if (model) val('model').textContent = clock(t - model.atMs);
+    if (model) put('model', clock(t - model.atMs));
   };
   tick();
   // Smooth when motion is welcome; once a second when the visitor prefers less motion.
