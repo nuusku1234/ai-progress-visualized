@@ -1,0 +1,140 @@
+Catch-up: found 10 candidates since 2025-07-22.
+AI step not used: the AI step is switched off because GitHub retired GitHub Models on July 30, 2026
+# Pull request preview (dry run)
+
+**Title:** Catch-up milestone candidates since 2025-07-22
+
+**Branch:** milestone-bot/catchup-2026-12-05
+
+## Description
+
+One-time catch-up of milestone candidates for AI Progress, Visualized, 2026-12-05: the strongest new models and research results since 2025-07-22 (impact score at least 5, plus up to 3 research results scoring at least 3), highest first. The impact data reaches back 12 months, so earlier items are not listed.
+
+**To approve (phone or computer):** edit this description. For each candidate worth keeping, open its link to check it, change `[ ]` to `[x]`, and if you like write one plain sentence after `Sentence:`. Save, then merge. A ticked candidate without a sentence gets one made from its title (for example "Mistral releases Crash Dynamics."). If nothing is ticked, nothing is added. If none is worth keeping, close this pull request instead.
+
+_No AI suggestions this week: the AI step is switched off because GitHub retired GitHub Models on July 30, 2026._
+
+### Candidates
+
+- [ ] GPT-6 Astra (OpenAI) — https://openai.com/index/gpt-6-astra
+  Sentence:
+- [ ] GPT-5.5 (OpenAI) — https://openai.com/index/introducing-gpt-5-5
+  Sentence:
+- [ ] GPT-5.2 (OpenAI) — https://openai.com/index/introducing-gpt-5-2
+  Sentence:
+- [ ] GPT-5.4 (OpenAI) — https://openai.com/index/introducing-gpt-5-4
+  Sentence:
+- [ ] Claude Fable 5 (Anthropic) — https://epoch.ai/data/ai-models
+  Sentence:
+- [ ] Claude Opus 5 (Anthropic) — https://epoch.ai/data/ai-models
+  Sentence:
+- [ ] Claude Fable 5.1 (Anthropic) — https://epoch.ai/data/ai-models
+  Sentence:
+- [ ] An OpenAI model has disproved a central conjecture in discrete geometry — https://openai.com/index/model-disproves-discrete-geometry-conjecture
+  Sentence:
+- [ ] Sharing AI progress in mathematics — https://openai.com/index/sharing-ai-progress-in-mathematics
+  Sentence:
+- [ ] GPT-5.2 derives a new result in theoretical physics — https://openai.com/index/new-result-theoretical-physics
+  Sentence:
+
+### Why each is a candidate
+
+1. **Score 6** GPT-6 Astra (OpenAI): 2026-09-03. Impact score 6 of 7 (final; new model): New record: METR task length, Epoch's Capabilities Index, FrontierMath (tiers 1-3), Humanity's Last Exam, Remote Labor Index (+2); Listed in Epoch AI's notable models (+0.75); Covered by 3 independent source types (official lab blog, Hacker News, Epoch AI or METR records) (+1); 2279 points on Hacker News (+0.8).
+2. **Score 5** GPT-5.5 (OpenAI): 2026-04-23. Impact score 5 of 7 (final; new model): New record: METR task length, Epoch's Capabilities Index, CritPt (physics research), FrontierMath (tiers 1-3), Remote Labor Index (+2); Listed in Epoch AI's notable models (+0.75); Covered by 3 independent source types (official lab blog, Hacker News, Epoch AI or METR records) (+1); 1580 points on Hacker News (+0.71).
+3. **Score 5** GPT-5.2 (OpenAI): 2025-12-11. Impact score 5 of 7 (final; new model): New record: METR task length, Epoch's Capabilities Index, FrontierMath (tiers 1-3) (+2); Listed in Epoch AI's notable models (+0.75); Covered by 3 independent source types (official lab blog, Hacker News, Epoch AI or METR records) (+1); 1195 points on Hacker News (+0.63).
+4. **Score 5** GPT-5.4 (OpenAI): 2026-03-05. Impact score 5 of 7 (final; new model): New record: Epoch's Capabilities Index, CritPt (physics research), FrontierMath (tiers 1-3) (+2); Listed in Epoch AI's notable models (+0.75); Covered by 3 independent source types (official lab blog, Hacker News, Epoch AI or METR records) (+1); 1019 points on Hacker News (+0.59).
+5. **Score 5** Claude Fable 5 (Anthropic): 2026-06-09. Impact score 5 of 7 (final; new model): New record: METR task length, Epoch's Capabilities Index, Remote Labor Index (+2); Listed in Epoch AI's notable models (+0.75); Covered by 2 independent source types (Hacker News, Epoch AI or METR records) (+0.5); 2626 points on Hacker News (+0.84).
+6. **Score 5** Claude Opus 5 (Anthropic): 2026-07-24. Impact score 5 of 7 (final; new model): New record: METR task length, Epoch's Capabilities Index (+2); Listed in Epoch AI's notable models (+0.75); Covered by 2 independent source types (Hacker News, Epoch AI or METR records) (+0.5); 1778 points on Hacker News (+0.74).
+7. **Score 5** Claude Fable 5.1 (Anthropic): 2026-09-01. Impact score 5 of 7 (final; new model): New record: METR task length, Epoch's Capabilities Index, FrontierMath (tiers 1-3), Humanity's Last Exam, Remote Labor Index (+2); Listed in Epoch AI's notable models (+0.75); Covered by 2 independent source types (Hacker News, Epoch AI or METR records) (+0.5); 1419 points on Hacker News (+0.68).
+8. **Score 4** An OpenAI model has disproved a central conjecture in discrete geometry: 2026-05-20. Impact score 4 of 7 (final; research result): Research result, from a lab or a paper (+2); Covered by 2 independent source types (official lab blog, Hacker News) (+0.5); 1429 points on Hacker News (+0.68).
+9. **Score 4** Sharing AI progress in mathematics: 2026-10-06. Impact score 4 of 7 (may still change; research result): Research result, from a lab or a paper (+2); Covered by 2 independent source types (official lab blog, Hacker News) (+0.5); 1363 points on Hacker News (+0.67).
+10. **Score 4** GPT-5.2 derives a new result in theoretical physics: 2026-02-13. Impact score 4 of 7 (final; research result): Research result, from a lab or a paper (+2); Covered by 2 independent source types (official lab blog, Hacker News) (+0.5); 574 points on Hacker News (+0.45).
+
+_Opened by the weekly milestone bot. It never merges; the owner decides. When you merge, only the ticked lines under "Candidates" are read._
+
+## New file content/milestone-candidates/catchup-2026-12-05.yaml
+
+```yaml
+note: Written by the weekly milestone bot. Read by the "Add approved milestones" workflow when this pull request is merged, then removed. Do not edit.
+created: 2026-12-05
+candidates:
+  - n: 1
+    title: GPT-6 Astra (OpenAI)
+    url: https://openai.com/index/gpt-6-astra
+    date: 2026-09-03
+    source: OpenAI, impact score
+    lab: OpenAI
+    model: GPT-6 Astra
+    score: 6
+  - n: 2
+    title: GPT-5.5 (OpenAI)
+    url: https://openai.com/index/introducing-gpt-5-5
+    date: 2026-04-23
+    source: OpenAI, impact score
+    lab: OpenAI
+    model: GPT-5.5
+    score: 5
+  - n: 3
+    title: GPT-5.2 (OpenAI)
+    url: https://openai.com/index/introducing-gpt-5-2
+    date: 2025-12-11
+    source: OpenAI, impact score
+    lab: OpenAI
+    model: GPT-5.2
+    score: 5
+  - n: 4
+    title: GPT-5.4 (OpenAI)
+    url: https://openai.com/index/introducing-gpt-5-4
+    date: 2026-03-05
+    source: OpenAI, impact score
+    lab: OpenAI
+    model: GPT-5.4
+    score: 5
+  - n: 5
+    title: Claude Fable 5 (Anthropic)
+    url: https://epoch.ai/data/ai-models
+    date: 2026-06-09
+    source: Anthropic, impact score
+    lab: Anthropic
+    model: Claude Fable 5
+    score: 5
+  - n: 6
+    title: Claude Opus 5 (Anthropic)
+    url: https://epoch.ai/data/ai-models
+    date: 2026-07-24
+    source: Anthropic, impact score
+    lab: Anthropic
+    model: Claude Opus 5
+    score: 5
+  - n: 7
+    title: Claude Fable 5.1 (Anthropic)
+    url: https://epoch.ai/data/ai-models
+    date: 2026-09-01
+    source: Anthropic, impact score
+    lab: Anthropic
+    model: Claude Fable 5.1
+    score: 5
+  - n: 8
+    title: An OpenAI model has disproved a central conjecture in discrete geometry
+    url: https://openai.com/index/model-disproves-discrete-geometry-conjecture
+    date: 2026-05-20
+    source: OpenAI, impact score
+    lab: OpenAI
+    score: 4
+  - n: 9
+    title: Sharing AI progress in mathematics
+    url: https://openai.com/index/sharing-ai-progress-in-mathematics
+    date: 2026-10-06
+    source: OpenAI, impact score
+    lab: OpenAI
+    score: 4
+  - n: 10
+    title: GPT-5.2 derives a new result in theoretical physics
+    url: https://openai.com/index/new-result-theoretical-physics
+    date: 2026-02-13
+    source: OpenAI, impact score
+    lab: OpenAI
+    score: 4
+```
+
+Saved to tmp\milestone-pr-preview-catchup.md. Nothing was changed.

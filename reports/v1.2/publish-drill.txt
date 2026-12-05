@@ -1,0 +1,262 @@
+
+### 1. No conflict: owner changed a doc, the bot changed data
+
+== 1/5 Checking this folder
+On main, everything committed.
+
+== 2/5 Getting GitHub's latest version (origin/main)
+GitHub has 1 commit(s) you do not have yet (usually the bot's data updates). Combining them now.
+Combined without conflicts.
+
+== 3/5 Running the tests
+✔ catch-up: score 5+ plus up to 3 research results, at most 10, nothing old or already listed (2.5954ms)
+✔ catch-up: pull request body says it is a catch-up and keeps the approval checklist (0.4693ms)
+✔ catch-up: the workflow is started by hand with a box, with no new permissions (3.6794ms)
+✔ formula: weights, caps, and why 7 is never reached (1.3292ms)
+✔ fixtures: a minor post, a record-setting release, a viral non-progress story (138.9809ms)
+✔ matching: names as tokens, and a version is not a prefix match (52.2125ms)
+✔ provisional -> re-scored at 30 days -> final at 90 days, then frozen (5.138ms)
+✔ one signal source failing: scores still produced, marked as based on fewer signals, nothing made final (2.8837ms)
+✔ impact files pass the schema (2.5726ms)
+✔ chips: sales over the latest four quarters, as a steady rate (2.0898ms)
+✔ papers: the past 7 days of submissions as a daily pace; never a weekend zero (0.3441ms)
+✔ doubling countdown: whole doubling times after the last measurement, rolling over (2.1313ms)
+✔ newest model: the latest date among the labs (0.2225ms)
+✔ doubling picture: measured best up to the last measurement, then doubling it (0.5414ms)
+✔ without a token: needs-token state, questions listed, no numbers (10.2399ms)
+✔ the real no-token sample has no forecast numbers (why the token is needed) (1.6587ms)
+✔ scale and unscale are inverse, for linear and log date scales (1.9638ms)
+✔ binary question: probability and 7-day change from history (3.3347ms)
+✔ date question: median date, change in days, chance before 2030, our own history fallback (2.2559ms)
+✔ resolved and closed questions are skipped (1.1606ms)
+✔ AGI history: one point per month (1.6578ms)
+✔ v1.1 E9: a working token on the default "Restricted" tier gives needs-access, not a failure (5.7869ms)
+✔ none ticked: nothing is added (26.533ms)
+✔ two ticked: one with the owner's sentence, one using its cleaned-up title (24.8292ms)
+✔ malformed: skipped, reported in the comment, never published (7.4838ms)
+✔ approval edge cases: bad sentences, extra text, duplicates, unticked sentence (0.9038ms)
+✔ title clean-up (0.2438ms)
+✔ v1.1 fallback sentence: openers dropped, lab named, model items, plain titles kept (0.3417ms)
+✔ METR: newest series (TH1.1 + TH2) drives trend and ticker; newest 3 frontier values match METR (36.8532ms)
+✔ METR: series are kept apart and only the newest one is in the trend (17.4355ms)
+✔ METR: model names and results-file discovery (0.4573ms)
+✔ Epoch benchmarks: ECI top model and benchmark saturation (53.0143ms)
+✔ Epoch models: training compute matches the database for 3 models; growth per year (76.4038ms)
+✔ Epoch capacity: largest data center and quarterly totals (6.0427ms)
+✔ Arena: top 5 of the default text leaderboard (0.9794ms)
+✔ Hacker News: whole-word AI matching and points threshold (6.4319ms)
+✔ Lab feeds: RSS and Atom parse; a broken feed keeps its last good posts and fails the run (196.9464ms)
+✔ arXiv: announced papers counted once (new + cross-lists), weekly total (79.2103ms)
+✔ exponential fit recovers a known doubling time (3.0963ms)
+✔ F2: at the last measurement date, each trend estimate equals the measured value (0.2469ms)
+✔ F5: meter recomputed by hand (0.2811ms)
+✔ a failing source keeps its last good data, is marked stale, and reports failure (7.2111ms)
+✔ a first-ever failure writes an error file with no data (3.7914ms)
+✔ files are rewritten only when data changed or the timestamp is getting old (6.7479ms)
+✔ schema check rejects bad data (1.1918ms)
+✔ feed: lab posts win duplicates, per-lab cap, total cap (0.8848ms)
+✔ lab releases: newest model across Epoch lists, with the list that dated it (0.5031ms)
+✔ seed milestones and predictions: counts, fields, https sources (20.0069ms)
+✔ milestone bot (v1.1): only high impact scores, at most 5, highest first, score shown (11.1558ms)
+✔ workflows: pinned actions, schedules, scripts that exist, required permissions (23.0643ms)
+✔ a milestone whose placeholder text was not replaced is refused (0.6871ms)
+✔ the owner's examples are excluded, each by a published rule (326.795ms)
+✔ research results: a stated result, a science topic from a lab, or a much-discussed paper (30.9332ms)
+✔ research signal: today's Poincaré item reaches 3; the highest total is unchanged (0.5846ms)
+✔ final items from before version 1.2 are classified once; research finals are re-scored once (0.6286ms)
+✔ news feed: sorted by impact score, then recency; each item says whether it is a real advance (6.9514ms)
+✔ arXiv (F8): a weekend with 0 announced papers keeps the last announcement day as the headline (57.4756ms)
+✔ E2: doubling arithmetic and the plain-words rate line (2.6336ms)
+✔ E2: plain durations (0.2556ms)
+✔ E5: compared with 5 years ago, recomputed by hand from the samples (134.7022ms)
+✔ E3: task-length ladder uses one series; reached rungs and projected rungs (138.1209ms)
+✔ E3: training compute made into time (96.2459ms)
+✔ E4: projections reproduced by hand (90.8553ms)
+✔ ticker mode: 90 days or less keeps ticking, more than 90 days is held (0.9443ms)
+✔ fresh measurement: big number is the ticking trend estimate (v1 behavior) (173.582ms)
+✔ old measurement: big number is the measured value, estimate is one small line (160.198ms)
+✔ singularity meter uses measured values only, never trend estimates (111.1309ms)
+ℹ tests 67
+ℹ suites 0
+ℹ pass 67
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 914.9479
+
+== 4/5 Building the site
+Built dist/ with 19 data files from data/ (1842 KB before compression).
+
+== 5/5 Sending to GitHub (origin main)
+2 commit(s) to send:
+5f8e2b4 Merge remote-tracking branch 'origin/main'
+d4c1ea9 Owner: doc change
+
+--no-push: stopping here. A real run would now do: git push origin main
+
+
+
+### 2. Data conflict: both sides changed the same data lines
+
+== 1/5 Checking this folder
+On main, everything committed.
+
+== 2/5 Getting GitHub's latest version (origin/main)
+GitHub has 1 commit(s) you do not have yet (usually the bot's data updates). Combining them now.
+Only data files conflict (2). Taking GitHub's version of them, as the bot's data is newer:
+  data/feed.json
+  data/hn.json
+Rebuilding the files made from other data files (derive step):
+[derive] -> C:\Users\OskuS\Documents\AI dashboard\tmp\publish-drill\data-conflict\local\data
+  feed: ok (unchanged)
+  lab_releases: ok (unchanged)
+  milestones: ok (unchanged)
+  predictions: ok (unchanged)
+  experts: ok (unchanged)
+  meter: ok (unchanged)
+  impact_history: ok (unchanged)
+  impact: ok (unchanged)
+Committed the combined version.
+
+== 3/5 Running the tests
+✔ catch-up: score 5+ plus up to 3 research results, at most 10, nothing old or already listed (3.9488ms)
+✔ catch-up: pull request body says it is a catch-up and keeps the approval checklist (0.6436ms)
+✔ catch-up: the workflow is started by hand with a box, with no new permissions (4.5933ms)
+✔ formula: weights, caps, and why 7 is never reached (1.9922ms)
+✔ fixtures: a minor post, a record-setting release, a viral non-progress story (138.9825ms)
+✔ matching: names as tokens, and a version is not a prefix match (55.0804ms)
+✔ provisional -> re-scored at 30 days -> final at 90 days, then frozen (4.298ms)
+✔ one signal source failing: scores still produced, marked as based on fewer signals, nothing made final (2.0154ms)
+✔ impact files pass the schema (2.2861ms)
+✔ chips: sales over the latest four quarters, as a steady rate (2.4924ms)
+✔ papers: the past 7 days of submissions as a daily pace; never a weekend zero (0.7846ms)
+✔ doubling countdown: whole doubling times after the last measurement, rolling over (2.7253ms)
+✔ newest model: the latest date among the labs (0.2869ms)
+✔ doubling picture: measured best up to the last measurement, then doubling it (0.818ms)
+✔ without a token: needs-token state, questions listed, no numbers (19.3029ms)
+✔ the real no-token sample has no forecast numbers (why the token is needed) (2.0301ms)
+✔ scale and unscale are inverse, for linear and log date scales (1.1957ms)
+✔ binary question: probability and 7-day change from history (2.7776ms)
+✔ date question: median date, change in days, chance before 2030, our own history fallback (3.1653ms)
+✔ resolved and closed questions are skipped (1.5317ms)
+✔ AGI history: one point per month (2.0064ms)
+✔ v1.1 E9: a working token on the default "Restricted" tier gives needs-access, not a failure (7.6021ms)
+✔ none ticked: nothing is added (36.1036ms)
+✔ two ticked: one with the owner's sentence, one using its cleaned-up title (34.0154ms)
+✔ malformed: skipped, reported in the comment, never published (8.609ms)
+✔ approval edge cases: bad sentences, extra text, duplicates, unticked sentence (1.4865ms)
+✔ title clean-up (0.2821ms)
+✔ v1.1 fallback sentence: openers dropped, lab named, model items, plain titles kept (0.6427ms)
+✔ METR: newest series (TH1.1 + TH2) drives trend and ticker; newest 3 frontier values match METR (33.6597ms)
+✔ METR: series are kept apart and only the newest one is in the trend (19.0442ms)
+✔ METR: model names and results-file discovery (0.3988ms)
+✔ Epoch benchmarks: ECI top model and benchmark saturation (54.3149ms)
+✔ Epoch models: training compute matches the database for 3 models; growth per year (77.589ms)
+✔ Epoch capacity: largest data center and quarterly totals (5.8454ms)
+✔ Arena: top 5 of the default text leaderboard (0.9488ms)
+✔ Hacker News: whole-word AI matching and points threshold (5.5894ms)
+✔ Lab feeds: RSS and Atom parse; a broken feed keeps its last good posts and fails the run (196.5821ms)
+✔ arXiv: announced papers counted once (new + cross-lists), weekly total (76.9266ms)
+✔ exponential fit recovers a known doubling time (3.2049ms)
+✔ F2: at the last measurement date, each trend estimate equals the measured value (0.2916ms)
+✔ F5: meter recomputed by hand (0.6767ms)
+✔ a failing source keeps its last good data, is marked stale, and reports failure (6.8868ms)
+✔ a first-ever failure writes an error file with no data (4.0998ms)
+✔ files are rewritten only when data changed or the timestamp is getting old (3.9135ms)
+✔ schema check rejects bad data (0.5793ms)
+✔ feed: lab posts win duplicates, per-lab cap, total cap (0.8937ms)
+✔ lab releases: newest model across Epoch lists, with the list that dated it (0.5034ms)
+✔ seed milestones and predictions: counts, fields, https sources (19.224ms)
+✔ milestone bot (v1.1): only high impact scores, at most 5, highest first, score shown (11.603ms)
+✔ workflows: pinned actions, schedules, scripts that exist, required permissions (22.0477ms)
+✔ a milestone whose placeholder text was not replaced is refused (0.9277ms)
+✔ the owner's examples are excluded, each by a published rule (344.2718ms)
+✔ research results: a stated result, a science topic from a lab, or a much-discussed paper (31.2265ms)
+✔ research signal: today's Poincaré item reaches 3; the highest total is unchanged (0.571ms)
+✔ final items from before version 1.2 are classified once; research finals are re-scored once (0.7578ms)
+✔ news feed: sorted by impact score, then recency; each item says whether it is a real advance (9.5364ms)
+✔ arXiv (F8): a weekend with 0 announced papers keeps the last announcement day as the headline (67.7862ms)
+✔ E2: doubling arithmetic and the plain-words rate line (2.7706ms)
+✔ E2: plain durations (0.3628ms)
+✔ E5: compared with 5 years ago, recomputed by hand from the samples (146.2769ms)
+✔ E3: task-length ladder uses one series; reached rungs and projected rungs (144.417ms)
+✔ E3: training compute made into time (104.8921ms)
+✔ E4: projections reproduced by hand (90.2963ms)
+✔ ticker mode: 90 days or less keeps ticking, more than 90 days is held (1.4388ms)
+✔ fresh measurement: big number is the ticking trend estimate (v1 behavior) (187.4441ms)
+✔ old measurement: big number is the measured value, estimate is one small line (162.1077ms)
+✔ singularity meter uses measured values only, never trend estimates (109.4378ms)
+ℹ tests 67
+ℹ suites 0
+ℹ pass 67
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1028.3461
+
+== 4/5 Building the site
+Built dist/ with 19 data files from data/ (1842 KB before compression).
+
+== 5/5 Sending to GitHub (origin main)
+2 commit(s) to send:
+3c471e7 Merge remote-tracking branch 'origin/main'
+e594f39 Owner: data rerun and a doc change
+
+--no-push: stopping here. A real run would now do: git push origin main
+
+
+
+### 3. Code conflict: both sides changed the same line of the page
+
+== 1/5 Checking this folder
+On main, everything committed.
+
+== 2/5 Getting GitHub's latest version (origin/main)
+GitHub has 1 commit(s) you do not have yet (usually the bot's data updates). Combining them now.
+
+Your changes and GitHub's changes both edit the same lines in these files:
+  site/index.html
+Those are not data files, so a person has to decide which lines to keep.
+The merge was undone; your folder is exactly as it was before you ran this.
+
+Nothing was sent to GitHub. Copy everything above this line and ask Claude (or another helper) for help.
+
+
+
+### 4. Mixed conflict: data and code both conflict, so it stops
+
+== 1/5 Checking this folder
+On main, everything committed.
+
+== 2/5 Getting GitHub's latest version (origin/main)
+GitHub has 1 commit(s) you do not have yet (usually the bot's data updates). Combining them now.
+
+Your changes and GitHub's changes both edit the same lines in these files:
+  site/index.html
+Those are not data files, so a person has to decide which lines to keep.
+The merge was undone; your folder is exactly as it was before you ran this.
+
+Nothing was sent to GitHub. Copy everything above this line and ask Claude (or another helper) for help.
+
+
+
+### 5. Unsaved changes: refuses before touching anything
+
+== 1/5 Checking this folder
+
+These files have changes that are not committed yet:
+M SOURCES.md
+Commit them first (or ask Claude to), then run npm run publish again.
+
+Nothing was sent to GitHub. Copy everything above this line and ask Claude (or another helper) for help.
+
+
+
+Summary:
+  PASS  1. No conflict: owner changed a doc, the bot changed data
+  PASS  2. Data conflict: both sides changed the same data lines
+  PASS  3. Code conflict: both sides changed the same line of the page
+  PASS  4. Mixed conflict: data and code both conflict, so it stops
+  PASS  5. Unsaved changes: refuses before touching anything

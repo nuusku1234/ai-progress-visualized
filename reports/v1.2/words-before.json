@@ -1,0 +1,49 @@
+{
+  "total": 3926,
+  "parts": [
+    {
+      "id": "header",
+      "words": 18
+    },
+    {
+      "id": "hero",
+      "words": 271
+    },
+    {
+      "id": "tickers",
+      "words": 177
+    },
+    {
+      "id": "human",
+      "words": 416
+    },
+    {
+      "id": "trends",
+      "words": 945
+    },
+    {
+      "id": "projections",
+      "words": 180
+    },
+    {
+      "id": "forecasts",
+      "words": 543
+    },
+    {
+      "id": "impact",
+      "words": 262
+    },
+    {
+      "id": "news",
+      "words": 814
+    },
+    {
+      "id": "milestones",
+      "words": 165
+    },
+    {
+      "id": "footer",
+      "words": 131
+    }
+  ]
+}
