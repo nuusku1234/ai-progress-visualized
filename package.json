@@ -1,6 +1,6 @@
 {
-  "name": "ai-progress-now",
-  "version": "1.0.0",
+  "name": "ai-progress-visualized",
+  "version": "1.1.0",
   "private": true,
   "description": "Static one-page dashboard of AI progress. Data fetched by scheduled GitHub Actions.",
   "type": "module",

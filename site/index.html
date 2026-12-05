@@ -25,11 +25,20 @@
 </header>
 
 <main>
+<!-- 0. Compared with 5 years ago (v1.1, E5) -->
+<section class="band hero" id="hero" aria-labelledby="hero-h">
+  <div class="wrap">
+    <h2 id="hero-h">Compared with 5 years ago</h2>
+    <p class="explain">Each number compares the newest measurement with the closest one about five years earlier in the same series of measurements. Where no series reaches back five years, the longest one is used and its span is shown.</p>
+    <div class="hero-grid" id="hero-grid"></div>
+  </div>
+</section>
+
 <!-- 1. Live tickers -->
 <section class="band" id="tickers" aria-labelledby="tickers-h">
   <div class="wrap">
     <h2 id="tickers-h">Right now</h2>
-    <p class="explain">The first three numbers come from the trend charts below. If the last real measurement is at most 90 days old, the big number is a <strong>trend estimate</strong> that creeps up second by second from it. If the measurement is older, the big number stops at the <strong>last measured</strong> value, with the trend estimate in one small line under it.</p>
+    <p class="explain">These numbers come from the charts below. While the last measurement is under 90 days old, the number keeps growing at its trend rate: a <strong>trend estimate</strong>. After that, it stops at the <strong>last measured</strong> value.</p>
     <div class="tickers" id="ticker-grid">
       <div class="ticker card" data-ticker="horizon" data-dataset="metr_horizon">
         <p class="t-label">Task length AI agents can finish half the time</p>
@@ -67,6 +76,28 @@
   </div>
 </section>
 
+<!-- 1b. In human terms (v1.1, E3) -->
+<section class="band" id="human" aria-labelledby="human-h">
+  <div class="wrap">
+    <h2 id="human-h">In human terms</h2>
+    <div class="grid">
+      <article class="card" data-dataset="metr_horizon" id="card-ladder">
+        <h3>How long a task can AI agents finish? A ladder of human work</h3>
+        <p class="explain">Each rung is a length of work for a skilled person. A rung counts as reached when an AI agent first finished such tasks half the time in METR's measurements. Rungs not reached yet show when the trend line would reach them if the trend holds.</p>
+        <ol class="ladder" id="ladder"></ol>
+        <p class="method" id="ladder-method"></p>
+        <footer class="meta"></footer>
+      </article>
+      <article class="card" data-dataset="epoch_compute" id="card-compute-scale">
+        <h3>Training compute, made into time</h3>
+        <p class="explain">Training compute is the number of calculations used to train a model. To make the gap tangible, imagine the largest training run of an earlier year took one second.</p>
+        <div id="compute-scale"></div>
+        <footer class="meta"></footer>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- 2. Trend charts -->
 <section class="band" id="trends" aria-labelledby="trends-h">
   <div class="wrap">
@@ -74,8 +105,11 @@
     <div class="grid">
       <article class="card chart-card" data-dataset="metr_horizon" id="card-metr">
         <h3>How long a task can AI agents finish?</h3>
-        <p class="explain">METR gives AI agents software and research tasks and times how long each takes a skilled person. The chart shows the task length an agent finishes half the time. That length has doubled about every <span data-fill="metr-doubling">…</span>, which is why the line is straight on this scale.</p>
-        <div class="chart" id="chart-metr" role="img" aria-label="Chart of METR 50% time horizon by model release date, log scale"></div>
+        <p class="explain">METR gives AI agents software and research tasks and times how long each takes a skilled person. The chart shows the task length an agent finishes half the time. That length has doubled about every <span data-fill="metr-doubling">…</span>.</p>
+        <p class="rate" data-fill="metr-rate"></p>
+        <div class="scale-switch" role="group" aria-label="Chart scale"><button type="button" data-scale="linear" aria-pressed="true">Normal scale</button><button type="button" data-scale="log" aria-pressed="false">Steady-rate scale</button></div>
+        <p class="scale-note">Normal scale shows real sizes, so steady growth looks flat for years and then shoots up. Steady-rate scale gives every tenfold step the same height, so a steady growth rate looks like a straight line.</p>
+        <div class="chart" id="chart-metr" role="img" aria-label="Chart of METR 50% time horizon by model release date"></div>
         <p class="method" data-fill="metr-method"></p>
         <footer class="meta"></footer>
       </article>
@@ -83,6 +117,7 @@
       <article class="card chart-card" data-dataset="epoch_eci" id="card-eci">
         <h3>One score for overall capability</h3>
         <p class="explain">Epoch AI combines many benchmark results into one Capabilities Index, so models tested on different benchmarks can be compared. Each dot is a model; the bright line marks the best score so far, which has risen about <span data-fill="eci-rate">…</span> points a year.</p>
+        <p class="rate" data-fill="eci-rate-line"></p>
         <div class="chart" id="chart-eci" role="img" aria-label="Chart of Epoch Capabilities Index scores by model release date"></div>
         <footer class="meta"></footer>
       </article>
@@ -90,7 +125,10 @@
       <article class="card chart-card" data-dataset="epoch_compute" id="card-compute">
         <h3>Computing power used to train AI</h3>
         <p class="explain">Training compute is the total number of calculations used to train a model. For the biggest models it has grown about <span data-fill="compute-rate">…</span> times a year since 2018. Bright dots are models that were among the largest when they came out.</p>
-        <div class="chart" id="chart-compute" role="img" aria-label="Chart of training compute of notable AI models over time, log scale"></div>
+        <p class="rate" data-fill="compute-rate-line"></p>
+        <div class="scale-switch" role="group" aria-label="Chart scale"><button type="button" data-scale="linear" aria-pressed="true">Normal scale</button><button type="button" data-scale="log" aria-pressed="false">Steady-rate scale</button></div>
+        <p class="scale-note">Normal scale shows real sizes, so steady growth looks flat for years and then shoots up. Steady-rate scale gives every tenfold step the same height, so a steady growth rate looks like a straight line.</p>
+        <div class="chart" id="chart-compute" role="img" aria-label="Chart of training compute of notable AI models over time"></div>
         <footer class="meta"></footer>
       </article>
 
@@ -105,7 +143,10 @@
       <article class="card chart-card" data-dataset="epoch_capacity" id="card-capacity">
         <h3>AI data centers and computing capacity</h3>
         <p class="explain">The chart shows all AI chip computing power sold since 2022, by chip maker, counted in H100-equivalents (chips scaled to one Nvidia H100). It grew <span data-fill="capacity-growth">…</span> times in the last year. Below are the largest known AI data centers.</p>
-        <div class="chart" id="chart-capacity" role="img" aria-label="Stacked chart of cumulative AI chip compute sold by chip maker"></div>
+        <p class="rate" data-fill="capacity-rate-line"></p>
+        <div class="scale-switch" role="group" aria-label="Chart scale"><button type="button" data-scale="linear" aria-pressed="true">Normal scale</button><button type="button" data-scale="log" aria-pressed="false">Steady-rate scale</button></div>
+        <p class="scale-note">Normal scale shows real sizes, so steady growth looks flat for years and then shoots up. Steady-rate scale gives every tenfold step the same height, so a steady growth rate looks like a straight line.</p>
+        <div class="chart" id="chart-capacity" role="img" aria-label="Chart of cumulative AI chip compute sold by chip maker"></div>
         <div class="table-wrap"><table class="dc-table" id="dc-table"><caption class="sr-only">Largest AI data centers</caption><thead><tr><th scope="col">Data center</th><th scope="col">Owner</th><th scope="col" class="num">H100-eq.</th><th scope="col" class="num">Power</th></tr></thead><tbody></tbody></table></div>
         <footer class="meta"></footer>
       </article>
@@ -117,6 +158,17 @@
         <footer class="meta"></footer>
       </article>
     </div>
+  </div>
+</section>
+
+<!-- 2b. If the trend holds (v1.1, E4) -->
+<section class="band" id="projections" aria-labelledby="projections-h">
+  <div class="wrap">
+    <h2 id="projections-h">If the trend holds</h2>
+    <article class="card" id="card-projections">
+      <p class="explain"><strong>These are not forecasts.</strong> Each line asks one question: if a measured trend kept its fitted rate, when would it reach this point? Trends can bend: growth can slow when computing power, energy or training data run short, or speed up with a new method.</p>
+      <ul class="projections" id="projections-list"></ul>
+    </article>
   </div>
 </section>
 
@@ -147,6 +199,23 @@
         <footer class="meta"></footer>
       </article>
     </div>
+  </div>
+</section>
+
+<!-- 3b. Estimated impact (v1.1, E6) -->
+<section class="band" id="impact" aria-labelledby="impact-h">
+  <div class="wrap">
+    <h2 id="impact-h">Estimated impact (automatic)</h2>
+    <article class="card chart-card wide" data-dataset="impact" id="card-impact">
+      <p class="explain">A formula scores each item from evidence such as records broken, independent coverage and attention. It measures evidence and attention, not true long-term importance. It works best for model releases and records; breakthroughs outside the tracked measures may score too low.</p>
+      <p class="small" id="impact-legend"></p>
+      <div class="chart tall" id="chart-impact" role="img" aria-label="Timeline of AI news and releases by estimated impact score, last 12 months"></div>
+      <div class="impact-detail" id="impact-detail" aria-live="polite"></div>
+      <h4 class="sub-h">Highest scores in the last 12 months</h4>
+      <ol class="impact-top" id="impact-top"></ol>
+      <details class="formula-box" id="impact-how"><summary>How the score works</summary><div id="impact-formula"></div></details>
+      <footer class="meta"></footer>
+    </article>
   </div>
 </section>
 
@@ -198,7 +267,7 @@
   <div class="wrap">
     <p><strong>Where the data comes from.</strong> Every number on this page comes from a published source and is linked on its card: METR, Epoch AI (CC BY 4.0), Arena (CC BY 4.0), Metaculus, Hacker News, arXiv and official lab blogs. Data is fetched on a schedule and saved with the site; your browser only loads files from this site.</p>
     <p><strong>Privacy.</strong> No cookies, no tracking, no ads. To highlight what is new since your last visit, this page stores a few numbers in your own browser; nothing is sent anywhere.</p>
-    <p class="small">Trend estimates are extrapolations, not measurements. Forecasts are community opinions, not facts. Thank you to arXiv for use of its open access interoperability.</p>
+    <p class="small">Trend estimates and "if the trend holds" dates are extrapolations, not measurements or forecasts. Forecasts are community opinions, not facts. Impact scores come from a published formula, not from a person's judgment. Thank you to arXiv for use of its open access interoperability.</p>
   </div>
 </footer>
 </body>

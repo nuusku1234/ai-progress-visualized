@@ -4,7 +4,7 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-04T18:20:39.465Z",
+ "fetchedAt": "2026-12-05T08:14:29.131Z",
  "dataAsOf": "2026-12-04T16:05:12.000Z",
  "status": "ok",
  "note": "",
@@ -78,6 +78,14 @@
     "url": "https://huggingface.co/blog/qwen4",
     "source": "Hugging Face",
     "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-04T00:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
     "publishedAt": "2026-12-04T00:00:00.000Z"
    },
    {
@@ -241,17 +249,17 @@
     "publishedAt": "2026-12-02T00:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-    "title": "Bringing dots to more people in ChatGPT",
-    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "id": "lab-https://openai.com/business/customer-stories/momentic",
+    "title": "Momentic builds software tests that adapt as products change",
+    "url": "https://openai.com/business/customer-stories/momentic",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-02T00:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/business/customer-stories/momentic",
-    "title": "Momentic builds software tests that adapt as products change",
-    "url": "https://openai.com/business/customer-stories/momentic",
+    "id": "lab-https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "title": "Bringing dots to more people in ChatGPT",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-02T00:00:00.000Z"
@@ -465,14 +473,6 @@
     "publishedAt": "2026-11-24T11:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/business/customer-stories/ifood",
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "url": "https://openai.com/business/customer-stories/ifood",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-11-24T00:00:00.000Z"
-   },
-   {
     "id": "lab-https://openai.com/business/customer-stories/clay-plugins-openai",
     "title": "Clay helps sales teams win with Codex and ChatGPT",
     "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
@@ -481,9 +481,9 @@
     "publishedAt": "2026-11-24T00:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/business/customer-stories/intentful-dots",
-    "title": "How Intentful uses dots to make more time for growth",
-    "url": "https://openai.com/business/customer-stories/intentful-dots",
+    "id": "lab-https://openai.com/business/customer-stories/ifood",
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "url": "https://openai.com/business/customer-stories/ifood",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-11-24T00:00:00.000Z"

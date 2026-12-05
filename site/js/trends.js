@@ -23,7 +23,16 @@ export function linearFit(xs, ys) {
   const ssTot = syy - (sy * sy) / n;
   let ssRes = 0;
   for (let i = 0; i < n; i++) ssRes += (ys[i] - (slope * xs[i] + intercept)) ** 2;
-  return { slope, intercept, r2: ssTot > 0 ? 1 - ssRes / ssTot : 1, n };
+  // Standard error of the slope (for a 95% range of the growth rate).
+  const sxxC = sxx - (sx * sx) / n;
+  const slopeSe = n > 2 && sxxC > 0 ? Math.sqrt(ssRes / (n - 2) / sxxC) : null;
+  return { slope, intercept, r2: ssTot > 0 ? 1 - ssRes / ssTot : 1, n, slopeSe };
+}
+
+/** Two-sided 95% quantile of Student's t with df degrees of freedom (Cornish-Fisher; within 0.1% for df >= 5). */
+export function t95(df) {
+  const z = 1.959964;
+  return z + (z ** 3 + z) / (4 * df) + (5 * z ** 5 + 16 * z ** 3 + 3 * z) / (96 * df ** 2) + (3 * z ** 7 + 19 * z ** 5 + 17 * z ** 3 - 15 * z) / (384 * df ** 3);
 }
 
 /**
@@ -35,7 +44,11 @@ export function fitExponential(points) {
   const pts = points.filter((p) => p.value > 0);
   const fit = linearFit(pts.map((p) => toDays(p.date)), pts.map((p) => Math.log2(p.value)));
   if (!fit || fit.slope <= 0) return null;
+  // 95% range of the doubling time from the slope's standard error (faster growth = shorter doubling).
+  const half = fit.slopeSe ? t95(fit.n - 2) * fit.slopeSe : null;
+  const range = half && fit.slope - half > 0 ? { doublingDaysLow95: 1 / (fit.slope + half), doublingDaysHigh95: 1 / (fit.slope - half) } : {};
   return {
+    ...range,
     log2PerDay: fit.slope,
     log2Intercept: fit.intercept,
     doublingDays: 1 / fit.slope,

@@ -1,11 +1,13 @@
-// AI progress, now: renders every card from the data files saved with the site.
+// AI Progress, Visualized: renders every card from the data files saved with the site.
 // Each card is rendered on its own; one broken data file never breaks the others.
 import { esc, fmtDate, fmtInt, timeAgo, daysAgoText, fmtMinutes, sci, pct, compactNumber } from './format.js';
 import { fitValueAt, METER, DAY_MS, measurementAgeDays, MAX_TICKING_AGE_DAYS } from './trends.js';
 import { tickerSpecs, tickerView } from './tickers.js';
+import { rateSentence, growthSentence, metrDoublingRange, heroTaskLength, heroCompute, heroChips, taskLadder, computeComparisons, projections, yearOf } from './speed.js';
+import { IMPACT, MAX_TOTAL, RUBRIC, SOURCE_TYPES } from './impact.js';
 
 const DATASETS = ['metr_horizon', 'epoch_eci', 'epoch_compute', 'epoch_benchmarks', 'epoch_capacity', 'arena', 'forecasts', 'agi_date',
-  'predictions', 'feed', 'lab_releases', 'arxiv', 'milestones', 'meter'];
+  'predictions', 'feed', 'lab_releases', 'arxiv', 'milestones', 'meter', 'impact'];
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const NOW = Date.now();
 
@@ -31,13 +33,13 @@ async function loadAll() {
 function isStale(ds) {
   if (!ds) return true;
   if (ds.status === 'stale' || ds.status === 'error') return true;
-  if (ds.status === 'needs-token') return false;
+  if (ds.status === 'needs-token' || ds.status === 'needs-access') return false;
   if (!ds.fetchedAt) return true;
   return NOW - new Date(ds.fetchedAt).getTime() > (ds.staleAfterHours || 24) * 3.6e6;
 }
 
 // ---------------------------------------------------------------- "new since your last visit"
-const VISIT_KEY = 'ai-progress-now.lastVisit.v1';
+const VISIT_KEY = 'ai-progress-visualized.lastVisit.v1';
 function readVisit() {
   try { return JSON.parse(window.localStorage.getItem(VISIT_KEY) || 'null'); } catch { return null; }
 }
@@ -74,10 +76,11 @@ function renderMeta(card, ds) {
   if (ds && ds.dataAsOf) bits.push(`<span>Data as of ${esc(fmtDate(ds.dataAsOf))}</span>`);
   if (ds && ds.fetchedAt) bits.push(`<span>Updated ${esc(timeAgo(ds.fetchedAt, NOW))}</span>`);
   if (ds && ds.status === 'needs-token') bits.push('<span class="badge token" title="This source needs an API token that has not been added yet">Needs token</span>');
+  else if (ds && ds.status === 'needs-access') bits.push('<span class="badge token" title="The token works, but its account tier does not include these numbers">Needs access</span>');
   else if (ds && ds.status === 'error') bits.push('<span class="badge error">No data</span>');
   else if (isStale(ds)) bits.push(`<span class="badge stale" title="${esc(ds?.note || 'Older than expected')}">Stale</span>`);
   if (meta) meta.innerHTML = bits.join('');
-  if (ds && ds.status !== 'needs-token' && isStale(ds)) {
+  if (ds && !/^needs-/.test(ds.status) && isStale(ds)) {
     card.classList.add('is-stale');
     const why = ds.status === 'stale' || ds.status === 'error' ? ds.note : `Last update was ${timeAgo(ds.fetchedAt, NOW)}, later than expected.`;
     if (meta && why) meta.insertAdjacentHTML('beforeend', `<p class="stale-note">${esc(/[.!?]$/.test(why.trim()) ? why.trim() : why.trim() + '.')}${ds.data ? ' Showing the last good data.' : ''}</p>`);
@@ -97,21 +100,26 @@ function safe(name, card, fn) {
 }
 
 // ---------------------------------------------------------------- charts
-function baseChart(el, option) {
-  if (!window.echarts || !el) return null;
-  const chart = window.echarts.init(el, null, { renderer: 'canvas' });
+const LEGEND = { top: 0, left: 0, textStyle: { color: C.muted, fontSize: 12 }, itemWidth: 12, itemHeight: 8, icon: 'circle' };
+/** The full chart option: shared defaults plus the chart's own. */
+function chartOption(el, option) {
   // Legends wrap on narrow screens: leave more room above the plot there.
   const narrow = el.clientWidth < 560;
-  if (option.grid && narrow && option.grid.top < 60) option.grid = { ...option.grid, top: option.grid.top + 26 };
-  chart.setOption({
+  if (option.grid && narrow && option.grid.top < 80) option = { ...option, grid: { ...option.grid, top: option.grid.top + 26 } };
+  return {
     animation: !reducedMotion,
     animationDuration: 700,
     textStyle: { fontFamily: getComputedStyle(document.body).fontFamily, color: C.muted },
     grid: { left: 8, right: 16, top: narrow ? 60 : 34, bottom: 8, containLabel: true },
     tooltip: { trigger: 'item', backgroundColor: '#0b1119', borderColor: C.line, textStyle: { color: C.text, fontSize: 13 }, confine: true },
-    legend: { top: 0, left: 0, textStyle: { color: C.muted, fontSize: 12 }, itemWidth: 12, itemHeight: 8, icon: 'circle' },
+    legend: LEGEND,
     ...option,
-  });
+  };
+}
+function baseChart(el, option) {
+  if (!window.echarts || !el) return null;
+  const chart = window.echarts.init(el, null, { renderer: 'canvas' });
+  chart.setOption(chartOption(el, option));
   charts.push(chart);
   return chart;
 }
@@ -122,6 +130,48 @@ const axisCommon = {
 };
 const timeAxis = (extra = {}) => ({ type: 'time', ...axisCommon, splitLine: { show: false }, ...extra });
 const ts = (d) => new Date(String(d).length === 10 ? `${d}T00:00:00Z` : d).getTime();
+const monthYear = (d) => fmtDate(String(d).slice(0, 7));
+
+// ---------------------------------------------------------------- normal / steady-rate scale (v1.1, E1)
+// Normal (linear) is the default: it shows exponential growth the way it feels. The choice is remembered.
+const SCALE_KEY = 'ai-progress-visualized.scale.v1';
+let scale = 'linear';
+try { if (window.localStorage.getItem(SCALE_KEY) === 'log') scale = 'log'; } catch { /* storage blocked: default */ }
+const scaled = [];
+const scaleName = (s) => (s === 'log' ? 'steady-rate scale (each step is 10×)' : 'normal scale');
+/** y-axis name that always says which scale is shown. */
+const yName = (what, s) => ({ name: `${what}, ${scaleName(s)}`, nameLocation: 'end', nameGap: 10, nameTextStyle: { color: C.muted, fontSize: 11, align: 'left' } });
+function scaledChart(el, build) {
+  const chart = baseChart(el, build(scale));
+  if (chart) scaled.push({ chart, build, el });
+  return chart;
+}
+function setScale(next) {
+  if (next === scale) return;
+  scale = next;
+  try { window.localStorage.setItem(SCALE_KEY, scale); } catch { /* fine */ }
+  // Rebuild each chart from scratch: merging would keep settings of the other scale (such as min: 0).
+  for (const c of scaled) c.chart.setOption(chartOption(c.el, c.build(scale)), { notMerge: true });
+  syncSwitches();
+}
+function syncSwitches() {
+  for (const b of document.querySelectorAll('.scale-switch button')) b.setAttribute('aria-pressed', String(b.dataset.scale === scale));
+  document.documentElement.dataset.scale = scale;
+}
+function setupSwitches() {
+  for (const b of document.querySelectorAll('.scale-switch button')) b.addEventListener('click', () => setScale(b.dataset.scale));
+  syncSwitches();
+}
+
+/** An exponential trend line as many points, so it curves on the normal scale. */
+function curve(fit, from, to, n = 60) {
+  const a = ts(from);
+  const b = ts(to);
+  return Array.from({ length: n + 1 }, (_, i) => {
+    const t = a + ((b - a) * i) / n;
+    return [t, fitValueAt(fit, new Date(t).toISOString().slice(0, 10))];
+  });
+}
 
 // ---------------------------------------------------------------- tickers (F2)
 function setupTickers(D) {
@@ -155,7 +205,7 @@ function setupTickers(D) {
   }
   for (const card of document.querySelectorAll('.ticker[data-dataset]')) {
     const ds = D[card.dataset.dataset];
-    if (ds && ds.status !== 'needs-token' && isStale(ds)) {
+    if (ds && !/^needs-/.test(ds.status) && isStale(ds)) {
       card.classList.add('is-stale');
       card.querySelector('.t-tag')?.insertAdjacentHTML('afterend', `<span class="badge stale" title="${esc(ds.note || 'Older than expected')}">Stale</span>`);
     }
@@ -216,14 +266,18 @@ function renderMetr(D) {
   document.querySelector('[data-fill="metr-method"]').textContent = parts.filter(Boolean).join(' ');
   const pt = (m) => ({ value: [ts(m.date), m.p50Minutes], name: m.name, lo: m.p50Low, hi: m.p50High, suite: label(m.series) });
   const fitEnd = new Date(NOW).toISOString().slice(0, 10);
-  const fitLine = [d.fit.from, d.fit.to].map((x) => [ts(x), fitValueAt(d.fit, x)]);
-  const extLine = [d.fit.to, fitEnd].map((x) => [ts(x), fitValueAt(d.fit, x)]);
+  const fitLine = curve(d.fit, d.fit.from, d.fit.to);
+  const extLine = curve(d.fit, d.fit.to, fitEnd);
   const inSeries = (id, frontier) => d.models.filter((m) => m.series === id && (frontier === undefined || m.isSota === frontier)).map(pt);
   const legendIcon = (name) => (name.endsWith(label('th10')) ? { name, icon: 'diamond' } : name);
-  baseChart(document.getElementById('chart-metr'), {
-    grid: { left: 8, right: 16, top: 54, bottom: 8, containLabel: true },
+  const range = metrDoublingRange(d.fit);
+  const seriesNames = [`Frontier (${primary.label})`, `Other (${primary.label})`, ...(has('th11') ? [`Earlier: ${label('th11')}`] : []), ...(has('th10') ? [`Earlier: ${label('th10')}`] : []), 'Trend', 'Trend estimate'];
+  document.querySelector('[data-fill="metr-rate"]').textContent = rateSentence({ doublingDays: d.fit.doublingDays, range, rangeSource: "METR's" });
+  const build = (s) => ({
+    grid: { left: 8, right: 16, top: 74, bottom: 8, containLabel: true },
+    legend: { ...LEGEND, data: seriesNames.map(legendIcon) },
     xAxis: timeAxis(),
-    yAxis: { type: 'log', logBase: 10, ...axisCommon, axisLabel: { ...axisCommon.axisLabel, formatter: (v) => fmtMinutes(v) } },
+    yAxis: { type: s === 'log' ? 'log' : 'value', logBase: 10, ...(s === 'log' ? {} : { min: 0 }), ...axisCommon, ...yName('Task length', s), axisLabel: { ...axisCommon.axisLabel, formatter: (v) => (v === 0 ? '0' : fmtMinutes(v)) } },
     tooltip: { ...{ backgroundColor: '#0b1119', borderColor: C.line, textStyle: { color: C.text } }, formatter: (p) => p.data?.name ? `<b>${esc(p.data.name)}</b><br>${fmtDate(new Date(p.value[0]).toISOString())}<br>${fmtMinutes(p.value[1])} at 50% success<br><span style="color:${C.dim}">Tasks: ${esc(p.data.suite)}</span>${p.data.lo ? `<br><span style="color:${C.dim}">95% range ${fmtMinutes(p.data.lo)}–${fmtMinutes(p.data.hi)}</span>` : ''}` : `${p.seriesName}` },
     series: [
       { name: `Frontier (${primary.label})`, type: 'scatter', symbolSize: 10, itemStyle: { color: C.cyan, shadowBlur: 10, shadowColor: C.cyan }, data: inSeries(primary.id, true) },
@@ -234,14 +288,17 @@ function renderMetr(D) {
       { name: 'Trend estimate', type: 'line', showSymbol: false, data: extLine, lineStyle: { color: C.cyan, width: 2, type: 'dashed' }, itemStyle: { color: C.cyan }, silent: true },
     ],
   });
-  const chart = charts[charts.length - 1];
-  chart?.setOption({ legend: { data: chart.getOption().series.map((x) => legendIcon(x.name)) } });
+  scaledChart(document.getElementById('chart-metr'), build);
 }
 
 // ---------------------------------------------------------------- D2 ECI
 function renderEci(D) {
   const d = D.epoch_eci.data;
   document.querySelector('[data-fill="eci-rate"]').textContent = d.fit ? d.fit.perYear.toFixed(0) : '…';
+  if (d.fit && d.records.length) {
+    const first = d.records[0];
+    document.querySelector('[data-fill="eci-rate-line"]').textContent = `About ${d.fit.perYear.toFixed(0)} points a year is about ${(d.fit.perYear * 3).toFixed(0)} points in three years. For scale: the first top score in this data, ${first.model} (${monthYear(first.date)}), was ${first.value.toFixed(1)}; today's top, ${d.top.model} (${monthYear(d.top.date)}), is ${d.top.value.toFixed(1)}. Epoch's index is a straight-line scale, so this card has no steady-rate view.`;
+  }
   const lastDate = d.models[d.models.length - 1].date;
   const recordLine = [...d.records.map((r) => [ts(r.date), r.value, r.model]), [ts(lastDate), d.top.value, d.top.model]];
   baseChart(document.getElementById('chart-eci'), {
@@ -263,12 +320,14 @@ function renderEci(D) {
 function renderCompute(D) {
   const d = D.epoch_compute.data;
   document.querySelector('[data-fill="compute-rate"]').textContent = d.fit.growthPerYear.toFixed(1);
+  document.querySelector('[data-fill="compute-rate-line"]').textContent = rateSentence({ doublingDays: d.fit.doublingDays, range: d.fit.doublingDaysLow95 ? { low: d.fit.doublingDaysLow95, high: d.fit.doublingDaysHigh95 } : null, rangeSource: "The fit's" });
   const start = '2010-01-01';
   const pts = d.models.filter((m) => m.date >= start);
-  const fitLine = [d.fit.from, new Date(NOW).toISOString().slice(0, 10)].map((x) => [ts(x), fitValueAt(d.fit, x)]);
-  baseChart(document.getElementById('chart-compute'), {
+  const fitLine = curve(d.fit, d.fit.from, new Date(NOW).toISOString().slice(0, 10));
+  const build = (s) => ({
+    grid: { left: 8, right: 16, top: 54, bottom: 8, containLabel: true },
     xAxis: timeAxis(),
-    yAxis: { type: 'log', logBase: 10, ...axisCommon, axisLabel: { ...axisCommon.axisLabel, formatter: (v) => sci(v, 0).replace('1 × ', '') } },
+    yAxis: { type: s === 'log' ? 'log' : 'value', logBase: 10, ...(s === 'log' ? {} : { min: 0 }), ...axisCommon, ...yName('Training compute (FLOP)', s), axisLabel: { ...axisCommon.axisLabel, formatter: (v) => (v === 0 ? '0' : s === 'log' ? sci(v, 0).replace('1 × ', '') : sci(v, 0)) } },
     tooltip: { backgroundColor: '#0b1119', borderColor: C.line, textStyle: { color: C.text }, formatter: (p) => p.data?.[2] ? `<b>${esc(p.data[2])}</b><br>${esc(p.data[3] || '')}<br>${fmtDate(new Date(p.value[0]).toISOString())}<br>${sci(p.value[1], 1)} FLOP` : p.seriesName },
     series: [
       { name: 'Other notable models', type: 'scatter', symbolSize: 5, itemStyle: { color: 'rgba(135,148,165,0.6)' }, data: pts.filter((m) => !m.frontier).map((m) => [ts(m.date), m.flop, m.model, m.org]) },
@@ -276,6 +335,7 @@ function renderCompute(D) {
       { name: `Trend (${d.fit.growthPerYear.toFixed(1)}× a year)`, type: 'line', showSymbol: false, silent: true, data: fitLine, lineStyle: { color: C.violet, width: 2, type: 'dashed' } },
     ],
   });
+  scaledChart(document.getElementById('chart-compute'), build);
 }
 
 // ---------------------------------------------------------------- D4 benchmarks
@@ -306,18 +366,23 @@ function renderBench(D) {
 function renderCapacity(D) {
   const d = D.epoch_capacity.data;
   document.querySelector('[data-fill="capacity-growth"]').textContent = d.growthLastYear.factor.toFixed(1);
-  const series = d.designers.map((name, i) => ({
-    name, type: 'line', stack: 'total', areaStyle: { opacity: 0.35 }, showSymbol: false, lineStyle: { width: 1.5, color: SERIES[i % SERIES.length] }, itemStyle: { color: SERIES[i % SERIES.length] },
-    data: d.quarters.map((q) => [ts(q.date), q.byDesigner[name] || 0]),
-  }));
-  baseChart(document.getElementById('chart-capacity'), {
-    grid: { left: 8, right: 16, top: 54, bottom: 8, containLabel: true },
+  const days = (ts(d.growthLastYear.to) - ts(d.growthLastYear.from)) / DAY_MS;
+  document.querySelector('[data-fill="capacity-rate-line"]').textContent = growthSentence(d.growthLastYear.factor, days);
+  const color = (i) => SERIES[i % SERIES.length];
+  const build = (s) => ({
+    grid: { left: 8, right: 16, top: 74, bottom: 8, containLabel: true },
     xAxis: timeAxis(),
-    yAxis: { type: 'value', ...axisCommon, axisLabel: { ...axisCommon.axisLabel, formatter: (v) => compactNumber(v) } },
+    yAxis: { type: s === 'log' ? 'log' : 'value', logBase: 10, ...axisCommon, ...yName('H100-equivalents sold since 2022', s), axisLabel: { ...axisCommon.axisLabel, formatter: (v) => compactNumber(v) } },
     tooltip: { trigger: 'axis', backgroundColor: '#0b1119', borderColor: C.line, textStyle: { color: C.text },
-      formatter: (ps) => `Through ${fmtDate(new Date(ps[0].value[0]).toISOString())}<br>${ps.filter((p) => p.value[1] > 0).map((p) => `<span style="color:${p.color}">●</span> ${esc(p.seriesName)}: ${compactNumber(p.value[1])}`).join('<br>')}<br><b>Total: ${compactNumber(ps.reduce((s, p) => s + p.value[1], 0))} H100-equivalents</b>` },
-    series,
+      formatter: (ps) => `Through ${fmtDate(new Date(ps[0].value[0]).toISOString())}<br>${ps.filter((p) => p.value[1] > 0 && p.seriesName !== 'All chip makers').map((p) => `<span style="color:${p.color}">●</span> ${esc(p.seriesName)}: ${compactNumber(p.value[1])}`).join('<br>')}<br><b>Total: ${compactNumber(d.quarters.find((q) => ts(q.date) === ps[0].value[0])?.total || 0)} H100-equivalents</b>` },
+    // Normal scale: stacked areas (the top edge is the total). Steady-rate scale: one line per chip maker
+    // plus the total, unstacked (stacking on a log scale would distort the bands).
+    series: s === 'log'
+      ? [{ name: 'All chip makers', type: 'line', showSymbol: false, lineStyle: { width: 2.5, color: C.text }, itemStyle: { color: C.text }, data: d.quarters.map((q) => [ts(q.date), q.total]) },
+        ...d.designers.map((name, i) => ({ name, type: 'line', showSymbol: false, lineStyle: { width: 1.5, color: color(i) }, itemStyle: { color: color(i) }, data: d.quarters.filter((q) => q.byDesigner[name] > 0).map((q) => [ts(q.date), q.byDesigner[name]]) }))]
+      : d.designers.map((name, i) => ({ name, type: 'line', stack: 'total', areaStyle: { opacity: 0.35 }, showSymbol: false, lineStyle: { width: 1.5, color: color(i) }, itemStyle: { color: color(i) }, data: d.quarters.map((q) => [ts(q.date), q.byDesigner[name] || 0]) })),
   });
+  scaledChart(document.getElementById('chart-capacity'), build);
   document.querySelector('#dc-table tbody').innerHTML = d.dataCenters.slice(0, 6).map((r) => `<tr><td>${esc(r.name)}</td><td>${esc(r.owner)}</td><td class="num">${compactNumber(r.h100e)}</td><td class="num">${r.powerMW ? `${fmtInt(r.powerMW)} MW` : '–'}</td></tr>`).join('');
   trackValue('largestDC', d.dataCenters[0].name, document.getElementById('card-capacity'));
 }
@@ -333,6 +398,11 @@ function renderArena(D) {
 function renderOdds(D) {
   const ds = D.forecasts;
   const box = document.getElementById('odds');
+  if (ds.status === 'needs-access') {
+    const qs = (ds.data?.questions || []).map((q) => `<li><a href="${esc(q.url)}" rel="noopener">${esc(q.label)}</a>${q.state ? ` <span class="small">(${esc(q.state)}${q.closes ? `, closes ${esc(fmtDate(q.closes))}` : ''})</span>` : ''}</li>`).join('');
+    box.innerHTML = `<div class="token-box"><strong>Forecast numbers are not available yet.</strong> This site's Metaculus token works, but Metaculus shares community forecasts through its API only with accounts it has granted access. The questions, with their community forecasts, are on Metaculus:<ul>${qs}</ul></div>`;
+    return;
+  }
   if (ds.status === 'needs-token' || !ds.data?.questions?.some((q) => q.value !== undefined)) {
     const qs = (ds.data?.questions || []).map((q) => `<li><a href="${esc(q.url)}" rel="noopener">${esc(q.label)}</a></li>`).join('');
     box.innerHTML = `<div class="token-box"><strong>Forecast numbers are not connected yet.</strong> Metaculus only shares its community forecasts with a free API token, and none has been added to this site. The questions it will show:<ul>${qs}</ul></div>`;
@@ -363,6 +433,10 @@ function renderOdds(D) {
 function renderAgi(D) {
   const ds = D.agi_date;
   const el = document.getElementById('chart-agi');
+  if (ds.status === 'needs-access') {
+    el.outerHTML = `<div class="token-box">This chart needs the history of Metaculus' community forecast, which its API shares only with accounts it has granted full access. See the questions on Metaculus: ${(ds.data?.questions || []).map((q) => `<a href="${esc(q.url)}" rel="noopener">${esc(q.label)}</a>`).join(' · ')}</div>`;
+    return;
+  }
   if (ds.status === 'needs-token' || !ds.data?.questions?.some((q) => q.series.length)) {
     el.outerHTML = `<div class="token-box">This chart needs the same free Metaculus API token as the forecast odds. Until it is added, see the questions on Metaculus: ${(ds.data?.questions || []).map((q) => `<a href="${esc(q.url)}" rel="noopener">${esc(q.label)}</a>`).join(' · ')}</div>`;
     return;
@@ -477,6 +551,151 @@ function renderMilestones(D) {
   ol.scrollLeft = ol.scrollWidth;
 }
 
+
+// ---------------------------------------------------------------- E5 compared with 5 years ago
+const pctOf = (x) => `${Math.round(x * 100)}%`;
+function heroCard({ value, label, detail, note, href, src }) {
+  return `<article class="card hero-card"><p class="hero-value mono">${esc(value)}</p><p class="hero-label">${esc(label)}</p>
+    <p class="hero-detail">${detail}</p>${note ? `<p class="hero-note">${note}</p>` : ''}
+    <p class="hero-links"><a href="${href}">See the chart</a> · <a href="${esc(src.url)}" rel="noopener">${esc(src.name)}</a></p></article>`;
+}
+function renderHero(D) {
+  const out = [];
+  const yrs = (y) => `${y.toFixed(1)} years`;
+  if (D.metr_horizon?.data?.models) {
+    const h = heroTaskLength(D.metr_horizon.data);
+    if (h) {
+      const series = D.metr_horizon.data.series.find((x) => x.id === h.seriesId);
+      out.push(heroCard({
+        value: `${fmtInt(h.factor)}×`,
+        label: 'longer tasks that AI agents can finish half the time',
+        detail: `From ${esc(fmtMinutes(h.from.minutes))} (${esc(h.from.model)}, ${esc(fmtDate(h.from.date))}) to ${esc(fmtMinutes(h.to.minutes))} (${esc(h.to.model)}, ${esc(fmtDate(h.to.date))}), as measured by METR on its ${esc(h.seriesLabel)} tasks.`,
+        note: [
+          h.shortSpan ? `Covers ${yrs(h.years)}, not 5: no single METR series reaches further back, and series are never mixed.` : '',
+          h.newest ? `On METR's newer, harder ${esc(h.newest.seriesLabel)} tasks: ${fmtInt(h.newest.factor)}× in ${yrs(h.newest.years)}, from ${esc(h.newest.from.model)} (${esc(monthYear(h.newest.from.date))}) to ${esc(h.newest.to.model)} (${esc(monthYear(h.newest.to.date))}).` : '',
+        ].filter(Boolean).join(' '),
+        href: '#card-metr',
+        src: { name: series?.title ? `Source: ${series.title}` : 'Source: METR', url: series?.url || D.metr_horizon.sourceUrl },
+      }));
+    }
+  }
+  if (D.epoch_compute?.data?.largest) {
+    const h = heroCompute(D.epoch_compute.data);
+    if (h) out.push(heroCard({
+      value: `${fmtInt(h.factor)}×`,
+      label: 'more computing power used to train the largest AI model',
+      detail: `From ${esc(sci(h.from.flop, 1))} FLOP (${esc(h.from.model)}, ${esc(h.from.org)}, ${esc(fmtDate(h.from.date))}) to ${esc(sci(h.to.flop, 1))} FLOP (${esc(h.to.model)}, ${esc(h.to.org)}, ${esc(fmtDate(h.to.date))}): the largest training run on record at each date, ${yrs(h.years)} apart.`,
+      note: 'Training compute is estimated by Epoch AI from published details.',
+      href: '#card-compute',
+      src: { name: 'Source: Epoch AI (CC BY 4.0)', url: D.epoch_compute.sourceUrl },
+    }));
+  }
+  if (D.epoch_capacity?.data?.quarters) {
+    const h = heroChips(D.epoch_capacity.data);
+    if (h) out.push(heroCard({
+      value: `${fmtInt(h.factor)}×`,
+      label: `more AI computing power sold by ${h.designer} per year`,
+      detail: `${esc(compactNumber(h.from.h100e))} H100-equivalents in the year to ${esc(fmtDate(h.from.end))}${h.from.startIsDataStart ? ' (the first full year in the data)' : ''}, against ${esc(compactNumber(h.to.h100e))} in the year to ${esc(fmtDate(h.to.end))}.`,
+      note: `${esc(h.designer)} only, because Epoch AI's data adds other chip makers in later years, so a total would compare different sets of companies. ${esc(h.designer)} made ${pctOf(h.shareOfLatest)} of the latest year's total.${h.shortSpan ? ` Covers ${yrs(h.years)}, not 5: the data starts in 2022.` : ''}`,
+      href: '#card-capacity',
+      src: { name: 'Source: Epoch AI (CC BY 4.0)', url: D.epoch_capacity.sourceUrl },
+    }));
+  }
+  document.getElementById('hero-grid').innerHTML = out.join('') || '<p class="small">These comparisons appear when the data files load.</p>';
+}
+
+// ---------------------------------------------------------------- E3 ladders
+function renderLadder(D) {
+  const d = D.metr_horizon.data;
+  const L = taskLadder(d);
+  const range = metrDoublingRange(d.fit);
+  document.getElementById('ladder').innerHTML = L.rungs.map((r) => {
+    if (r.reached) {
+      const when = r.reached.atSeriesStart
+        ? `Already reached by the first model measured in this series: ${esc(r.reached.model)}, ${esc(monthYear(r.reached.date))} (${esc(fmtMinutes(r.reached.minutes))}).`
+        : `Reached ${esc(monthYear(r.reached.date))}: ${esc(r.reached.model)} (${esc(fmtMinutes(r.reached.minutes))}).`;
+      return `<li class="rung reached"><span class="rung-label">${esc(r.label)}</span><span class="rung-when">${when}</span></li>`;
+    }
+    const p = r.projected;
+    const rangeTxt = p.early ? ` (${esc(monthYear(p.early))} to ${esc(monthYear(p.late))})` : '';
+    const beyond = r.beyondTasks ? ` Longer than METR's longest task (about ${fmtInt(L.longestTaskMinutes / 60)} hours), so it could not be measured with today's tasks.` : '';
+    return `<li class="rung projected"><span class="rung-label">${esc(r.label)}</span><span class="rung-when">If the trend holds: around ${yearOf(p.central)}${rangeTxt}.${beyond}</span></li>`;
+  }).join('');
+  document.getElementById('ladder-method').textContent = `Every rung uses one series: METR's ${L.seriesLabel} tasks (first model measured ${L.firstMeasured ? monthYear(L.firstMeasured.date) : '–'}). Reached = the first frontier model measured at or above the rung. Not reached = where METR's trend line (doubling every ${Math.round(d.fit.doublingDays)} days) would cross it; the range uses METR's 95% range for the doubling time${range ? ` (${Math.round(range.low)} to ${Math.round(range.high)} days)` : ''}. Half the time means the agent succeeds on about half of such tasks.`;
+}
+
+function renderComputeScale(D) {
+  const cs = computeComparisons(D.epoch_compute.data);
+  if (!cs.length) return;
+  const [main, ...rest] = cs;
+  const line = (c) => `If training the largest model of ${c.year} had taken one second, training ${esc(c.to.model)} (${yearOf(c.to.date)}) would take about <strong>${esc(c.duration)}</strong>.`;
+  document.getElementById('compute-scale').innerHTML = `
+    <p class="big-line">${line(main)}</p>
+    <ul class="compute-more">${rest.map((c) => `<li>${line(c)}</li>`).join('')}</ul>
+    <p class="method">Compared: the largest training run in Epoch AI's records for each year (${cs.map((c) => `${c.year}: ${esc(c.base.model)}, ${esc(c.base.org)}, ${esc(sci(c.base.flop, 1))} FLOP`).join('; ')}) against the largest on record now, ${esc(main.to.model)} (${esc(fmtDate(main.to.date))}, ${esc(sci(main.to.flop, 1))} FLOP). Times scale with the number of calculations; Epoch AI estimates these from published details.</p>`;
+}
+
+// ---------------------------------------------------------------- E4 if the trend holds
+function renderProjections(D) {
+  const ps = projections({ metr: D.metr_horizon?.data, compute: D.epoch_compute?.data });
+  const val = (p) => (p.id === 'workmonth' ? fmtMinutes(p.lastMeasured.value) : `${sci(p.lastMeasured.value, 1)} FLOP`);
+  document.getElementById('projections-list').innerHTML = ps.map((p) => `<li>
+    <p class="proj-what">${esc(p.what)}: <strong>around ${yearOf(p.central)}</strong> <span class="small">(range ${esc(monthYear(p.early))} to ${esc(monthYear(p.late))})</span></p>
+    <p class="small">Rests on: ${esc(p.basis)}. Last measurement: ${esc(p.lastMeasured.model)}, ${esc(val(p))}, ${esc(fmtDate(p.lastMeasured.date))}.${p.caveat ? ` ${esc(p.caveat)}` : ''}</p></li>`).join('') || '<li class="small">Not enough data to project.</li>';
+}
+
+// ---------------------------------------------------------------- E6 estimated impact
+function renderImpact(D) {
+  const ds = D.impact;
+  const d = ds.data;
+  const items = d.items;
+  const hidden = d.counts[1] || 0;
+  const total = Object.values(d.counts).reduce((a, b) => a + b, 0);
+  const finals = items.filter((i) => i.final).length;
+  document.getElementById('impact-legend').innerHTML = `${fmtInt(total)} items since ${esc(fmtDate(d.showFrom))}. Drawn: the ${fmtInt(items.length)} that scored 2 or more (${fmtInt(hidden)} scored 1). <span class="key solid"></span> final score (90 days after the item) · <span class="key hollow"></span> provisional, re-scored as new evidence arrives.`;
+  // Small fixed vertical offsets keep items with the same score and date apart; the score is the row.
+  const jitter = (id) => { let h = 0; for (const c of id) h = (h * 31 + c.charCodeAt(0)) >>> 0; return ((h % 1000) / 1000 - 0.5) * 0.5; };
+  const point = (i) => ({ value: [ts(i.date), i.score + jitter(i.id)], item: i, symbolSize: 4 + i.score * 2.2,
+    itemStyle: i.final ? { color: C.cyan, opacity: 0.55 + i.score * 0.06 } : { color: 'transparent', borderColor: C.amber, borderWidth: 1.5 } });
+  const chart = baseChart(document.getElementById('chart-impact'), {
+    grid: { left: 8, right: 16, top: 30, bottom: 8, containLabel: true },
+    legend: { show: false },
+    xAxis: timeAxis({ min: ts(d.showFrom), max: NOW }),
+    yAxis: { type: 'value', min: 1, max: 7, interval: 1, ...axisCommon, name: 'Estimated impact (1 to 7)', nameLocation: 'end', nameGap: 10, nameTextStyle: { color: C.muted, fontSize: 11, align: 'left' } },
+    tooltip: { backgroundColor: '#0b1119', borderColor: C.line, textStyle: { color: C.text }, formatter: (p) => p.data?.item ? `<b>${esc(p.data.item.title)}</b><br>${fmtDate(p.data.item.date)} · score ${p.data.item.score}${p.data.item.final ? '' : ' (provisional)'}<br><span style="color:${C.dim}">Select for details</span>` : '' },
+    series: [{ type: 'scatter', data: items.map(point) }],
+  });
+  const detail = document.getElementById('impact-detail');
+  const show = (i) => {
+    const parts = i.parts.length ? i.parts.map((p) => `<li>${esc(p.label)}: +${p.points}</li>`).join('') : '<li>No signals beyond the base score of 1.</li>';
+    const hist = i.final ? `Final score (made final ${esc(fmtDate(i.finalizedAt || i.date))}).` : `Provisional: re-scored on every update until 90 days after ${esc(fmtDate(i.date))}.`;
+    const earlier = [i.firstScore !== undefined && i.firstScore !== i.score ? `first scored ${i.firstScore}` : '', i.day30Score !== null && i.day30Score !== undefined && i.day30Score !== i.score ? `${i.day30Score} at 30 days` : ''].filter(Boolean).join(', ');
+    detail.innerHTML = `<p><a href="${esc(i.url)}" rel="noopener"><strong>${esc(i.title)}</strong></a>${i.discussionUrl ? ` · <a href="${esc(i.discussionUrl)}" rel="noopener">Hacker News discussion</a>` : ''}</p>
+      <p>${esc(fmtDate(i.date))} · <strong>score ${i.score} of 7</strong> (total ${i.raw}) · ${hist}${earlier ? ` Earlier: ${esc(earlier)}.` : ''}</p>
+      <ul class="parts"><li>Base: +${IMPACT.base}</li>${parts}</ul>${i.missing?.length ? `<p class="small">Based on fewer signals: ${esc(i.missing.join(', '))} not available or not fresh at the last update.</p>` : ''}`;
+  };
+  chart?.on('click', (p) => { if (p.data?.item) show(p.data.item); });
+  const top = [...items].sort((a, b) => b.raw - a.raw || (a.date < b.date ? 1 : -1)).slice(0, 10);
+  const ol = document.getElementById('impact-top');
+  ol.innerHTML = top.map((i, n) => `<li><button type="button" data-n="${n}"><span class="score mono">${i.score}${i.final ? '' : '*'}</span> <span>${esc(i.title)}</span> <span class="small">${esc(fmtDate(i.date))}</span></button></li>`).join('');
+  ol.addEventListener('click', (e) => { const b = e.target.closest('button[data-n]'); if (b) show(top[Number(b.dataset.n)]); });
+  if (top[0]) show(top[0]);
+  const r = IMPACT.records;
+  const bf = d.backfill;
+  document.getElementById('impact-formula').innerHTML = `
+    <p>score = ${IMPACT.base} + records + notable + coverage + attention, rounded to a whole number between ${IMPACT.min} and ${IMPACT.max}.</p>
+    <ul>
+      <li><strong>Records</strong> (expert measurements, up to ${r.cap}): a new frontier point on METR's task-length chart +${r.metr}; a new top score on Epoch AI's Capabilities Index +${r.eci}; a new best on a benchmark tracked on this page +${r.benchmark} each (up to ${r.benchmarkMax}).</li>
+      <li><strong>Notable</strong>: listed in Epoch AI's notable-models database, chosen by Epoch's researchers by published criteria, +${IMPACT.notable}.</li>
+      <li><strong>Coverage</strong>: +${IMPACT.coverage.perExtraSource} for each independent type of source beyond the first, up to ${IMPACT.coverage.cap}. Types: ${Object.values(SOURCE_TYPES).map(esc).join(', ')}.</li>
+      <li><strong>Attention</strong>: Hacker News points on a log scale, 0 at ${fmtInt(IMPACT.attention.minPoints)} points, ${IMPACT.attention.cap} at ${fmtInt(IMPACT.attention.fullPoints)} points or more, so a viral story cannot dominate.</li>
+    </ul>
+    <p>The highest possible total is ${MAX_TOTAL}, which rounds to ${Math.round(MAX_TOTAL)}. No mix of these signals reaches ${IMPACT.max}: they measure records and attention, and cannot see changes to daily life. A news item is matched to a model when its title names the model. New items are provisional (hollow) and re-scored on every update; the score at ${IMPACT.rescoreDays} days is recorded, and at ${IMPACT.provisionalDays} days the score becomes final (solid), because METR and Epoch often measure or list a model weeks after its release.</p>
+    <p><strong>What the numbers mean</strong> (fixed anchors as a guide; the anchors are not scored or drawn):</p>
+    <ul class="rubric">${RUBRIC.map((x) => `<li><span class="score mono">${x.score}</span> ${esc(x.text)}</li>`).join('')}</ul>
+    ${bf ? `<p class="small">Items before ${esc(fmtDate(bf.to))} come from a one-time backfill (${esc(fmtDate(bf.from))} to ${esc(fmtDate(bf.to))}) and were scored as final. ${bf.notes.map(esc).join(' ')}</p>` : ''}`;
+}
+
 // ---------------------------------------------------------------- main
 function sinceLastVisit() {
   const el = document.getElementById('since-last-visit');
@@ -494,9 +713,15 @@ async function main() {
   const card = (id) => document.getElementById(id);
   for (const el of document.querySelectorAll('article[data-dataset]')) renderMeta(el, D[el.dataset.dataset]);
   const has = (n) => D[n] && D[n].data;
+  safe('switches', null, setupSwitches);
+  safe('hero', null, () => renderHero(D));
   safe('tickers', null, () => setupTickers(D));
   safe('meter', null, () => renderMeter(D));
   if (has('metr_horizon')) safe('METR', card('card-metr'), () => renderMetr(D));
+  if (has('metr_horizon')) safe('ladder', card('card-ladder'), () => renderLadder(D));
+  if (has('epoch_compute')) safe('compute scale', card('card-compute-scale'), () => renderComputeScale(D));
+  safe('projections', card('card-projections'), () => renderProjections(D));
+  if (has('impact')) safe('impact', card('card-impact'), () => renderImpact(D));
   if (has('epoch_eci')) safe('ECI', card('card-eci'), () => renderEci(D));
   if (has('epoch_compute')) safe('compute', card('card-compute'), () => renderCompute(D));
   if (has('epoch_benchmarks')) safe('benchmarks', card('card-bench'), () => renderBench(D));

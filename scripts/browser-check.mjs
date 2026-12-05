@@ -8,6 +8,9 @@
 //   needs-token.png, since-last-visit.png, and (with --drill-dist dir) stale-state.png.
 //   Fix run 1 adds tickers-390-fresh.png and tickers-390-old.png: the trend tickers with the clock set to
 //   2026-11-20 (every measurement under 90 days old) and to today (older measurements are held).
+//   Version 1.1 adds, at 390 and 1440 px: hero, ladder, compute-scale, projections and impact cards, the
+//   METR, compute and capacity charts in both scales ({card}-normal-{w}.png, {card}-steady-{w}.png), the
+//   impact detail after selecting a top item, and needs-access.png (Metaculus token without forecasts).
 // Usage: node scripts/browser-check.mjs [--dist dist] [--drill-dist tmp/dist-drill] [--report-dir reports/v1]
 import fs from 'node:fs';
 import path from 'node:path';
@@ -94,21 +97,57 @@ try {
     if (requests.some((r) => r.failed)) problems.push(`${name}: failed requests: ${requests.filter((r) => r.failed).map((r) => r.url).join(', ')}`);
 
     if (name === 'desktop-1440') {
-      await page.locator('#card-odds').screenshot({ path: path.join(OUT, 'needs-token.png') });
+      const odds = await page.locator('#card-odds').innerText();
+      await page.locator('#card-odds').screenshot({ path: path.join(OUT, /tier does not include/.test(odds) ? 'needs-access.png' : 'needs-token.png') });
       // Returning visitor: take the snapshot this visit stored, make it 2 days old with a few differences.
-      const stored = JSON.parse(await page.evaluate(() => localStorage.getItem('ai-progress-now.lastVisit.v1')));
+      const stored = JSON.parse(await page.evaluate(() => localStorage.getItem('ai-progress-visualized.lastVisit.v1')));
       stored.t = stored.t - 2 * 86400000;
       stored.values.arxivToday = (stored.values.arxivToday || 0) - 40;
       stored.values.eciTopModel = 'an older model';
       stored.feedIds = stored.feedIds.slice(3);
       stored.milestones = stored.milestones.slice(0, -1);
-      const again = await openPage(browser, base, viewport, { initVisit: ['ai-progress-now.lastVisit.v1', JSON.stringify(stored)] });
+      const again = await openPage(browser, base, viewport, { initVisit: ['ai-progress-visualized.lastVisit.v1', JSON.stringify(stored)] });
       const sinceText = await again.page.locator('#since-last-visit').innerText();
       report.sinceLastVisit = sinceText;
       await again.page.screenshot({ path: path.join(OUT, 'since-last-visit.png') });
       if (!/new stor/.test(sinceText)) problems.push(`since-last-visit text looks wrong: ${sinceText}`);
       await again.ctx.close();
     }
+    await ctx.close();
+  }
+
+  // Version 1.1: new sections and both chart scales, at both widths. The scale choice must survive a reload.
+  report.v11 = {};
+  for (const [w, viewport] of [['390', { width: 390, height: 844 }], ['1440', { width: 1440, height: 900 }]]) {
+    const { ctx, page, errors } = await openPage(browser, base, viewport);
+    const shot = async (sel, file) => {
+      const el = page.locator(sel);
+      await el.scrollIntoViewIfNeeded();
+      await el.screenshot({ path: path.join(OUT, `${file}-${w}.png`) });
+    };
+    for (const [sel, file] of [['#hero', 'hero'], ['#card-ladder', 'ladder'], ['#card-compute-scale', 'compute-scale'], ['#card-projections', 'projections'], ['#card-impact', 'impact']]) await shot(sel, file);
+    const scales = {};
+    for (const [scale, file] of [['linear', 'normal'], ['log', 'steady']]) {
+      await page.locator(`#card-metr .scale-switch button[data-scale="${scale}"]`).click();
+      await page.waitForTimeout(600);
+      for (const c of ['metr', 'compute', 'capacity']) await shot(`#card-${c}`, `${c}-${file}`);
+      scales[scale] = await page.evaluate(() => [...document.querySelectorAll('.chart-card .axis-scale, .scale-switch button[aria-pressed="true"]')].map((e) => e.textContent.trim()));
+    }
+    const top = page.locator('#impact-top button').nth(1);
+    if (await top.count()) {
+      await top.click();
+      await shot('#impact-detail', 'impact-detail');
+    }
+    const stored = await page.evaluate(() => { try { return localStorage.getItem('ai-progress-visualized.scale.v1'); } catch { return null; } });
+    await page.reload({ waitUntil: 'load' });
+    await page.waitForSelector('html[data-ready="true"]', { timeout: 20000 });
+    const afterReload = await page.locator('#card-capacity .scale-switch button[data-scale="log"]').getAttribute('aria-pressed');
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+    report.v11[w] = { scales, storedScale: stored, logPressedAfterReload: afterReload, horizontalOverflowPx: overflow, consoleErrors: errors };
+    if (stored !== 'log' || afterReload !== 'true') problems.push(`v1.1 ${w}: scale choice not remembered (${stored}, ${afterReload})`);
+    if (errors.length) problems.push(`v1.1 ${w}: console errors: ${errors.join(' | ')}`);
+    if (overflow > 0) problems.push(`v1.1 ${w}: steady-rate page is ${overflow}px wider than the screen`);
+    await page.evaluate(() => { try { localStorage.removeItem('ai-progress-visualized.scale.v1'); } catch { /* fine */ } });
     await ctx.close();
   }
 

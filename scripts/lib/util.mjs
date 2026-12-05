@@ -8,7 +8,7 @@ export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '
 export const FIXTURES = path.join(ROOT, 'tests', 'fixtures');
 
 // A plain, honest user agent. No personal data.
-export const USER_AGENT = 'ai-progress-now/1.0 (static open-source dashboard; data fetcher)';
+export const USER_AGENT = 'ai-progress-visualized/1.1 (static open-source dashboard; data fetcher)';
 
 export function parseArgs(argv = process.argv.slice(2)) {
   const args = { fixtures: false, out: null, dryRun: false, stubModel: false, rest: [] };

@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-04T18:19:39.916Z",
+ "fetchedAt": "2026-12-05T08:13:13.254Z",
  "dataAsOf": "2026-11-10",
  "status": "ok",
  "note": "",
@@ -3841,6 +3841,8 @@
    }
   ],
   "fit": {
+   "doublingDaysLow95": 150.86336360221398,
+   "doublingDaysHigh95": 176.2161195560452,
    "log2PerDay": 0.006151682141983387,
    "log2Intercept": -37.300921222743575,
    "doublingDays": 162.5571635399202,
