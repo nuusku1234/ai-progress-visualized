@@ -4,7 +4,7 @@
  "sourceUrl": "https://www.metaculus.com/",
  "license": "Metaculus terms of use (see SOURCES.md)",
  "staleAfterHours": 6,
- "fetchedAt": "2026-12-05T12:36:50.150Z",
+ "fetchedAt": "2026-12-05T18:49:21.238Z",
  "dataAsOf": null,
  "status": "needs-token",
  "note": "Needs a Metaculus API token (METACULUS_TOKEN). Without it Metaculus shows no forecast numbers.",

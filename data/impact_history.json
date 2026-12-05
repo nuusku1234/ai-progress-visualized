@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-05T13:02:39.699Z",
+ "fetchedAt": "2026-12-05T21:06:27.219Z",
  "dataAsOf": "2026-12-05",
  "status": "ok",
  "note": "",
@@ -10364,7 +10364,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50754860",
     "source": "Hacker News",
     "date": "2026-12-04T00:55:48.000Z",
-    "points": 853
+    "points": 861
    },
    {
     "id": "hn-50756365",
@@ -10374,7 +10374,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50756365",
     "source": "Hacker News",
     "date": "2026-12-04T04:14:12.000Z",
-    "points": 364
+    "points": 365
    },
    {
     "id": "hn-50757517",
@@ -10384,7 +10384,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50757517",
     "source": "Hacker News",
     "date": "2026-12-04T07:24:44.000Z",
-    "points": 603
+    "points": 659
    },
    {
     "id": "hn-50760520",
@@ -10394,7 +10394,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50760520",
     "source": "Hacker News",
     "date": "2026-12-04T13:35:38.000Z",
-    "points": 604
+    "points": 610
    },
    {
     "id": "hn-50760716",
@@ -10404,7 +10404,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50760716",
     "source": "Hacker News",
     "date": "2026-12-04T13:52:04.000Z",
-    "points": 263
+    "points": 267
    },
    {
     "id": "lab-https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
@@ -10430,7 +10430,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50762585",
     "source": "Hacker News",
     "date": "2026-12-04T16:00:11.000Z",
-    "points": 922
+    "points": 970
    },
    {
     "id": "lab-https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
@@ -10448,7 +10448,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50764475",
     "source": "Hacker News",
     "date": "2026-12-04T18:03:19.000Z",
-    "points": 373
+    "points": 395
    },
    {
     "id": "hn-50765708",
@@ -10458,7 +10458,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50765708",
     "source": "Hacker News",
     "date": "2026-12-04T19:33:25.000Z",
-    "points": 121
+    "points": 125
    },
    {
     "id": "hn-50767519",
@@ -10468,7 +10468,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50767519",
     "source": "Hacker News",
     "date": "2026-12-04T22:01:24.000Z",
-    "points": 206
+    "points": 238
    },
    {
     "id": "hn-50767641",
@@ -10478,7 +10478,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50767641",
     "source": "Hacker News",
     "date": "2026-12-04T22:12:40.000Z",
-    "points": 200
+    "points": 210
    },
    {
     "id": "hn-50768834",
@@ -10488,7 +10488,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50768834",
     "source": "Hacker News",
     "date": "2026-12-05T00:32:42.000Z",
-    "points": 654
+    "points": 782
    },
    {
     "id": "hn-50769342",
@@ -10498,7 +10498,45 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50769342",
     "source": "Hacker News",
     "date": "2026-12-05T01:56:13.000Z",
-    "points": 215
+    "points": 248
+   },
+   {
+    "id": "lab-https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "kind": "lab",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "source": "OpenAI",
+    "date": "2026-12-05T09:00:00.000Z"
+   },
+   {
+    "id": "hn-50773686",
+    "kind": "hn",
+    "title": "Claude refuses to share information on Dario Amodei's wife",
+    "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50773686",
+    "source": "Hacker News",
+    "date": "2026-12-05T14:04:26.000Z",
+    "points": 146
+   },
+   {
+    "id": "hn-50774578",
+    "kind": "hn",
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "url": "https://mistral.ai/products/vibe/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
+    "source": "Hacker News",
+    "date": "2026-12-05T15:38:36.000Z",
+    "points": 124
+   },
+   {
+    "id": "hn-50775641",
+    "kind": "hn",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
+    "source": "Hacker News",
+    "date": "2026-12-05T17:22:31.000Z",
+    "points": 241
    }
   ],
   "finals": [
@@ -28061,6 +28099,22 @@
     "firstScore": 1
    },
    "hn-50769342": {
+    "firstSeen": "2026-12-05",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/index/joint-statement-recent-advances-cryptography": {
+    "firstSeen": "2026-12-05",
+    "firstScore": 1
+   },
+   "hn-50773686": {
+    "firstSeen": "2026-12-05",
+    "firstScore": 1
+   },
+   "hn-50774578": {
+    "firstSeen": "2026-12-05",
+    "firstScore": 1
+   },
+   "hn-50775641": {
     "firstSeen": "2026-12-05",
     "firstScore": 1
    }

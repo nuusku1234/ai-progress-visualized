@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-05T13:02:39.699Z",
+ "fetchedAt": "2026-12-05T21:06:27.219Z",
  "dataAsOf": "2026-12-05",
  "status": "ok",
  "note": "",
@@ -3671,7 +3671,7 @@
     "category": "research",
     "rule": "Research result: the title states one (\"solved\")",
     "score": 2,
-    "raw": 2.43,
+    "raw": 2.47,
     "final": false,
     "parts": [
      {
@@ -3679,8 +3679,8 @@
       "points": 1.25
      },
      {
-      "label": "206 points on Hacker News",
-      "points": 0.18
+      "label": "238 points on Hacker News",
+      "points": 0.22
      }
     ],
     "firstScore": 1,
@@ -3696,7 +3696,7 @@
     "category": "research",
     "rule": "Research result: the title states one (\"disproved\"), from a lab",
     "score": 3,
-    "raw": 3.2,
+    "raw": 3.23,
     "final": false,
     "parts": [
      {
@@ -3704,8 +3704,8 @@
       "points": 2
      },
      {
-      "label": "215 points on Hacker News",
-      "points": 0.2
+      "label": "248 points on Hacker News",
+      "points": 0.23
      }
     ],
     "firstScore": 1,
@@ -3720,7 +3720,7 @@
    "6": 1
   },
   "excluded": {
-   "other": 846,
+   "other": 850,
    "finance": 62,
    "product": 108,
    "business": 47,

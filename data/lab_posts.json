@@ -4,8 +4,8 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-05T12:36:50.550Z",
- "dataAsOf": "2026-12-04T16:05:12.000Z",
+ "fetchedAt": "2026-12-05T18:49:21.597Z",
+ "dataAsOf": "2026-12-05T09:00:00.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -14,7 +14,7 @@
     "name": "OpenAI",
     "feed": "https://openai.com/news/rss.xml",
     "ok": true,
-    "newest": "2026-12-04T16:00:00.000Z"
+    "newest": "2026-12-05T09:00:00.000Z"
    },
    {
     "name": "Google DeepMind",
@@ -48,6 +48,14 @@
    }
   ],
   "items": [
+   {
+    "id": "lab-https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-05T09:00:00.000Z"
+   },
    {
     "id": "lab-https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
     "title": "Commitment tuning: Training reasoning models without annotated rationales",
@@ -473,17 +481,9 @@
     "publishedAt": "2026-11-24T11:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/business/customer-stories/clay-plugins-openai",
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
-    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-11-24T00:00:00.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/business/customer-stories/ifood",
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "url": "https://openai.com/business/customer-stories/ifood",
+    "id": "lab-https://openai.com/business/customer-stories/intentful-dots",
+    "title": "How Intentful uses dots to make more time for growth",
+    "url": "https://openai.com/business/customer-stories/intentful-dots",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-11-24T00:00:00.000Z"
@@ -751,30 +751,6 @@
     "source": "Google DeepMind",
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-11-09T19:51:47.000Z"
-   },
-   {
-    "id": "lab-https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-    "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-    "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-    "source": "Google DeepMind",
-    "site": "https://deepmind.google/blog/",
-    "publishedAt": "2026-11-05T17:05:16.000Z"
-   },
-   {
-    "id": "lab-https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
-    "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-11-05T17:00:00.000Z"
-   },
-   {
-    "id": "lab-https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/",
-    "title": "Detecting signs of hypertension using wearable sensors",
-    "url": "https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/",
-    "source": "Google Research",
-    "site": "https://research.google/blog/",
-    "publishedAt": "2026-11-05T16:01:08.000Z"
    }
   ]
  }
