@@ -8,10 +8,11 @@ paid APIs or trackers. Cost: €0/month.
 
 | Path | What it is |
 |---|---|
-| `site/` | The page: `index.html` (all visible text), `styles.css`, `js/` (app, formatting, trend math, ticker text) |
+| `site/` | The page: `index.html` (all visible text), `styles.css`, `js/` (app, formatting, trend math, ticker text, `speed.js` hero/ladder/projections, `impact.js` impact formula and rubric) |
 | `scripts/sources/*.mjs` | One fetcher per source. Each exports `datasets`, `getRaw(args)`, `parse(raw)` |
 | `scripts/run-jobs.mjs` | Runs a group of fetchers (`hourly`, `daily`, `all`) then `derive.mjs` |
-| `scripts/derive.mjs` | Builds feed, lab releases, milestones, predictions and meter from other data files |
+| `scripts/derive.mjs` | Builds feed, lab releases, milestones, predictions, meter and the impact timeline (`scripts/lib/impact.mjs`) from other data files |
+| `scripts/impact-backfill.mjs` | One-time: fetches about 12 months of Hacker News and lab-feed news into `data/impact_history.json`, then derives |
 | `scripts/build.mjs` | Copies `site/` + `data/` + ECharts into `dist/` |
 | `scripts/milestone-bot.mjs` | Weekly: opens a pull request whose description is a task list of milestone candidates |
 | `scripts/milestone-merge.mjs` | On merge of that pull request: adds the ticked candidates to `content/milestones.yaml`, comments on the pull request |
@@ -35,19 +36,20 @@ npm run serve               # http://localhost:4173
 npm run bot:dry-run         # preview the milestone pull request (add --fixtures for offline)
 node scripts/milestone-merge.mjs --dry-run --body <description.md> --candidates <file.yaml>   # preview what merging adds
 npm run check:links         # check every link in content/ and config/labs.yaml
-npm run check:browser       # Playwright: console errors, screenshots, weight, hosts
+npm run check:browser       # Playwright: console errors, screenshots, weight, hosts (--report-dir reports/v1.1)
+node scripts/impact-backfill.mjs [--fixtures --out dir]   # one-time impact backfill (already done 2026-12-05)
 ```
 
 Any fetcher alone: `node scripts/sources/arxiv.mjs [--fixtures] [--out dir]`.
 
 ## Rules (short)
 
-- Every number on the page comes from a fetched file. Never type numbers in. Trend estimates are labelled as such and shown next to the last real measurement and its date. A measurement over 90 days old is the big number itself ("last measured"); its estimate is one small line.
+- Every number on the page comes from a fetched file. Never type numbers in. Derived numbers (multipliers, years, ratios, impact scores) are computed by code from the data files. Trend estimates are labelled as such and shown next to the last real measurement and its date. A measurement over 90 days old is the big number itself ("last measured"); its estimate is one small line.
 - METR: only the newest series (now TH1.1 + TH2) drives the trend, ticker and meter; older series are drawn apart, never mixed.
 - Hand-made lists: only entries whose source URL was opened and checked. Record `checked:` date.
 - Sources: official APIs, published CSV/JSON/RSS only. No scraping behind logins, no getting around blocks, rate limits or CORS. arXiv: at most one request per 3 seconds. Record every source in `SOURCES.md`.
 - Feed: title, source, date, link only. No article text or images.
-- No analytics, cookies, trackers, ads, third-party fonts or embeds. The visitor's browser loads only this site's own files. `localStorage` only for "new since last visit", in try/catch.
+- No analytics, cookies, trackers, ads, third-party fonts or embeds. The visitor's browser loads only this site's own files. `localStorage` only for "new since last visit" and the chart-scale choice, in try/catch.
 - Play-money forecasting only. No real-money markets (not even "playful" or "hypothetical"), and no names, links or logos of betting sites anywhere. Permanent.
 - Only secret: optional `METACULUS_TOKEN` (GitHub Actions secret, read from env). Never in code, logs, data or the site.
 - A failing source keeps its last good data, gets status `stale`, and the workflow ends failed so GitHub emails the owner.

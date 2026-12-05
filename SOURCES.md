@@ -1,9 +1,10 @@
 # Sources
 
-Every source the project reads. Status = result of the live run on 2026-12-04.
+Every source the project reads. Status = result of the live run on 2026-12-04 (Metaculus and the impact backfill: 2026-12-05, version 1.1).
+The impact timeline (version 1.1) fetches nothing of its own: it scores from the data files below.
 Fetch method: all by the scheduled GitHub Actions jobs (server side). **The visitor's browser contacts no
 outside host**: it loads only this site's own files (enforced by the page's Content-Security-Policy).
-User-Agent for all requests: `ai-progress-now/1.0 (static open-source dashboard; data fetcher)`.
+User-Agent for all requests: `ai-progress-visualized/1.1 (static open-source dashboard; data fetcher)`.
 
 | Source | URL fetched | Used for | License / terms | Source updates | Our fetch | Status |
 |---|---|---|---|---|---|---|
@@ -14,8 +15,9 @@ User-Agent for all requests: `ai-progress-now/1.0 (static open-source dashboard;
 | Epoch AI data centers | https://epoch.ai/data/data_centers/data_centers.zip | D5 largest data centers | CC BY 4.0 | Monthly or more | Daily, 1 request | ok |
 | Epoch AI chip sales | https://epoch.ai/data/ai_chip_sales.zip | D5 installed AI compute by chip designer | CC BY 4.0 | Quarterly | Daily, 1 request | ok |
 | Arena leaderboard dataset | https://datasets-server.huggingface.co/filter?dataset=lmarena-ai/leaderboard-dataset&config=text_style_control&split=latest&… | D6 Arena top 10 | CC BY 4.0 (dataset card); Hugging Face dataset viewer API is public, no token | About weekly | Daily, 1 request | ok |
-| Metaculus | https://www.metaculus.com/api/posts/{id}/ | F1 forecast odds, F3 AGI date over time, meter part | Terms: https://www.metaculus.com/terms-of-use/ (page blocked automated reading with HTTP 403; not worked around: owner should read it). Needs a free account's API token for forecast numbers. No CORS header. Play-money (no wagering). | Continuous | Hourly, 8 requests 1.5 s apart, **only with `METACULUS_TOKEN`** | needs-token (by design) |
+| Metaculus | https://www.metaculus.com/api/posts/{id}/ (header `Authorization: Token …`) | F1 forecast odds, F3 AGI date over time, meter part | Terms: https://www.metaculus.com/terms-of-use/ (no use for AI training; commercial use needs an agreement). API tiers (https://www.metaculus.com/api/): Restricted (default for a new token: question details, **no community forecasts**), Bot Benchmarking and Unrestricted (granted on request through the Data Needs Form on that page, or api-requests@metaculus.com; non-commercial and hobbyist use is asked for the same way). Unauthenticated requests get HTTP 403. No CORS header. Play-money (no wagering). | Continuous | Hourly, 9 requests 1.5 s apart, **only with `METACULUS_TOKEN`** | needs-access (2026-12-05: token works, Restricted tier; all 9 questions open, forecasts hidden) |
 | Hacker News (Algolia API) | https://hn.algolia.com/api/v1/search?tags=story&numericFilters=… | N1 feed (AI stories ≥100 points) | Public API, no key; HN content links out to original sites | Continuous | Hourly, 1 request | ok |
+| Hacker News (Algolia API), one-time backfill | https://hn.algolia.com/api/v1/search?tags=story&numericFilters=created_at_i>=…,created_at_i<…,points>=100&hitsPerPage=1000 | E6 impact timeline, the 12 months before version 1.1 | As above; limit 10,000 requests an hour per IP | Continuous | Once (`node scripts/impact-backfill.mjs`): 53 requests, 1 s apart, then lab feeds once each | ok (2026-12-05: every week complete) |
 | OpenAI news RSS | https://openai.com/news/rss.xml | N1 feed, N2 latest post | Public RSS; titles + links only | Several per week | Hourly | ok |
 | Google DeepMind blog RSS | https://deepmind.google/blog/rss.xml | N1, N2 | Public RSS | Weekly | Hourly | ok |
 | Google AI blog RSS | https://blog.google/technology/ai/rss/ | N1, N2 (Google) | Public RSS | Several per week | Hourly | ok |
@@ -52,5 +54,5 @@ Their models still appear in N2 through Epoch's lists.
 - GitHub Pages: 1 GB site, 100 GB/month bandwidth (soft), 10 builds/hour soft limit for branch builds (we deploy with Actions artifacts; at most ~25 deploys/day).
 - Hugging Face dataset viewer API: public, rate-limited per IP; we make 1 request/day.
 - Hacker News Algolia API: 10,000 requests/hour per IP; we make 1/hour.
-- Metaculus API: token required for forecasts; we make 8 requests/hour.
+- Metaculus API: token required, and a tier that includes forecasts (granted by Metaculus on request); we make 9 requests/hour (one per question).
 - arXiv: 1 request per 3 s; we make 2/hour.

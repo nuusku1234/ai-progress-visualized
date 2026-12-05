@@ -1,5 +1,15 @@
 # Continuation brief
 
+## 2026-12-05, version 1.1 ("make the speed graspable")
+
+- Prompt: `docs/prompts/V1_1_PROMPT.md`. Report: `reports/v1.1/report.md`. Still local on `main`, no remote, nothing pushed.
+- **Name:** "AI Progress, Visualized" (`config/site.yaml`); package, User-Agent and storage keys `ai-progress-visualized`.
+- **New page parts:** hero "Compared with 5 years ago", "In human terms" (task ladder, compute as time), scale switch on three charts, a rate line on each trend card, "If the trend holds", "Estimated impact (automatic)". Pure logic in `site/js/speed.js` and `site/js/impact.js` (shared with tests).
+- **Impact timeline:** scored in `derive.mjs` by `scripts/lib/impact.mjs`; history in `data/impact_history.json` (not loaded by the page), page data in `data/impact.json`. The 12-month backfill ran once on 2026-12-05 (`node scripts/impact-backfill.mjs`); do not rerun it on a history with finals unless starting clean (delete both impact files first).
+- **Metaculus:** the token works but its tier (Restricted) hides community forecasts; status `needs-access`, no hourly failure email. The owner must ask Metaculus for access (report section 7). When access arrives, the existing with-token parsing takes over; check the first run and the AGI-date history.
+- `npm test`: 53 pass (39 before). Browser check: `node scripts/browser-check.mjs --drill-dist tmp/v11-dist-drill --report-dir reports/v1.1`.
+- New gotchas: Python's `open()` on Windows writes CRLF; edit files with newline="" or normalize with `sed -i 's/$//'` (`.gitattributes` makes commits LF anyway). Impact titles and scores are frozen once final, so formula changes apply only to provisional and future items unless the history is rebuilt from a clean backfill. Question 46082 closes 2026-12-31; replacement proposed in the report.
+
 ## 2026-12-04, fix run 1
 
 - Prompt: `docs/prompts/FIX1_PROMPT.md`. Report: `reports/fix1/report.md`. Still local on `main`, no remote, nothing pushed.
