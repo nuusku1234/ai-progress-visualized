@@ -4,7 +4,7 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-06T12:33:38.654Z",
+ "fetchedAt": "2026-12-06T13:06:33.500Z",
  "dataAsOf": "2026-12-05T23:13:03.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
@@ -18,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
     "source": "Hacker News",
     "site": "anthropic.com",
-    "points": 1137,
-    "comments": 756,
+    "points": 1146,
+    "comments": 759,
     "publishedAt": "2026-12-05T17:22:31.000Z"
    },
    {
@@ -52,7 +52,7 @@
     "source": "Hacker News",
     "site": "reddit.com",
     "points": 616,
-    "comments": 349,
+    "comments": 350,
     "publishedAt": "2026-12-04T13:35:38.000Z"
    },
    {
@@ -62,8 +62,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
     "source": "Hacker News",
     "site": "mistral.ai",
-    "points": 434,
-    "comments": 151,
+    "points": 436,
+    "comments": 152,
     "publishedAt": "2026-12-05T15:38:36.000Z"
    },
    {
@@ -84,7 +84,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50777628",
     "source": "Hacker News",
     "site": "lesswrong.com",
-    "points": 372,
+    "points": 373,
     "comments": 243,
     "publishedAt": "2026-12-05T20:43:01.000Z"
    },
@@ -128,8 +128,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50778976",
     "source": "Hacker News",
     "site": "oleksgorpynich.com",
-    "points": 226,
-    "comments": 80,
+    "points": 231,
+    "comments": 83,
     "publishedAt": "2026-12-05T23:13:03.000Z"
    },
    {
@@ -150,7 +150,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50777949",
     "source": "Hacker News",
     "site": "latinamericanpost.com",
-    "points": 188,
+    "points": 189,
     "comments": 76,
     "publishedAt": "2026-12-05T21:20:56.000Z"
    },
@@ -205,7 +205,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773827",
     "source": "Hacker News",
     "site": "rlvrbook.com",
-    "points": 118,
+    "points": 119,
     "comments": 14,
     "publishedAt": "2026-12-05T14:18:04.000Z"
    },
