@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-06T08:56:24.525Z",
+ "fetchedAt": "2026-12-06T12:33:49.920Z",
  "dataAsOf": "2026-12-06",
  "status": "ok",
  "note": "",
@@ -10356,7 +10356,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50760520",
     "source": "Hacker News",
     "date": "2026-12-04T13:35:38.000Z",
-    "points": 614
+    "points": 616
    },
    {
     "id": "hn-50760716",
@@ -10392,7 +10392,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50762585",
     "source": "Hacker News",
     "date": "2026-12-04T16:00:11.000Z",
-    "points": 986
+    "points": 987
    },
    {
     "id": "lab-https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
@@ -10450,7 +10450,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50768834",
     "source": "Hacker News",
     "date": "2026-12-05T00:32:42.000Z",
-    "points": 803
+    "points": 805
    },
    {
     "id": "hn-50769342",
@@ -10460,7 +10460,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50769342",
     "source": "Hacker News",
     "date": "2026-12-05T01:56:13.000Z",
-    "points": 253
+    "points": 254
    },
    {
     "id": "lab-https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -10478,7 +10478,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773105",
     "source": "Hacker News",
     "date": "2026-12-05T13:06:08.000Z",
-    "points": 127
+    "points": 129
    },
    {
     "id": "hn-50773386",
@@ -10498,7 +10498,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773686",
     "source": "Hacker News",
     "date": "2026-12-05T14:04:26.000Z",
-    "points": 156
+    "points": 159
    },
    {
     "id": "hn-50773827",
@@ -10508,7 +10508,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773827",
     "source": "Hacker News",
     "date": "2026-12-05T14:18:04.000Z",
-    "points": 115
+    "points": 118
    },
    {
     "id": "hn-50773867",
@@ -10518,7 +10518,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773867",
     "source": "Hacker News",
     "date": "2026-12-05T14:23:49.000Z",
-    "points": 139
+    "points": 144
    },
    {
     "id": "hn-50774578",
@@ -10528,7 +10528,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
     "source": "Hacker News",
     "date": "2026-12-05T15:38:36.000Z",
-    "points": 404
+    "points": 434
    },
    {
     "id": "hn-50775641",
@@ -10538,7 +10538,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
     "source": "Hacker News",
     "date": "2026-12-05T17:22:31.000Z",
-    "points": 1087
+    "points": 1137
    },
    {
     "id": "hn-50777628",
@@ -10548,7 +10548,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50777628",
     "source": "Hacker News",
     "date": "2026-12-05T20:43:01.000Z",
-    "points": 347
+    "points": 372
    },
    {
     "id": "hn-50777949",
@@ -10558,7 +10558,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50777949",
     "source": "Hacker News",
     "date": "2026-12-05T21:20:56.000Z",
-    "points": 181
+    "points": 188
    },
    {
     "id": "hn-50778976",
@@ -10568,7 +10568,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50778976",
     "source": "Hacker News",
     "date": "2026-12-05T23:13:03.000Z",
-    "points": 177
+    "points": 226
    }
   ],
   "finals": [
@@ -28139,6 +28139,10 @@
     "firstSeen": "2026-12-06",
     "firstScore": 1
    },
+   "hn-50773386": {
+    "firstSeen": "2026-12-06",
+    "firstScore": 1
+   },
    "hn-50773686": {
     "firstSeen": "2026-12-05",
     "firstScore": 1
@@ -28168,10 +28172,6 @@
     "firstScore": 1
    },
    "hn-50778976": {
-    "firstSeen": "2026-12-06",
-    "firstScore": 1
-   },
-   "hn-50773386": {
     "firstSeen": "2026-12-06",
     "firstScore": 1
    }

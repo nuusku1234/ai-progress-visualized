@@ -1,0 +1,83 @@
+{
+ "dataset": "checks_hourly",
+ "source": "This site's hourly update job",
+ "sourceUrl": "https://github.com/nuusku1234/ai-progress-visualized/actions",
+ "license": "",
+ "fetchedAt": "2026-12-06T12:33:50.289Z",
+ "dataAsOf": "2026-12-06T12:33:50.289Z",
+ "status": "ok",
+ "note": "",
+ "staleAfterHours": 3,
+ "data": {
+  "job": "hourly",
+  "ranAt": "2026-12-06T12:33:50.289Z",
+  "datasets": {
+   "hn": {
+    "lastRunAt": "2026-12-06T12:33:50.289Z",
+    "lastRunOk": true,
+    "status": "ok",
+    "lastOkAt": "2026-12-06T12:33:50.289Z"
+   },
+   "lab_posts": {
+    "lastRunAt": "2026-12-06T12:33:50.289Z",
+    "lastRunOk": true,
+    "status": "ok",
+    "lastOkAt": "2026-12-06T12:33:50.289Z"
+   },
+   "arxiv": {
+    "lastRunAt": "2026-12-06T12:33:50.289Z",
+    "lastRunOk": true,
+    "status": "ok",
+    "lastOkAt": "2026-12-06T12:33:50.289Z"
+   },
+   "feed": {
+    "lastRunAt": "2026-12-06T12:33:50.289Z",
+    "lastRunOk": true,
+    "status": "ok",
+    "lastOkAt": "2026-12-06T12:33:50.289Z"
+   },
+   "lab_releases": {
+    "lastRunAt": "2026-12-06T12:33:50.289Z",
+    "lastRunOk": true,
+    "status": "ok",
+    "lastOkAt": "2026-12-06T12:33:50.289Z"
+   },
+   "milestones": {
+    "lastRunAt": "2026-12-06T12:33:50.289Z",
+    "lastRunOk": true,
+    "status": "ok",
+    "lastOkAt": "2026-12-06T12:33:50.289Z"
+   },
+   "predictions": {
+    "lastRunAt": "2026-12-06T12:33:50.289Z",
+    "lastRunOk": true,
+    "status": "ok",
+    "lastOkAt": "2026-12-06T12:33:50.289Z"
+   },
+   "experts": {
+    "lastRunAt": "2026-12-06T12:33:50.289Z",
+    "lastRunOk": true,
+    "status": "ok",
+    "lastOkAt": "2026-12-06T12:33:50.289Z"
+   },
+   "meter": {
+    "lastRunAt": "2026-12-06T12:33:50.289Z",
+    "lastRunOk": true,
+    "status": "ok",
+    "lastOkAt": "2026-12-06T12:33:50.289Z"
+   },
+   "impact_history": {
+    "lastRunAt": "2026-12-06T12:33:50.289Z",
+    "lastRunOk": true,
+    "status": "ok",
+    "lastOkAt": "2026-12-06T12:33:50.289Z"
+   },
+   "impact": {
+    "lastRunAt": "2026-12-06T12:33:50.289Z",
+    "lastRunOk": true,
+    "status": "ok",
+    "lastOkAt": "2026-12-06T12:33:50.289Z"
+   }
+  }
+ }
+}

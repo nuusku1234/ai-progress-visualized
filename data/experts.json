@@ -4,7 +4,7 @@
  "sourceUrl": "https://80000hours.org/2025/03/when-do-experts-expect-agi-to-arrive/",
  "license": "",
  "staleAfterHours": 8760,
- "fetchedAt": "2026-12-05T13:05:18.440Z",
+ "fetchedAt": "2026-12-06T12:32:51.700Z",
  "dataAsOf": "2026-12-05",
  "status": "ok",
  "note": "",
@@ -35,7 +35,7 @@
     "publisher": "Metaculus community",
     "year": 2020,
     "says": "Thousands of forecasters keep a running estimate of when the first general AI system arrives.",
-    "why": "The longest-running public crowd forecast on this question, updated continuously; also used for this site's forecast cards (numbers pending API access).",
+    "why": "The longest-running public crowd forecast on this question, updated continuously. Only a plain link; this site fetches nothing from Metaculus.",
     "view": "middle",
     "url": "https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/",
     "checked": "2026-12-05"
