@@ -1,5 +1,16 @@
 # Continuation brief
 
+## 2026-12-06, version 1.3 ("one story in four acts")
+
+- Prompt (with its three amendments): `docs/prompts/V1_3_PROMPT.md`. Report: `reports/v1.3/report.md`. Started from `main` after a fast-forward pull to `5c994a9`; local commits as "Claude", **nothing pushed**. The owner sends them with `npm.cmd run publish`.
+- **Page order now:** header (with a "Latest AI news" link) → Act 1 "Then and now" (three before→after cards) → Latest AI news (6, "Show more" to 12, "Show all news") → Act 2 "It keeps doubling" (countdown, papers counter, singularity meter, doubling squares, task-length chart) → Act 3 "What happens next" (three amber years; experts beside famous predictions) → Act 4 "The evidence" (tests, compute, chips; impact; turning points; collapsed "More data") → footer with the FAQ ("About this page").
+- **Shared logic:** `site/js/story.js` (then-and-now, years, FAQ, structured data, turning-point strip) is used by both the page and the build (`scripts/lib/static-page.mjs`), so the built HTML already holds the key numbers. `site/js/news.js` orders news; `site/js/freshness.js` decides "updated" and "stale" from `data/checks_hourly.json` / `data/checks_daily.json` (written every run by `scripts/lib/checks.mjs`).
+- **Metaculus is gone** (decision 71) except one plain link in `content/experts.yaml`. The `METACULUS_TOKEN` secret in GitHub is unused; the owner may delete it.
+- **Base URL:** `https://aiprogressvisualized.com/` in `config/site.yaml` (custom domain, HTTPS). Canonical, Open Graph, robots.txt and sitemap.xml come from it. Search Console: paste the tag's content into `googleSiteVerification`.
+- **Link preview image:** `site/og.png`, made with `npm run og` (local, Edge). The build warns when its line ("2024: 7 minutes of work. 2026: a full work week.") no longer matches the data: remake and commit it then (e.g. after a new METR measurement).
+- `npm test`: 70 pass (67 before). Browser check: `node scripts/browser-check.mjs --drill-dist tmp/v13-dist-drill --report-dir reports/v1.3` (drill data as before, build with `--data tmp/drill-data --out tmp/v13-dist-drill`). Words: `npm run words` (811 visible, news headlines not counted). Fix screenshots: `node scripts/compare-shots.mjs --dist dist --prefix after`.
+- Watch: the arXiv day-by-day chart is empty until a few announcement days are recorded (history began 2026-12-04). News rules are word lists in `site/js/impact.js`; expect to add words when a business or drama headline slips into the default 12. The untracked `dfds` file is still not part of the project.
+
 ## 2026-12-05, version 1.2 ("visual first, few words")
 
 - Prompt: `docs/prompts/V1_2_PROMPT.md`. Report: `reports/v1.2/report.md`. Started from `main` at `4fcff48` (fast-forward pull from `origin`); 7+ local commits as "Claude", **nothing pushed**. The owner sends them with `npm run publish`.
