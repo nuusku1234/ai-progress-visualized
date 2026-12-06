@@ -276,7 +276,7 @@ export function scoreImpact(D, prev, { now = new Date(), backfill = null } = {})
   for (const [d, ks] of Object.entries(score1)) if (d >= showFrom) minor += ks.length;
   // Every news item still in the pool, with the score and class of the item it belongs to (for the news feed).
   const newsIndex = {};
-  for (const i of [...finalList, ...out]) for (const id of i.newsIds || []) newsIndex[id] = { score: i.score, category: i.category, rule: i.rule, item: pageTitle(i).title };
+  for (const i of [...finalList, ...out]) for (const id of i.newsIds || []) newsIndex[id] = { score: i.score, category: i.category, rule: i.rule, item: pageTitle(i).title, itemId: i.id, final: !!i.final };
   const page = {
     items: drawn.map((i) => ({ id: i.id, date: i.date, ...pageTitle(i), url: i.url, discussionUrl: i.discussionUrl, org: i.org, ...(i.model ? { model: i.model } : {}), ...(i.finalizedAt ? { finalizedAt: i.finalizedAt } : {}), category: i.category, rule: i.rule, score: i.score, raw: i.raw, final: i.final, parts: i.parts, firstScore: i.firstScore, day30Score: i.day30Score, ...(i.rescoredIn ? { rescoredIn: i.rescoredIn } : {}), ...(i.missing?.length ? { missing: i.missing } : {}) })),
     counts,
@@ -286,7 +286,8 @@ export function scoreImpact(D, prev, { now = new Date(), backfill = null } = {})
     inputs,
     backfill: history.backfill,
   };
-  return { history, page, newsIndex };
+  // Version 1.4 (G3): every scored item (final and provisional), for the news archive.
+  return { history, page, newsIndex, items: [...finalList, ...out] };
 }
 
 /**

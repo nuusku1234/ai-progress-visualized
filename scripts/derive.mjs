@@ -6,7 +6,9 @@
 //   meter.json         the playful "singularity meter"
 //   impact.json        estimated impact (automatic), scored items for the page (version 1.1, E6)
 //   impact_history.json  what the impact scores need to remember (news pool, final scores); not loaded by the page
+//   news.json          version 1.4 (G3): the news archive behind the page's time filters (about a year)
 import path from 'node:path';
+import { createHash } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
 import { parseArgs, readYaml, readJsonIfExists, normalizeUrl } from './lib/util.mjs';
 import { runDataset } from './lib/dataset.mjs';
@@ -16,6 +18,8 @@ import { classifyItem } from '../site/js/impact.js';
 
 export const IMPACT_HISTORY_META = { dataset: 'impact_history', source: 'Computed from Epoch AI, METR, Hacker News and official lab blogs', sourceUrl: 'https://epoch.ai/data/ai-models', license: 'Titles and links only; Epoch AI data CC BY 4.0', staleAfterHours: 72 };
 const IMPACT_META = { dataset: 'impact', source: 'Computed from Epoch AI, METR, Hacker News and official lab blogs', sourceUrl: 'https://epoch.ai/data/ai-models', license: 'Titles and links only; Epoch AI data CC BY 4.0', staleAfterHours: 72 };
+
+const NEWS_META = { dataset: 'news', source: 'Hacker News and official lab blogs, scored by this site', sourceUrl: 'https://news.ycombinator.com/', license: 'Titles and links only', staleAfterHours: 4 };
 
 const DAY = 86400000;
 
@@ -77,6 +81,75 @@ export function buildFeed(hn, labPosts, cfg, now = new Date(), newsIndex = {}) {
   });
   withImpact.sort((a, b) => b.impact.score - a.impact.score || (a.publishedAt < b.publishedAt ? 1 : -1));
   return withImpact.slice(0, cfg.maxItems);
+}
+
+/**
+ * Version 1.4 (G3): the news archive behind the time filters (Last hour … Year), news.json.
+ * Two parts, both scored with the same impact rules as the timeline:
+ *   1. every headline still in the impact history's news pool (official lab posts and Hacker News stories with
+ *      at least 100 points; the pool keeps a headline while its item is less than 90 days old), deduplicated as
+ *      in the feed (a Hacker News link to a lab post is one entry, with its points);
+ *   2. older items, from the final scores (the history keeps only items scoring 2 or more after 90 days), one
+ *      entry each. A model known only from Epoch AI's or METR's records links to Epoch AI's model data.
+ * Each entry carries the score and class of the impact item ("event") it belongs to, so the page can show one
+ * entry per event in the long periods. Titles and links only, as in the feed.
+ */
+const EPOCH_MODELS = 'https://epoch.ai/data/ai-models';
+const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+const hnId = (u) => Number(String(u || '').match(/[?&]id=(\d+)/)?.[1]) || undefined;
+const eventKey = (id) => createHash('sha1').update(String(id)).digest('base64url').slice(0, 8);
+export const NEWS_ARCHIVE_DAYS = 365;
+
+export function buildNewsArchive({ news = [], items = [], newsIndex = {} }, now = new Date()) {
+  const from = new Date(now.getTime() - NEWS_ARCHIVE_DAYS * DAY).toISOString().slice(0, 10);
+  const day = (d) => String(d).slice(0, 10);
+  const pool = news.filter((n) => day(n.date) >= from);
+  const inPool = new Set(pool.map((n) => n.id));
+  const labs = pool.filter((n) => n.kind === 'lab').sort((a, b) => (a.date < b.date ? 1 : -1));
+  const stories = pool.filter((n) => n.kind === 'hn').sort((a, b) => (b.points || 0) - (a.points || 0));
+  const seen = [new Map(), new Map(), new Map()];
+  const wordsKey = (t) => [...new Set(titleKey(t).split(' '))].sort().join(' ');
+  const out = [];
+  const covered = new Set();
+  const nowYear = now.getUTCFullYear();
+  for (const n of [...labs, ...stories]) {
+    const keys = [normalizeUrl(n.url), titleKey(n.title), wordsKey(n.title)];
+    const dup = keys.map((k, i) => seen[i].get(k)).find(Boolean);
+    if (dup) {
+      // A Hacker News copy of a post already listed: keep its points and discussion on that entry.
+      if (n.kind === 'hn' && !dup.points) Object.assign(dup, { points: n.points, hn: hnId(n.discussionUrl) });
+      continue;
+    }
+    const x = newsIndex[n.id];
+    const c = x ? null : classifyItem({ kind: 'news', title: n.title, url: n.url, labPost: n.kind === 'lab', hnPoints: n.points || 0, nowYear });
+    const e = {
+      title: n.title, url: n.url, source: n.kind === 'lab' ? n.source : host(n.url) || 'Hacker News', kind: n.kind, at: n.date,
+      ...(n.points ? { points: n.points } : {}), ...(hnId(n.discussionUrl) ? { hn: hnId(n.discussionUrl) } : {}),
+      score: x ? x.score : 1, category: x ? x.category : c.category, ...(x?.final ? { final: true } : {}), event: eventKey(x ? x.itemId : n.id),
+    };
+    keys.forEach((k, i) => seen[i].set(k, e));
+    if (x) covered.add(x.itemId);
+    out.push(e);
+  }
+  // Items whose headlines are no longer in the pool (final ones), or that never had one (records only).
+  for (const i of items) {
+    if (covered.has(i.id) || i.date < from || (i.newsIds || []).some((id) => inPool.has(id))) continue;
+    const pts = Number((i.parts || []).find((p) => / points on Hacker News$/.test(p.label))?.label.match(/^(\d+)/)?.[1]) || 0;
+    const records = !i.url || i.url === EPOCH_MODELS;
+    out.push({
+      title: i.title, url: i.url || EPOCH_MODELS, source: records ? 'Epoch AI records' : i.org || host(i.url), kind: records ? 'records' : i.org ? 'lab' : 'hn', at: i.date,
+      ...(pts ? { points: pts } : {}), ...(hnId(i.discussionUrl) ? { hn: hnId(i.discussionUrl) } : {}),
+      score: i.score, category: i.category || 'other', ...(i.final ? { final: true } : {}), event: eventKey(i.id),
+    });
+  }
+  out.sort((a, b) => (a.at < b.at ? 1 : a.at > b.at ? -1 : b.score - a.score));
+  const headlines = pool.map((n) => n.date).sort();
+  return {
+    from,
+    // Every headline is kept from here on; before it, only items that scored 2 or more.
+    headlinesFrom: headlines.length ? day(headlines[0]) : day(now.toISOString()),
+    items: out,
+  };
 }
 
 export function buildLabReleases(labsCfg, eci, compute, labPosts, now = new Date()) {
@@ -194,6 +267,11 @@ export async function derive(args, { log = console.log, now = new Date() } = {})
     };
   }, { log, now }));
 
+  results.push(await runDataset(dir, NEWS_META, async () => {
+    if (impact.error) throw impact.error;
+    const data = buildNewsArchive({ news: impact.history.news, items: impact.items, newsIndex: impact.newsIndex }, now);
+    return { ...inputStatus(hn, labPosts), dataAsOf: data.items[0]?.at || null, data };
+  }, { log, now }));
   results.push(await runDataset(dir, IMPACT_HISTORY_META, async () => {
     if (impact.error) throw impact.error;
     return { dataAsOf: now.toISOString().slice(0, 10), data: impact.history };
