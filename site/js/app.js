@@ -1,20 +1,22 @@
 // AI Progress, Visualized: renders every card from the data files saved with the site.
 // Each card is rendered on its own; one broken data file never breaks the others.
-// Version 1.3 ("one story in four acts"): Act 1 then and now, the latest news, Act 2 it keeps doubling,
-// Act 3 what happens next, Act 4 the evidence (with "More data" folded away). Key numbers and sentences
-// come from story.js, which the build also uses to write them into the static HTML.
+// Version 1.4 ("clear categories, live again"): five categories in one long scroll, each opened by a big
+// divider band: 01 the big picture (then and now, the live strip, the doubling squares), 02 latest advances
+// (news by period, impact timeline, turning points, labs, papers), 03 what AI can do, 04 computing power and
+// chips, 05 what happens next. A sticky bar jumps between them. Key numbers and sentences come from story.js,
+// which the build also uses to write them into the static HTML.
 import { esc, fmtDate, fmtInt, timeAgo, daysAgoText, fmtMinutes, sci, pct, compactNumber } from './format.js';
 import { fitValueAt, METER, DAY_MS, measurementAgeDays, MAX_TICKING_AGE_DAYS } from './trends.js';
 import { tickerSpecs, tickerView } from './tickers.js';
 import { rateSentence, growthSentence, metrDoublingRange, taskLadder, computeComparisons, yearOf, aboutTimes,
-  paperRate, nextDoubling, dhms, counterValues, doublingSteps, HUMAN_MARKS } from './speed.js';
+  paperRate, chipRate, nextDoubling, dhms, counterValues, doublingSteps, HUMAN_MARKS } from './speed.js';
 import { IMPACT, MAX_TOTAL, RUBRIC, SOURCE_TYPES, REAL_ADVANCE } from './impact.js';
 import { CHECK_FILES, updatedAt, isStale as staleBy } from './freshness.js';
 import { thenNow, thenNowHtml, nextYears, yearsHtml, densityHtml, densityYearsHtml, timelineHtml, shortModel } from './story.js';
-import { pickNews, NEWS_FIRST, NEWS_LEFT_OUT } from './news.js';
+import { newsForPeriod, newSince, isReal, timeOf, PERIODS, DEFAULT_PERIOD, NEWS_DEFAULT, NEWS_FIRST, NEWS_LEFT_OUT } from './news.js';
 
 const DATASETS = ['metr_horizon', 'epoch_eci', 'epoch_compute', 'epoch_benchmarks', 'epoch_capacity', 'arena',
-  'predictions', 'feed', 'lab_releases', 'arxiv', 'milestones', 'meter', 'impact', 'experts', ...CHECK_FILES];
+  'predictions', 'news', 'lab_releases', 'arxiv', 'milestones', 'meter', 'impact', 'experts', ...CHECK_FILES];
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const NOW = Date.now();
 
@@ -55,7 +57,7 @@ function saveVisit(v) {
   try { window.localStorage.setItem(VISIT_KEY, JSON.stringify(v)); } catch { /* storage blocked: fine */ }
 }
 const prevVisit = readVisit();
-const snapshot = { t: NOW, values: {}, feedIds: [], milestones: [] };
+const snapshot = { t: NOW, values: {}, milestones: [] };
 const changes = { stories: 0, numbers: 0, milestones: 0 };
 
 function trackValue(key, value, el) {
@@ -196,7 +198,7 @@ function plainMinutes(m) {
 }
 const yearsText = (y) => `${Math.round(y * 2) / 2} years`.replace('.5 years', '½ years');
 
-// ---------------------------------------------------------------- Act 1: then and now
+// ---------------------------------------------------------------- 01: then and now
 function renderThenNow(D) {
   const cards = thenNow({ metr: D.metr_horizon?.data, compute: D.epoch_compute?.data, bench: D.epoch_benchmarks?.data });
   if (!cards.length) return;
@@ -209,70 +211,84 @@ function renderThenNow(D) {
   }
 }
 
-// ---------------------------------------------------------------- Act 2: countdown, two small counters
-function counterCard({ id, value, label, tag, howHtml, extra = '', ds = null }) {
-  // A counter whose source failed or is late keeps running on the last good data, marked Stale.
-  const stale = ds && isStale(ds) ? ` <span class="badge stale" title="${esc(ds.status === 'stale' || ds.status === 'error' ? ds.note || 'Last update failed' : 'Not checked as often as expected')}. Running on the last good data.">Stale</span>` : '';
-  return `<div class="counter${stale ? ' is-stale' : ''}" id="counter-${id}"><p class="c-value mono" aria-live="off">${esc(value)}</p>${extra}
-    <p class="c-label">${esc(label)}</p><p class="c-tag">${esc(tag)}${stale}</p>
-    <details class="how"><summary>How we know</summary><div class="how-body">${howHtml}</div></details></div>`;
-}
+// ---------------------------------------------------------------- 01: the live strip (G2)
+// Four numbers: AI chips sold since the page opened, research papers so far today, the countdown to the next
+// doubling of AI's work length, and the singularity meter. Each runs at a rate computed from a data file.
 const pad = (n) => String(n).padStart(2, '0');
 const clockParts = (ms) => { const t = dhms(ms); return [`${t.d}d`, `${pad(t.h)}h`, `${pad(t.m)}m`, `${pad(t.s)}s`]; };
 
-function renderCounters(D) {
+/** A strip cell whose source failed or is late keeps running on the last good data, marked Stale. */
+function markStale(cell, ds) {
+  if (!cell || !ds || !isStale(ds)) return;
+  cell.classList.add('is-stale');
+  const why = ds.status === 'stale' || ds.status === 'error' ? ds.note || 'Last update failed' : 'Not checked as often as expected';
+  cell.querySelector('.c-tag')?.insertAdjacentHTML('beforeend', ` <span class="badge stale" title="${esc(why)}. Running on the last good data.">Stale</span>`);
+}
+
+function renderStrip(D) {
   const opened = Date.now();
+  const chips = D.epoch_capacity?.data ? chipRate(D.epoch_capacity.data) : null;
   const papers = D.arxiv?.data ? paperRate(D.arxiv.data) : null;
   const doubling = D.metr_horizon?.data ? nextDoubling(D.metr_horizon.data, opened) : null;
-  const cards = [];
+  const int = new Intl.NumberFormat('en-US', { maximumFractionDigits: 0 });
+  if (chips) {
+    how('chips-how', `<p>Rate: Epoch AI's count of AI chips sold by all chip makers grew by ${fmtInt(chips.sold)} from ${esc(fmtDate(chips.from))} to ${esc(fmtDate(chips.to))}, its latest four quarters: about ${fmtInt(chips.perYear / 365.25 / 24)} an hour, one every ${(1 / chips.perSecond).toFixed(1)} seconds. The counter starts at zero when you open the page and runs at that pace; the bar fills until the next chip.</p>
+      <p>Chips are counted in units of one Nvidia H100 ("H100-equivalents"), so a newer, faster chip counts as more than one. These are chips sold; Epoch AI does not say when each one is switched on. Source: <a href="${esc(D.epoch_capacity.sourceUrl)}" rel="noopener">${sourceLabel(D.epoch_capacity)}</a>.</p>`);
+    markStale($('counter-chips'), D.epoch_capacity);
+  } else $('counter-chips')?.remove();
   if (papers) {
-    cards.push(counterCard({ id: 'papers', value: '0', label: 'AI research papers so far today', tag: "at last week's pace", ds: D.arxiv,
-      extra: '<span class="c-bar" aria-hidden="true"><span class="c-bar-fill"></span></span>',
-      howHtml: `<p>Rate: ${fmtInt(papers.count)} papers submitted to arXiv's AI, machine learning and language categories from ${esc(fmtDate(papers.from))} to ${esc(fmtDate(papers.to))}: about ${fmtInt(papers.perDay)} a day, one every ${(86400 / papers.perDay / 60).toFixed(1)} minutes. Counted from midnight UTC. The bar fills until the next paper at that pace.</p>
-        <p>The counter runs at that average pace; arXiv itself announces papers in batches on weekday evenings, US time. Source: <a href="${esc(D.arxiv.sourceUrl)}" rel="noopener">arXiv</a>.</p>` }));
-  }
-  // The singularity meter stays (a toy), on the parts it has.
+    how('papers-how', `<p>Rate: ${fmtInt(papers.count)} papers submitted to arXiv's AI, machine learning and language categories from ${esc(fmtDate(papers.from))} to ${esc(fmtDate(papers.to))}: about ${fmtInt(papers.perDay)} a day, one every ${(86400 / papers.perDay / 60).toFixed(1)} minutes. Counted from midnight UTC. The bar fills until the next paper at that pace.</p>
+      <p>The counter runs at that seven-day average, so a weekend never shows zero; arXiv itself announces papers in batches on weekday evenings, US time. Source: <a href="${esc(D.arxiv.sourceUrl)}" rel="noopener">arXiv</a>.</p>`);
+    markStale($('counter-papers'), D.arxiv);
+  } else $('counter-papers')?.remove();
+  // The singularity meter stays (a toy), on the parts it has. A measurement, so it does not tick.
   const m = D.meter?.data;
   if (m) {
+    const cell = $('counter-meter');
+    cell.querySelector('.c-value').textContent = `${m.value.toFixed(1)} / 100`;
+    cell.querySelector('.gauge-fill').style.transform = `scaleX(${(m.value / 100).toFixed(3)})`;
     const rows = m.components.map((p) => {
       const input = p.id === 'horizon' ? fmtMinutes(p.input) : p.input.toFixed(1);
       const age = p.measured ? measurementAgeDays(p.measured.date, NOW) : null;
       const when = p.measured ? `<br><span class="small">${esc(p.measured.model)}, ${esc(fmtDate(p.measured.date))}${age > MAX_TICKING_AGE_DAYS ? `, over ${MAX_TICKING_AGE_DAYS} days ago` : ''}</span>` : '';
       return `<tr><td>${esc(p.label)}${when}</td><td class="num">${esc(input)}</td><td class="num">${p.score.toFixed(1)}</td></tr>`;
     }).join('');
-    cards.push(counterCard({ id: 'meter', value: `${m.value.toFixed(1)} / 100`, label: 'How close to the singularity? Just for fun', tag: 'a toy, not a forecast', ds: D.meter,
-      extra: `<span class="gauge" aria-hidden="true"><span class="gauge-fill" style="transform:scaleX(${(m.value / 100).toFixed(3)})"></span></span>`,
-      howHtml: `<p><strong>This is a toy, not a forecast.</strong> It squeezes a few real measurements onto one 0–100 scale. The ends of the scale are arbitrary, so 100 does not mean "singularity reached". Every part uses the last real measurement, never a trend estimate.</p>
-        <p>It has two parts: METR's task length and Epoch AI's ability score. Until version 1.2 it also had a third, a forecasting site's chance of general AI before 2030; this site never got access to those numbers, so that part was removed (December 2026) and the meter averages the two parts it has.</p>
-        <table class="mini"><thead><tr><th>Part</th><th class="num">Measured</th><th class="num">Score</th></tr></thead><tbody>${rows}</tbody>
-        <tfoot><tr><td><strong>Meter (average)</strong></td><td></td><td class="num"><strong>${m.value.toFixed(1)}</strong></td></tr></tfoot></table>
-        <div class="formula">task length score = 100 × ln(minutes) ÷ ln(${fmtInt(METER.horizonMaxMinutes)})   (1 minute = 0, 2,000 work hours = 100)
+    how('meter-how', `<p><strong>This is a toy, not a forecast.</strong> It squeezes a few real measurements onto one 0–100 scale. The ends of the scale are arbitrary, so 100 does not mean "singularity reached". Every part uses the last real measurement, never a trend estimate, so it moves only when a new measurement arrives.</p>
+      <p>It has two parts: METR's task length and Epoch AI's ability score. Until version 1.2 it also had a third, a forecasting site's chance of general AI before 2030; this site never got access to those numbers, so that part was removed (December 2026) and the meter averages the two parts it has.</p>
+      <table class="mini"><thead><tr><th>Part</th><th class="num">Measured</th><th class="num">Score</th></tr></thead><tbody>${rows}</tbody>
+      <tfoot><tr><td><strong>Meter (average)</strong></td><td></td><td class="num"><strong>${m.value.toFixed(1)}</strong></td></tr></tfoot></table>
+      <div class="formula">task length score = 100 × ln(minutes) ÷ ln(${fmtInt(METER.horizonMaxMinutes)})   (1 minute = 0, 2,000 work hours = 100)
 capability score  = 100 × (top score − ${METER.eciMin}) ÷ (${METER.eciMax} − ${METER.eciMin})
-meter             = average of the two scores</div>` }));
+meter             = average of the two scores</div>`);
+    markStale(cell, D.meter);
     trackValue('meter', Math.round(m.value * 10) / 10, null);
-  }
-  $('counters').innerHTML = cards.join('');
-  // The countdown: the centerpiece of Act 2.
+  } else $('counter-meter')?.remove();
+  // The countdown.
   const cd = $('cd-value');
   if (doubling) {
     const range = metrDoublingRange(D.metr_horizon.data.fit);
     $('dd-days').textContent = String(Math.round(doubling.doublingDays));
-    how('countdown-how', `<p><strong>The countdown.</strong> Last measured: AI agents finish, half the time, tasks that take a skilled person ${esc(plainMinutes(doubling.last.value))} (${esc(doubling.last.model)}, released ${esc(fmtDate(doubling.last.date))}; METR, ${esc(doubling.last.series)} tasks).
+    how('countdown-how', `<p>Last measured: AI agents finish, half the time, tasks that take a skilled person ${esc(plainMinutes(doubling.last.value))} (${esc(doubling.last.model)}, released ${esc(fmtDate(doubling.last.date))}; METR, ${esc(doubling.last.series)} tasks).
       METR's trend doubles that length every ${Math.round(doubling.doublingDays)} days${range ? ` (95% range ${Math.round(range.low)} to ${Math.round(range.high)} days)` : ''}. Counting whole doublings from that measurement, the next one falls on <span data-fill="doubling-date">${esc(fmtDate(new Date(doubling.at).toISOString()))}</span>, at about <span data-fill="doubling-len">${esc(plainMinutes(doubling.minutes))}</span>. When it passes, the countdown rolls to the next one. This is the trend continued, not a measurement.</p>`);
+    markStale($('countdown'), D.metr_horizon);
   } else if (cd) cd.textContent = '–';
   const spans = () => { if (cd && cd.children.length !== 4) cd.innerHTML = '<span></span> <span></span> <span></span> <span></span>'; return cd ? [...cd.children] : []; };
   const val = (id) => $(`counter-${id}`)?.querySelector('.c-value');
-  const bar = $('counter-papers')?.querySelector('.c-bar-fill');
+  const chipBar = $('counter-chips')?.querySelector('.c-bar-fill');
+  const paperBar = $('counter-papers')?.querySelector('.c-bar-fill');
   let next = doubling;
-  const int = new Intl.NumberFormat('en-US', { maximumFractionDigits: 0 });
   // Write a number only when it changes, so the page lays out once a second or so, not every frame.
   const put = (el, text) => { if (el && el.textContent !== text) el.textContent = text; };
   const tick = () => {
     const t = Date.now();
+    const v = counterValues({ chips, papers }, t, opened);
+    if (chips) {
+      put(val('chips'), int.format(Math.floor(v.chipsSinceOpen)));
+      if (chipBar) chipBar.style.transform = `scaleX(${(v.chipsSinceOpen % 1).toFixed(4)})`;
+    }
     if (papers) {
-      const v = counterValues({ papers }, t, opened);
       put(val('papers'), int.format(Math.floor(v.papersToday)));
-      if (bar) bar.style.transform = `scaleX(${(v.papersToday % 1).toFixed(4)})`;
+      if (paperBar) paperBar.style.transform = `scaleX(${(v.papersToday % 1).toFixed(4)})`;
     }
     if (next) {
       if (next.at <= t) { // the doubling date passed while the page was open: roll to the next one
@@ -293,7 +309,7 @@ meter             = average of the two scores</div>` }));
   }
 }
 
-// ---------------------------------------------------------------- Act 2: feel the exponential (doubling squares)
+// ---------------------------------------------------------------- 01: feel the exponential (doubling squares)
 function renderDoubling(D) {
   const d = D.metr_horizon.data;
   const steps = doublingSteps(d);
@@ -484,7 +500,7 @@ function renderBench(D) {
   d.benchmarks.forEach((b) => trackValue(`bench-${b.id}`, Math.round(b.best.value * 1000) / 1000));
 }
 
-// ---------------------------------------------------------------- AI chips, and the data-center table in "More data"
+// ---------------------------------------------------------------- 04: AI chips, and the largest data centers
 function renderCapacity(D) {
   const d = D.epoch_capacity.data;
   fill('capacity-lead', `All AI chips sold since 2022 grew ${aboutTimes(d.growthLastYear.factor)}× in just one year.`);
@@ -505,8 +521,12 @@ function renderCapacity(D) {
   scaledChart($('chart-capacity'), build);
   how('capacity-how', `<p>All AI chip computing power sold since 2022, by chip maker, from Epoch AI. Chips are counted in units of one Nvidia H100 ("H100-equivalents"), so a newer, faster chip counts as more than one. The total grew ${d.growthLastYear.factor.toFixed(2)}× from ${esc(fmtDate(d.growthLastYear.from))} to ${esc(fmtDate(d.growthLastYear.to))}. ${esc(growthSentence(d.growthLastYear.factor, days))}</p>
     ${SCALE_HOW}`);
-  const rows = d.dataCenters.slice(0, 6).map((r) => `<tr><td>${esc(r.name)}</td><td>${esc(r.owner)}</td><td class="num">${compactNumber(r.h100e)}</td><td class="num">${r.powerMW ? `${fmtInt(r.powerMW)} MW` : '–'}</td></tr>`).join('');
-  $('dc').innerHTML = `<table class="dc-table"><thead><tr><th scope="col">Data center</th><th scope="col">Owner</th><th scope="col" class="num">Chips</th><th scope="col" class="num">Power</th></tr></thead><tbody>${rows}</tbody></table>`;
+  // Version 1.4 (G4): the largest data centers as bars (length = computing power); the full table is in "How we know".
+  const dcs = d.dataCenters.slice(0, 6);
+  const top = Math.max(...dcs.map((r) => r.h100e));
+  $('dc').innerHTML = `<ol class="dc-list">${dcs.map((r) => `<li><span class="dc-name">${esc(r.name)}</span><span class="dc-num mono">${compactNumber(r.h100e)}</span><span class="dc-bar" aria-hidden="true"><span style="transform:scaleX(${(r.h100e / top).toFixed(3)})"></span></span></li>`).join('')}</ol><p class="dc-unit small">Computing power, in top Nvidia chips</p>`;
+  const rows = dcs.map((r) => `<tr><td>${esc(r.name)}</td><td>${esc(r.owner)}</td><td class="num">${compactNumber(r.h100e)}</td><td class="num">${r.powerMW ? `${fmtInt(r.powerMW)} MW` : '–'}</td></tr>`).join('');
+  $('dc-table').innerHTML = `<table class="dc-table"><thead><tr><th scope="col">Data center</th><th scope="col">Owner</th><th scope="col" class="num">Chips</th><th scope="col" class="num">Power</th></tr></thead><tbody>${rows}</tbody></table>`;
   trackValue('largestDC', d.dataCenters[0].name, $('card-dc'));
 }
 
@@ -535,7 +555,7 @@ function renderPredictions(D) {
   });
   const minYear = Math.min(...items.map((p) => p.saidYear)) - 2;
   const maxYear = Math.max(...items.map((p) => p.targetYearHigh || p.targetYear)) + 3;
-  series.push({ type: 'line', data: [], markLine: { silent: true, symbol: 'none', label: { formatter: 'now', color: C.green }, lineStyle: { color: C.green, type: 'solid', opacity: 0.6 }, data: [{ xAxis: year }] } });
+  series.push({ type: 'line', data: [], markLine: { silent: true, symbol: 'none', label: { formatter: 'now', color: C.green, position: 'start' }, lineStyle: { color: C.green, type: 'solid', opacity: 0.6 }, data: [{ xAxis: year }] } });
   baseChart($('chart-predictions'), {
     grid: { left: 8, right: 24, top: 16, bottom: 8, containLabel: true },
     legend: { show: false },
@@ -547,45 +567,88 @@ function renderPredictions(D) {
   $('pred-list').innerHTML = items.map((p) => `<li><span class="who">${esc(p.person)}</span>, ${p.saidYear}: ${esc(p.predicts)} <span class="yr">→ ${p.targetYear}${p.targetYearHigh ? `–${p.targetYearHigh}` : ''}</span>${p.note ? ` <span class="small">${esc(p.note)}</span>` : ''} <a class="small" href="${esc(p.url)}" rel="noopener">source</a></li>`).join('');
 }
 
-// ---------------------------------------------------------------- F3, F8: latest AI news, near the top
-function feedItem(i, prevIds) {
-  const isNew = prevIds && !prevIds.has(i.id);
-  if (isNew) changes.stories++;
-  const real = i.impact?.real;
-  const src = i.kind === 'hn' ? esc(i.site) : `<span class="src-lab">${esc(i.source)}</span>`;
-  const pts = i.points && i.discussionUrl ? `<a href="${esc(i.discussionUrl)}" rel="noopener">${fmtInt(i.points)} points</a>` : '';
-  return `<li class="${isNew ? 'is-new' : ''}">${real ? `<span class="f-score mono" title="Real advance, impact score ${i.impact.score} of 7">${i.impact.score}</span>` : '<span class="f-dot" aria-hidden="true"></span>'}<div><a class="title" href="${esc(i.url)}" rel="noopener">${esc(i.title)}</a>${isNew ? ' <span class="badge new">new</span>' : ''}
-    <div class="sub"><span>${src}</span><span>${esc(timeAgo(i.publishedAt, NOW))}</span>${pts}</div></div></li>`;
+// ---------------------------------------------------------------- 02: latest AI news, by time period (G3)
+const PERIOD_KEY = 'ai-progress-visualized.newsPeriod.v1';
+function readPeriod() {
+  try { const v = window.localStorage.getItem(PERIOD_KEY); return PERIODS.some((p) => p.id === v) ? v : DEFAULT_PERIOD; } catch { return DEFAULT_PERIOD; }
 }
-function renderFeed(D) {
-  const items = D.feed.data.items;
-  const prevIds = prevVisit?.feedIds ? new Set(prevVisit.feedIds) : null;
-  const { top, rest } = pickNews(items, NOW);
-  $('feed').innerHTML = top.slice(0, NEWS_FIRST).map((i) => feedItem(i, prevIds)).join('') || '<li class="small">No AI news in the last two days.</li>';
-  $('feed-more-list').innerHTML = top.slice(NEWS_FIRST).map((i) => feedItem(i, prevIds)).join('');
-  $('feed-rest').innerHTML = rest.map((i) => feedItem(i, prevIds)).join('');
-  const toggle = (btn, list, label, after) => {
-    btn.addEventListener('click', () => {
-      const open = list.hidden;
-      list.hidden = !open;
-      btn.setAttribute('aria-expanded', String(open));
-      btn.textContent = open ? 'Show less' : label;
-      if (after) after(open);
-    });
-  };
+function savePeriod(id) {
+  try { window.localStorage.setItem(PERIOD_KEY, id); } catch { /* storage blocked: fine */ }
+}
+const LEFT_OUT_TEXT = { business: 'business', finance: 'money and markets', drama: 'drama or controversy', policy: 'policy, police and lawsuits', opinion: 'opinions and personal stories', marketing: 'marketing', old: 'old items posted again' };
+
+function newsItem(i) {
+  const isNew = prevVisit?.t && timeOf(i.at) > prevVisit.t;
+  const real = isReal(i);
+  const src = i.kind === 'lab' ? `<span class="src-lab">${esc(i.source)}</span>` : esc(i.source);
+  const disc = i.hn ? `https://news.ycombinator.com/item?id=${i.hn}` : '';
+  const pts = i.points && disc ? `<a href="${esc(disc)}" rel="noopener">${fmtInt(i.points)} points</a>` : '';
+  const when = String(i.at).length === 10 ? fmtDate(i.at) : timeAgo(i.at, NOW);
+  return `<li class="${isNew ? 'is-new' : ''}">${real ? `<span class="f-score mono" title="Real advance, impact score ${i.score} of 7">${i.score}</span>` : '<span class="f-dot" aria-hidden="true"></span>'}<div><a class="title" href="${esc(i.url)}" rel="noopener">${esc(i.title)}</a>${isNew ? ' <span class="badge new">new</span>' : ''}
+    <div class="sub"><span>${src}</span><span>${esc(when)}</span>${pts}</div></div></li>`;
+}
+
+function renderNews(D) {
+  const archive = D.news.data;
+  const box = $('news-periods');
+  box.innerHTML = PERIODS.map((p) => `<button type="button" class="period" data-period="${p.id}" aria-pressed="false">${esc(p.label)}</button>`).join('');
   const more = $('feed-more');
   const all = $('feed-all');
-  const allLabel = `Show all news (${rest.length} more)`;
-  all.textContent = allLabel;
-  if (top.length > NEWS_FIRST) {
-    more.hidden = false;
-    toggle(more, $('feed-more-list'), 'Show more', (open) => { all.hidden = !open || !rest.length; });
-  } else if (rest.length) all.hidden = false;
-  if (rest.length) toggle(all, $('feed-rest'), allLabel);
-  snapshot.feedIds = items.map((i) => i.id);
-  how('feed-how', `<p>Popular AI stories on Hacker News (at least 100 points, last 48 hours) and posts from official lab blogs (last 10 days), checked every hour. Titles link to the original; titles are the publishers' own words.</p>
-    <p><strong>The order.</strong> First, real advances (new models, records and research results), by the impact score of the model or result each story is about (the number on the left, 1 to 7; see "The biggest advances this year"), then newest first. Then other AI news about models, products, research and tools, by Hacker News points, which count half as much for each day of age; an official lab post counts as 100 points. The first ${NEWS_FIRST} show at once, "Show more" adds the rest of the ${top.length}.</p>
-    <p>Stories about ${NEWS_LEFT_OUT.map((id) => ({ business: 'business', finance: 'money and markets', drama: 'drama or controversy', policy: 'policy, police and lawsuits', opinion: 'opinions and personal stories', marketing: 'marketing', old: 'old items posted again' })[id]).join(', ')} are only under "Show all news". Sorting uses the same published word rules as the impact timeline, so it makes some mistakes.</p>`);
+  const lists = { first: $('feed'), more: $('feed-more-list'), rest: $('feed-rest') };
+  let state = { more: false, all: false, rest: [] };
+  // Under an empty period the left-out stories are "other news", so the button does not contradict "Nothing new".
+  const allLabel = () => (state.empty ? `Show other news (${fmtInt(state.rest.length)})` : `Show all news (${fmtInt(state.rest.length)} more)`);
+  const draw = (id) => {
+    const r = newsForPeriod(archive, id, NOW);
+    for (const b of box.querySelectorAll('button')) b.setAttribute('aria-pressed', String(b.dataset.period === r.period.id));
+    $('news-lead').textContent = r.period.order === 'newest'
+      ? 'Newest first. Numbers mark real advances.'
+      : 'Biggest events first, by impact score.';
+    const note = $('news-note');
+    note.hidden = !r.note;
+    if (r.note) note.textContent = `Before ${fmtDate(r.note.before)}, only stories scoring 2 or more are kept.`;
+    if (!r.top.length) {
+      // An empty period says so plainly, and offers the next period that has news.
+      const next = PERIODS.slice(PERIODS.indexOf(r.period) + 1).find((p) => newsForPeriod(archive, p.id, NOW).top.length);
+      lists.first.innerHTML = `<li class="news-empty"><span>${esc(r.period.empty)}</span>${next ? ` <button type="button" class="pill" data-period-jump="${next.id}">Show ${esc(next.label.toLowerCase())}</button>` : ''}</li>`;
+    } else lists.first.innerHTML = r.top.slice(0, NEWS_FIRST).map(newsItem).join('');
+    lists.more.innerHTML = r.top.slice(NEWS_FIRST).map(newsItem).join('');
+    // "Show all news" is filled when it is opened (a year holds more than a thousand stories).
+    lists.rest.innerHTML = '';
+    lists.more.hidden = true;
+    lists.rest.hidden = true;
+    state = { id: r.period.id, more: false, all: false, rest: r.rest, empty: !r.top.length };
+    more.hidden = r.top.length <= NEWS_FIRST;
+    more.textContent = 'Show more';
+    more.setAttribute('aria-expanded', 'false');
+    all.textContent = allLabel();
+    all.setAttribute('aria-expanded', 'false');
+    all.hidden = !r.rest.length || !more.hidden;
+  };
+  more.addEventListener('click', () => {
+    state.more = !state.more;
+    lists.more.hidden = !state.more;
+    more.setAttribute('aria-expanded', String(state.more));
+    more.textContent = state.more ? 'Show less' : 'Show more';
+    all.hidden = !state.more || !state.rest.length;
+  });
+  all.addEventListener('click', () => {
+    state.all = !state.all;
+    if (state.all && !lists.rest.children.length) lists.rest.innerHTML = state.rest.map(newsItem).join('');
+    lists.rest.hidden = !state.all;
+    all.setAttribute('aria-expanded', String(state.all));
+    all.textContent = state.all ? 'Show less' : allLabel();
+  });
+  const choose = (id) => { savePeriod(id); draw(id); };
+  box.addEventListener('click', (e) => { const b = e.target.closest('button[data-period]'); if (b) choose(b.dataset.period); });
+  lists.first.addEventListener('click', (e) => { const b = e.target.closest('button[data-period-jump]'); if (b) choose(b.dataset.periodJump); });
+  draw(readPeriod());
+  if (prevVisit?.t) changes.stories = newSince(archive, prevVisit.t, NOW);
+  const hl = archive.headlinesFrom;
+  how('feed-how', `<p>Popular AI stories on Hacker News (at least 100 points; a story appears once it is that popular, often hours after it was posted) and posts from official lab blogs, checked every hour. Titles link to the original; titles are the publishers' own words.</p>
+    <p><strong>The periods.</strong> "Today" means the last 24 hours. Last hour, today and 7 days list the newest first; a number on the left marks a real advance (a new model, record or research result) and its impact score, 1 to 7 (see "The biggest advances this year"). 30 days, 3 months and a year list the biggest events first, by impact score and then date, one entry per event: a model's lab post and its Hacker News threads count once. The first ${NEWS_FIRST} show at once; "Show more" adds up to ${NEWS_DEFAULT}. Your choice of period is remembered in this browser.</p>
+    <p><strong>How far back.</strong> Every headline is kept from ${esc(fmtDate(hl))} (about three months; a headline is kept while its score can still change). Before that, back to ${esc(fmtDate(archive.from))}, only stories and models that scored 2 or more are kept, so the year view lists the bigger events only. Older dates show the day only.</p>
+    <p>Stories about ${NEWS_LEFT_OUT.map((id) => LEFT_OUT_TEXT[id]).join(', ')} are only under "Show all news". Sorting uses the same published word rules as the impact timeline, so it makes some mistakes.</p>`);
 }
 
 // ---------------------------------------------------------------- milestones (F4: more, and a time line that crowds)
@@ -597,17 +660,29 @@ function renderMilestones(D) {
   const prev = prevVisit?.milestones ? new Set(prevVisit.milestones) : null;
   const isNew = (m) => prev && !prev.has(key(m));
   changes.milestones += items.filter(isNew).length;
-  ol.innerHTML = timelineHtml(items, isNew);
+  // Version 1.4: the newest turning points first; "N earlier" brings back the rest, back to 1950.
+  const RECENT = 12;
+  ol.innerHTML = timelineHtml(items, isNew, { recent: RECENT });
   $('density').innerHTML = densityHtml(items, NOW);
   $('density-years').innerHTML = densityYearsHtml(NOW);
   snapshot.milestones = items.map(key);
+  let current = items.length - 1;
   const show = (i) => {
     const m = items[i];
-    ol.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.i) === i)));
+    current = i;
+    ol.querySelectorAll('button[data-i]').forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.i) === i)));
     $('density').querySelectorAll('.tick').forEach((t, n) => t.classList.toggle('on', n === i));
     detail.innerHTML = `<strong>${esc(fmtDate(m.date))}: ${esc(m.title)}.</strong> ${esc(m.text)} <a href="${esc(m.url)}" rel="noopener">Source</a>`;
   };
   ol.addEventListener('click', (e) => {
+    if (e.target.closest('button[data-earlier]')) {
+      const keep = ol.scrollWidth - ol.scrollLeft;
+      ol.innerHTML = timelineHtml(items, isNew);
+      ol.scrollLeft = ol.scrollWidth - keep;
+      show(current);
+      ol.querySelector('button[data-i]')?.focus({ preventScroll: true });
+      return;
+    }
     const b = e.target.closest('button[data-i]');
     if (b) show(Number(b.dataset.i));
   });
@@ -615,26 +690,12 @@ function renderMilestones(D) {
   ol.scrollLeft = ol.scrollWidth;
 }
 
-// ---------------------------------------------------------------- Act 3: if this pace continues
+// ---------------------------------------------------------------- 05: if this pace continues
 function renderProjections(D) {
   const ys = nextYears({ metr: D.metr_horizon?.data, compute: D.epoch_compute?.data });
   const val = (p) => (p.id === 'compute100' ? `${sci(p.lastMeasured.value, 1)} FLOP` : fmtMinutes(p.lastMeasured.value));
   $('projections-list').innerHTML = yearsHtml(ys) || '<li class="small">Not enough data to project.</li>';
   how('projections-how', `<p>Each line asks one question: if a measured trend kept its rate, when would it reach this point? Trends can bend: growth can slow when computing power, energy or training data run short, or speed up with a new method.</p><ul>${ys.map((p) => `<li><strong>${esc(p.what)}:</strong> around ${p.year} (range ${esc(monthYear(p.early))} to ${esc(monthYear(p.late))}). Rests on: ${esc(p.basis)}. Last measurement: ${esc(p.lastMeasured.model)}, ${esc(val(p))}, ${esc(fmtDate(p.lastMeasured.date))}.${p.caveat ? ` ${esc(p.caveat)}` : ''}</li>`).join('')}</ul>`);
-}
-
-// ---------------------------------------------------------------- "More data": charts drawn when it opens
-function setupMoreData(D, has) {
-  const box = $('more-data');
-  let drawn = false;
-  const draw = () => {
-    if (drawn || !box.open) return;
-    drawn = true;
-    if (has('epoch_eci')) safe('ECI', $('card-eci'), () => renderEci(D));
-    if (has('arxiv')) safe('arxiv chart', $('card-arxiv'), () => renderArxivChart(D));
-  };
-  box.addEventListener('toggle', draw);
-  draw();
 }
 
 // ---------------------------------------------------------------- F5: what the experts expect
@@ -672,7 +733,7 @@ function renderArxiv(D) {
 function renderArxivChart(D) {
   const hist = Object.entries(D.arxiv.data.history).sort();
   if (hist.length < 2) {
-    $('chart-arxiv').outerHTML = '<p class="small">A day-by-day chart appears here once a few announcement days have been recorded.</p>';
+    $('chart-arxiv').outerHTML = '<p class="small">A daily chart appears after a few more days.</p>';
     return;
   }
   baseChart($('chart-arxiv'), {
@@ -762,6 +823,39 @@ function renderImpact(D) {
     ${bf ? `<p class="small">Items before ${esc(fmtDate(bf.to))} come from a one-time backfill (${esc(fmtDate(bf.from))} to ${esc(fmtDate(bf.to))}) and were scored as final. ${bf.notes.map(esc).join(' ')}</p>` : ''}`);
 }
 
+// ---------------------------------------------------------------- G1: the sticky category bar
+// Highlights the category in view: the last one whose top has passed a line just under the bar. On phones the
+// bar scrolls sideways, so the highlighted label is kept in view.
+function setupCatbar() {
+  const bar = $('catbar');
+  if (!bar) return;
+  const links = [...bar.querySelectorAll('a[data-cat]')];
+  const sections = links.map((a) => $(a.dataset.cat)).filter(Boolean);
+  let current = null;
+  const update = () => {
+    const line = bar.getBoundingClientRect().bottom + Math.min(160, window.innerHeight * 0.25);
+    let active = null;
+    for (const s of sections) if (s.getBoundingClientRect().top <= line) active = s.id;
+    if (active === current) return;
+    current = active;
+    for (const a of links) {
+      const on = a.dataset.cat === active;
+      a.classList.toggle('on', on);
+      if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+      if (on) {
+        const inner = a.parentElement;
+        const left = a.offsetLeft - (inner.clientWidth - a.offsetWidth) / 2;
+        if (inner.scrollWidth > inner.clientWidth) inner.scrollTo({ left: Math.max(0, left), behavior: reducedMotion ? 'auto' : 'smooth' });
+      }
+    }
+    document.documentElement.dataset.cat = active || '';
+  };
+  let queued = false;
+  window.addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(() => { queued = false; update(); }); } }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+}
+
 // ---------------------------------------------------------------- main
 function sinceLastVisit() {
   const el = $('since-last-visit');
@@ -781,7 +875,7 @@ async function main() {
   const has = (n) => D[n] && D[n].data;
   safe('switches', null, setupSwitches);
   safe('then and now', null, () => renderThenNow(D));
-  safe('counters', card('card-double'), () => renderCounters(D));
+  safe('live strip', null, () => renderStrip(D));
   if (has('metr_horizon')) safe('doubling', card('card-double'), () => renderDoubling(D));
   if (has('metr_horizon')) safe('METR', card('card-metr'), () => renderMetr(D));
   if (has('epoch_compute')) safe('compute', card('card-compute'), () => renderCompute(D));
@@ -791,20 +885,21 @@ async function main() {
   if (has('impact')) safe('impact', card('card-impact'), () => renderImpact(D));
   safe('projections', card('card-projections'), () => renderProjections(D));
   if (has('predictions')) safe('predictions', card('card-predictions'), () => renderPredictions(D));
-  if (has('feed')) safe('feed', card('card-feed'), () => renderFeed(D));
+  if (has('news')) safe('news', card('news'), () => renderNews(D));
   if (has('experts')) safe('experts', card('card-experts'), () => renderExperts(D));
   if (has('lab_releases')) safe('labs', card('card-labs'), () => renderLabs(D));
   if (has('arxiv')) safe('arxiv', card('card-arxiv'), () => renderArxiv(D));
   if (has('milestones')) safe('milestones', card('card-milestones'), () => renderMilestones(D));
-  safe('more data', null, () => setupMoreData(D, has));
-  // Sources, dates and freshness, after the cards are drawn (Act 1 cards are drawn by the code above).
+  if (has('epoch_eci')) safe('ECI', card('card-eci'), () => renderEci(D));
+  if (has('arxiv')) safe('arxiv chart', card('card-arxiv'), () => renderArxivChart(D));
+  safe('category bar', null, setupCatbar);
+  // Sources, dates and freshness, after the cards are drawn (the then-and-now cards are drawn by the code above).
   for (const el of document.querySelectorAll('[data-dataset]')) renderMeta(el, D[el.dataset.dataset]);
   sinceLastVisit();
   // Keep earlier numbers for keys this visit could not read, so a broken source does not erase them.
   saveVisit({
     ...snapshot,
     values: { ...(prevVisit?.values || {}), ...snapshot.values },
-    feedIds: snapshot.feedIds.length ? snapshot.feedIds : prevVisit?.feedIds || [],
     milestones: snapshot.milestones.length ? snapshot.milestones : prevVisit?.milestones || [],
   });
   let t;

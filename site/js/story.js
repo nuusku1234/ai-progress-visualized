@@ -224,9 +224,14 @@ export function densityYearsHtml(nowMs) {
 /** "Nov 2026" for dates with a month, else the year: the recent turning points are months apart, not years. */
 export const milestoneWhen = (d) => (String(d).length >= 7 ? monthYear(`${String(d).slice(0, 7)}-01`) : String(d).slice(0, 4));
 
-/** The milestone buttons (the page adds the click handling). */
-export function timelineHtml(items, isNew = () => false) {
-  return items.map((m, i) => `<li class="${isNew(m) ? 'is-new' : ''}"><button type="button" data-i="${i}" aria-pressed="false"><span class="yr">${esc(milestoneWhen(m.date))}</span><span class="dot"></span><span class="ttl">${esc(m.title)}</span></button></li>`).join('');
+/**
+ * The milestone buttons (the page adds the click handling). Version 1.4: `recent` shows only the newest ones,
+ * after an "Earlier" button that brings back the rest (the static HTML still lists every turning point).
+ */
+export function timelineHtml(items, isNew = () => false, { recent = 0 } = {}) {
+  const from = recent && items.length > recent ? items.length - recent : 0;
+  const earlier = from ? `<li class="tl-earlier"><button type="button" data-earlier="${from}"><span class="yr">${esc(milestoneWhen(items[0].date))}–</span><span class="dot"></span><span class="ttl">${from} earlier</span></button></li>` : '';
+  return earlier + items.slice(from).map((m, k) => `<li class="${isNew(m) ? 'is-new' : ''}"><button type="button" data-i="${from + k}" aria-pressed="false"><span class="yr">${esc(milestoneWhen(m.date))}</span><span class="dot"></span><span class="ttl">${esc(m.title)}</span></button></li>`).join('');
 }
 
 export { fmtMinutes };
