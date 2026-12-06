@@ -30,7 +30,7 @@ experts:
     publisher: Metaculus community
     year: 2020
     says: Thousands of forecasters keep a running estimate of when the first general AI system arrives.
-    why: The longest-running public crowd forecast on this question, updated continuously; also used for this site's forecast cards (numbers pending API access).
+    why: The longest-running public crowd forecast on this question, updated continuously. Only a plain link; this site fetches nothing from Metaculus.
     view: middle
     url: https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/
     checked: 2026-12-05

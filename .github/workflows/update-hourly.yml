@@ -1,4 +1,4 @@
-# Hourly: news feed, lab blogs, arXiv counts and Metaculus forecasts.
+# Hourly: news feed, lab blogs and arXiv counts.
 # A failing source keeps its last good data (marked stale); the others still update and deploy.
 # If any source failed, the last job fails so GitHub emails the owner.
 name: Update data (hourly)
@@ -35,9 +35,6 @@ jobs:
       - run: npm ci --omit=dev
       - id: fetch
         name: Fetch hourly sources
-        env:
-          # Optional. When the secret is missing, Metaculus cards show "needs token".
-          METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}
         run: |
           if node scripts/run-jobs.mjs hourly; then echo "failed=false" >> "$GITHUB_OUTPUT"; else echo "failed=true" >> "$GITHUB_OUTPUT"; fi
       - id: commit

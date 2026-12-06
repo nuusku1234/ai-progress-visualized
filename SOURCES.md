@@ -1,6 +1,6 @@
 # Sources
 
-Every source the project reads. Status = result of the live run on 2026-12-04 (Metaculus and the impact backfill: 2026-12-05, version 1.1).
+Every source the project reads. Status = result of the live run on 2026-12-04 (the impact backfill: 2026-12-05, version 1.1).
 The impact timeline (version 1.1) fetches nothing of its own: it scores from the data files below.
 Fetch method: all by the scheduled GitHub Actions jobs (server side). **The visitor's browser contacts no
 outside host**: it loads only this site's own files (enforced by the page's Content-Security-Policy).
@@ -15,7 +15,6 @@ User-Agent for all requests: `ai-progress-visualized/1.1 (static open-source das
 | Epoch AI data centers | https://epoch.ai/data/data_centers/data_centers.zip | D5 largest data centers | CC BY 4.0 | Monthly or more | Daily, 1 request | ok |
 | Epoch AI chip sales | https://epoch.ai/data/ai_chip_sales.zip | D5 installed AI compute by chip designer | CC BY 4.0 | Quarterly | Daily, 1 request | ok |
 | Arena leaderboard dataset | https://datasets-server.huggingface.co/filter?dataset=lmarena-ai/leaderboard-dataset&config=text_style_control&split=latest&… | D6 Arena top 10 | CC BY 4.0 (dataset card); Hugging Face dataset viewer API is public, no token | About weekly | Daily, 1 request | ok |
-| Metaculus | https://www.metaculus.com/api/posts/{id}/ (header `Authorization: Token …`) | F1 forecast odds, F3 AGI date over time, meter part | Terms: https://www.metaculus.com/terms-of-use/ (no use for AI training; commercial use needs an agreement). API tiers (https://www.metaculus.com/api/): Restricted (default for a new token: question details, **no community forecasts**), Bot Benchmarking and Unrestricted (granted on request through the Data Needs Form on that page, or api-requests@metaculus.com; non-commercial and hobbyist use is asked for the same way). Unauthenticated requests get HTTP 403. No CORS header. Play-money (no wagering). | Continuous | Hourly, 9 requests 1.5 s apart, **only with `METACULUS_TOKEN`** | needs-access (2026-12-05: token works, Restricted tier; all 9 questions open, forecasts hidden) |
 | Hacker News (Algolia API) | https://hn.algolia.com/api/v1/search?tags=story&numericFilters=… | N1 feed (AI stories ≥100 points) | Public API, no key; HN content links out to original sites | Continuous | Hourly, 1 request | ok |
 | Hacker News (Algolia API), one-time backfill | https://hn.algolia.com/api/v1/search?tags=story&numericFilters=created_at_i>=…,created_at_i<…,points>=100&hitsPerPage=1000 | E6 impact timeline, the 12 months before version 1.1 | As above; limit 10,000 requests an hour per IP | Continuous | Once (`node scripts/impact-backfill.mjs`): 53 requests, 1 s apart, then lab feeds once each | ok (2026-12-05: every week complete) |
 | OpenAI news RSS | https://openai.com/news/rss.xml | N1 feed, N2 latest post | Public RSS; titles + links only | Several per week | Hourly | ok |
@@ -26,9 +25,9 @@ User-Agent for all requests: `ai-progress-visualized/1.1 (static open-source das
 | Hugging Face blog RSS | https://huggingface.co/blog/feed.xml | N1 | Public RSS | Several per week | Hourly | ok |
 | arXiv RSS | https://rss.arxiv.org/rss/cs.AI+cs.LG+cs.CL | N3 papers announced today | Metadata CC0; arXiv API terms: max 1 request per 3 s, acknowledge "Thank you to arXiv for use of its open access interoperability" (in page footer) | Daily (Sun–Thu nights US time) | Hourly, 1 request | ok |
 | arXiv API | https://export.arxiv.org/api/query?search_query=…&max_results=1 | N3 papers this week | As above | Continuous | Hourly, 1 request 3.5 s after the RSS | ok (after fix: `max_results=0` returns HTTP 500) |
-| Hand-checked: milestones | 24 URLs in `content/milestones.yaml` (Wikipedia, arXiv, lab pages, nobelprize.org, METR) | N4 timeline | Links only, own-words sentences | Weekly bot proposes additions | Link check (`npm run check:links`) | all opened and checked 2026-12-04 |
+| Hand-checked: milestones | 35 URLs in `content/milestones.yaml` (Wikipedia, arXiv, lab pages, nobelprize.org, METR) | N4 timeline | Links only, own-words sentences | Weekly bot proposes additions | Link check (`npm run check:links`) | 24 opened and checked 2026-12-04; 11 added (Aug 2025 to Nov 2026) opened and checked 2026-12-06 |
 | Hand-checked: famous predictions | 12 URLs in `content/predictions.yaml` | F4 predictions | Links only, own-words summaries | By hand | Link check | all opened and checked 2026-12-04 |
-| Hand-checked: expert forecasts (version 1.2) | 5 URLs in `content/experts.yaml`: ai-2027.com, leap.forecastingresearch.org, metaculus.com/questions/5121, aiimpacts.org (ESPAI 2024 paper PDF), 80000hours.org | F5 "What the experts expect" card | Links only, own-words sentences | By hand (owner-editable) | Link check | all opened and checked 2026-12-05; Metaculus answers scripts with HTTP 403 (Cloudflare), the question is confirmed through the Metaculus API |
+| Hand-checked: expert forecasts (version 1.2) | 5 URLs in `content/experts.yaml`: ai-2027.com, leap.forecastingresearch.org, metaculus.com/questions/5121 (a plain link; nothing is fetched from Metaculus since version 1.3), aiimpacts.org (ESPAI 2024 paper PDF), 80000hours.org | F5 "What the experts expect" card | Links only, own-words sentences | By hand (owner-editable) | Link check | all opened and checked 2026-12-05; Metaculus answers scripts with HTTP 403 (Cloudflare); the question was confirmed through its API on 2026-12-05 |
 
 ## Lab pages without a feed (link only, nothing fetched)
 
@@ -51,6 +50,7 @@ Their models still appear in N2 through Epoch's lists.
 | Epoch AI GATE model (expert forecasts, version 1.2) | Epoch says the model's outputs are not its own forecasts. Checked 2026-12-05. |
 | Epoch AI trends pages (expert forecasts, version 1.2) | The same Epoch data this page already charts. |
 | METR time-horizons page (expert forecasts, version 1.2) | Says it is no longer actively updated; its data is already on the page. |
+| Metaculus API (removed in version 1.3) | Its forecast numbers need an account tier it never granted this site; the fetcher, its schedule and `METACULUS_TOKEN` were removed 2026-12-06 (decision 71). The page keeps one plain link to its AGI question. |
 | Epoch AI company data (lab revenue counter, version 1.2) | Not fetched; would be a new source. On the later list. |
 
 ## Free-tier limits that matter
@@ -59,5 +59,4 @@ Their models still appear in N2 through Epoch's lists.
 - GitHub Pages: 1 GB site, 100 GB/month bandwidth (soft), 10 builds/hour soft limit for branch builds (we deploy with Actions artifacts; at most ~25 deploys/day).
 - Hugging Face dataset viewer API: public, rate-limited per IP; we make 1 request/day.
 - Hacker News Algolia API: 10,000 requests/hour per IP; we make 1/hour.
-- Metaculus API: token required, and a tier that includes forecasts (granted by Metaculus on request); we make 9 requests/hour (one per question).
 - arXiv: 1 request per 3 s; we make 2/hour.

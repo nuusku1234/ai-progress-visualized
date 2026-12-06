@@ -131,7 +131,7 @@ export const METER = {
 
 const clamp = (x) => Math.max(0, Math.min(100, x));
 
-export function meterComponents({ horizonMinutes, eciTop, agiBy2030Probability }) {
+export function meterComponents({ horizonMinutes, eciTop }) {
   const parts = [];
   if (horizonMinutes > 0) {
     parts.push({
@@ -147,14 +147,6 @@ export function meterComponents({ horizonMinutes, eciTop, agiBy2030Probability }
       label: 'Epoch Capabilities Index (top model)',
       input: eciTop,
       score: clamp((100 * (eciTop - METER.eciMin)) / (METER.eciMax - METER.eciMin)),
-    });
-  }
-  if (Number.isFinite(agiBy2030Probability)) {
-    parts.push({
-      id: 'agi2030',
-      label: 'Metaculus: chance of weakly general AI before 2030',
-      input: agiBy2030Probability,
-      score: clamp(100 * agiBy2030Probability),
     });
   }
   return parts;

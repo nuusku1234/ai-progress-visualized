@@ -29,17 +29,15 @@ test('F2: at the last measurement date, each trend estimate equals the measured 
   assert.ok(Math.abs(exponentialEstimate(anchor, 128.7, Date.parse('2026-04-07T00:00:00Z') + 128.7 * 864e5) - 2 * anchor.value) < 1e-6);
 });
 
-test('F5: meter recomputed by hand', () => {
-  const parts = meterComponents({ horizonMinutes: 1044.780145, eciTop: 172.87, agiBy2030Probability: 0.25 });
+test('F5: meter recomputed by hand (two parts since version 1.3: no forecast part)', () => {
+  const parts = meterComponents({ horizonMinutes: 1044.780145, eciTop: 172.87 });
+  assert.equal(parts.length, 2);
   // By hand: ln(1044.780145) = 6.95156; ln(120000) = 11.69525; 100 * 6.95156 / 11.69525 = 59.44
   assert.equal(parts[0].score.toFixed(2), '59.44');
   // (172.87 - 100) / (200 - 100) * 100 = 72.87
   assert.equal(parts[1].score.toFixed(2), '72.87');
-  assert.equal(parts[2].score, 25);
-  // (59.44 + 72.87 + 25) / 3 = 52.44
-  assert.equal(meterValue(parts).toFixed(2), '52.44');
-  // Without the Metaculus part: (59.44 + 72.87) / 2 = 66.15
-  assert.equal(meterValue(meterComponents({ horizonMinutes: 1044.780145, eciTop: 172.87 })).toFixed(2), '66.15');
+  // (59.44 + 72.87) / 2 = 66.15
+  assert.equal(meterValue(parts).toFixed(2), '66.15');
 });
 
 const META = { dataset: 'arena', source: 'Test', sourceUrl: 'https://example.org/', staleAfterHours: 24 };
@@ -174,7 +172,7 @@ test('workflows: pinned actions, schedules, scripts that exist, required permiss
       }
       if (job.uses) assert.ok(fs.existsSync(path.join(ROOT, job.uses)), `${f}: ${job.uses}`);
     }
-    assert.ok(!/secrets\.(?!METACULUS_TOKEN)/.test(text), `${f}: only the METACULUS_TOKEN secret is used`);
+    assert.ok(!/secrets\./.test(text), `${f}: uses no secrets`);
   }
   const hourly = YAML.parse(fs.readFileSync(path.join(dir, 'update-hourly.yml'), 'utf8'));
   assert.equal(hourly.jobs.update.permissions.contents, 'write');
