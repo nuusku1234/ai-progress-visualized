@@ -111,8 +111,15 @@ test('E4: projections reproduced by hand', async () => {
   const { metr: m, compute } = await data();
   assert.ok(compute.fit.doublingDaysLow95 < compute.fit.doublingDays && compute.fit.doublingDays < compute.fit.doublingDaysHigh95, 'the compute fit has a 95% range');
   const ps = projections({ metr: m, compute });
-  assert.deepEqual(ps.map((p) => p.id), ['workmonth', 'compute100']);
-  const c = ps[1];
+  assert.deepEqual(ps.map((p) => p.id), ['workmonth', 'workyear', 'compute100']);
+  const c = ps[2];
+  // Version 1.3: the work year, by hand from METR's trend line: 2,000 hours = 120,000 minutes.
+  const y = ps[1];
+  const fy = m.fit;
+  const anchor = 2 ** (fy.log2Intercept + fy.log2PerDay * (Date.parse(`${fy.to}T00:00:00Z`) / DAY));
+  const yearCentral = new Date(Date.parse(`${fy.to}T00:00:00Z`) + fy.doublingDays * Math.log2(120000 / anchor) * DAY).toISOString().slice(0, 10);
+  assert.ok(Math.abs(dayOf(y.central) - dayOf(yearCentral)) <= 1, `${y.central} vs ${yearCentral}`);
+  assert.ok(y.early < y.central && y.central < y.late && y.central > ps[0].central);
   const f = compute.fit;
   const target = 100 * 9.4e26;
   const central = new Date(((Math.log2(target) - f.log2Intercept) / f.log2PerDay) * DAY).toISOString().slice(0, 10);

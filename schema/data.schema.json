@@ -10,6 +10,15 @@
       "required": ["date", "value"],
       "properties": { "date": { "type": "string" }, "value": { "type": "number" } }
     },
+    "checks": {
+      "type": "object",
+      "required": ["job", "ranAt", "datasets"],
+      "properties": {
+        "job": { "enum": ["hourly", "daily"] },
+        "ranAt": { "$ref": "#/definitions/isoTime" },
+        "datasets": { "type": "object", "additionalProperties": { "type": "object", "required": ["lastRunAt", "lastRunOk", "lastOkAt"] } }
+      }
+    },
     "feedItem": {
       "type": "object",
       "required": ["id", "title", "url", "source", "publishedAt"],
@@ -117,19 +126,8 @@
       "required": ["top", "publishedOn"],
       "properties": { "top": { "type": "array", "minItems": 5, "items": { "type": "object", "required": ["rank", "model", "rating"] } } }
     },
-    "forecasts": {
-      "type": "object",
-      "required": ["platform", "questions"],
-      "properties": {
-        "questions": { "type": "array", "items": { "type": "object", "required": ["id", "label", "kind", "url"] } },
-        "skipped": { "type": "array" }
-      }
-    },
-    "agi_date": {
-      "type": "object",
-      "required": ["questions"],
-      "properties": { "questions": { "type": "array", "items": { "type": "object", "required": ["id", "label", "url", "series"] } } }
-    },
+    "checks_hourly": { "$ref": "#/definitions/checks" },
+    "checks_daily": { "$ref": "#/definitions/checks" },
     "hn": {
       "type": "object",
       "required": ["items"],

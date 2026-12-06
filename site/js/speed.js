@@ -257,6 +257,20 @@ export function projections({ metr, compute }) {
         ].filter(Boolean).join(' '),
       });
     }
+    // Version 1.3 (F1): the work year, from the same rung logic and the same series.
+    const year = ladder.rungs.find((r) => r.id === 'workyear');
+    if (year?.projected) {
+      out.push({
+        id: 'workyear',
+        what: 'AI agents finish, half the time, tasks that take a person a work year (about 2,000 hours)',
+        central: year.projected.central,
+        early: year.projected.early,
+        late: year.projected.late,
+        basis: `the same METR trend line (doubling every ${Math.round(metr.fit.doublingDays)} days)`,
+        lastMeasured: { model: last.model, date: last.date, value: last.value },
+        caveat: year.beyondTasks ? `METR's longest task takes a person about ${Math.round(ladder.longestTaskMinutes / 60)} hours, so a work year is far beyond what today's tasks can measure.` : '',
+      });
+    }
   }
   if (compute?.fit?.doublingDaysLow95) {
     const f = compute.fit;

@@ -1,3 +1,19 @@
-# The site's title and tagline. Change them here only; the build puts them everywhere they appear.
+# The site's name, texts for search engines and link previews, and its address. Change them here only;
+# the build puts them everywhere they appear (page, link preview, robots.txt, sitemap.xml, structured data).
 title: AI Progress, Visualized
-tagline: How fast AI is moving, shown with real data. Updated every hour.
+tagline: AI is speeding up faster than our instincts can follow. Here is the real data.
+
+# Version 1.3 (F7): what search engines and shared links show.
+pageTitle: "How Fast Is AI Improving? Live Charts | AI Progress, Visualized"
+description: "Live charts of AI progress: how long AI can work on its own, training computing, hardest tests and what happens next if the pace continues. Updated hourly."
+keywords: AI progress, how fast is AI improving, AI progress chart, exponential AI growth, AGI timeline, AI capabilities over time, METR time horizon, singularity
+
+# The site's full address, ending in "/". Used for the canonical link, link previews, robots.txt and sitemap.xml.
+# Version 1.3 (Amendment 3): the custom domain, live with HTTPS. The domain itself is set in GitHub's Pages settings.
+baseUrl: https://aiprogressvisualized.com/
+
+# Google Search Console (optional, for the owner): after signing up, Google offers an "HTML tag" such as
+#   <meta name="google-site-verification" content="abc123...">
+# Paste only the content value between the quotes below and publish. Leave empty until then.
+# (Google's other option, an HTML file such as google1234abcd.html, can be put in the site/ folder instead.)
+googleSiteVerification: ""

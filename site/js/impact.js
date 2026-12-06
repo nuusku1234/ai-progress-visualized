@@ -105,12 +105,13 @@ export const RUBRIC = [
 export const REAL_ADVANCE = {
   exclude: [
     { id: 'product', label: 'product or how-to', words: ['app', 'apps', 'feature', 'features', 'plugin', 'extension', 'integration', 'integrations', 'now available', 'available in', 'available on', 'rolls out', 'rolling out', 'pricing', 'subscription', 'subscriptions', 'for business', 'for enterprise', 'for teams', 'enterprise', 'customer', 'customers', 'case study', 'tips', 'trends', 'how to', 'guide', 'tutorial', 'primer', 'course', 'prompts', 'shopping', 'holiday', 'webinar', 'event', 'conference', 'recap', 'we announced', 'api', 'sdk', 'workflow', 'workflows', 'with codex', 'with chatgpt', 'in chatgpt', 'into chatgpt', 'in gemini', 'personal finance'] },
-    { id: 'marketing', label: 'marketing', words: ['ads', 'advert', 'advertising', 'brand', 'campaign', 'sponsored'] },
+    // Version 1.3: a lab's customer stories are marketing whatever the title says, so their links count too.
+    { id: 'marketing', label: 'marketing', words: ['ads', 'advert', 'advertising', 'brand', 'campaign', 'sponsored'], paths: ['/customer-stories/', '/case-studies/'] },
     { id: 'policy', label: 'policy, law or government', words: ['policy', 'policies', 'regulation', 'regulators', 'law', 'laws', 'lawsuit', 'sues', 'sued', 'court', 'judge', 'government', 'governments', 'public servants', 'senate', 'congress', 'eu', 'ban', 'bans', 'banned', 'election', 'elections', 'military', 'pentagon', 'police', 'surveillance', 'advisory', 'council', 'governance', 'commitments', 'access for', 'expanding access', 'expanding ai access', 'copyright'] },
     { id: 'business', label: 'business', words: ['acquires', 'acquired', 'acquisition', 'merger', 'partnership', 'partners', 'partner', 'deal', 'deals', 'hires', 'hiring', 'layoffs', 'jobs', 'ceo', 'contract', 'office', 'offices', 'startup', 'startups', 'company', 'build with', 'collections', 'bill'] },
     { id: 'finance', label: 'finance', words: ['funding', 'raises', 'raise', 'raised', 'valuation', 'ipo', 'revenue', 'earnings', 'quarterly', 'stock', 'stocks', 'shares', 'investors', 'investment', 'invests', 'sell-off', 'selloff', 'bubble', 'capital', 'billion', 'million', 'goldman', 'profit', 'profits', '$'] },
-    { id: 'opinion', label: 'opinion or personal story', words: ['i', 'my', 'me', 'why', 'should', 'opinion', 'essay', 'thoughts', 'the case for', 'the case against', 'a look at', 'questions about', 'what we learned', 'lessons', 'debt', 'considered harmful', 'hype', 'slop', 'fear', 'fears', 'warns', 'doom', 'rant', 'mined', 'egoless'] },
-    { id: 'drama', label: 'drama or controversy', words: ['controversy', 'fought', 'stolen', 'stole', 'steal', 'withdraws', 'withdrawn', 'accused', 'scandal', 'drama', 'fired', 'resigns', 'quits', 'quit', 'leaves', 'board fight', 'falls for', 'jailbreak', 'jailbreaks', 'leak', 'leaked', 'outage', 'struggling', 'secretly', 'delays', 'missing'] },
+    { id: 'opinion', label: 'opinion or personal story', words: ['i', 'my', 'me', 'why', 'should', 'opinion', 'essay', 'thoughts', 'the case for', 'the case against', 'a look at', 'questions about', 'what we learned', 'lessons', 'debt', 'considered harmful', 'hype', 'slop', 'fear', 'fears', 'warns', 'doom', 'rant', 'mined', 'egoless', 'not living up', 'ideals'] },
+    { id: 'drama', label: 'drama or controversy', words: ['controversy', 'fought', 'stolen', 'stole', 'steal', 'withdraws', 'withdrawn', 'accused', 'scandal', 'drama', 'fired', 'resigns', 'quits', 'quit', 'leaves', 'board fight', 'falls for', 'jailbreak', 'jailbreaks', 'leak', 'leaked', 'outage', 'struggling', 'secretly', 'delays', 'missing', 'refuses', 'refused'] },
   ],
   // A question as a headline ("Did AI rediscover …?") is a question, not a result.
   question: { id: 'opinion', label: 'a question, not a result' },
@@ -155,6 +156,10 @@ export function classifyItem(item) {
   const title = String(item.title || '').replace(/\[pdf\]/i, ' ');
   const year = String(item.title || '').match(/\((\d{4})\)\s*$/);
   if (year && Number(year[1]) < (item.nowYear || new Date().getUTCFullYear())) return { real: false, category: R.old.id, rule: `Excluded: ${R.old.label} (${year[1]})`, primary: false };
+  for (const group of R.exclude) {
+    const p = (group.paths || []).find((x) => String(item.url || '').includes(x));
+    if (p) return { real: false, category: group.id, rule: `Excluded: ${group.label} (a link under "${p}")`, primary: false };
+  }
   for (const group of R.exclude) {
     const w = firstWord(title, group.words);
     if (w) return { real: false, category: group.id, rule: `Excluded: ${group.label} ("${w}")`, primary: false };

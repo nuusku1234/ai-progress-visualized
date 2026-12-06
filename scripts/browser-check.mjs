@@ -13,9 +13,13 @@
 //   the live counters three seconds apart (counters-{w}-a/b.png), the doubling visual's start and end states,
 //   the background, a CPU check of the background animation, and text contrast against its brightest pixel.
 //   The ticker screenshots of fix run 1 and the version 1.1 card screenshots are gone with those sections.
+//   Version 1.3 (--report-dir reports/v1.3): each act is a section (section-act1..act4, section-news), the top of the
+//   page with "Show more" closed and open (top-{w}.png, top-{w}-more.png), "More data" opened (more-data-1440.png),
+//   the countdown at 375 px (must not be cut off), and the built HTML read as plain text without JavaScript:
+//   key numbers present, structured data valid, robots.txt, sitemap.xml and the preview image served.
 //   (Older notes:) Version 1.1 added, at 390 and 1440 px: hero, ladder, compute-scale, projections and impact cards, the
 //   METR, compute and capacity charts in both scales ({card}-normal-{w}.png, {card}-steady-{w}.png), the
-//   impact detail after selecting a top item, and needs-access.png (Metaculus token without forecasts).
+//   impact detail after selecting a top item, and needs-access.png (a forecasts card removed in version 1.3).
 // Usage: node scripts/browser-check.mjs [--dist dist] [--drill-dist tmp/dist-drill] [--report-dir reports/v1]
 import fs from 'node:fs';
 import path from 'node:path';
@@ -115,8 +119,6 @@ try {
     if (requests.some((r) => r.failed)) problems.push(`${name}: failed requests: ${requests.filter((r) => r.failed).map((r) => r.url).join(', ')}`);
 
     if (name === 'desktop-1440') {
-      const odds = await page.locator('#card-odds').innerText();
-      await page.locator('#card-odds').screenshot({ path: path.join(OUT, /Needs access/.test(odds) ? 'needs-access.png' : 'needs-token.png') });
       // Returning visitor: take the snapshot this visit stored, make it 2 days old with a few differences.
       const stored = JSON.parse(await page.evaluate(() => localStorage.getItem('ai-progress-visualized.lastVisit.v1')));
       stored.t = stored.t - 2 * 86400000;
@@ -166,7 +168,7 @@ try {
     await shot('#card-impact', 'impact-all');
     await page.locator('#impact-all').uncheck();
     const top = page.locator('#impact-top button').first();
-    if (await top.count()) { await top.click(); await shot('#impact-detail', 'impact-detail'); }
+    if (await top.count()) { await page.evaluate(() => { document.getElementById('impact-top').closest('details').open = true; }); await top.click(); await shot('#impact-detail', 'impact-detail'); }
     // Every "How we know" opened once, for the skeptic read.
     const how = await page.evaluate(() => [...document.querySelectorAll('details.how')].map((d) => { d.open = true; const card = d.closest('.card, section, footer'); return { card: card?.id || card?.tagName, words: d.innerText.split(/\s+/).filter(Boolean).length }; }));
     if (w === '1440') report.howWeKnow = how;
@@ -193,28 +195,30 @@ try {
     page.on('pageerror', (e) => errors.push(String(e)));
     await page.goto(base, { waitUntil: 'load' });
     await page.waitForSelector('html[data-ready="true"]', { timeout: 20000 });
-    const read = () => page.evaluate(() => [...document.querySelectorAll('#counters .c-value')].map((e) => e.textContent.trim()));
-    await page.locator('#counters').scrollIntoViewIfNeeded();
+    const read = () => page.evaluate(() => [document.getElementById('cd-value'), ...document.querySelectorAll('#counters .c-value')].map((e) => e.textContent.trim()));
+    await page.locator('#countdown').scrollIntoViewIfNeeded();
     const a = await read();
-    await page.locator('#counters').screenshot({ path: path.join(OUT, `counters-${w}-a.png`) });
+    await page.locator('.double-left').screenshot({ path: path.join(OUT, `counters-${w}-a.png`) });
     await page.waitForTimeout(3000);
     const b = await read();
-    await page.locator('#counters').screenshot({ path: path.join(OUT, `counters-${w}-b.png`) });
+    await page.locator('.double-left').screenshot({ path: path.join(OUT, `counters-${w}-b.png`) });
     const moved = a.map((v, i) => v !== b[i]);
     report.counters = report.counters || {};
     report.counters[w] = { first: a, threeSecondsLater: b, moved };
-    if (moved.filter(Boolean).length < 3) problems.push(`counters ${w}: fewer than 3 counters moved in 3 seconds`);
+    if (!moved[0]) problems.push(`counters ${w}: the countdown did not move in 3 seconds`);
 
     // Doubling: start state right after it scrolls into view, end state after it has played.
     await page.locator('#card-double').scrollIntoViewIfNeeded();
     await page.waitForTimeout(150);
     const start = await page.evaluate(() => document.querySelectorAll('#double-svg .on').length);
+    const ghosts = await page.evaluate(() => document.querySelectorAll('#double-svg .ghost').length);
     await page.locator('#card-double').screenshot({ path: path.join(OUT, `doubling-${w}-start.png`) });
     await page.waitForTimeout(12000);
     const end = await page.evaluate(() => ({ on: document.querySelectorAll('#double-svg .on').length, all: document.querySelectorAll('#double-svg rect, #double-svg .sq').length }));
     await page.locator('#card-double').screenshot({ path: path.join(OUT, `doubling-${w}-end.png`) });
     report.doubling = report.doubling || {};
-    report.doubling[w] = { startOn: start, endOn: end.on, squares: end.all };
+    report.doubling[w] = { startOn: start, endOn: end.on, squares: end.all, outlinesFromTheStart: ghosts };
+    if (!(start >= 1 && ghosts > 0)) problems.push(`doubling ${w}: starts empty (${start} squares, ${ghosts} outlines)`);
     if (!(end.on > start)) problems.push(`doubling ${w}: did not play (${start} -> ${end.on})`);
     if (errors.length) problems.push(`motion ${w}: console errors: ${errors.join(' | ')}`);
 
@@ -296,14 +300,85 @@ try {
     await ctx.close();
   }
 
+  // Version 1.3: the top of the page with "Show more" closed and open (F8), "More data" opened, the countdown at 375 px.
+  report.v13 = {};
+  for (const [w, viewport] of [['390', { width: 390, height: 844 }], ['1440', { width: 1440, height: 900 }]]) {
+    const { ctx, page, errors } = await openPage(browser, base, viewport);
+    const order = await page.evaluate(() => [...document.querySelectorAll('main > section > .wrap > h2')].map((h) => h.textContent.trim()));
+    const height = await page.evaluate(() => document.documentElement.scrollHeight);
+    const shown = async () => page.evaluate(() => [...document.querySelectorAll('#card-feed .feed')].filter((l) => !l.hidden).reduce((n, l) => n + l.children.length, 0));
+    const clip = async () => page.evaluate(() => { const r = document.getElementById('card-feed').getBoundingClientRect(); return { x: 0, y: 0, width: innerWidth, height: Math.min(r.bottom + window.scrollY + 8, 4000) }; });
+    const before = await shown();
+    await page.screenshot({ path: path.join(OUT, `top-${w}.png`), fullPage: true, clip: await clip() });
+    await page.locator('#feed-more').click();
+    await page.waitForTimeout(200);
+    const after = await shown();
+    await page.screenshot({ path: path.join(OUT, `top-${w}-more.png`), fullPage: true, clip: await clip() });
+    const allVisible = await page.locator('#feed-all').isVisible();
+    if (w === '1440') {
+      await page.locator('#more-data > summary').click();
+      await page.waitForTimeout(900);
+      await page.locator('#more-data').screenshot({ path: path.join(OUT, 'more-data-1440.png') });
+    }
+    await page.locator('body > footer').screenshot({ path: path.join(OUT, `footer-${w}.png`) });
+    report.v13[w] = { order, pageHeight: height, newsShown: before, newsAfterShowMore: after, showAllButtonAfter: allVisible, consoleErrors: errors };
+    if (!(before === 6 && after === 12)) problems.push(`news ${w}: shows ${before}, then ${after} (want 6, then 12)`);
+    if (errors.length) problems.push(`v1.3 ${w}: console errors: ${errors.join(' | ')}`);
+    await ctx.close();
+  }
+  {
+    const { ctx, page } = await openPage(browser, base, { width: 375, height: 812 });
+    const cd = await page.evaluate(() => { const v = document.getElementById('cd-value'); const card = document.getElementById('card-double').getBoundingClientRect(); return { text: v.textContent, overflow: v.scrollWidth - v.clientWidth, right: [...v.children].reduce((m, s) => Math.max(m, s.getBoundingClientRect().right), 0), cardRight: card.right }; });
+    await page.locator('#countdown').scrollIntoViewIfNeeded();
+    await page.locator('#countdown').screenshot({ path: path.join(OUT, 'countdown-375.png') });
+    report.v13.countdown375 = cd;
+    if (cd.overflow > 0 || cd.right > cd.cardRight) problems.push(`countdown at 375 px is cut off (${JSON.stringify(cd)})`);
+    await ctx.close();
+  }
+  // F5, F7: the built page read as plain text, as a search engine or a link preview sees it (no JavaScript).
+  {
+    const get = async (p) => { const r = await fetch(new URL(p, base)); return { status: r.status, type: r.headers.get('content-type'), body: Buffer.from(await r.arrayBuffer()) }; };
+    const html = (await get('/')).body.toString('utf8');
+    const text = html.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ');
+    const meta = (prop) => html.match(new RegExp(`<meta (?:property|name)="${prop}" content="([^"]*)"`))?.[1] || null;
+    const ldText = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1];
+    let ld = null;
+    try { ld = JSON.parse(ldText); } catch (e) { problems.push(`structured data is not valid JSON: ${e.message}`); }
+    const want = ['7 minutes', '40 hours', 'A full work week', '1 second', '50 minutes', 'times more computing', '95%', 'Every 110 days', '~2027', '~2028', '~2029', 'AI designs working proteins', 'How fast is AI improving?'];
+    const missing = want.filter((w) => !text.includes(w));
+    const robots = await get('/robots.txt');
+    const sitemap = await get('/sitemap.xml');
+    const ogUrl = meta('og:image');
+    const og = await get(new URL(ogUrl).pathname.replace(/^.*\//, '/'));
+    const faqVisible = [...html.matchAll(/<h3 class="faq-q">([^<]*)<\/h3><p class="faq-a">([^<]*)<\/p>/g)].map((m) => [m[1], m[2].replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&')]);
+    const faqLd = ld?.[1]?.mainEntity?.map((q) => [q.name, q.acceptedAnswer.text]) || [];
+    report.staticHtml = {
+      title: html.match(/<title>([^<]*)<\/title>/)?.[1], description: meta('description'), canonical: html.match(/<link rel="canonical" href="([^"]*)"/)?.[1],
+      og: { title: meta('og:title'), description: meta('og:description'), url: meta('og:url'), image: ogUrl, imageAlt: meta('og:image:alt'), twitterCard: meta('twitter:card') },
+      keyNumbersMissingWithoutJs: missing, jsonLdTypes: ld?.map((x) => x['@type']), faqMatchesStructuredData: JSON.stringify(faqVisible) === JSON.stringify(faqLd), faqCount: faqLd.length,
+      robots: { status: robots.status, body: robots.body.toString('utf8') }, sitemap: { status: sitemap.status, body: sitemap.body.toString('utf8') },
+      ogImage: { path: new URL(ogUrl).pathname, status: og.status, type: og.type, kb: Math.round(og.body.length / 1024), width: og.body.readUInt32BE(16), height: og.body.readUInt32BE(20) },
+    };
+    if (missing.length) problems.push(`built HTML lacks without JavaScript: ${missing.join(', ')}`);
+    if (!report.staticHtml.faqMatchesStructuredData || !faqLd.length) problems.push('FAQ text and structured data differ');
+    if (robots.status !== 200 || !/Sitemap: https:\/\//.test(report.staticHtml.robots.body)) problems.push('robots.txt missing or without a sitemap line');
+    if (sitemap.status !== 200 || !/<loc>https:\/\//.test(report.staticHtml.sitemap.body)) problems.push('sitemap.xml missing');
+    if (og.status !== 200 || og.type !== 'image/png' || og.body.length > 300 * 1024) problems.push(`preview image: ${og.status} ${og.type} ${og.body.length} bytes`);
+    if (report.staticHtml.ogImage.width !== 1200 || report.staticHtml.ogImage.height !== 630) problems.push('preview image is not 1200 x 630');
+  }
+
   if (DRILL) {
     const s2 = await serve(DRILL, 4181);
     try {
       const { ctx, page, errors } = await openPage(browser, 'http://localhost:4181/', { width: 1440, height: 900 });
       const badge = await page.locator('#card-arxiv .badge.stale').count();
       const counterStale = await page.locator('#counters .stale, #counters .badge.stale').count();
+      // Version 1.3: the arXiv card is inside the collapsed "More data"; open it, then show the card and the counter.
+      await page.locator('#more-data > summary').click();
+      await page.waitForTimeout(600);
       await page.locator('#card-arxiv').scrollIntoViewIfNeeded();
       await page.locator('#card-arxiv').screenshot({ path: path.join(OUT, 'stale-state.png') });
+      await page.locator('#counters').screenshot({ path: path.join(OUT, 'stale-counter.png') });
       report.drill = { arxivStaleBadge: badge, counterStaleMarks: counterStale, consoleErrors: errors };
       if (!badge) problems.push('drill: arXiv card shows no stale badge');
       if (!counterStale) problems.push('drill: the papers counter shows no stale badge');

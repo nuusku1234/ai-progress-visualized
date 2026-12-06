@@ -1,10 +1,14 @@
 // Builds the static site into dist/:  node scripts/build.mjs [--data <dir>] [--out <dir>]
 // Copies site/, the chart library and the data files; fills in the title from config/site.yaml.
+// Version 1.3 (F5, F7): also writes the key numbers and sentences into the HTML itself (from the same
+// story.js the page uses), the link-preview and search tags, structured data, robots.txt and sitemap.xml,
+// all from the one base address in config/site.yaml.
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { ROOT, readYaml } from './lib/util.mjs';
 import { validateDataset } from './lib/dataset.mjs';
+import { staticParts } from './lib/static-page.mjs';
 
 function arg(name, def) {
   const i = process.argv.indexOf(name);
@@ -13,7 +17,6 @@ function arg(name, def) {
 
 const dataDir = path.resolve(ROOT, arg('--data', 'data'));
 const outDir = path.resolve(ROOT, arg('--out', 'dist'));
-const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 
 function copyDir(src, dst) {
   fs.mkdirSync(dst, { recursive: true });
@@ -31,7 +34,14 @@ copyDir(path.join(ROOT, 'site'), outDir);
 
 const site = readYaml('config/site.yaml');
 const indexPath = path.join(outDir, 'index.html');
-fs.writeFileSync(indexPath, fs.readFileSync(indexPath, 'utf8').replaceAll('{{TITLE}}', esc(site.title)).replaceAll('{{TAGLINE}}', esc(site.tagline)));
+const parts = staticParts(dataDir, site);
+let html = fs.readFileSync(indexPath, 'utf8');
+for (const [k, v] of Object.entries(parts.html)) html = html.replaceAll(`{{${k}}}`, v);
+const left = html.match(/\{\{[A-Z_]+\}\}/g);
+if (left) throw new Error(`Placeholders left in index.html: ${[...new Set(left)].join(', ')}`);
+fs.writeFileSync(indexPath, html);
+for (const [f, text] of Object.entries(parts.files)) fs.writeFileSync(path.join(outDir, f), text);
+for (const w of parts.warnings) console.warn(`Warning: ${w}`);
 
 // Chart library (Apache-2.0): ship its license and notice with it.
 const vendor = path.join(outDir, 'vendor');

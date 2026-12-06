@@ -1,0 +1,14 @@
+{
+ "line": "2024: 7 minutes of work. 2026: a full work week.",
+ "from": {
+  "model": "GPT-4o",
+  "date": "2024-05-13",
+  "minutes": 7.11244
+ },
+ "to": {
+  "model": "GPT-6 Astra",
+  "date": "2026-09-03",
+  "minutes": 2416.33
+ },
+ "made": "2026-12-06"
+}

@@ -175,7 +175,7 @@ async function main() {
   // With fixtures, "this week" is the week before the newest scored item.
   const now = args.fixtures ? new Date(`${impact.data.items.reduce((m, i) => (i.date > m ? i.date : m), '')}T23:59:59Z`) : new Date();
   const today = new Date().toISOString().slice(0, 10);
-  // Catch-up mode: `--catchup`, or CATCHUP=true from the workflow's "Run workflow" checkbox.
+  // Catch-up mode (local preview only since version 1.3): `--catchup`.
   const catchup = args.catchup || process.env.CATCHUP === 'true' ? cfg.catchup : null;
   const cands = catchup ? gatherCatchup({ impact, existing, cfg }) : gatherCandidates({ impact, existing, cfg, now });
   console.log(catchup

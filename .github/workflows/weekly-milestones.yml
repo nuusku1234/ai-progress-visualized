@@ -7,11 +7,6 @@ on:
   schedule:
     - cron: "41 6 * * 1"
   workflow_dispatch:
-    inputs:
-      catchup:
-        description: "One-time catch-up: propose the strongest items since July 2025 (at most 10)"
-        type: boolean
-        default: false
 
 permissions:
   contents: read
@@ -36,6 +31,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GITHUB_TOKEN: ${{ github.token }}
-          # "true" only when started by hand with the catch-up box ticked; the script reads it from the environment.
-          CATCHUP: ${{ inputs.catchup }}
         run: node scripts/milestone-bot.mjs

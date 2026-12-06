@@ -1,6 +1,6 @@
 {
   "name": "ai-progress-visualized",
-  "version": "1.1.0",
+  "version": "1.3.0",
   "private": true,
   "description": "Static one-page dashboard of AI progress. Data fetched by scheduled GitHub Actions.",
   "type": "module",
@@ -20,7 +20,9 @@
     "check:links": "node scripts/check-links.mjs",
     "check:browser": "node scripts/browser-check.mjs",
     "words": "node scripts/word-count.mjs",
-    "publish": "node scripts/publish.mjs"
+    "publish": "node scripts/publish.mjs",
+    "og": "node scripts/og-image.mjs",
+    "shots": "node scripts/compare-shots.mjs"
   },
   "dependencies": {
     "ajv": "8.20.0",

@@ -34,11 +34,9 @@ test('catch-up: pull request body says it is a catch-up and keeps the approval c
   assert.match(body, /- \[ \] Model A \(Lab\) — https:\/\/a\.example\n {2}Sentence:/);
 });
 
-test('catch-up: the workflow is started by hand with a box, with no new permissions', () => {
+test('catch-up (version 1.3): no longer offered in GitHub; the weekly workflow keeps its permissions', () => {
   const wf = YAML.parse(fs.readFileSync(path.join(ROOT, '.github/workflows/weekly-milestones.yml'), 'utf8'));
-  assert.equal(wf.on.workflow_dispatch.inputs.catchup.type, 'boolean');
-  assert.equal(wf.on.workflow_dispatch.inputs.catchup.default, false);
+  assert.ok(!wf.on.workflow_dispatch?.inputs?.catchup, 'the catch-up box is gone: hand-checked milestones replaced it');
   assert.deepEqual(wf.permissions, { contents: 'read' });
-  const merge = fs.readFileSync(path.join(ROOT, 'scripts/milestone-merge.mjs'), 'utf8');
-  assert.match(merge, /\(\?:catchup-\)\?/, 'merge step accepts catch-up branches');
+  assert.deepEqual(wf.jobs.propose.permissions, { contents: 'write', 'pull-requests': 'write' });
 });

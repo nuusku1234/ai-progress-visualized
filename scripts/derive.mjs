@@ -12,6 +12,7 @@ import { parseArgs, readYaml, readJsonIfExists, normalizeUrl } from './lib/util.
 import { runDataset } from './lib/dataset.mjs';
 import { meterComponents, meterValue } from '../site/js/trends.js';
 import { scoreImpact } from './lib/impact.mjs';
+import { classifyItem } from '../site/js/impact.js';
 
 export const IMPACT_HISTORY_META = { dataset: 'impact_history', source: 'Computed from Epoch AI, METR, Hacker News and official lab blogs', sourceUrl: 'https://epoch.ai/data/ai-models', license: 'Titles and links only; Epoch AI data CC BY 4.0', staleAfterHours: 72 };
 const IMPACT_META = { dataset: 'impact', source: 'Computed from Epoch AI, METR, Hacker News and official lab blogs', sourceUrl: 'https://epoch.ai/data/ai-models', license: 'Titles and links only; Epoch AI data CC BY 4.0', staleAfterHours: 72 };
@@ -42,21 +43,37 @@ export function buildFeed(hn, labPosts, cfg, now = new Date(), newsIndex = {}) {
     .filter((i) => (perLab[i.source] = (perLab[i.source] || 0) + 1) <= cfg.labPosts.maxPerLab)
     .map((i) => ({ ...i, kind: 'lab' }));
   const stories = (hn?.data?.items || []).map((i) => ({ ...i, kind: 'hn' }));
-  const seenUrl = new Set();
-  const seenTitle = new Set();
+  const seenUrl = new Map();
+  const seenTitle = new Map();
+  const seenWords = new Map();
   const out = [];
-  // Official posts first, so a Hacker News link to the same post is the one dropped.
+  // Version 1.3: the same words in another order ("Anthropic and OpenAI" / "OpenAI and Anthropic") are the same story.
+  const wordsKey = (t) => [...new Set(titleKey(t).split(' '))].sort().join(' ');
+  // Official posts first, so a Hacker News link to the same post is the one dropped; its points and
+  // discussion link are kept on the official post (version 1.3), so the news order can use them.
   for (const it of [...labs, ...stories]) {
     const u = normalizeUrl(it.url);
     const t = titleKey(it.title);
-    if (seenUrl.has(u) || seenTitle.has(t)) continue;
-    seenUrl.add(u);
-    seenTitle.add(t);
-    out.push(it);
+    const w = wordsKey(it.title);
+    const dup = seenUrl.get(u) || seenTitle.get(t) || seenWords.get(w);
+    if (dup) {
+      if (it.kind === 'hn' && dup.kind === 'lab' && !dup.points) Object.assign(dup, { points: it.points, discussionUrl: it.discussionUrl });
+      continue;
+    }
+    const copy = { ...it };
+    seenUrl.set(u, copy);
+    seenTitle.set(t, copy);
+    seenWords.set(w, copy);
+    out.push(copy);
   }
+  const nowYear = now.getUTCFullYear();
   const withImpact = out.map((it) => {
     const x = newsIndex[it.id];
-    return { ...it, impact: x ? { score: x.score, real: x.category === 'model' || x.category === 'research', rule: x.rule } : { score: 1, real: false, rule: 'Not scored yet' } };
+    // Each item's class (version 1.3): from the impact item it belongs to, else from the same published rules.
+    const c = x ? null : classifyItem({ kind: 'news', title: it.title, url: it.url, labPost: it.kind === 'lab', hnPoints: it.points || 0, nowYear });
+    return { ...it, impact: x
+      ? { score: x.score, real: x.category === 'model' || x.category === 'research', rule: x.rule, category: x.category }
+      : { score: 1, real: false, rule: 'Not scored yet', category: c.category } };
   });
   withImpact.sort((a, b) => b.impact.score - a.impact.score || (a.publishedAt < b.publishedAt ? 1 : -1));
   return withImpact.slice(0, cfg.maxItems);
@@ -102,7 +119,6 @@ export async function derive(args, { log = console.log, now = new Date() } = {})
   const eci = load(dir, 'epoch_eci');
   const compute = load(dir, 'epoch_compute');
   const metr = load(dir, 'metr_horizon');
-  const forecasts = load(dir, 'forecasts');
   const benchmarks = load(dir, 'epoch_benchmarks');
   const feedCfg = readYaml('config/feed.yaml');
   const labsCfg = readYaml('config/labs.yaml');
@@ -154,8 +170,7 @@ export async function derive(args, { log = console.log, now = new Date() } = {})
     return { dataAsOf: items.map((i) => i.checked).sort().pop(), data: { items } };
   }, { log, now }));
 
-  results.push(await runDataset(dir, { dataset: 'meter', source: 'Computed from METR, Epoch AI and Metaculus data', sourceUrl: 'https://metr.org/time-horizons/', staleAfterHours: 72 }, async () => {
-    const agi = forecasts?.status === 'ok' ? (forecasts.data.questions.find((q) => q.id === 3479)?.probBefore2030 ?? null) : null;
+  results.push(await runDataset(dir, { dataset: 'meter', source: 'Computed from METR and Epoch AI data', sourceUrl: 'https://metr.org/time-horizons/', staleAfterHours: 72 }, async () => {
     // The meter uses real measured values only, never trend estimates: METR's last measured model and Epoch's top-scoring model.
     const measured = {
       horizon: metr?.data?.lastMeasured && { model: metr.data.lastMeasured.model, date: metr.data.lastMeasured.date },
@@ -164,11 +179,9 @@ export async function derive(args, { log = console.log, now = new Date() } = {})
     const parts = meterComponents({
       horizonMinutes: metr?.data?.lastMeasured?.value,
       eciTop: eci?.data?.top?.value,
-      agiBy2030Probability: agi,
     }).map((p) => ({ ...p, measured: measured[p.id] || null }));
     if (!parts.length) throw new Error('no meter inputs yet');
     const missing = [];
-    if (agi === null) missing.push(`Metaculus chance of weakly general AI before 2030 (${forecasts?.status === 'needs-access' ? 'the Metaculus token works, but its account tier does not include community forecasts' : 'needs the Metaculus token'})`);
     return {
       ...inputStatus(metr, eci),
       dataAsOf: [metr?.dataAsOf, eci?.dataAsOf].filter(Boolean).sort().pop() || null,
