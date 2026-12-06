@@ -17,6 +17,12 @@
 //   page with "Show more" closed and open (top-{w}.png, top-{w}-more.png), "More data" opened (more-data-1440.png),
 //   the countdown at 375 px (must not be cut off), and the built HTML read as plain text without JavaScript:
 //   key numbers present, structured data valid, robots.txt, sitemap.xml and the preview image served.
+//   Version 1.4 (--report-dir reports/v1.4): the five category dividers (divider-{id}-{w}.png) and their text contrast
+//   against the brightest pixel of each band, the sticky category bar at the top and inside category 3
+//   (catbar-{w}-top.png, catbar-{w}-abilities.png; the highlighted label must follow the scroll and a click must
+//   land on the category), the live strip three seconds apart (strip-{w}-a/b.png; nothing may be cut off at 375 px),
+//   the news periods (news-today-{w}.png, news-30days-{w}.png; "Show more" gives 6, then 12, in 30 days; the
+//   choice survives a reload), page order and height.
 //   (Older notes:) Version 1.1 added, at 390 and 1440 px: hero, ladder, compute-scale, projections and impact cards, the
 //   METR, compute and capacity charts in both scales ({card}-normal-{w}.png, {card}-steady-{w}.png), the
 //   impact detail after selecting a top item, and needs-access.png (a forecasts card removed in version 1.3).
@@ -73,7 +79,7 @@ const contrast = (() => {
   };
   const ratio = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05); };
   const rows = [];
-  for (const fg of ['text', 'muted', 'dim', 'cyan', 'violet', 'green', 'amber', 'red']) {
+  for (const fg of ['text', 'muted', 'dim', 'cyan', 'violet', 'green', 'amber', 'red', 'pink']) {
     for (const bg of ['bg', 'bg2', 'panel', 'panel2']) {
       if (v[fg] && v[bg]) rows.push({ fg, bg, ratio: Math.round(ratio(v[fg], v[bg]) * 100) / 100 });
     }
@@ -88,7 +94,7 @@ const contrastAgainst = (bgL) => {
     const c = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((x) => (x <= 0.03928 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4));
     return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
   };
-  return ['text', 'muted', 'dim', 'cyan', 'violet', 'green', 'amber', 'red'].filter((f) => v[f]).map((fg) => {
+  return ['text', 'muted', 'dim', 'cyan', 'violet', 'green', 'amber', 'red', 'pink'].filter((f) => v[f]).map((fg) => {
     const [x, y] = [lum(v[fg]), bgL].sort((p, q) => q - p);
     return { fg, ratio: Math.round(((x + 0.05) / (y + 0.05)) * 100) / 100 };
   });
@@ -124,7 +130,6 @@ try {
       stored.t = stored.t - 2 * 86400000;
       stored.values.arxivToday = (stored.values.arxivToday || 0) - 40;
       stored.values.eciTopModel = 'an older model';
-      stored.feedIds = stored.feedIds.slice(3);
       stored.milestones = stored.milestones.slice(0, -1);
       const again = await openPage(browser, base, viewport, { initVisit: ['ai-progress-visualized.lastVisit.v1', JSON.stringify(stored)] });
       const sinceText = await again.page.locator('#since-last-visit').innerText();
@@ -136,6 +141,9 @@ try {
     await ctx.close();
   }
 
+  // Version 1.4: element screenshots hide the sticky category bar, which would otherwise cover part of a tall card.
+  const NO_BAR = 'body > nav.catbar { visibility: hidden !important; }';
+
   // Version 1.2: every section at both widths, both chart scales, the impact toggle. The scale choice must survive a reload.
   report.v12 = {};
   for (const [w, viewport] of [['390', { width: 390, height: 844 }], ['1440', { width: 1440, height: 900 }]]) {
@@ -143,7 +151,7 @@ try {
     const shot = async (sel, file) => {
       const el = page.locator(sel);
       await el.scrollIntoViewIfNeeded();
-      await el.screenshot({ path: path.join(OUT, `${file}-${w}.png`) });
+      await el.screenshot({ style: NO_BAR, path: path.join(OUT, `${file}-${w}.png`) });
     };
     const sections = await page.evaluate(() => [...document.querySelectorAll('main > section')].map((s) => s.id));
     for (const id of sections) await shot(`#${id}`, `section-${id}`);
@@ -195,27 +203,30 @@ try {
     page.on('pageerror', (e) => errors.push(String(e)));
     await page.goto(base, { waitUntil: 'load' });
     await page.waitForSelector('html[data-ready="true"]', { timeout: 20000 });
-    const read = () => page.evaluate(() => [document.getElementById('cd-value'), ...document.querySelectorAll('#counters .c-value')].map((e) => e.textContent.trim()));
-    await page.locator('#countdown').scrollIntoViewIfNeeded();
+    // Version 1.4 (G2): the live strip, chips / papers / countdown / meter.
+    const read = () => page.evaluate(() => Object.fromEntries([...document.querySelectorAll('#strip .strip-cell')].map((c) => [c.id, c.querySelector('.c-value').textContent.trim()])));
+    await page.locator('#strip').scrollIntoViewIfNeeded();
+    await page.waitForTimeout(1200);
     const a = await read();
-    await page.locator('.double-left').screenshot({ path: path.join(OUT, `counters-${w}-a.png`) });
+    await page.locator('#strip').screenshot({ style: NO_BAR, path: path.join(OUT, `strip-${w}-a.png`) });
     await page.waitForTimeout(3000);
     const b = await read();
-    await page.locator('.double-left').screenshot({ path: path.join(OUT, `counters-${w}-b.png`) });
-    const moved = a.map((v, i) => v !== b[i]);
+    await page.locator('#strip').screenshot({ style: NO_BAR, path: path.join(OUT, `strip-${w}-b.png`) });
+    const moved = Object.fromEntries(Object.keys(a).map((k) => [k, a[k] !== b[k]]));
     report.counters = report.counters || {};
     report.counters[w] = { first: a, threeSecondsLater: b, moved };
-    if (!moved[0]) problems.push(`counters ${w}: the countdown did not move in 3 seconds`);
+    if (!moved.countdown) problems.push(`strip ${w}: the countdown did not move in 3 seconds`);
+    if (!moved['counter-chips']) problems.push(`strip ${w}: the chip counter did not move in 3 seconds`);
 
     // Doubling: start state right after it scrolls into view, end state after it has played.
     await page.locator('#card-double').scrollIntoViewIfNeeded();
     await page.waitForTimeout(150);
     const start = await page.evaluate(() => document.querySelectorAll('#double-svg .on').length);
     const ghosts = await page.evaluate(() => document.querySelectorAll('#double-svg .ghost').length);
-    await page.locator('#card-double').screenshot({ path: path.join(OUT, `doubling-${w}-start.png`) });
+    await page.locator('#card-double').screenshot({ style: NO_BAR, path: path.join(OUT, `doubling-${w}-start.png`) });
     await page.waitForTimeout(12000);
     const end = await page.evaluate(() => ({ on: document.querySelectorAll('#double-svg .on').length, all: document.querySelectorAll('#double-svg rect, #double-svg .sq').length }));
-    await page.locator('#card-double').screenshot({ path: path.join(OUT, `doubling-${w}-end.png`) });
+    await page.locator('#card-double').screenshot({ style: NO_BAR, path: path.join(OUT, `doubling-${w}-end.png`) });
     report.doubling = report.doubling || {};
     report.doubling[w] = { startOn: start, endOn: end.on, squares: end.all, outlinesFromTheStart: ghosts };
     if (!(start >= 1 && ghosts > 0)) problems.push(`doubling ${w}: starts empty (${start} squares, ${ghosts} outlines)`);
@@ -247,7 +258,7 @@ try {
       };
       if (props.some((p) => !['transform', 'opacity'].includes(p))) problems.push(`background: animations change ${props.join(', ')}`);
       // Background contrast: hide every bit of content, find the brightest background pixel, check text against it.
-      await page.addStyleTag({ content: 'header, main, footer, .skip { visibility: hidden !important; }' });
+      await page.addStyleTag({ content: 'header, main, footer, .skip, body > nav { visibility: hidden !important; }' });
       await page.waitForTimeout(300);
       const png = (await page.screenshot()).toString('base64');
       const brightest = await page.evaluate(async (b64) => {
@@ -269,7 +280,7 @@ try {
       }, png);
       // Cards have solid backgrounds, so only text outside cards (header, section titles, footer, every
       // "How we know" opened) sits on the circuit. Check each of those text colors against the brightest pixel.
-      await page.addStyleTag({ content: 'header, main, footer, .skip { visibility: visible !important; }' });
+      await page.addStyleTag({ content: 'header, main, footer, .skip, body > nav { visibility: visible !important; }' });
       const outside = await page.evaluate(() => {
         for (const d of document.querySelectorAll('details')) d.open = true;
         const seen = new Map();
@@ -277,7 +288,8 @@ try {
         let n;
         while ((n = w.nextNode())) {
           const el = n.parentElement;
-          if (!n.textContent.trim() || el.closest('.card, .circuit, [hidden], .skip')) continue;
+          // Version 1.4: the live strip's cells and the category bands have solid backgrounds too (bands: own check).
+          if (!n.textContent.trim() || el.closest('.card, .strip-cell, .cat-band, .circuit, [hidden], .skip')) continue;
           const c = getComputedStyle(el).color;
           if (!seen.has(c)) seen.set(c, `${el.tagName.toLowerCase()}${el.className ? '.' + el.className : ''}`);
         }
@@ -304,37 +316,117 @@ try {
   report.v13 = {};
   for (const [w, viewport] of [['390', { width: 390, height: 844 }], ['1440', { width: 1440, height: 900 }]]) {
     const { ctx, page, errors } = await openPage(browser, base, viewport);
-    const order = await page.evaluate(() => [...document.querySelectorAll('main > section > .wrap > h2')].map((h) => h.textContent.trim()));
+    const order = await page.evaluate(() => [...document.querySelectorAll('main > section')].map((s) => ({ category: s.querySelector('h2')?.textContent.replace(/\s+/g, ' ').trim(), cards: [...s.querySelectorAll('.group-h, .strip, .card > h3, #card-projections h3')].map((e) => (e.classList.contains('strip') ? 'Live strip' : e.textContent.trim())) })));
     const height = await page.evaluate(() => document.documentElement.scrollHeight);
-    const shown = async () => page.evaluate(() => [...document.querySelectorAll('#card-feed .feed')].filter((l) => !l.hidden).reduce((n, l) => n + l.children.length, 0));
-    const clip = async () => page.evaluate(() => { const r = document.getElementById('card-feed').getBoundingClientRect(); return { x: 0, y: 0, width: innerWidth, height: Math.min(r.bottom + window.scrollY + 8, 4000) }; });
+    // Version 1.4 (G3): the default period (Today), then 30 days, where "Show more" must still give 6, then 12.
+    const shown = async () => page.evaluate(() => [...document.querySelectorAll('#news .feed')].filter((l) => !l.hidden).reduce((n, l) => n + l.querySelectorAll(':scope > li:not(.news-empty)').length, 0));
+    const pressed = async () => page.evaluate(() => document.querySelector('#news-periods [aria-pressed="true"]')?.textContent);
+    const defaultPeriod = await pressed();
+    const todayShown = await shown();
+    await page.locator('#news').screenshot({ style: NO_BAR, path: path.join(OUT, `news-today-${w}.png`) });
+    await page.locator('#news-periods button[data-period="month"]').click();
+    await page.waitForTimeout(200);
     const before = await shown();
-    await page.screenshot({ path: path.join(OUT, `top-${w}.png`), fullPage: true, clip: await clip() });
     await page.locator('#feed-more').click();
     await page.waitForTimeout(200);
     const after = await shown();
-    await page.screenshot({ path: path.join(OUT, `top-${w}-more.png`), fullPage: true, clip: await clip() });
+    await page.locator('#news').screenshot({ style: NO_BAR, path: path.join(OUT, `news-30days-${w}.png`) });
     const allVisible = await page.locator('#feed-all').isVisible();
-    if (w === '1440') {
-      await page.locator('#more-data > summary').click();
-      await page.waitForTimeout(900);
-      await page.locator('#more-data').screenshot({ path: path.join(OUT, 'more-data-1440.png') });
-    }
-    await page.locator('body > footer').screenshot({ path: path.join(OUT, `footer-${w}.png`) });
-    report.v13[w] = { order, pageHeight: height, newsShown: before, newsAfterShowMore: after, showAllButtonAfter: allVisible, consoleErrors: errors };
-    if (!(before === 6 && after === 12)) problems.push(`news ${w}: shows ${before}, then ${after} (want 6, then 12)`);
+    await page.locator('#news-periods button[data-period="year"]').click();
+    await page.waitForTimeout(200);
+    const yearNote = await page.locator('#news-note').isVisible() ? await page.locator('#news-note').innerText() : null;
+    await page.locator('#news-periods button[data-period="month"]').click();
+    await page.reload({ waitUntil: 'load' });
+    await page.waitForSelector('html[data-ready="true"]', { timeout: 20000 });
+    const afterReload = await pressed();
+    await page.evaluate(() => { try { localStorage.removeItem('ai-progress-visualized.newsPeriod.v1'); } catch { /* fine */ } });
+    await page.locator('body > footer').screenshot({ style: NO_BAR, path: path.join(OUT, `footer-${w}.png`) });
+    report.v13[w] = { order, pageHeight: height, news: { defaultPeriod, todayShown, monthShown: before, monthAfterShowMore: after, showAllButtonAfter: allVisible, yearNote, rememberedAfterReload: afterReload }, consoleErrors: errors };
+    if (defaultPeriod !== 'Today') problems.push(`news ${w}: default period is ${defaultPeriod}`);
+    if (!(before === 6 && after === 12)) problems.push(`news ${w}: 30 days shows ${before}, then ${after} (want 6, then 12)`);
+    if (afterReload !== '30 days') problems.push(`news ${w}: the chosen period was not remembered (${afterReload})`);
     if (errors.length) problems.push(`v1.3 ${w}: console errors: ${errors.join(' | ')}`);
     await ctx.close();
   }
   {
     const { ctx, page } = await openPage(browser, base, { width: 375, height: 812 });
-    const cd = await page.evaluate(() => { const v = document.getElementById('cd-value'); const card = document.getElementById('card-double').getBoundingClientRect(); return { text: v.textContent, overflow: v.scrollWidth - v.clientWidth, right: [...v.children].reduce((m, s) => Math.max(m, s.getBoundingClientRect().right), 0), cardRight: card.right }; });
-    await page.locator('#countdown').scrollIntoViewIfNeeded();
-    await page.locator('#countdown').screenshot({ path: path.join(OUT, 'countdown-375.png') });
-    report.v13.countdown375 = cd;
-    if (cd.overflow > 0 || cd.right > cd.cardRight) problems.push(`countdown at 375 px is cut off (${JSON.stringify(cd)})`);
+    // Version 1.4: every number of the live strip must fit its cell at 375 px (the countdown and the meter too).
+    const cells = await page.evaluate(() => [...document.querySelectorAll('#strip .strip-cell')].map((c) => { const v = c.querySelector('.c-value'); const box = c.getBoundingClientRect(); const right = Math.max(v.getBoundingClientRect().right, ...[...v.children].map((s) => s.getBoundingClientRect().right)); return { id: c.id, text: v.textContent.trim(), overflow: v.scrollWidth - v.clientWidth, right: Math.round(right), cellRight: Math.round(box.right) }; }));
+    await page.locator('#strip').scrollIntoViewIfNeeded();
+    await page.locator('#strip').screenshot({ style: NO_BAR, path: path.join(OUT, 'strip-375.png') });
+    report.v13.strip375 = cells;
+    for (const c of cells) if (c.overflow > 0 || c.right > c.cellRight) problems.push(`strip at 375 px: ${c.id} is cut off (${JSON.stringify(c)})`);
     await ctx.close();
   }
+  // Version 1.4 (G1): the category dividers, their contrast, and the sticky category bar.
+  report.v14 = {};
+  const lumOf = (str) => { const m = str.match(/[\d.]+/g).map(Number); const [r, g, b] = m.slice(0, 3).map((x) => x / 255).map((x) => (x <= 0.03928 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4)); return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
+  const ratioOf = (a, b) => { const [x, y] = [a, b].sort((p, q) => q - p); return Math.round(((x + 0.05) / (y + 0.05)) * 100) / 100; };
+  const brightestIn = async (page, png) => page.evaluate(async (b64) => {
+    const img = new Image();
+    img.src = `data:image/png;base64,${b64}`;
+    await img.decode();
+    const c = document.createElement('canvas');
+    c.width = img.width; c.height = img.height;
+    const g = c.getContext('2d');
+    g.drawImage(img, 0, 0);
+    const px = g.getImageData(0, 0, c.width, c.height).data;
+    const lin = (x) => { x /= 255; return x <= 0.03928 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4; };
+    let best = 0;
+    for (let i = 0; i < px.length; i += 4) best = Math.max(best, 0.2126 * lin(px[i]) + 0.7152 * lin(px[i + 1]) + 0.0722 * lin(px[i + 2]));
+    return best;
+  }, png.toString('base64'));
+  for (const [w, viewport] of [['390', { width: 390, height: 844 }], ['1440', { width: 1440, height: 900 }]]) {
+    const { ctx, page, errors } = await openPage(browser, base, viewport);
+    const ids = await page.evaluate(() => [...document.querySelectorAll('main > section.cat')].map((s) => s.id));
+    const dividers = [];
+    for (const id of ids) {
+      const band = page.locator(`#${id} > .cat-band`);
+      await band.scrollIntoViewIfNeeded();
+      await page.waitForTimeout(150);
+      await band.screenshot({ style: NO_BAR, path: path.join(OUT, `divider-${id}-${w}.png`) });
+      const colors = await page.evaluate((sel) => { const b = document.querySelector(sel); const c = (q) => getComputedStyle(b.querySelector(q)).color; return { title: c('h2'), number: c('.cat-num'), sentence: c('.cat-say'), height: Math.round(b.getBoundingClientRect().height) }; }, `#${id} > .cat-band`);
+      // The band without its text: the brightest pixel is the worst case for every text color on it.
+      const tag = await page.addStyleTag({ content: `#${id} > .cat-band * { color: transparent !important; text-shadow: none !important; } #${id} > .cat-band .cat-icon { visibility: hidden; }` });
+      // The text area only: the band's own colored top border is not behind any text.
+      const L = await brightestIn(page, await page.locator(`#${id} > .cat-band .cat-head`).screenshot());
+      await tag.evaluate((n) => n.remove());
+      const ratios = Object.fromEntries(['title', 'number', 'sentence'].map((k) => [k, ratioOf(lumOf(colors[k]), L)]));
+      dividers.push({ id, height: colors.height, contrast: ratios });
+      for (const [k, r] of Object.entries(ratios)) if (r < 4.5) problems.push(`divider ${id} ${w}: ${k} contrast ${r} (< 4.5)`);
+    }
+    // The bar: at the top, then inside category 3; a click on "Next" must land on category 5.
+    await page.evaluate(() => window.scrollTo(0, 0));
+    await page.waitForTimeout(300);
+    const barBox = async () => page.evaluate(() => { const r = document.getElementById('catbar').getBoundingClientRect(); return { x: 0, y: Math.max(0, r.top - 4), width: innerWidth, height: r.height + 8 }; });
+    await page.screenshot({ path: path.join(OUT, `catbar-${w}-top.png`), clip: { x: 0, y: 0, width: viewport.width, height: Math.min(viewport.height, (await barBox()).y + (await barBox()).height + 120) } });
+    const active = () => page.evaluate(() => document.querySelector('#catbar a.on')?.textContent.replace(/\s+/g, ' ').trim() || null);
+    const atTop = await active();
+    await page.evaluate(() => { const s = document.getElementById('cat-abilities'); window.scrollTo(0, s.getBoundingClientRect().top + window.scrollY + 400); });
+    await page.waitForTimeout(700);
+    const inAbilities = await active();
+    const barStuck = await page.evaluate(() => Math.round(document.getElementById('catbar').getBoundingClientRect().top));
+    await page.screenshot({ path: path.join(OUT, `catbar-${w}-abilities.png`), clip: { x: 0, y: 0, width: viewport.width, height: 300 } });
+    await page.locator('#catbar a[data-cat="cat-next"]').click();
+    await page.waitForTimeout(1200);
+    const landed = await page.evaluate(() => ({ bandTop: Math.round(document.querySelector('#cat-next > .cat-band').getBoundingClientRect().top), barBottom: Math.round(document.getElementById('catbar').getBoundingClientRect().bottom), active: document.querySelector('#catbar a.on')?.dataset.cat }));
+    const barOverflow = await page.evaluate(() => { const b = document.querySelector('.catbar-in'); return { scrolls: b.scrollWidth > b.clientWidth, activeVisible: (() => { const a = b.querySelector('a.on'); if (!a) return false; const r = a.getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth; })() }; });
+    // The header's news link still lands on the news card.
+    await page.evaluate(() => window.scrollTo(0, 0));
+    await page.locator('.head-links a[href="#news"]').click();
+    await page.waitForTimeout(1200);
+    const news = await page.evaluate(() => ({ newsTop: Math.round(document.getElementById('news').getBoundingClientRect().top), barBottom: Math.round(document.getElementById('catbar').getBoundingClientRect().bottom) }));
+    const height = await page.evaluate(() => document.documentElement.scrollHeight);
+    report.v14[w] = { dividers, bar: { atTop, inAbilities, stuckAtTopPx: barStuck, afterClickingNext: landed, ...barOverflow }, newsLink: news, pageHeight: height, consoleErrors: errors };
+    if (inAbilities !== '03 Abilities') problems.push(`catbar ${w}: highlights ${inAbilities} inside category 3`);
+    if (barStuck !== 0) problems.push(`catbar ${w}: not stuck to the top (${barStuck}px)`);
+    if (landed.active !== 'cat-next' || landed.bandTop < landed.barBottom - 2 || landed.bandTop > landed.barBottom + 40) problems.push(`catbar ${w}: "Next" did not land on category 5 (${JSON.stringify(landed)})`);
+    if (!barOverflow.activeVisible) problems.push(`catbar ${w}: the highlighted label is out of view`);
+    if (news.newsTop < news.barBottom - 2 || news.newsTop > news.barBottom + 40) problems.push(`header news link ${w}: lands at ${JSON.stringify(news)}`);
+    if (errors.length) problems.push(`v1.4 ${w}: console errors: ${errors.join(' | ')}`);
+    await ctx.close();
+  }
+
   // F5, F7: the built page read as plain text, as a search engine or a link preview sees it (no JavaScript).
   {
     const get = async (p) => { const r = await fetch(new URL(p, base)); return { status: r.status, type: r.headers.get('content-type'), body: Buffer.from(await r.arrayBuffer()) }; };
@@ -372,13 +464,10 @@ try {
     try {
       const { ctx, page, errors } = await openPage(browser, 'http://localhost:4181/', { width: 1440, height: 900 });
       const badge = await page.locator('#card-arxiv .badge.stale').count();
-      const counterStale = await page.locator('#counters .stale, #counters .badge.stale').count();
-      // Version 1.3: the arXiv card is inside the collapsed "More data"; open it, then show the card and the counter.
-      await page.locator('#more-data > summary').click();
-      await page.waitForTimeout(600);
+      const counterStale = await page.locator('#counter-papers .badge.stale').count();
       await page.locator('#card-arxiv').scrollIntoViewIfNeeded();
-      await page.locator('#card-arxiv').screenshot({ path: path.join(OUT, 'stale-state.png') });
-      await page.locator('#counters').screenshot({ path: path.join(OUT, 'stale-counter.png') });
+      await page.locator('#card-arxiv').screenshot({ style: NO_BAR, path: path.join(OUT, 'stale-state.png') });
+      await page.locator('#strip').screenshot({ style: NO_BAR, path: path.join(OUT, 'stale-counter.png') });
       report.drill = { arxivStaleBadge: badge, counterStaleMarks: counterStale, consoleErrors: errors };
       if (!badge) problems.push('drill: arXiv card shows no stale badge');
       if (!counterStale) problems.push('drill: the papers counter shows no stale badge');
