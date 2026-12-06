@@ -8,10 +8,10 @@ paid APIs or trackers. Cost: €0/month.
 
 | Path | What it is |
 |---|---|
-| `site/` | The page: `index.html` (all visible text), `styles.css`, `circuit.svg` (background), `js/` (app, formatting, trend math, ticker text, `speed.js` ladder/projections/live counters/doubling picture, `impact.js` impact formula, real-advance rules and rubric, `story.js` then-and-now, years, FAQ, structured data and turning-point strip (shared with the build), `news.js` news order, `freshness.js` "updated" and "stale" from the checks files); `og.png` + `og.json` link-preview image |
+| `site/` | The page: `index.html` (all visible text, in five categories with a sticky category bar), `styles.css`, `circuit.svg` (background), `js/` (app, formatting, trend math, ticker text, `speed.js` ladder/projections/live counters/doubling picture, `impact.js` impact formula, real-advance rules and rubric, `story.js` then-and-now, years, FAQ, structured data and turning-point strip (shared with the build), `news.js` news order and time periods, `freshness.js` "updated" and "stale" from the checks files); `og.png` + `og.json` link-preview image |
 | `scripts/sources/*.mjs` | One fetcher per source. Each exports `datasets`, `getRaw(args)`, `parse(raw)` |
 | `scripts/run-jobs.mjs` | Runs a group of fetchers (`hourly`, `daily`, `all`) then `derive.mjs` |
-| `scripts/derive.mjs` | Builds feed, lab releases, milestones, predictions, meter and the impact timeline (`scripts/lib/impact.mjs`) from other data files |
+| `scripts/derive.mjs` | Builds feed, the news archive (`news.json`, a year, for the time periods), lab releases, milestones, predictions, meter and the impact timeline (`scripts/lib/impact.mjs`) from other data files |
 | `scripts/impact-backfill.mjs` | One-time: fetches about 12 months of Hacker News and lab-feed news into `data/impact_history.json`, then derives |
 | `scripts/build.mjs` | Copies `site/` + `data/` + ECharts into `dist/`; writes key numbers, FAQ, structured data, `robots.txt` and `sitemap.xml` into the page from `config/site.yaml` (`scripts/lib/static-page.mjs`) |
 | `scripts/lib/checks.mjs` | Writes `data/checks_hourly.json` / `data/checks_daily.json`: when each source was last checked and last worked |
@@ -40,7 +40,7 @@ npm run serve               # http://localhost:4173
 npm run bot:dry-run         # preview the milestone pull request (add --fixtures for offline; --catchup for the one-time catch-up)
 node scripts/milestone-merge.mjs --dry-run --body <description.md> --candidates <file.yaml>   # preview what merging adds
 npm run check:links         # check every link in content/ and config/labs.yaml (--out file)
-npm run check:browser       # Playwright: console errors, screenshots, weight, hosts, CPU, background contrast (--report-dir reports/v1.2)
+npm run check:browser       # Playwright: console errors, screenshots, weight, hosts, CPU, contrast, category bands and bar, news periods (--report-dir reports/v1.4)
 npm run words               # visible word count and writing-rule check (titles <= 8 words, sentences <= 20, banned words; news headlines not counted)
 npm run og                  # remake site/og.png, the link-preview image (local only; Edge via Playwright)
 npm run shots               # fix screenshots: node scripts/compare-shots.mjs --dist dist --prefix after
@@ -58,7 +58,7 @@ Any fetcher alone: `node scripts/sources/arxiv.mjs [--fixtures] [--out dir]`.
 - Hand-made lists: only entries whose source URL was opened and checked. Record `checked:` date.
 - Sources: official APIs, published CSV/JSON/RSS only. No scraping behind logins, no getting around blocks, rate limits or CORS. arXiv: at most one request per 3 seconds. Record every source in `SOURCES.md`.
 - Feed: title, source, date, link only. No article text or images.
-- No analytics, cookies, trackers, ads, third-party fonts or embeds. The visitor's browser loads only this site's own files. `localStorage` only for "new since last visit" and the chart-scale choice, in try/catch.
+- No analytics, cookies, trackers, ads, third-party fonts or embeds. The visitor's browser loads only this site's own files. `localStorage` only for "new since last visit", the chart-scale choice and the news period, in try/catch.
 - Play-money forecasting only. No real-money markets (not even "playful" or "hypothetical"), and no names, links or logos of betting sites anywhere. Permanent.
 - No secrets. The project uses none (Metaculus and its token were removed in version 1.3). Never add one to code, logs, data or the site.
 - A failing source keeps its last good data, gets status `stale`, and the workflow ends failed so GitHub emails the owner.

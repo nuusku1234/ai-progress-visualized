@@ -1,5 +1,14 @@
 # Continuation brief
 
+## 2026-12-06, version 1.4 ("clear categories, live again")
+
+- Prompt: `docs/prompts/V1_4_PROMPT.md`. Report: `reports/v1.4/report.md`. Started from `main` at `88a8678` (fast-forward pull); local commits as "Claude", **nothing pushed**. The owner sends them with `npm.cmd run publish`.
+- **Page order now:** header → sticky category bar (Big picture · Advances · Abilities · Computing · Next) → 01 The big picture (then and now; live strip: chips, papers, countdown, meter; doubling squares) → 02 Latest advances (news with time periods, impact timeline, turning points, newest model per lab, research papers) → 03 What AI can do (work length chart, hardest tests, ability score, Arena) → 04 Computing power and chips (training computing, chips by maker, data centers as bars) → 05 What happens next (years, famous predictions, experts) → footer. No "More data" box any more. Decisions 83–94.
+- **News periods:** `site/js/news.js` (`PERIODS`, `newsForPeriod`, `newSince`) reads `data/news.json`, built every run by `buildNewsArchive` in `scripts/derive.mjs` from the impact history. Every headline is kept only about 90 days; older ones only if they scored 2 or more (the page says so for "Year"). "Today" = last 24 hours.
+- **Accents:** `.cat-1` … `.cat-5` set `--accent` / `--accent-rgb` in `site/styles.css`; the bar's line follows `html[data-cat]` (set by `setupCatbar` in `site/js/app.js`).
+- `npm test`: 81 pass (70 before). Browser check: `node scripts/browser-check.mjs --drill-dist tmp/v14-dist-drill --report-dir reports/v1.4` (drill data as before, build with `--data tmp/drill-data --out tmp/v14-dist-drill`). Words: `npm run words` (983 visible; 811 in version 1.3 with "More data" closed, 1,029 with it open).
+- Watch: on quiet days (weekends) "Today" can be empty; the page says so and offers 7 days. A business or drama headline slipping into a list means adding words to the rules in `site/js/impact.js`. The untracked `dfds` file is still not part of the project.
+
 ## 2026-12-06, version 1.3 ("one story in four acts")
 
 - Prompt (with its three amendments): `docs/prompts/V1_3_PROMPT.md`. Report: `reports/v1.3/report.md`. Started from `main` after a fast-forward pull to `5c994a9`; local commits as "Claude", **nothing pushed**. The owner sends them with `npm.cmd run publish`.
