@@ -4,50 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-05T21:10:42.073Z",
- "dataAsOf": "2026-12-05",
+ "fetchedAt": "2026-12-06T01:00:28.113Z",
+ "dataAsOf": "2026-12-06",
  "status": "ok",
  "note": "",
  "data": {
   "news": [
-   {
-    "id": "lab-https://openai.com/index/supporting-independent-journalism-in-ukraine",
-    "kind": "lab",
-    "title": "Supporting independent journalism in Ukraine",
-    "url": "https://openai.com/index/supporting-independent-journalism-in-ukraine",
-    "source": "OpenAI",
-    "date": "2026-09-07T00:00:00.000Z"
-   },
-   {
-    "id": "hn-49596610",
-    "kind": "hn",
-    "title": "Initial effects of AI technology on employment look positive",
-    "url": "https://www.economist.com/finance-and-economics/2026/09/04/the-jobs-apocalypse-is-postponed-an-ai-jobs-boom-is-here",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49596610",
-    "source": "Hacker News",
-    "date": "2026-09-07T10:38:32.000Z",
-    "points": 103
-   },
-   {
-    "id": "hn-49600233",
-    "kind": "hn",
-    "title": "Tell HN: OpenAI brings back 5 hour limit for plus and business standard users",
-    "url": "https://news.ycombinator.com/item?id=49600233",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49600233",
-    "source": "Hacker News",
-    "date": "2026-09-07T16:40:32.000Z",
-    "points": 129
-   },
-   {
-    "id": "hn-49601338",
-    "kind": "hn",
-    "title": "AI models ran real businesses: They sent $12,431 in fake invoices, lost $3,200",
-    "url": "https://www.bottlenecklabs.com/blog/benchmarking-7-autonomous-businesses",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49601338",
-    "source": "Hacker News",
-    "date": "2026-09-07T18:24:32.000Z",
-    "points": 101
-   },
    {
     "id": "lab-https://openai.com/index/1password",
     "kind": "lab",
@@ -10374,7 +10336,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50756365",
     "source": "Hacker News",
     "date": "2026-12-04T04:14:12.000Z",
-    "points": 367
+    "points": 371
    },
    {
     "id": "hn-50757517",
@@ -10384,7 +10346,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50757517",
     "source": "Hacker News",
     "date": "2026-12-04T07:24:44.000Z",
-    "points": 673
+    "points": 686
    },
    {
     "id": "hn-50760520",
@@ -10394,7 +10356,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50760520",
     "source": "Hacker News",
     "date": "2026-12-04T13:35:38.000Z",
-    "points": 610
+    "points": 612
    },
    {
     "id": "hn-50760716",
@@ -10404,7 +10366,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50760716",
     "source": "Hacker News",
     "date": "2026-12-04T13:52:04.000Z",
-    "points": 267
+    "points": 268
    },
    {
     "id": "lab-https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
@@ -10430,7 +10392,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50762585",
     "source": "Hacker News",
     "date": "2026-12-04T16:00:11.000Z",
-    "points": 975
+    "points": 981
    },
    {
     "id": "lab-https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
@@ -10448,7 +10410,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50764475",
     "source": "Hacker News",
     "date": "2026-12-04T18:03:19.000Z",
-    "points": 398
+    "points": 402
    },
    {
     "id": "hn-50765708",
@@ -10458,7 +10420,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50765708",
     "source": "Hacker News",
     "date": "2026-12-04T19:33:25.000Z",
-    "points": 126
+    "points": 128
    },
    {
     "id": "hn-50767519",
@@ -10468,7 +10430,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50767519",
     "source": "Hacker News",
     "date": "2026-12-04T22:01:24.000Z",
-    "points": 238
+    "points": 241
    },
    {
     "id": "hn-50767641",
@@ -10478,7 +10440,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50767641",
     "source": "Hacker News",
     "date": "2026-12-04T22:12:40.000Z",
-    "points": 211
+    "points": 214
    },
    {
     "id": "hn-50768834",
@@ -10488,7 +10450,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50768834",
     "source": "Hacker News",
     "date": "2026-12-05T00:32:42.000Z",
-    "points": 788
+    "points": 797
    },
    {
     "id": "hn-50769342",
@@ -10498,7 +10460,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50769342",
     "source": "Hacker News",
     "date": "2026-12-05T01:56:13.000Z",
-    "points": 251
+    "points": 253
    },
    {
     "id": "lab-https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -10509,6 +10471,16 @@
     "date": "2026-12-05T09:00:00.000Z"
    },
    {
+    "id": "hn-50773105",
+    "kind": "hn",
+    "title": "OpenAI mcpfs: MCP Filesystem Tools",
+    "url": "https://github.com/openai/mcpfs",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50773105",
+    "source": "Hacker News",
+    "date": "2026-12-05T13:06:08.000Z",
+    "points": 114
+   },
+   {
     "id": "hn-50773686",
     "kind": "hn",
     "title": "Claude refuses to share information on Dario Amodei's wife",
@@ -10516,7 +10488,27 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773686",
     "source": "Hacker News",
     "date": "2026-12-05T14:04:26.000Z",
-    "points": 151
+    "points": 153
+   },
+   {
+    "id": "hn-50773827",
+    "kind": "hn",
+    "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+    "url": "https://rlvrbook.com/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50773827",
+    "source": "Hacker News",
+    "date": "2026-12-05T14:18:04.000Z",
+    "points": 102
+   },
+   {
+    "id": "hn-50773867",
+    "kind": "hn",
+    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50773867",
+    "source": "Hacker News",
+    "date": "2026-12-05T14:23:49.000Z",
+    "points": 109
    },
    {
     "id": "hn-50774578",
@@ -10526,7 +10518,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
     "source": "Hacker News",
     "date": "2026-12-05T15:38:36.000Z",
-    "points": 224
+    "points": 315
    },
    {
     "id": "hn-50775641",
@@ -10536,7 +10528,27 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
     "source": "Hacker News",
     "date": "2026-12-05T17:22:31.000Z",
-    "points": 573
+    "points": 868
+   },
+   {
+    "id": "hn-50777628",
+    "kind": "hn",
+    "title": "Anthropic is not living up to its ideals",
+    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50777628",
+    "source": "Hacker News",
+    "date": "2026-12-05T20:43:01.000Z",
+    "points": 254
+   },
+   {
+    "id": "hn-50777949",
+    "kind": "hn",
+    "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+    "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50777949",
+    "source": "Hacker News",
+    "date": "2026-12-05T21:20:56.000Z",
+    "points": 144
    }
   ],
   "finals": [
@@ -23058,6 +23070,12 @@
     "1GxHUdfEPV",
     "jPqB4yPFqk",
     "uy86pPd4cq"
+   ],
+   "2026-09-07": [
+    "-y-0Wwm_oO",
+    "Iej_DKc8o9",
+    "Y00_SMCWy5",
+    "w8pSEZHqRp"
    ]
   },
   "provisional": {
@@ -23177,26 +23195,6 @@
     "firstSeen": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3
-   },
-   "lab-https://openai.com/index/supporting-independent-journalism-in-ukraine": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49596610": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49600233": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49601338": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
    },
    "lab-https://openai.com/index/1password": {
     "firstSeen": "2026-12-05",
@@ -26560,47 +26558,58 @@
    },
    "lab-https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://huggingface.co/blog/open-asr-leaderboard-liva": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50387738": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50388513": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/partnering-with-hacktron": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50389990": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50392499": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50394906": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50395919": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50395933": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50397994": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50401029": {
     "firstSeen": "2026-12-05",
@@ -28116,6 +28125,26 @@
    },
    "hn-50775641": {
     "firstSeen": "2026-12-05",
+    "firstScore": 1
+   },
+   "hn-50777628": {
+    "firstSeen": "2026-12-06",
+    "firstScore": 1
+   },
+   "hn-50777949": {
+    "firstSeen": "2026-12-06",
+    "firstScore": 1
+   },
+   "hn-50773105": {
+    "firstSeen": "2026-12-06",
+    "firstScore": 1
+   },
+   "hn-50773867": {
+    "firstSeen": "2026-12-06",
+    "firstScore": 1
+   },
+   "hn-50773827": {
+    "firstSeen": "2026-12-06",
     "firstScore": 1
    }
   },

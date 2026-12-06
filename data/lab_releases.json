@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0 (Epoch AI)",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-05T18:49:29.775Z",
+ "fetchedAt": "2026-12-06T01:00:28.113Z",
  "dataAsOf": "2026-11-20",
  "status": "ok",
  "note": "",
@@ -18,7 +18,7 @@
      "date": "2026-11-17",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 18
+     "daysAgo": 19
     },
     "latestPost": {
      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -34,7 +34,7 @@
      "date": "2026-11-09",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 26
+     "daysAgo": 27
     },
     "latestPost": null
    },
@@ -46,7 +46,7 @@
      "date": "2026-11-18",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 17
+     "daysAgo": 18
     },
     "latestPost": {
      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -62,7 +62,7 @@
      "date": "2026-11-09",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 26
+     "daysAgo": 27
     },
     "latestPost": null
    },
@@ -74,7 +74,7 @@
      "date": "2026-10-14",
      "datedBy": "Epoch AI notable models",
      "datedByUrl": "https://epoch.ai/data/ai-models",
-     "daysAgo": 52
+     "daysAgo": 53
     },
     "latestPost": null
    },
@@ -86,7 +86,7 @@
      "date": "2026-10-17",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 49
+     "daysAgo": 50
     },
     "latestPost": null
    },
@@ -98,7 +98,7 @@
      "date": "2026-11-16",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 19
+     "daysAgo": 20
     },
     "latestPost": null
    },
@@ -110,7 +110,7 @@
      "date": "2026-10-29",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 37
+     "daysAgo": 38
     },
     "latestPost": {
      "title": "Introducing Mistral Crash Dynamics.",

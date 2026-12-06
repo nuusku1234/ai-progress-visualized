@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-05T21:10:42.073Z",
+ "fetchedAt": "2026-12-06T01:00:28.113Z",
  "dataAsOf": "2026-12-05",
  "status": "ok",
  "note": "",
@@ -3679,7 +3679,7 @@
       "points": 1.25
      },
      {
-      "label": "238 points on Hacker News",
+      "label": "241 points on Hacker News",
       "points": 0.22
      }
     ],
@@ -3704,7 +3704,7 @@
       "points": 2
      },
      {
-      "label": "251 points on Hacker News",
+      "label": "253 points on Hacker News",
       "points": 0.24
      }
     ],
@@ -3720,18 +3720,18 @@
    "6": 1
   },
   "excluded": {
-   "other": 850,
-   "finance": 62,
+   "other": 851,
+   "finance": 61,
    "product": 108,
-   "business": 47,
+   "business": 48,
    "opinion": 119,
    "policy": 49,
    "drama": 12,
    "marketing": 9,
    "old": 5
   },
-  "minor": 2265,
-  "showFrom": "2025-12-05",
+  "minor": 2269,
+  "showFrom": "2025-12-06",
   "inputs": {
    "missing": [],
    "notFresh": [],

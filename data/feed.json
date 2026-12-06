@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-05T21:10:42.073Z",
- "dataAsOf": "2026-12-05T17:22:31.000Z",
+ "fetchedAt": "2026-12-06T01:00:28.113Z",
+ "dataAsOf": "2026-12-05T21:20:56.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -17,8 +17,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50769342",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 251,
-    "comments": 155,
+    "points": 253,
+    "comments": 157,
     "publishedAt": "2026-12-05T01:56:13.000Z",
     "kind": "hn",
     "impact": {
@@ -28,14 +28,31 @@
     }
    },
    {
+    "id": "hn-50775641",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
+    "source": "Hacker News",
+    "site": "anthropic.com",
+    "points": 868,
+    "comments": 638,
+    "publishedAt": "2026-12-05T17:22:31.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result"
+    }
+   },
+   {
     "id": "hn-50768834",
     "title": "My OpenAI Dot made a discovery without me asking",
     "url": "https://echo.ls/dots-cwc/",
     "discussionUrl": "https://news.ycombinator.com/item?id=50768834",
     "source": "Hacker News",
     "site": "echo.ls",
-    "points": 788,
-    "comments": 406,
+    "points": 797,
+    "comments": 410,
     "publishedAt": "2026-12-05T00:32:42.000Z",
     "kind": "hn",
     "impact": {
@@ -51,8 +68,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50767519",
     "source": "Hacker News",
     "site": "newscientist.com",
-    "points": 238,
-    "comments": 51,
+    "points": 241,
+    "comments": 52,
     "publishedAt": "2026-12-04T22:01:24.000Z",
     "kind": "hn",
     "impact": {
@@ -68,31 +85,14 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50762585",
     "source": "Hacker News",
     "site": "an.dywa.ng",
-    "points": 975,
-    "comments": 658,
+    "points": 981,
+    "comments": 665,
     "publishedAt": "2026-12-04T16:00:11.000Z",
     "kind": "hn",
     "impact": {
      "score": 2,
      "real": false,
      "rule": "Excluded: a question, not a result"
-    }
-   },
-   {
-    "id": "hn-50754860",
-    "title": "I quit big tech to build with AI",
-    "url": "https://drawsolve.com/blog/building-with-ai",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50754860",
-    "source": "Hacker News",
-    "site": "drawsolve.com",
-    "points": 865,
-    "comments": 480,
-    "publishedAt": "2026-12-04T00:55:48.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 2,
-     "real": false,
-     "rule": "Excluded: business (\"build with\")"
     }
    },
    {
@@ -110,15 +110,32 @@
     }
    },
    {
-    "id": "hn-50775641",
-    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
+    "id": "hn-50777949",
+    "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+    "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50777949",
     "source": "Hacker News",
-    "site": "anthropic.com",
-    "points": 573,
-    "comments": 471,
-    "publishedAt": "2026-12-05T17:22:31.000Z",
+    "site": "latinamericanpost.com",
+    "points": 144,
+    "comments": 46,
+    "publishedAt": "2026-12-05T21:20:56.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: business (\"bill\")"
+    }
+   },
+   {
+    "id": "hn-50777628",
+    "title": "Anthropic is not living up to its ideals",
+    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50777628",
+    "source": "Hacker News",
+    "site": "lesswrong.com",
+    "points": 254,
+    "comments": 166,
+    "publishedAt": "2026-12-05T20:43:01.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
@@ -133,9 +150,43 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
     "source": "Hacker News",
     "site": "mistral.ai",
-    "points": 224,
-    "comments": 79,
+    "points": 315,
+    "comments": 115,
     "publishedAt": "2026-12-05T15:38:36.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result"
+    }
+   },
+   {
+    "id": "hn-50773867",
+    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50773867",
+    "source": "Hacker News",
+    "site": "journals.sagepub.com",
+    "points": 109,
+    "comments": 44,
+    "publishedAt": "2026-12-05T14:23:49.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result"
+    }
+   },
+   {
+    "id": "hn-50773827",
+    "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+    "url": "https://rlvrbook.com/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50773827",
+    "source": "Hacker News",
+    "site": "rlvrbook.com",
+    "points": 102,
+    "comments": 13,
+    "publishedAt": "2026-12-05T14:18:04.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
@@ -150,9 +201,26 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773686",
     "source": "Hacker News",
     "site": "reddit.com",
-    "points": 151,
-    "comments": 75,
+    "points": 153,
+    "comments": 81,
     "publishedAt": "2026-12-05T14:04:26.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result"
+    }
+   },
+   {
+    "id": "hn-50773105",
+    "title": "OpenAI mcpfs: MCP Filesystem Tools",
+    "url": "https://github.com/openai/mcpfs",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50773105",
+    "source": "Hacker News",
+    "site": "github.com",
+    "points": 114,
+    "comments": 57,
+    "publishedAt": "2026-12-05T13:06:08.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
@@ -181,8 +249,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50767641",
     "source": "Hacker News",
     "site": "wsj.com",
-    "points": 211,
-    "comments": 179,
+    "points": 214,
+    "comments": 182,
     "publishedAt": "2026-12-04T22:12:40.000Z",
     "kind": "hn",
     "impact": {
@@ -198,7 +266,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50765708",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 126,
+    "points": 128,
     "comments": 52,
     "publishedAt": "2026-12-04T19:33:25.000Z",
     "kind": "hn",
@@ -215,8 +283,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50764475",
     "source": "Hacker News",
     "site": "spectrum.ieee.org",
-    "points": 398,
-    "comments": 234,
+    "points": 402,
+    "comments": 237,
     "publishedAt": "2026-12-04T18:03:19.000Z",
     "kind": "hn",
     "impact": {
@@ -274,7 +342,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50760716",
     "source": "Hacker News",
     "site": "theguardian.com",
-    "points": 267,
+    "points": 268,
     "comments": 151,
     "publishedAt": "2026-12-04T13:52:04.000Z",
     "kind": "hn",
@@ -291,8 +359,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50760520",
     "source": "Hacker News",
     "site": "reddit.com",
-    "points": 610,
-    "comments": 347,
+    "points": 612,
+    "comments": 349,
     "publishedAt": "2026-12-04T13:35:38.000Z",
     "kind": "hn",
     "impact": {
@@ -308,8 +376,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50757517",
     "source": "Hacker News",
     "site": "noemamag.com",
-    "points": 673,
-    "comments": 458,
+    "points": 686,
+    "comments": 468,
     "publishedAt": "2026-12-04T07:24:44.000Z",
     "kind": "hn",
     "impact": {
@@ -325,31 +393,14 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50756365",
     "source": "Hacker News",
     "site": "futurism.com",
-    "points": 367,
-    "comments": 345,
+    "points": 371,
+    "comments": 346,
     "publishedAt": "2026-12-04T04:14:12.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
      "real": false,
      "rule": "Excluded: finance (\"raise\")"
-    }
-   },
-   {
-    "id": "hn-50754549",
-    "title": "Personal Finance in Claude",
-    "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50754549",
-    "source": "Hacker News",
-    "site": "claude.com",
-    "points": 213,
-    "comments": 211,
-    "publishedAt": "2026-12-04T00:23:05.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: product or how-to (\"personal finance\")"
     }
    },
    {
@@ -429,48 +480,6 @@
     "source": "Hugging Face",
     "site": "https://huggingface.co/blog",
     "publishedAt": "2026-12-03T15:55:32.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result"
-    }
-   },
-   {
-    "id": "lab-https://openai.com/business/customer-stories/intuit",
-    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-    "url": "https://openai.com/business/customer-stories/intuit",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-03T14:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: product or how-to (\"workflows\")"
-    }
-   },
-   {
-    "id": "lab-https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-    "title": "3 Gemini holiday trends — and prompts to try",
-    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-12-03T14:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: product or how-to (\"trends\")"
-    }
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/qvac/visionpsy2-blog",
-    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-03T05:01:31.000Z",
     "kind": "lab",
     "impact": {
      "score": 1,
