@@ -1,0 +1,867 @@
+{
+  "viewports": {
+    "phone-390": {
+      "consoleErrors": [],
+      "horizontalOverflowPx": 0,
+      "hosts": [
+        "localhost:4180"
+      ],
+      "requests": 30,
+      "transferredKB": 466,
+      "cookies": 0,
+      "storageKeys": [
+        "ai-progress-visualized.lastVisit.v1"
+      ]
+    },
+    "desktop-1440": {
+      "consoleErrors": [],
+      "horizontalOverflowPx": 0,
+      "hosts": [
+        "localhost:4180"
+      ],
+      "requests": 30,
+      "transferredKB": 466,
+      "cookies": 0,
+      "storageKeys": [
+        "ai-progress-visualized.lastVisit.v1"
+      ]
+    }
+  },
+  "sinceLastVisit": "Since your last visit 2 days ago: 8 new stories, 2 updated numbers, 1 new turning point.",
+  "v12": {
+    "390": {
+      "sections": [
+        "cat-big",
+        "cat-advances",
+        "cat-abilities",
+        "cat-computing",
+        "cat-next"
+      ],
+      "scales": {
+        "linear": [
+          "Real size",
+          "Real size",
+          "Real size"
+        ],
+        "log": [
+          "Each step ×10",
+          "Each step ×10",
+          "Each step ×10"
+        ]
+      },
+      "impactDots": {
+        "default": 72,
+        "all": 140
+      },
+      "storedScale": "log",
+      "logPressedAfterReload": "true",
+      "horizontalOverflowPx": 0,
+      "consoleErrors": []
+    },
+    "1440": {
+      "sections": [
+        "cat-big",
+        "cat-advances",
+        "cat-abilities",
+        "cat-computing",
+        "cat-next"
+      ],
+      "scales": {
+        "linear": [
+          "Real size",
+          "Real size",
+          "Real size"
+        ],
+        "log": [
+          "Each step ×10",
+          "Each step ×10",
+          "Each step ×10"
+        ]
+      },
+      "impactDots": {
+        "default": 72,
+        "all": 140
+      },
+      "storedScale": "log",
+      "logPressedAfterReload": "true",
+      "horizontalOverflowPx": 0,
+      "consoleErrors": []
+    }
+  },
+  "howWeKnow": [
+    {
+      "card": "tn-work",
+      "words": 80
+    },
+    {
+      "card": "tn-compute",
+      "words": 72
+    },
+    {
+      "card": "tn-tests",
+      "words": 100
+    },
+    {
+      "card": "cat-big",
+      "words": 108
+    },
+    {
+      "card": "cat-big",
+      "words": 71
+    },
+    {
+      "card": "cat-big",
+      "words": 80
+    },
+    {
+      "card": "cat-big",
+      "words": 179
+    },
+    {
+      "card": "card-double",
+      "words": 229
+    },
+    {
+      "card": "news",
+      "words": 270
+    },
+    {
+      "card": "card-impact",
+      "words": 1060
+    },
+    {
+      "card": "card-milestones",
+      "words": 68
+    },
+    {
+      "card": "card-labs",
+      "words": 147
+    },
+    {
+      "card": "card-arxiv",
+      "words": 79
+    },
+    {
+      "card": "card-metr",
+      "words": 371
+    },
+    {
+      "card": "card-bench",
+      "words": 157
+    },
+    {
+      "card": "card-eci",
+      "words": 122
+    },
+    {
+      "card": "card-arena",
+      "words": 93
+    },
+    {
+      "card": "card-compute",
+      "words": 270
+    },
+    {
+      "card": "card-capacity",
+      "words": 132
+    },
+    {
+      "card": "card-dc",
+      "words": 108
+    },
+    {
+      "card": "card-projections",
+      "words": 242
+    },
+    {
+      "card": "card-predictions",
+      "words": 302
+    },
+    {
+      "card": "card-experts",
+      "words": 247
+    },
+    {
+      "card": "FOOTER",
+      "words": 193
+    },
+    {
+      "card": "FOOTER",
+      "words": 185
+    }
+  ],
+  "counters": {
+    "390": {
+      "first": {
+        "counter-chips": "0",
+        "counter-papers": "228",
+        "countdown": "15d 06h 05m 03s",
+        "counter-meter": "69.7 / 100"
+      },
+      "threeSecondsLater": {
+        "counter-chips": "2",
+        "counter-papers": "228",
+        "countdown": "15d 06h 04m 59s",
+        "counter-meter": "69.7 / 100"
+      },
+      "moved": {
+        "counter-chips": true,
+        "counter-papers": false,
+        "countdown": true,
+        "counter-meter": false
+      }
+    },
+    "1440": {
+      "first": {
+        "counter-chips": "0",
+        "counter-papers": "228",
+        "countdown": "15d 06h 04m 45s",
+        "counter-meter": "69.7 / 100"
+      },
+      "threeSecondsLater": {
+        "counter-chips": "2",
+        "counter-papers": "228",
+        "countdown": "15d 06h 04m 42s",
+        "counter-meter": "69.7 / 100"
+      },
+      "moved": {
+        "counter-chips": true,
+        "counter-papers": false,
+        "countdown": true,
+        "counter-meter": false
+      }
+    }
+  },
+  "doubling": {
+    "390": {
+      "startOn": 9,
+      "endOn": 14,
+      "squares": 28,
+      "outlinesFromTheStart": 14
+    },
+    "1440": {
+      "startOn": 9,
+      "endOn": 14,
+      "squares": 28,
+      "outlinesFromTheStart": 14
+    }
+  },
+  "cpu": {
+    "seconds": 5,
+    "layouts": 7,
+    "styleRecalcs": 720,
+    "taskSeconds": 0.61,
+    "scriptSeconds": 0.043,
+    "runningAnimations": 6,
+    "animatedProperties": [
+      "transform",
+      "opacity"
+    ]
+  },
+  "backgroundContrast": {
+    "brightestPixel": [
+      24,
+      63,
+      72
+    ],
+    "textOutsideCards": [
+      {
+        "color": "rgb(79, 227, 255)",
+        "example": "p.kicker",
+        "ratio": 7.47
+      },
+      {
+        "color": "rgb(169, 182, 198)",
+        "example": "p.tagline",
+        "ratio": 5.53
+      },
+      {
+        "color": "rgb(232, 238, 245)",
+        "example": "a.pill-link",
+        "ratio": 9.75
+      },
+      {
+        "color": "rgb(99, 240, 167)",
+        "example": "span.cb-num mono",
+        "ratio": 7.89
+      },
+      {
+        "color": "rgb(185, 169, 255)",
+        "example": "span.cb-num mono",
+        "ratio": 5.52
+      },
+      {
+        "color": "rgb(255, 143, 208)",
+        "example": "span.cb-num mono",
+        "ratio": 5.47
+      },
+      {
+        "color": "rgb(255, 189, 89)",
+        "example": "span.cb-num mono",
+        "ratio": 6.88
+      },
+      {
+        "color": "violet (end of the title gradient)",
+        "example": "h1",
+        "ratio": 5.52
+      }
+    ],
+    "everyPaletteColor": [
+      {
+        "fg": "text",
+        "ratio": 9.75
+      },
+      {
+        "fg": "muted",
+        "ratio": 5.53
+      },
+      {
+        "fg": "dim",
+        "ratio": 3.69
+      },
+      {
+        "fg": "cyan",
+        "ratio": 7.47
+      },
+      {
+        "fg": "violet",
+        "ratio": 5.52
+      },
+      {
+        "fg": "green",
+        "ratio": 7.89
+      },
+      {
+        "fg": "amber",
+        "ratio": 6.88
+      },
+      {
+        "fg": "red",
+        "ratio": 4.56
+      },
+      {
+        "fg": "pink",
+        "ratio": 5.47
+      }
+    ]
+  },
+  "v13": {
+    "390": {
+      "order": [
+        {
+          "category": "01· The big picture",
+          "cards": [
+            "Then and now: how fast is AI improving?",
+            "Work AI can finish on its own",
+            "Training the biggest AI",
+            "The hardest tests",
+            "Live strip"
+          ]
+        },
+        {
+          "category": "02· Latest advances",
+          "cards": [
+            "Latest AI news",
+            "The biggest advances this year",
+            "Turning points",
+            "Newest model from each lab",
+            "New AI research papers"
+          ]
+        },
+        {
+          "category": "03· What AI can do",
+          "cards": [
+            "How long a task can AI finish alone?",
+            "The hardest tests, falling fast",
+            "One score for overall AI ability",
+            "Which AI do people prefer?"
+          ]
+        },
+        {
+          "category": "04· Computing power and chips",
+          "cards": [
+            "Computing power used to train AI",
+            "AI chips sold, by maker",
+            "Largest AI data centers"
+          ]
+        },
+        {
+          "category": "05· What happens next",
+          "cards": [
+            "If this pace continues",
+            "Famous predictions",
+            "What the experts expect"
+          ]
+        }
+      ],
+      "pageHeight": 12164,
+      "news": {
+        "defaultPeriod": "Today",
+        "todayShown": 0,
+        "monthShown": 6,
+        "monthAfterShowMore": 12,
+        "showAllButtonAfter": true,
+        "yearNote": "Before Sep 8, 2026, only stories scoring 2 or more are kept.",
+        "rememberedAfterReload": "30 days"
+      },
+      "consoleErrors": []
+    },
+    "1440": {
+      "order": [
+        {
+          "category": "01· The big picture",
+          "cards": [
+            "Then and now: how fast is AI improving?",
+            "Work AI can finish on its own",
+            "Training the biggest AI",
+            "The hardest tests",
+            "Live strip"
+          ]
+        },
+        {
+          "category": "02· Latest advances",
+          "cards": [
+            "Latest AI news",
+            "The biggest advances this year",
+            "Turning points",
+            "Newest model from each lab",
+            "New AI research papers"
+          ]
+        },
+        {
+          "category": "03· What AI can do",
+          "cards": [
+            "How long a task can AI finish alone?",
+            "The hardest tests, falling fast",
+            "One score for overall AI ability",
+            "Which AI do people prefer?"
+          ]
+        },
+        {
+          "category": "04· Computing power and chips",
+          "cards": [
+            "Computing power used to train AI",
+            "AI chips sold, by maker",
+            "Largest AI data centers"
+          ]
+        },
+        {
+          "category": "05· What happens next",
+          "cards": [
+            "If this pace continues",
+            "Famous predictions",
+            "What the experts expect"
+          ]
+        }
+      ],
+      "pageHeight": 8251,
+      "news": {
+        "defaultPeriod": "Today",
+        "todayShown": 0,
+        "monthShown": 6,
+        "monthAfterShowMore": 12,
+        "showAllButtonAfter": true,
+        "yearNote": "Before Sep 8, 2026, only stories scoring 2 or more are kept.",
+        "rememberedAfterReload": "30 days"
+      },
+      "consoleErrors": []
+    },
+    "strip375": [
+      {
+        "id": "counter-chips",
+        "text": "0",
+        "overflow": 0,
+        "right": 167,
+        "cellRight": 182
+      },
+      {
+        "id": "counter-papers",
+        "text": "228",
+        "overflow": 0,
+        "right": 344,
+        "cellRight": 359
+      },
+      {
+        "id": "countdown",
+        "text": "15d 06h 04m 19s",
+        "overflow": 0,
+        "right": 344,
+        "cellRight": 359
+      },
+      {
+        "id": "counter-meter",
+        "text": "69.7 / 100",
+        "overflow": 0,
+        "right": 344,
+        "cellRight": 359
+      }
+    ]
+  },
+  "v14": {
+    "390": {
+      "dividers": [
+        {
+          "id": "cat-big",
+          "height": 200,
+          "contrast": {
+            "title": 12.23,
+            "number": 9.36,
+            "sentence": 6.94
+          }
+        },
+        {
+          "id": "cat-advances",
+          "height": 200,
+          "contrast": {
+            "title": 12.09,
+            "number": 9.78,
+            "sentence": 6.85
+          }
+        },
+        {
+          "id": "cat-abilities",
+          "height": 200,
+          "contrast": {
+            "title": 13.02,
+            "number": 7.37,
+            "sentence": 7.38
+          }
+        },
+        {
+          "id": "cat-computing",
+          "height": 233,
+          "contrast": {
+            "title": 13.14,
+            "number": 7.37,
+            "sentence": 7.45
+          }
+        },
+        {
+          "id": "cat-next",
+          "height": 224,
+          "contrast": {
+            "title": 12.6,
+            "number": 8.88,
+            "sentence": 7.14
+          }
+        }
+      ],
+      "bar": {
+        "atTop": "01 Big picture",
+        "inAbilities": "03 Abilities",
+        "stuckAtTopPx": 0,
+        "afterClickingNext": {
+          "bandTop": 70,
+          "barBottom": 55,
+          "active": "cat-next"
+        },
+        "scrolls": true,
+        "activeVisible": true
+      },
+      "newsLink": {
+        "newsTop": 70,
+        "barBottom": 55
+      },
+      "pageHeight": 12164,
+      "consoleErrors": []
+    },
+    "1440": {
+      "dividers": [
+        {
+          "id": "cat-big",
+          "height": 187,
+          "contrast": {
+            "title": 12.7,
+            "number": 9.72,
+            "sentence": 7.2
+          }
+        },
+        {
+          "id": "cat-advances",
+          "height": 187,
+          "contrast": {
+            "title": 12.55,
+            "number": 10.15,
+            "sentence": 7.11
+          }
+        },
+        {
+          "id": "cat-abilities",
+          "height": 187,
+          "contrast": {
+            "title": 13.4,
+            "number": 7.59,
+            "sentence": 7.6
+          }
+        },
+        {
+          "id": "cat-computing",
+          "height": 187,
+          "contrast": {
+            "title": 13.53,
+            "number": 7.59,
+            "sentence": 7.67
+          }
+        },
+        {
+          "id": "cat-next",
+          "height": 187,
+          "contrast": {
+            "title": 12.97,
+            "number": 9.14,
+            "sentence": 7.35
+          }
+        }
+      ],
+      "bar": {
+        "atTop": "01 Big picture",
+        "inAbilities": "03 Abilities",
+        "stuckAtTopPx": 0,
+        "afterClickingNext": {
+          "bandTop": 70,
+          "barBottom": 55,
+          "active": "cat-next"
+        },
+        "scrolls": false,
+        "activeVisible": true
+      },
+      "newsLink": {
+        "newsTop": 70,
+        "barBottom": 55
+      },
+      "pageHeight": 8251,
+      "consoleErrors": []
+    }
+  },
+  "staticHtml": {
+    "title": "How Fast Is AI Improving? Live Charts | AI Progress, Visualized",
+    "description": "Live charts of AI progress: how long AI can work on its own, training computing, hardest tests and what happens next if the pace continues. Updated hourly.",
+    "canonical": "https://aiprogressvisualized.com/",
+    "og": {
+      "title": "How Fast Is AI Improving? Live Charts | AI Progress, Visualized",
+      "description": "Live charts of AI progress: how long AI can work on its own, training computing, hardest tests and what happens next if the pace continues. Updated hourly.",
+      "url": "https://aiprogressvisualized.com/",
+      "image": "https://aiprogressvisualized.com/og.png",
+      "imageAlt": "AI Progress, Visualized: 2024: 7 minutes of work. 2026: a full work week. A rising curve on a dark circuit-board background.",
+      "twitterCard": "summary_large_image"
+    },
+    "keyNumbersMissingWithoutJs": [],
+    "jsonLdTypes": [
+      "WebSite",
+      "FAQPage"
+    ],
+    "faqMatchesStructuredData": true,
+    "faqCount": 5,
+    "robots": {
+      "status": 200,
+      "body": "User-agent: *\nAllow: /\n\nSitemap: https://aiprogressvisualized.com/sitemap.xml\n"
+    },
+    "sitemap": {
+      "status": 200,
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url>\n    <loc>https://aiprogressvisualized.com/</loc>\n    <lastmod>2026-12-06</lastmod>\n    <changefreq>hourly</changefreq>\n  </url>\n</urlset>\n"
+    },
+    "ogImage": {
+      "path": "/og.png",
+      "status": 200,
+      "type": "image/png",
+      "kb": 182,
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "drill": {
+    "arxivStaleBadge": 1,
+    "counterStaleMarks": 1,
+    "consoleErrors": []
+  },
+  "contrast": {
+    "min": {
+      "fg": "dim",
+      "bg": "panel2",
+      "ratio": 5.84
+    },
+    "all": [
+      {
+        "fg": "text",
+        "bg": "bg",
+        "ratio": 17.26
+      },
+      {
+        "fg": "text",
+        "bg": "bg2",
+        "ratio": 16.77
+      },
+      {
+        "fg": "text",
+        "bg": "panel",
+        "ratio": 16.22
+      },
+      {
+        "fg": "text",
+        "bg": "panel2",
+        "ratio": 15.42
+      },
+      {
+        "fg": "muted",
+        "bg": "bg",
+        "ratio": 9.79
+      },
+      {
+        "fg": "muted",
+        "bg": "bg2",
+        "ratio": 9.51
+      },
+      {
+        "fg": "muted",
+        "bg": "panel",
+        "ratio": 9.2
+      },
+      {
+        "fg": "muted",
+        "bg": "panel2",
+        "ratio": 8.74
+      },
+      {
+        "fg": "dim",
+        "bg": "bg",
+        "ratio": 6.54
+      },
+      {
+        "fg": "dim",
+        "bg": "bg2",
+        "ratio": 6.35
+      },
+      {
+        "fg": "dim",
+        "bg": "panel",
+        "ratio": 6.14
+      },
+      {
+        "fg": "dim",
+        "bg": "panel2",
+        "ratio": 5.84
+      },
+      {
+        "fg": "cyan",
+        "bg": "bg",
+        "ratio": 13.21
+      },
+      {
+        "fg": "cyan",
+        "bg": "bg2",
+        "ratio": 12.84
+      },
+      {
+        "fg": "cyan",
+        "bg": "panel",
+        "ratio": 12.42
+      },
+      {
+        "fg": "cyan",
+        "bg": "panel2",
+        "ratio": 11.8
+      },
+      {
+        "fg": "violet",
+        "bg": "bg",
+        "ratio": 9.77
+      },
+      {
+        "fg": "violet",
+        "bg": "bg2",
+        "ratio": 9.5
+      },
+      {
+        "fg": "violet",
+        "bg": "panel",
+        "ratio": 9.19
+      },
+      {
+        "fg": "violet",
+        "bg": "panel2",
+        "ratio": 8.73
+      },
+      {
+        "fg": "green",
+        "bg": "bg",
+        "ratio": 13.97
+      },
+      {
+        "fg": "green",
+        "bg": "bg2",
+        "ratio": 13.57
+      },
+      {
+        "fg": "green",
+        "bg": "panel",
+        "ratio": 13.13
+      },
+      {
+        "fg": "green",
+        "bg": "panel2",
+        "ratio": 12.48
+      },
+      {
+        "fg": "amber",
+        "bg": "bg",
+        "ratio": 12.17
+      },
+      {
+        "fg": "amber",
+        "bg": "bg2",
+        "ratio": 11.82
+      },
+      {
+        "fg": "amber",
+        "bg": "panel",
+        "ratio": 11.44
+      },
+      {
+        "fg": "amber",
+        "bg": "panel2",
+        "ratio": 10.87
+      },
+      {
+        "fg": "red",
+        "bg": "bg",
+        "ratio": 8.07
+      },
+      {
+        "fg": "red",
+        "bg": "bg2",
+        "ratio": 7.84
+      },
+      {
+        "fg": "red",
+        "bg": "panel",
+        "ratio": 7.58
+      },
+      {
+        "fg": "red",
+        "bg": "panel2",
+        "ratio": 7.21
+      },
+      {
+        "fg": "pink",
+        "bg": "bg",
+        "ratio": 9.69
+      },
+      {
+        "fg": "pink",
+        "bg": "bg2",
+        "ratio": 9.41
+      },
+      {
+        "fg": "pink",
+        "bg": "panel",
+        "ratio": 9.1
+      },
+      {
+        "fg": "pink",
+        "bg": "panel2",
+        "ratio": 8.66
+      }
+    ]
+  },
+  "problems": []
+}
