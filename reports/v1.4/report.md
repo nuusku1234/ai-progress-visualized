@@ -20,7 +20,7 @@ All checks pass. Nothing has been sent to GitHub yet.
    ```powershell
    npm.cmd run publish
    ```
-   This sends the 6 new local commits to GitHub safely. It merges the bot's newest data first.
+   This sends the 7 new local commits to GitHub safely. It merges the bot's newest data first.
 2. Open the repository's **Actions** tab on GitHub. Wait until "Deploy site" shows a green check (a few minutes).
 3. Open https://aiprogressvisualized.com/ and press **Ctrl + F5** to reload without the old cached copy.
 
@@ -240,5 +240,5 @@ The newest first is by design for short periods. The real advance "Poincaré con
   - `0ae9af8` Five categories with bands and a sticky bar, live strip, news by time period
   - `810d22a` Browser check for version 1.4
   - `9bfdeb7` Docs for version 1.4 (decisions 83–94, brief, AGENTS, sources)
-  - a last commit with this report, its screenshots, and the two phone-read fixes (empty-period button, "now" label)
+  - `3ce723c` This report, its screenshots, and the two phone-read fixes (empty-period button, "now" label)
 - **Not committed:** the stray file `dfds` (it looks like saved `git status` output and is not part of the project).
