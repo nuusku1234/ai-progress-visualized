@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-06T16:51:43.438Z",
- "dataAsOf": "2026-12-05T23:13:03.000Z",
+ "fetchedAt": "2026-12-06T17:57:24.218Z",
+ "dataAsOf": "2026-12-06T14:46:23.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -35,8 +35,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50768834",
     "source": "Hacker News",
     "site": "echo.ls",
-    "points": 805,
-    "comments": 419,
+    "points": 809,
+    "comments": 426,
     "publishedAt": "2026-12-05T00:32:42.000Z",
     "kind": "hn",
     "impact": {
@@ -65,24 +65,6 @@
     }
    },
    {
-    "id": "hn-50762585",
-    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "url": "https://an.dywa.ng/ecc.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50762585",
-    "source": "Hacker News",
-    "site": "an.dywa.ng",
-    "points": 987,
-    "comments": 674,
-    "publishedAt": "2026-12-04T16:00:11.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 2,
-     "real": false,
-     "rule": "Excluded: a question, not a result",
-     "category": "opinion"
-    }
-   },
-   {
     "id": "lab-https://mistral.ai/news/mistral-crash-dynamics/",
     "title": "Introducing Mistral Crash Dynamics.",
     "url": "https://mistral.ai/news/mistral-crash-dynamics/",
@@ -98,14 +80,86 @@
     }
    },
    {
+    "id": "hn-50784182",
+    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+    "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50784182",
+    "source": "Hacker News",
+    "site": "twitter.com",
+    "points": 177,
+    "comments": 83,
+    "publishedAt": "2026-12-06T14:46:23.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: finance (\"$\")",
+     "category": "finance"
+    }
+   },
+   {
+    "id": "hn-50783703",
+    "title": "LLM UI Smells and How to Avoid Them",
+    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50783703",
+    "source": "Hacker News",
+    "site": "gist.github.com",
+    "points": 316,
+    "comments": 145,
+    "publishedAt": "2026-12-06T13:36:11.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: product or how-to (\"how to\")",
+     "category": "product"
+    }
+   },
+   {
+    "id": "hn-50780294",
+    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+    "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50780294",
+    "source": "Hacker News",
+    "site": "hazyresearch.stanford.edu",
+    "points": 102,
+    "comments": 34,
+    "publishedAt": "2026-12-06T02:30:00.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-50779417",
+    "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+    "url": "https://ghollbeck.github.io/claude-coke-blog/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50779417",
+    "source": "Hacker News",
+    "site": "ghollbeck.github.io",
+    "points": 119,
+    "comments": 77,
+    "publishedAt": "2026-12-06T00:06:27.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: a question, not a result",
+     "category": "opinion"
+    }
+   },
+   {
     "id": "hn-50778976",
     "title": "I gave Claude a $100 drone and some instructions",
     "url": "https://oleksgorpynich.com/blog/claude-drone",
     "discussionUrl": "https://news.ycombinator.com/item?id=50778976",
     "source": "Hacker News",
     "site": "oleksgorpynich.com",
-    "points": 231,
-    "comments": 83,
+    "points": 301,
+    "comments": 110,
     "publishedAt": "2026-12-05T23:13:03.000Z",
     "kind": "hn",
     "impact": {
@@ -122,8 +176,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50777949",
     "source": "Hacker News",
     "site": "latinamericanpost.com",
-    "points": 189,
-    "comments": 76,
+    "points": 194,
+    "comments": 85,
     "publishedAt": "2026-12-05T21:20:56.000Z",
     "kind": "hn",
     "impact": {
@@ -140,8 +194,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50777628",
     "source": "Hacker News",
     "site": "lesswrong.com",
-    "points": 373,
-    "comments": 243,
+    "points": 388,
+    "comments": 267,
     "publishedAt": "2026-12-05T20:43:01.000Z",
     "kind": "hn",
     "impact": {
@@ -158,8 +212,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
     "source": "Hacker News",
     "site": "mistral.ai",
-    "points": 436,
-    "comments": 152,
+    "points": 474,
+    "comments": 160,
     "publishedAt": "2026-12-05T15:38:36.000Z",
     "kind": "hn",
     "impact": {
@@ -176,8 +230,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773867",
     "source": "Hacker News",
     "site": "journals.sagepub.com",
-    "points": 144,
-    "comments": 52,
+    "points": 148,
+    "comments": 56,
     "publishedAt": "2026-12-05T14:23:49.000Z",
     "kind": "hn",
     "impact": {
@@ -194,7 +248,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773827",
     "source": "Hacker News",
     "site": "rlvrbook.com",
-    "points": 119,
+    "points": 122,
     "comments": 14,
     "publishedAt": "2026-12-05T14:18:04.000Z",
     "kind": "hn",
@@ -212,7 +266,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773686",
     "source": "Hacker News",
     "site": "reddit.com",
-    "points": 159,
+    "points": 160,
     "comments": 82,
     "publishedAt": "2026-12-05T14:04:26.000Z",
     "kind": "hn",
@@ -230,8 +284,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773386",
     "source": "Hacker News",
     "site": "kidger.site",
-    "points": 102,
-    "comments": 43,
+    "points": 106,
+    "comments": 44,
     "publishedAt": "2026-12-05T13:36:57.000Z",
     "kind": "hn",
     "impact": {
@@ -248,7 +302,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773105",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 129,
+    "points": 133,
     "comments": 59,
     "publishedAt": "2026-12-05T13:06:08.000Z",
     "kind": "hn",
@@ -267,7 +321,7 @@
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-05T09:00:00.000Z",
     "kind": "lab",
-    "points": 1146,
+    "points": 1205,
     "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
     "impact": {
      "score": 1,
@@ -301,8 +355,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50765708",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 128,
-    "comments": 53,
+    "points": 129,
+    "comments": 55,
     "publishedAt": "2026-12-04T19:33:25.000Z",
     "kind": "hn",
     "impact": {
@@ -319,8 +373,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50764475",
     "source": "Hacker News",
     "site": "spectrum.ieee.org",
-    "points": 404,
-    "comments": 240,
+    "points": 405,
+    "comments": 242,
     "publishedAt": "2026-12-04T18:03:19.000Z",
     "kind": "hn",
     "impact": {
@@ -373,42 +427,6 @@
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
-    }
-   },
-   {
-    "id": "hn-50760716",
-    "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-    "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50760716",
-    "source": "Hacker News",
-    "site": "theguardian.com",
-    "points": 268,
-    "comments": 151,
-    "publishedAt": "2026-12-04T13:52:04.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: finance (\"revenue\")",
-     "category": "finance"
-    }
-   },
-   {
-    "id": "hn-50760520",
-    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50760520",
-    "source": "Hacker News",
-    "site": "reddit.com",
-    "points": 616,
-    "comments": 350,
-    "publishedAt": "2026-12-04T13:35:38.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: business (\"collections\")",
-     "category": "business"
     }
    },
    {
@@ -499,21 +517,6 @@
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://openai.com/business/customer-stories/intuit",
-    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-    "url": "https://openai.com/business/customer-stories/intuit",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-03T14:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: marketing (a link under \"/customer-stories/\")",
-     "category": "marketing"
     }
    }
   ]
