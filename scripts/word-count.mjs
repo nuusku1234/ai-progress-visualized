@@ -34,9 +34,9 @@ try {
     // Version 1.2 writing rules: card titles at most 8 words, the visible sentence at most 20 words,
     // and none of the words ordinary readers do not know.
     const visible = (el) => el && el.offsetParent !== null;
-    const titles = [...document.querySelectorAll('h3, .tn-meaning, .more-title')].filter(visible).map((el) => ({ text: el.innerText.trim(), words: words(el.innerText) }));
+    const titles = [...document.querySelectorAll('h3, .tn-meaning, .more-title')].filter(visible).map((el) => ({ text: el.innerText.trim(), words: words(el.innerText) })).filter((t) => t.words > 0);
     const counterLabels = [...document.querySelectorAll('.c-label')].filter(visible).map((el) => ({ text: el.innerText.trim(), words: words(el.innerText) }));
-    const leads = [...document.querySelectorAll('.lead')].filter(visible).map((el) => ({ text: el.innerText.trim(), words: words(el.innerText) }));
+    const leads = [...document.querySelectorAll('.lead')].filter(visible).map((el) => ({ text: el.innerText.trim(), words: words(el.innerText) })).filter((t) => t.words > 0);
     const banned = ['FLOP', 'H100-equivalent', 'H100', 'TH1.1', 'TH2', 'log', 'logarithmic', 'extrapolation', 'composite', 'benchmark', 'benchmarks', 'index', 'provisional', 'notable'];
     const text = document.body.innerText;
     const esc = (w) => w.replace(/[.+]/g, (c) => `\\${c}`);

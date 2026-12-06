@@ -1,0 +1,181 @@
+{
+  "total": 811,
+  "news": 88,
+  "parts": [
+    {
+      "id": "header",
+      "words": 22
+    },
+    {
+      "id": "act1",
+      "words": 71
+    },
+    {
+      "id": "news",
+      "words": 15
+    },
+    {
+      "id": "act2",
+      "words": 137
+    },
+    {
+      "id": "act3",
+      "words": 181
+    },
+    {
+      "id": "act4",
+      "words": 348
+    },
+    {
+      "id": "footer",
+      "words": 33
+    }
+  ],
+  "titles": [
+    {
+      "text": "Work AI can finish on its own",
+      "words": 7
+    },
+    {
+      "text": "A full work week",
+      "words": 4
+    },
+    {
+      "text": "Training the biggest AI",
+      "words": 4
+    },
+    {
+      "text": "3,000 times more computing",
+      "words": 4
+    },
+    {
+      "text": "The hardest tests",
+      "words": 3
+    },
+    {
+      "text": "The test is now used up",
+      "words": 6
+    },
+    {
+      "text": "How long a task can AI finish alone?",
+      "words": 8
+    },
+    {
+      "text": "What the experts expect",
+      "words": 4
+    },
+    {
+      "text": "Famous predictions",
+      "words": 2
+    },
+    {
+      "text": "The hardest tests, falling fast",
+      "words": 5
+    },
+    {
+      "text": "Computing power used to train AI",
+      "words": 6
+    },
+    {
+      "text": "AI chips sold, by maker",
+      "words": 5
+    },
+    {
+      "text": "The biggest advances this year",
+      "words": 5
+    },
+    {
+      "text": "Turning points",
+      "words": 2
+    },
+    {
+      "text": "More data",
+      "words": 2
+    }
+  ],
+  "counterLabels": [
+    {
+      "text": "AI research papers so far today",
+      "words": 6
+    },
+    {
+      "text": "How close to the singularity? Just for fun",
+      "words": 8
+    }
+  ],
+  "leads": [
+    {
+      "text": "Real advances first, then other AI news.",
+      "words": 7
+    },
+    {
+      "text": "From 7 minutes in May 2024 to 40 hours in September 2026.",
+      "words": 12
+    },
+    {
+      "text": "If this pace continues. Trends can bend; these are not forecasts.",
+      "words": 11
+    },
+    {
+      "text": "Serious forecasts, faster and slower views.",
+      "words": 6
+    },
+    {
+      "text": "When well-known voices said human-level AI would arrive.",
+      "words": 8
+    },
+    {
+      "text": "Best scores over time on 4 of the hardest tests for AI.",
+      "words": 12
+    },
+    {
+      "text": "Counting from 2012 instead: if that year's biggest AI took one second, today's would take 50 years.",
+      "words": 17
+    },
+    {
+      "text": "All AI chips sold since 2022 grew 2.6× in just one year.",
+      "words": 12
+    },
+    {
+      "text": "Each dot is a new AI model or research result. Bigger dot, bigger step.",
+      "words": 14
+    },
+    {
+      "text": "Hand-checked turning points since 1950, new ones approved weekly.",
+      "words": 9
+    },
+    {
+      "text": "A full work week",
+      "words": 4
+    },
+    {
+      "text": "3,000 times more computing",
+      "words": 4
+    },
+    {
+      "text": "The test is now used up",
+      "words": 6
+    },
+    {
+      "text": "AI’s work length doubles again in",
+      "words": 6
+    },
+    {
+      "text": "Every 110 days, it gets twice as long. If this pace continues.",
+      "words": 12
+    },
+    {
+      "text": "AI finishes a month of human work",
+      "words": 7
+    },
+    {
+      "text": "AI finishes a year of human work",
+      "words": 7
+    },
+    {
+      "text": "Training runs 100× today’s biggest",
+      "words": 5
+    }
+  ],
+  "found": []
+}

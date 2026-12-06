@@ -1,0 +1,562 @@
+{
+  "viewports": {
+    "phone-390": {
+      "consoleErrors": [],
+      "horizontalOverflowPx": 0,
+      "hosts": [
+        "localhost:4180"
+      ],
+      "requests": 30,
+      "transferredKB": 358,
+      "cookies": 0,
+      "storageKeys": [
+        "ai-progress-visualized.lastVisit.v1"
+      ]
+    },
+    "desktop-1440": {
+      "consoleErrors": [],
+      "horizontalOverflowPx": 0,
+      "hosts": [
+        "localhost:4180"
+      ],
+      "requests": 30,
+      "transferredKB": 358,
+      "cookies": 0,
+      "storageKeys": [
+        "ai-progress-visualized.lastVisit.v1"
+      ]
+    }
+  },
+  "sinceLastVisit": "Since your last visit 2 days ago: 3 new stories, 1 updated number, 1 new turning point.",
+  "v12": {
+    "390": {
+      "sections": [
+        "act1",
+        "news",
+        "act2",
+        "act3",
+        "act4"
+      ],
+      "scales": {
+        "linear": [
+          "Real size",
+          "Real size",
+          "Real size"
+        ],
+        "log": [
+          "Each step ×10",
+          "Each step ×10",
+          "Each step ×10"
+        ]
+      },
+      "impactDots": {
+        "default": 72,
+        "all": 140
+      },
+      "storedScale": "log",
+      "logPressedAfterReload": "true",
+      "horizontalOverflowPx": 0,
+      "consoleErrors": []
+    },
+    "1440": {
+      "sections": [
+        "act1",
+        "news",
+        "act2",
+        "act3",
+        "act4"
+      ],
+      "scales": {
+        "linear": [
+          "Real size",
+          "Real size",
+          "Real size"
+        ],
+        "log": [
+          "Each step ×10",
+          "Each step ×10",
+          "Each step ×10"
+        ]
+      },
+      "impactDots": {
+        "default": 72,
+        "all": 140
+      },
+      "storedScale": "log",
+      "logPressedAfterReload": "true",
+      "horizontalOverflowPx": 0,
+      "consoleErrors": []
+    }
+  },
+  "howWeKnow": [
+    {
+      "card": "tn-work",
+      "words": 80
+    },
+    {
+      "card": "tn-compute",
+      "words": 72
+    },
+    {
+      "card": "tn-tests",
+      "words": 100
+    },
+    {
+      "card": "card-feed",
+      "words": 186
+    },
+    {
+      "card": "card-double",
+      "words": 65
+    },
+    {
+      "card": "card-double",
+      "words": 170
+    },
+    {
+      "card": "card-double",
+      "words": 308
+    },
+    {
+      "card": "card-metr",
+      "words": 371
+    },
+    {
+      "card": "card-projections",
+      "words": 242
+    },
+    {
+      "card": "card-experts",
+      "words": 247
+    },
+    {
+      "card": "card-predictions",
+      "words": 302
+    },
+    {
+      "card": "card-bench",
+      "words": 157
+    },
+    {
+      "card": "card-compute",
+      "words": 270
+    },
+    {
+      "card": "card-capacity",
+      "words": 132
+    },
+    {
+      "card": "card-impact",
+      "words": 1059
+    },
+    {
+      "card": "card-milestones",
+      "words": 68
+    },
+    {
+      "card": "more-data",
+      "words": 0
+    },
+    {
+      "card": "more-data",
+      "words": 0
+    },
+    {
+      "card": "more-data",
+      "words": 0
+    },
+    {
+      "card": "more-data",
+      "words": 0
+    },
+    {
+      "card": "more-data",
+      "words": 0
+    },
+    {
+      "card": "FOOTER",
+      "words": 191
+    },
+    {
+      "card": "FOOTER",
+      "words": 185
+    }
+  ],
+  "counters": {
+    "390": {
+      "first": [
+        "15d 10h 11m 19s",
+        "173",
+        "69.7 / 100"
+      ],
+      "threeSecondsLater": [
+        "15d 10h 11m 16s",
+        "173",
+        "69.7 / 100"
+      ],
+      "moved": [
+        true,
+        false,
+        false
+      ]
+    },
+    "1440": {
+      "first": [
+        "15d 10h 11m 03s",
+        "173",
+        "69.7 / 100"
+      ],
+      "threeSecondsLater": [
+        "15d 10h 11m 00s",
+        "173",
+        "69.7 / 100"
+      ],
+      "moved": [
+        true,
+        false,
+        false
+      ]
+    }
+  },
+  "doubling": {
+    "390": {
+      "startOn": 1,
+      "endOn": 14,
+      "squares": 28,
+      "outlinesFromTheStart": 14
+    },
+    "1440": {
+      "startOn": 7,
+      "endOn": 14,
+      "squares": 28,
+      "outlinesFromTheStart": 14
+    }
+  },
+  "cpu": {
+    "seconds": 5,
+    "layouts": 5,
+    "styleRecalcs": 721,
+    "taskSeconds": 0.331,
+    "scriptSeconds": 0.037,
+    "runningAnimations": 6,
+    "animatedProperties": [
+      "transform",
+      "opacity"
+    ]
+  },
+  "backgroundContrast": {
+    "brightestPixel": [
+      24,
+      63,
+      72
+    ],
+    "textOutsideCards": [
+      {
+        "color": "rgb(79, 227, 255)",
+        "example": "p.kicker",
+        "ratio": 7.47
+      },
+      {
+        "color": "rgb(169, 182, 198)",
+        "example": "p.tagline",
+        "ratio": 5.53
+      },
+      {
+        "color": "rgb(232, 238, 245)",
+        "example": "a.pill-link",
+        "ratio": 9.75
+      },
+      {
+        "color": "rgb(185, 169, 255)",
+        "example": "h2",
+        "ratio": 5.52
+      },
+      {
+        "color": "violet (end of the title gradient)",
+        "example": "h1",
+        "ratio": 5.52
+      }
+    ],
+    "everyPaletteColor": [
+      {
+        "fg": "text",
+        "ratio": 9.75
+      },
+      {
+        "fg": "muted",
+        "ratio": 5.53
+      },
+      {
+        "fg": "dim",
+        "ratio": 3.69
+      },
+      {
+        "fg": "cyan",
+        "ratio": 7.47
+      },
+      {
+        "fg": "violet",
+        "ratio": 5.52
+      },
+      {
+        "fg": "green",
+        "ratio": 7.89
+      },
+      {
+        "fg": "amber",
+        "ratio": 6.88
+      },
+      {
+        "fg": "red",
+        "ratio": 4.56
+      }
+    ]
+  },
+  "v13": {
+    "390": {
+      "order": [
+        "Then and now: how fast is AI improving?",
+        "Latest AI news",
+        "It keeps doubling: the AI doubling time",
+        "What happens next if this pace continues?",
+        "The evidence: AI progress charts"
+      ],
+      "pageHeight": 9043,
+      "newsShown": 6,
+      "newsAfterShowMore": 12,
+      "showAllButtonAfter": true,
+      "consoleErrors": []
+    },
+    "1440": {
+      "order": [
+        "Then and now: how fast is AI improving?",
+        "Latest AI news",
+        "It keeps doubling: the AI doubling time",
+        "What happens next if this pace continues?",
+        "The evidence: AI progress charts"
+      ],
+      "pageHeight": 5302,
+      "newsShown": 6,
+      "newsAfterShowMore": 12,
+      "showAllButtonAfter": true,
+      "consoleErrors": []
+    },
+    "countdown375": {
+      "text": "15d 10h 10m 37s",
+      "overflow": 0,
+      "right": 291.546875,
+      "cardRight": 359
+    }
+  },
+  "staticHtml": {
+    "title": "How Fast Is AI Improving? Live Charts | AI Progress, Visualized",
+    "description": "Live charts of AI progress: how long AI can work on its own, training computing, hardest tests and what happens next if the pace continues. Updated hourly.",
+    "canonical": "https://aiprogressvisualized.com/",
+    "og": {
+      "title": "How Fast Is AI Improving? Live Charts | AI Progress, Visualized",
+      "description": "Live charts of AI progress: how long AI can work on its own, training computing, hardest tests and what happens next if the pace continues. Updated hourly.",
+      "url": "https://aiprogressvisualized.com/",
+      "image": "https://aiprogressvisualized.com/og.png",
+      "imageAlt": "AI Progress, Visualized: 2024: 7 minutes of work. 2026: a full work week. A rising curve on a dark circuit-board background.",
+      "twitterCard": "summary_large_image"
+    },
+    "keyNumbersMissingWithoutJs": [],
+    "jsonLdTypes": [
+      "WebSite",
+      "FAQPage"
+    ],
+    "faqMatchesStructuredData": true,
+    "faqCount": 5,
+    "robots": {
+      "status": 200,
+      "body": "User-agent: *\nAllow: /\n\nSitemap: https://aiprogressvisualized.com/sitemap.xml\n"
+    },
+    "sitemap": {
+      "status": 200,
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url>\n    <loc>https://aiprogressvisualized.com/</loc>\n    <lastmod>2026-12-06</lastmod>\n    <changefreq>hourly</changefreq>\n  </url>\n</urlset>\n"
+    },
+    "ogImage": {
+      "path": "/og.png",
+      "status": 200,
+      "type": "image/png",
+      "kb": 182,
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "drill": {
+    "arxivStaleBadge": 1,
+    "counterStaleMarks": 1,
+    "consoleErrors": []
+  },
+  "contrast": {
+    "min": {
+      "fg": "dim",
+      "bg": "panel2",
+      "ratio": 5.84
+    },
+    "all": [
+      {
+        "fg": "text",
+        "bg": "bg",
+        "ratio": 17.26
+      },
+      {
+        "fg": "text",
+        "bg": "bg2",
+        "ratio": 16.77
+      },
+      {
+        "fg": "text",
+        "bg": "panel",
+        "ratio": 16.22
+      },
+      {
+        "fg": "text",
+        "bg": "panel2",
+        "ratio": 15.42
+      },
+      {
+        "fg": "muted",
+        "bg": "bg",
+        "ratio": 9.79
+      },
+      {
+        "fg": "muted",
+        "bg": "bg2",
+        "ratio": 9.51
+      },
+      {
+        "fg": "muted",
+        "bg": "panel",
+        "ratio": 9.2
+      },
+      {
+        "fg": "muted",
+        "bg": "panel2",
+        "ratio": 8.74
+      },
+      {
+        "fg": "dim",
+        "bg": "bg",
+        "ratio": 6.54
+      },
+      {
+        "fg": "dim",
+        "bg": "bg2",
+        "ratio": 6.35
+      },
+      {
+        "fg": "dim",
+        "bg": "panel",
+        "ratio": 6.14
+      },
+      {
+        "fg": "dim",
+        "bg": "panel2",
+        "ratio": 5.84
+      },
+      {
+        "fg": "cyan",
+        "bg": "bg",
+        "ratio": 13.21
+      },
+      {
+        "fg": "cyan",
+        "bg": "bg2",
+        "ratio": 12.84
+      },
+      {
+        "fg": "cyan",
+        "bg": "panel",
+        "ratio": 12.42
+      },
+      {
+        "fg": "cyan",
+        "bg": "panel2",
+        "ratio": 11.8
+      },
+      {
+        "fg": "violet",
+        "bg": "bg",
+        "ratio": 9.77
+      },
+      {
+        "fg": "violet",
+        "bg": "bg2",
+        "ratio": 9.5
+      },
+      {
+        "fg": "violet",
+        "bg": "panel",
+        "ratio": 9.19
+      },
+      {
+        "fg": "violet",
+        "bg": "panel2",
+        "ratio": 8.73
+      },
+      {
+        "fg": "green",
+        "bg": "bg",
+        "ratio": 13.97
+      },
+      {
+        "fg": "green",
+        "bg": "bg2",
+        "ratio": 13.57
+      },
+      {
+        "fg": "green",
+        "bg": "panel",
+        "ratio": 13.13
+      },
+      {
+        "fg": "green",
+        "bg": "panel2",
+        "ratio": 12.48
+      },
+      {
+        "fg": "amber",
+        "bg": "bg",
+        "ratio": 12.17
+      },
+      {
+        "fg": "amber",
+        "bg": "bg2",
+        "ratio": 11.82
+      },
+      {
+        "fg": "amber",
+        "bg": "panel",
+        "ratio": 11.44
+      },
+      {
+        "fg": "amber",
+        "bg": "panel2",
+        "ratio": 10.87
+      },
+      {
+        "fg": "red",
+        "bg": "bg",
+        "ratio": 8.07
+      },
+      {
+        "fg": "red",
+        "bg": "bg2",
+        "ratio": 7.84
+      },
+      {
+        "fg": "red",
+        "bg": "panel",
+        "ratio": 7.58
+      },
+      {
+        "fg": "red",
+        "bg": "panel2",
+        "ratio": 7.21
+      }
+    ]
+  },
+  "problems": []
+}

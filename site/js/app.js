@@ -494,7 +494,7 @@ function renderCapacity(D) {
     grid: { left: 8, right: 16, top: 74, bottom: 8, containLabel: true },
     xAxis: timeAxis(),
     yAxis: { type: s === 'log' ? 'log' : 'value', logBase: 10, ...axisCommon, ...yName('Chips sold since 2022', s), axisLabel: { ...axisCommon.axisLabel, formatter: (v) => compactNumber(v) } },
-    tooltip: { ...tip, trigger: 'axis', formatter: (ps) => `Through ${fmtDate(new Date(ps[0].value[0]).toISOString())}<br>${ps.filter((p) => p.value[1] > 0 && p.seriesName !== 'All chip makers').map((p) => `<span style="color:${p.color}">●</span> ${esc(p.seriesName)}: ${compactNumber(p.value[1])}`).join('<br>')}<br><b>Total: ${compactNumber(d.quarters.find((q) => ts(q.date) === ps[0].value[0])?.total || 0)} chips, in units of one Nvidia H100</b>` },
+    tooltip: { ...tip, trigger: 'axis', formatter: (ps) => `Through ${fmtDate(new Date(ps[0].value[0]).toISOString())}<br>${ps.filter((p) => p.value[1] > 0 && p.seriesName !== 'All chip makers').map((p) => `<span style="color:${p.color}">●</span> ${esc(p.seriesName)}: ${compactNumber(p.value[1])}`).join('<br>')}<br><b>Total: ${compactNumber(d.quarters.find((q) => ts(q.date) === ps[0].value[0])?.total || 0)} chips, counted in units of one top Nvidia chip</b>` },
     // Real size: stacked areas (the top edge is the total). Each step ×10: one line per chip maker plus the
     // total, unstacked (stacking on a log scale would distort the bands).
     series: s === 'log'

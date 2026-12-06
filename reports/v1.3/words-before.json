@@ -1,0 +1,200 @@
+{
+  "total": 1006,
+  "parts": [
+    {
+      "id": "header",
+      "words": 16
+    },
+    {
+      "id": "hero",
+      "words": 50
+    },
+    {
+      "id": "live",
+      "words": 106
+    },
+    {
+      "id": "curves",
+      "words": 152
+    },
+    {
+      "id": "ability",
+      "words": 95
+    },
+    {
+      "id": "impact",
+      "words": 90
+    },
+    {
+      "id": "next",
+      "words": 67
+    },
+    {
+      "id": "news",
+      "words": 271
+    },
+    {
+      "id": "milestones",
+      "words": 133
+    },
+    {
+      "id": "footer",
+      "words": 22
+    }
+  ],
+  "titles": [
+    {
+      "text": "longer tasks AI can finish on its own",
+      "words": 8
+    },
+    {
+      "text": "more computing power to train the biggest AI",
+      "words": 8
+    },
+    {
+      "text": "more AI chips sold per year by Nvidia",
+      "words": 8
+    },
+    {
+      "text": "Doubling, again and again",
+      "words": 4
+    },
+    {
+      "text": "How long a task can AI finish alone?",
+      "words": 8
+    },
+    {
+      "text": "Computing power used to train AI",
+      "words": 6
+    },
+    {
+      "text": "AI chips sold, by maker",
+      "words": 5
+    },
+    {
+      "text": "One score for overall AI ability",
+      "words": 6
+    },
+    {
+      "text": "The hardest tests, falling fast",
+      "words": 5
+    },
+    {
+      "text": "Which AI do people prefer?",
+      "words": 5
+    },
+    {
+      "text": "If this pace continues",
+      "words": 4
+    },
+    {
+      "text": "What forecasters expect",
+      "words": 3
+    },
+    {
+      "text": "Famous predictions",
+      "words": 2
+    },
+    {
+      "text": "Latest AI news",
+      "words": 3
+    },
+    {
+      "text": "What the experts expect",
+      "words": 4
+    },
+    {
+      "text": "Newest model from each lab",
+      "words": 5
+    },
+    {
+      "text": "New AI research papers",
+      "words": 4
+    }
+  ],
+  "counterLabels": [
+    {
+      "text": "AI chips sold since you opened this page",
+      "words": 8
+    },
+    {
+      "text": "AI chips sold so far today",
+      "words": 6
+    },
+    {
+      "text": "New AI research papers so far today",
+      "words": 7
+    },
+    {
+      "text": "Until AI's work length doubles again",
+      "words": 6
+    },
+    {
+      "text": "Since the newest model from a top AI lab",
+      "words": 9
+    },
+    {
+      "text": "How close to the singularity? Just for fun",
+      "words": 8
+    }
+  ],
+  "leads": [
+    {
+      "text": "Every 110 days, the tasks AI can finish on its own get twice as long.",
+      "words": 15
+    },
+    {
+      "text": "From 7 minutes in May 2024 to 40 hours in September 2026.",
+      "words": 12
+    },
+    {
+      "text": "If training 2012's biggest AI took one second, training today's biggest would take 50 years.",
+      "words": 15
+    },
+    {
+      "text": "All AI chips sold since 2022 grew 2.6× in just one year.",
+      "words": 12
+    },
+    {
+      "text": "The best AI's score rises about 17 points a year.",
+      "words": 10
+    },
+    {
+      "text": "Best scores over time on 4 of the hardest tests for AI.",
+      "words": 12
+    },
+    {
+      "text": "The top five in blind votes between two AI answers.",
+      "words": 10
+    },
+    {
+      "text": "Each dot is a new AI model or research result. Bigger dot, bigger step.",
+      "words": 14
+    },
+    {
+      "text": "Trends can bend. These are not forecasts.",
+      "words": 7
+    },
+    {
+      "text": "Waiting for Metaculus to share its forecast numbers with this site.",
+      "words": 11
+    },
+    {
+      "text": "When well-known voices said human-level AI would arrive.",
+      "words": 8
+    },
+    {
+      "text": "Real advances first, biggest first.",
+      "words": 5
+    },
+    {
+      "text": "Serious forecasts, faster and slower views.",
+      "words": 6
+    },
+    {
+      "text": "Turning points in AI since 1950. Tap one to read more.",
+      "words": 11
+    }
+  ],
+  "found": []
+}
