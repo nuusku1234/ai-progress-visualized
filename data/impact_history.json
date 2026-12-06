@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-06T01:00:28.113Z",
+ "fetchedAt": "2026-12-06T08:56:24.525Z",
  "dataAsOf": "2026-12-06",
  "status": "ok",
  "note": "",
@@ -10356,7 +10356,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50760520",
     "source": "Hacker News",
     "date": "2026-12-04T13:35:38.000Z",
-    "points": 612
+    "points": 614
    },
    {
     "id": "hn-50760716",
@@ -10392,7 +10392,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50762585",
     "source": "Hacker News",
     "date": "2026-12-04T16:00:11.000Z",
-    "points": 981
+    "points": 986
    },
    {
     "id": "lab-https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
@@ -10410,7 +10410,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50764475",
     "source": "Hacker News",
     "date": "2026-12-04T18:03:19.000Z",
-    "points": 402
+    "points": 404
    },
    {
     "id": "hn-50765708",
@@ -10430,7 +10430,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50767519",
     "source": "Hacker News",
     "date": "2026-12-04T22:01:24.000Z",
-    "points": 241
+    "points": 244
    },
    {
     "id": "hn-50767641",
@@ -10450,7 +10450,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50768834",
     "source": "Hacker News",
     "date": "2026-12-05T00:32:42.000Z",
-    "points": 797
+    "points": 803
    },
    {
     "id": "hn-50769342",
@@ -10478,7 +10478,17 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773105",
     "source": "Hacker News",
     "date": "2026-12-05T13:06:08.000Z",
-    "points": 114
+    "points": 127
+   },
+   {
+    "id": "hn-50773386",
+    "kind": "hn",
+    "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+    "url": "https://kidger.site/thoughts/just-know-stuff/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50773386",
+    "source": "Hacker News",
+    "date": "2026-12-05T13:36:57.000Z",
+    "points": 102
    },
    {
     "id": "hn-50773686",
@@ -10488,7 +10498,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773686",
     "source": "Hacker News",
     "date": "2026-12-05T14:04:26.000Z",
-    "points": 153
+    "points": 156
    },
    {
     "id": "hn-50773827",
@@ -10498,7 +10508,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773827",
     "source": "Hacker News",
     "date": "2026-12-05T14:18:04.000Z",
-    "points": 102
+    "points": 115
    },
    {
     "id": "hn-50773867",
@@ -10508,7 +10518,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773867",
     "source": "Hacker News",
     "date": "2026-12-05T14:23:49.000Z",
-    "points": 109
+    "points": 139
    },
    {
     "id": "hn-50774578",
@@ -10518,7 +10528,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
     "source": "Hacker News",
     "date": "2026-12-05T15:38:36.000Z",
-    "points": 315
+    "points": 404
    },
    {
     "id": "hn-50775641",
@@ -10528,7 +10538,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
     "source": "Hacker News",
     "date": "2026-12-05T17:22:31.000Z",
-    "points": 868
+    "points": 1087
    },
    {
     "id": "hn-50777628",
@@ -10538,7 +10548,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50777628",
     "source": "Hacker News",
     "date": "2026-12-05T20:43:01.000Z",
-    "points": 254
+    "points": 347
    },
    {
     "id": "hn-50777949",
@@ -10548,7 +10558,17 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50777949",
     "source": "Hacker News",
     "date": "2026-12-05T21:20:56.000Z",
-    "points": 144
+    "points": 181
+   },
+   {
+    "id": "hn-50778976",
+    "kind": "hn",
+    "title": "I gave Claude a $100 drone and some instructions",
+    "url": "https://oleksgorpynich.com/blog/claude-drone",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50778976",
+    "source": "Hacker News",
+    "date": "2026-12-05T23:13:03.000Z",
+    "points": 177
    }
   ],
   "finals": [
@@ -28115,8 +28135,20 @@
     "firstSeen": "2026-12-05",
     "firstScore": 1
    },
+   "hn-50773105": {
+    "firstSeen": "2026-12-06",
+    "firstScore": 1
+   },
    "hn-50773686": {
     "firstSeen": "2026-12-05",
+    "firstScore": 1
+   },
+   "hn-50773827": {
+    "firstSeen": "2026-12-06",
+    "firstScore": 1
+   },
+   "hn-50773867": {
+    "firstSeen": "2026-12-06",
     "firstScore": 1
    },
    "hn-50774578": {
@@ -28135,15 +28167,11 @@
     "firstSeen": "2026-12-06",
     "firstScore": 1
    },
-   "hn-50773105": {
+   "hn-50778976": {
     "firstSeen": "2026-12-06",
     "firstScore": 1
    },
-   "hn-50773867": {
-    "firstSeen": "2026-12-06",
-    "firstScore": 1
-   },
-   "hn-50773827": {
+   "hn-50773386": {
     "firstSeen": "2026-12-06",
     "firstScore": 1
    }
