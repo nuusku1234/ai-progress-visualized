@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-05T08:13:13.254Z",
+ "fetchedAt": "2026-12-07T17:10:00.725Z",
  "dataAsOf": "2026-11-10",
  "status": "ok",
  "note": "",
@@ -5489,16 +5489,6 @@
     "model": "Llama Guard",
     "org": "Meta AI",
     "date": "2023-12-07"
-   },
-   {
-    "model": "Gemini 1.0 Pro",
-    "org": "Google DeepMind",
-    "date": "2023-12-06"
-   },
-   {
-    "model": "Gemini 1.0 Ultra",
-    "org": "Google DeepMind",
-    "date": "2023-12-06"
    }
   ]
  }
