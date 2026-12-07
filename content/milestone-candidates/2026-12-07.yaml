@@ -1,0 +1,11 @@
+note: Written by the weekly milestone bot. Read by the "Add approved milestones" workflow when this pull request is merged, then removed. Do not edit.
+created: 2026-12-07
+candidates:
+  - n: 1
+    title: Claude Fable 5.1 (Anthropic)
+    url: https://epoch.ai/data/ai-models
+    date: 2026-09-01
+    source: Anthropic, impact score
+    lab: Anthropic
+    model: Claude Fable 5.1
+    score: 5
