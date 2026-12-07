@@ -4,24 +4,13 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-07T09:54:16.819Z",
- "dataAsOf": "2026-12-06T22:53:09.000Z",
+ "fetchedAt": "2026-12-07T23:52:07.740Z",
+ "dataAsOf": "2026-12-07T18:47:02.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 61,
+  "checked": 67,
   "items": [
-   {
-    "id": "hn-50775641",
-    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
-    "source": "Hacker News",
-    "site": "anthropic.com",
-    "points": 1232,
-    "comments": 825,
-    "publishedAt": "2026-12-05T17:22:31.000Z"
-   },
    {
     "id": "hn-50783703",
     "title": "LLM UI smells and how to avoid them",
@@ -29,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50783703",
     "source": "Hacker News",
     "site": "gist.github.com",
-    "points": 954,
-    "comments": 313,
+    "points": 1087,
+    "comments": 349,
     "publishedAt": "2026-12-06T13:36:11.000Z"
    },
    {
@@ -40,20 +29,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50787332",
     "source": "Hacker News",
     "site": "newrepublic.com",
-    "points": 648,
-    "comments": 362,
+    "points": 741,
+    "comments": 413,
     "publishedAt": "2026-12-06T20:21:36.000Z"
-   },
-   {
-    "id": "hn-50774578",
-    "title": "Mistral Vibe: The coding agent for chonky codebases",
-    "url": "https://mistral.ai/products/vibe/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
-    "source": "Hacker News",
-    "site": "mistral.ai",
-    "points": 485,
-    "comments": 160,
-    "publishedAt": "2026-12-05T15:38:36.000Z"
    },
    {
     "id": "hn-50788769",
@@ -62,31 +40,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50788769",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 413,
-    "comments": 111,
+    "points": 572,
+    "comments": 162,
     "publishedAt": "2026-12-06T22:53:09.000Z"
-   },
-   {
-    "id": "hn-50777628",
-    "title": "Anthropic is not living up to its ideals",
-    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50777628",
-    "source": "Hacker News",
-    "site": "lesswrong.com",
-    "points": 402,
-    "comments": 287,
-    "publishedAt": "2026-12-05T20:43:01.000Z"
-   },
-   {
-    "id": "hn-50784182",
-    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
-    "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50784182",
-    "source": "Hacker News",
-    "site": "twitter.com",
-    "points": 348,
-    "comments": 198,
-    "publishedAt": "2026-12-06T14:46:23.000Z"
    },
    {
     "id": "hn-50787397",
@@ -95,64 +51,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50787397",
     "source": "Hacker News",
     "site": "reuters.com",
-    "points": 323,
-    "comments": 312,
+    "points": 471,
+    "comments": 487,
     "publishedAt": "2026-12-06T20:29:13.000Z"
    },
    {
-    "id": "hn-50778976",
-    "title": "I gave Claude a $100 drone and some instructions",
-    "url": "https://oleksgorpynich.com/blog/claude-drone",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50778976",
+    "id": "hn-50784182",
+    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+    "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50784182",
     "source": "Hacker News",
-    "site": "oleksgorpynich.com",
-    "points": 320,
-    "comments": 119,
-    "publishedAt": "2026-12-05T23:13:03.000Z"
+    "site": "twitter.com",
+    "points": 358,
+    "comments": 199,
+    "publishedAt": "2026-12-06T14:46:23.000Z"
    },
    {
-    "id": "hn-50777949",
-    "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-    "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50777949",
+    "id": "hn-50792109",
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50792109",
     "source": "Hacker News",
-    "site": "latinamericanpost.com",
-    "points": 203,
-    "comments": 93,
-    "publishedAt": "2026-12-05T21:20:56.000Z"
-   },
-   {
-    "id": "hn-50773686",
-    "title": "Claude refuses to share information on Dario Amodei's wife",
-    "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50773686",
-    "source": "Hacker News",
-    "site": "reddit.com",
-    "points": 162,
-    "comments": 82,
-    "publishedAt": "2026-12-05T14:04:26.000Z"
-   },
-   {
-    "id": "hn-50773867",
-    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50773867",
-    "source": "Hacker News",
-    "site": "journals.sagepub.com",
-    "points": 152,
-    "comments": 71,
-    "publishedAt": "2026-12-05T14:23:49.000Z"
-   },
-   {
-    "id": "hn-50773105",
-    "title": "OpenAI mcpfs: MCP Filesystem Tools",
-    "url": "https://github.com/openai/mcpfs",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50773105",
-    "source": "Hacker News",
-    "site": "github.com",
-    "points": 136,
-    "comments": 59,
-    "publishedAt": "2026-12-05T13:06:08.000Z"
+    "site": "vitalik.eth.limo",
+    "points": 233,
+    "comments": 96,
+    "publishedAt": "2026-12-07T07:08:03.000Z"
    },
    {
     "id": "hn-50779417",
@@ -161,42 +84,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50779417",
     "source": "Hacker News",
     "site": "ghollbeck.github.io",
-    "points": 127,
-    "comments": 85,
+    "points": 134,
+    "comments": 91,
     "publishedAt": "2026-12-06T00:06:27.000Z"
-   },
-   {
-    "id": "hn-50773827",
-    "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
-    "url": "https://rlvrbook.com/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50773827",
-    "source": "Hacker News",
-    "site": "rlvrbook.com",
-    "points": 125,
-    "comments": 14,
-    "publishedAt": "2026-12-05T14:18:04.000Z"
-   },
-   {
-    "id": "hn-50780294",
-    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-    "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50780294",
-    "source": "Hacker News",
-    "site": "hazyresearch.stanford.edu",
-    "points": 110,
-    "comments": 34,
-    "publishedAt": "2026-12-06T02:30:00.000Z"
-   },
-   {
-    "id": "hn-50773386",
-    "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-    "url": "https://kidger.site/thoughts/just-know-stuff/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50773386",
-    "source": "Hacker News",
-    "site": "kidger.site",
-    "points": 108,
-    "comments": 45,
-    "publishedAt": "2026-12-05T13:36:57.000Z"
    },
    {
     "id": "hn-50787125",
@@ -205,9 +95,53 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50787125",
     "source": "Hacker News",
     "site": "vectoral.com",
-    "points": 104,
-    "comments": 19,
+    "points": 116,
+    "comments": 21,
     "publishedAt": "2026-12-06T20:02:17.000Z"
+   },
+   {
+    "id": "hn-50796504",
+    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "url": "https://news.ycombinator.com/item?id=50796504",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50796504",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 115,
+    "comments": 97,
+    "publishedAt": "2026-12-07T15:39:06.000Z"
+   },
+   {
+    "id": "hn-50780294",
+    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+    "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50780294",
+    "source": "Hacker News",
+    "site": "hazyresearch.stanford.edu",
+    "points": 112,
+    "comments": 34,
+    "publishedAt": "2026-12-06T02:30:00.000Z"
+   },
+   {
+    "id": "hn-50798847",
+    "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+    "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50798847",
+    "source": "Hacker News",
+    "site": "thecityreporter.nyc",
+    "points": 111,
+    "comments": 72,
+    "publishedAt": "2026-12-07T18:47:02.000Z"
+   },
+   {
+    "id": "hn-50792703",
+    "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+    "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50792703",
+    "source": "Hacker News",
+    "site": "doubleai.com",
+    "points": 106,
+    "comments": 34,
+    "publishedAt": "2026-12-07T08:28:33.000Z"
    },
    {
     "id": "hn-50787683",
@@ -216,7 +150,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50787683",
     "source": "Hacker News",
     "site": "studybolt.ai",
-    "points": 102,
+    "points": 103,
     "comments": 0,
     "publishedAt": "2026-12-06T20:59:31.000Z"
    }

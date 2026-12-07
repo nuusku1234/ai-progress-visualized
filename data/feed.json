@@ -4,12 +4,30 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-07T17:10:01.541Z",
- "dataAsOf": "2026-12-06T22:53:09.000Z",
+ "fetchedAt": "2026-12-07T23:52:16.605Z",
+ "dataAsOf": "2026-12-07T18:47:02.000Z",
  "status": "ok",
  "note": "",
  "data": {
   "items": [
+   {
+    "id": "hn-50787332",
+    "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+    "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50787332",
+    "source": "Hacker News",
+    "site": "newrepublic.com",
+    "points": 741,
+    "comments": 413,
+    "publishedAt": "2026-12-06T20:21:36.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
    {
     "id": "hn-50783703",
     "title": "LLM UI smells and how to avoid them",
@@ -17,8 +35,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50783703",
     "source": "Hacker News",
     "site": "gist.github.com",
-    "points": 954,
-    "comments": 313,
+    "points": 1087,
+    "comments": 349,
     "publishedAt": "2026-12-06T13:36:11.000Z",
     "kind": "hn",
     "impact": {
@@ -44,14 +62,116 @@
     }
    },
    {
+    "id": "hn-50798847",
+    "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+    "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50798847",
+    "source": "Hacker News",
+    "site": "thecityreporter.nyc",
+    "points": 111,
+    "comments": 72,
+    "publishedAt": "2026-12-07T18:47:02.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: product or how-to (\"features\")",
+     "category": "product"
+    }
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-07T18:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-50796504",
+    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "url": "https://news.ycombinator.com/item?id=50796504",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50796504",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 115,
+    "comments": 97,
+    "publishedAt": "2026-12-07T15:39:06.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: a question, not a result",
+     "category": "opinion"
+    }
+   },
+   {
+    "id": "hn-50792703",
+    "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+    "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50792703",
+    "source": "Hacker News",
+    "site": "doubleai.com",
+    "points": 106,
+    "comments": 34,
+    "publishedAt": "2026-12-07T08:28:33.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-50792109",
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50792109",
+    "source": "Hacker News",
+    "site": "vitalik.eth.limo",
+    "points": 233,
+    "comments": 96,
+    "publishedAt": "2026-12-07T07:08:03.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/harness-adapters-for-all",
+    "title": "Harness Adapters for All, Now!",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "hn-50788769",
     "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
     "url": "https://twitter.com/game00dev/status/2129709935953076495",
     "discussionUrl": "https://news.ycombinator.com/item?id=50788769",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 413,
-    "comments": 111,
+    "points": 572,
+    "comments": 162,
     "publishedAt": "2026-12-06T22:53:09.000Z",
     "kind": "hn",
     "impact": {
@@ -68,7 +188,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50787683",
     "source": "Hacker News",
     "site": "studybolt.ai",
-    "points": 102,
+    "points": 103,
     "comments": 0,
     "publishedAt": "2026-12-06T20:59:31.000Z",
     "kind": "hn",
@@ -86,27 +206,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50787397",
     "source": "Hacker News",
     "site": "reuters.com",
-    "points": 323,
-    "comments": 312,
+    "points": 471,
+    "comments": 487,
     "publishedAt": "2026-12-06T20:29:13.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50787332",
-    "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-    "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50787332",
-    "source": "Hacker News",
-    "site": "newrepublic.com",
-    "points": 648,
-    "comments": 362,
-    "publishedAt": "2026-12-06T20:21:36.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
@@ -122,8 +224,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50787125",
     "source": "Hacker News",
     "site": "vectoral.com",
-    "points": 104,
-    "comments": 19,
+    "points": 116,
+    "comments": 21,
     "publishedAt": "2026-12-06T20:02:17.000Z",
     "kind": "hn",
     "impact": {
@@ -140,8 +242,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50784182",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 348,
-    "comments": 198,
+    "points": 358,
+    "comments": 199,
     "publishedAt": "2026-12-06T14:46:23.000Z",
     "kind": "hn",
     "impact": {
@@ -158,7 +260,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50780294",
     "source": "Hacker News",
     "site": "hazyresearch.stanford.edu",
-    "points": 110,
+    "points": 112,
     "comments": 34,
     "publishedAt": "2026-12-06T02:30:00.000Z",
     "kind": "hn",
@@ -176,8 +278,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50779417",
     "source": "Hacker News",
     "site": "ghollbeck.github.io",
-    "points": 127,
-    "comments": 85,
+    "points": 134,
+    "comments": 91,
     "publishedAt": "2026-12-06T00:06:27.000Z",
     "kind": "hn",
     "impact": {
@@ -188,168 +290,6 @@
     }
    },
    {
-    "id": "hn-50778976",
-    "title": "I gave Claude a $100 drone and some instructions",
-    "url": "https://oleksgorpynich.com/blog/claude-drone",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50778976",
-    "source": "Hacker News",
-    "site": "oleksgorpynich.com",
-    "points": 320,
-    "comments": 119,
-    "publishedAt": "2026-12-05T23:13:03.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: finance (\"$\")",
-     "category": "finance"
-    }
-   },
-   {
-    "id": "hn-50777949",
-    "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-    "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50777949",
-    "source": "Hacker News",
-    "site": "latinamericanpost.com",
-    "points": 203,
-    "comments": 93,
-    "publishedAt": "2026-12-05T21:20:56.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: business (\"bill\")",
-     "category": "business"
-    }
-   },
-   {
-    "id": "hn-50777628",
-    "title": "Anthropic is not living up to its ideals",
-    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50777628",
-    "source": "Hacker News",
-    "site": "lesswrong.com",
-    "points": 402,
-    "comments": 287,
-    "publishedAt": "2026-12-05T20:43:01.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: opinion or personal story (\"not living up\")",
-     "category": "opinion"
-    }
-   },
-   {
-    "id": "hn-50774578",
-    "title": "Mistral Vibe: The coding agent for chonky codebases",
-    "url": "https://mistral.ai/products/vibe/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
-    "source": "Hacker News",
-    "site": "mistral.ai",
-    "points": 485,
-    "comments": 160,
-    "publishedAt": "2026-12-05T15:38:36.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50773867",
-    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50773867",
-    "source": "Hacker News",
-    "site": "journals.sagepub.com",
-    "points": 152,
-    "comments": 71,
-    "publishedAt": "2026-12-05T14:23:49.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50773827",
-    "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
-    "url": "https://rlvrbook.com/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50773827",
-    "source": "Hacker News",
-    "site": "rlvrbook.com",
-    "points": 125,
-    "comments": 14,
-    "publishedAt": "2026-12-05T14:18:04.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50773686",
-    "title": "Claude refuses to share information on Dario Amodei's wife",
-    "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50773686",
-    "source": "Hacker News",
-    "site": "reddit.com",
-    "points": 162,
-    "comments": 82,
-    "publishedAt": "2026-12-05T14:04:26.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: drama or controversy (\"refuses\")",
-     "category": "drama"
-    }
-   },
-   {
-    "id": "hn-50773386",
-    "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-    "url": "https://kidger.site/thoughts/just-know-stuff/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50773386",
-    "source": "Hacker News",
-    "site": "kidger.site",
-    "points": 108,
-    "comments": 45,
-    "publishedAt": "2026-12-05T13:36:57.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: an older item posted again (2023)",
-     "category": "old"
-    }
-   },
-   {
-    "id": "hn-50773105",
-    "title": "OpenAI mcpfs: MCP Filesystem Tools",
-    "url": "https://github.com/openai/mcpfs",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50773105",
-    "source": "Hacker News",
-    "site": "github.com",
-    "points": 136,
-    "comments": 59,
-    "publishedAt": "2026-12-05T13:06:08.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
     "id": "lab-https://openai.com/index/joint-statement-recent-advances-cryptography",
     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -357,8 +297,6 @@
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-05T09:00:00.000Z",
     "kind": "lab",
-    "points": 1232,
-    "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
     "impact": {
      "score": 1,
      "real": false,
@@ -514,6 +452,51 @@
      "real": false,
      "rule": "Excluded: marketing (a link under \"/customer-stories/\")",
      "category": "marketing"
+    }
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-03T14:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: product or how-to (\"trends\")",
+     "category": "product"
+    }
+   },
+   {
+    "id": "lab-https://mistral.ai/news/keyrings-textorca-watermark/",
+    "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+    "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+    "source": "Mistral AI",
+    "site": "https://mistral.ai/news",
+    "publishedAt": "2026-12-02T10:46:44.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://mistral.ai/news/content-authenticity/",
+    "title": "Content authenticity and detection tools for generative AI transparency",
+    "url": "https://mistral.ai/news/content-authenticity/",
+    "source": "Mistral AI",
+    "site": "https://mistral.ai/news",
+    "publishedAt": "2026-12-02T10:43:32.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
     }
    }
   ]

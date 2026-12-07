@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-07T17:10:01.541Z",
+ "fetchedAt": "2026-12-07T23:52:16.605Z",
  "dataAsOf": "2026-12-07",
  "status": "ok",
  "note": "",
@@ -10396,7 +10396,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50779417",
     "source": "Hacker News",
     "date": "2026-12-06T00:06:27.000Z",
-    "points": 127
+    "points": 134
    },
    {
     "id": "hn-50780294",
@@ -10406,7 +10406,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50780294",
     "source": "Hacker News",
     "date": "2026-12-06T02:30:00.000Z",
-    "points": 110
+    "points": 112
    },
    {
     "id": "hn-50783703",
@@ -10416,7 +10416,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50783703",
     "source": "Hacker News",
     "date": "2026-12-06T13:36:11.000Z",
-    "points": 954
+    "points": 1087
    },
    {
     "id": "hn-50784182",
@@ -10426,7 +10426,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50784182",
     "source": "Hacker News",
     "date": "2026-12-06T14:46:23.000Z",
-    "points": 348
+    "points": 358
    },
    {
     "id": "hn-50787125",
@@ -10436,7 +10436,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50787125",
     "source": "Hacker News",
     "date": "2026-12-06T20:02:17.000Z",
-    "points": 104
+    "points": 116
    },
    {
     "id": "hn-50787332",
@@ -10446,7 +10446,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50787332",
     "source": "Hacker News",
     "date": "2026-12-06T20:21:36.000Z",
-    "points": 648
+    "points": 741
    },
    {
     "id": "hn-50787397",
@@ -10456,7 +10456,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50787397",
     "source": "Hacker News",
     "date": "2026-12-06T20:29:13.000Z",
-    "points": 323
+    "points": 471
    },
    {
     "id": "hn-50787683",
@@ -10466,7 +10466,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50787683",
     "source": "Hacker News",
     "date": "2026-12-06T20:59:31.000Z",
-    "points": 102
+    "points": 103
    },
    {
     "id": "hn-50788769",
@@ -10476,7 +10476,63 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50788769",
     "source": "Hacker News",
     "date": "2026-12-06T22:53:09.000Z",
-    "points": 413
+    "points": 572
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/harness-adapters-for-all",
+    "kind": "lab",
+    "title": "Harness Adapters for All, Now!",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "source": "Hugging Face",
+    "date": "2026-12-07T00:00:00.000Z"
+   },
+   {
+    "id": "hn-50792109",
+    "kind": "hn",
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50792109",
+    "source": "Hacker News",
+    "date": "2026-12-07T07:08:03.000Z",
+    "points": 233
+   },
+   {
+    "id": "hn-50792703",
+    "kind": "hn",
+    "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+    "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50792703",
+    "source": "Hacker News",
+    "date": "2026-12-07T08:28:33.000Z",
+    "points": 106
+   },
+   {
+    "id": "hn-50796504",
+    "kind": "hn",
+    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "url": "https://news.ycombinator.com/item?id=50796504",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50796504",
+    "source": "Hacker News",
+    "date": "2026-12-07T15:39:06.000Z",
+    "points": 115
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "kind": "lab",
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "source": "Google AI blog",
+    "date": "2026-12-07T18:00:00.000Z"
+   },
+   {
+    "id": "hn-50798847",
+    "kind": "hn",
+    "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+    "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50798847",
+    "source": "Hacker News",
+    "date": "2026-12-07T18:47:02.000Z",
+    "points": 111
    }
   ],
   "finals": [
@@ -28285,6 +28341,30 @@
     "firstScore": 1
    },
    "hn-50788769": {
+    "firstSeen": "2026-12-07",
+    "firstScore": 1
+   },
+   "hn-50792109": {
+    "firstSeen": "2026-12-07",
+    "firstScore": 1
+   },
+   "hn-50796504": {
+    "firstSeen": "2026-12-07",
+    "firstScore": 1
+   },
+   "hn-50798847": {
+    "firstSeen": "2026-12-07",
+    "firstScore": 1
+   },
+   "hn-50792703": {
+    "firstSeen": "2026-12-07",
+    "firstScore": 1
+   },
+   "lab-https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/": {
+    "firstSeen": "2026-12-07",
+    "firstScore": 1
+   },
+   "lab-https://huggingface.co/blog/harness-adapters-for-all": {
     "firstSeen": "2026-12-07",
     "firstScore": 1
    }

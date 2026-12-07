@@ -4,8 +4,8 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-07T09:54:17.349Z",
- "dataAsOf": "2026-12-05T09:00:00.000Z",
+ "fetchedAt": "2026-12-07T23:52:08.148Z",
+ "dataAsOf": "2026-12-07T18:00:00.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -32,7 +32,7 @@
     "name": "Google AI blog",
     "feed": "https://blog.google/technology/ai/rss/",
     "ok": true,
-    "newest": "2026-12-03T18:00:00.000Z"
+    "newest": "2026-12-07T18:00:00.000Z"
    },
    {
     "name": "Google Research",
@@ -44,10 +44,26 @@
     "name": "Hugging Face",
     "feed": "https://huggingface.co/blog/feed.xml",
     "ok": true,
-    "newest": "2026-12-04T15:30:06.000Z"
+    "newest": "2026-12-07T00:00:00.000Z"
    }
   ],
   "items": [
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-07T18:00:00.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/harness-adapters-for-all",
+    "title": "Harness Adapters for All, Now!",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-07T00:00:00.000Z"
+   },
    {
     "id": "lab-https://openai.com/index/joint-statement-recent-advances-cryptography",
     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -583,14 +599,6 @@
     "source": "Google DeepMind",
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-11-18T21:35:43.000Z"
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-    "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-    "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-11-18T19:54:56.000Z"
    },
    {
     "id": "lab-https://deepmind.google/blog/genie-4-is-now-available/",
