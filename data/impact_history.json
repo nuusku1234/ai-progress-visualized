@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-07T00:20:16.938Z",
+ "fetchedAt": "2026-12-07T09:54:25.698Z",
  "dataAsOf": "2026-12-07",
  "status": "ok",
  "note": "",
@@ -10296,7 +10296,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773105",
     "source": "Hacker News",
     "date": "2026-12-05T13:06:08.000Z",
-    "points": 135
+    "points": 136
    },
    {
     "id": "hn-50773386",
@@ -10326,7 +10326,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773827",
     "source": "Hacker News",
     "date": "2026-12-05T14:18:04.000Z",
-    "points": 123
+    "points": 125
    },
    {
     "id": "hn-50773867",
@@ -10346,7 +10346,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
     "source": "Hacker News",
     "date": "2026-12-05T15:38:36.000Z",
-    "points": 481
+    "points": 485
    },
    {
     "id": "hn-50775641",
@@ -10356,7 +10356,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
     "source": "Hacker News",
     "date": "2026-12-05T17:22:31.000Z",
-    "points": 1218
+    "points": 1232
    },
    {
     "id": "hn-50777628",
@@ -10366,7 +10366,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50777628",
     "source": "Hacker News",
     "date": "2026-12-05T20:43:01.000Z",
-    "points": 397
+    "points": 402
    },
    {
     "id": "hn-50777949",
@@ -10376,7 +10376,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50777949",
     "source": "Hacker News",
     "date": "2026-12-05T21:20:56.000Z",
-    "points": 199
+    "points": 203
    },
    {
     "id": "hn-50778976",
@@ -10386,7 +10386,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50778976",
     "source": "Hacker News",
     "date": "2026-12-05T23:13:03.000Z",
-    "points": 318
+    "points": 320
    },
    {
     "id": "hn-50779417",
@@ -10396,7 +10396,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50779417",
     "source": "Hacker News",
     "date": "2026-12-06T00:06:27.000Z",
-    "points": 126
+    "points": 127
    },
    {
     "id": "hn-50780294",
@@ -10406,7 +10406,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50780294",
     "source": "Hacker News",
     "date": "2026-12-06T02:30:00.000Z",
-    "points": 109
+    "points": 110
    },
    {
     "id": "hn-50783703",
@@ -10416,7 +10416,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50783703",
     "source": "Hacker News",
     "date": "2026-12-06T13:36:11.000Z",
-    "points": 654
+    "points": 954
    },
    {
     "id": "hn-50784182",
@@ -10426,7 +10426,17 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50784182",
     "source": "Hacker News",
     "date": "2026-12-06T14:46:23.000Z",
-    "points": 334
+    "points": 348
+   },
+   {
+    "id": "hn-50787125",
+    "kind": "hn",
+    "title": "Learnings from running an LLM honeypot network",
+    "url": "https://vectoral.com/blog/llm-honeypot-network",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50787125",
+    "source": "Hacker News",
+    "date": "2026-12-06T20:02:17.000Z",
+    "points": 104
    },
    {
     "id": "hn-50787332",
@@ -10436,7 +10446,17 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50787332",
     "source": "Hacker News",
     "date": "2026-12-06T20:21:36.000Z",
-    "points": 367
+    "points": 648
+   },
+   {
+    "id": "hn-50787397",
+    "kind": "hn",
+    "title": "NSA weighing restrictions on AI-powered cryptography work",
+    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50787397",
+    "source": "Hacker News",
+    "date": "2026-12-06T20:29:13.000Z",
+    "points": 323
    },
    {
     "id": "hn-50787683",
@@ -10446,7 +10466,17 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50787683",
     "source": "Hacker News",
     "date": "2026-12-06T20:59:31.000Z",
-    "points": 101
+    "points": 102
+   },
+   {
+    "id": "hn-50788769",
+    "kind": "hn",
+    "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+    "url": "https://twitter.com/game00dev/status/2129709935953076495",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50788769",
+    "source": "Hacker News",
+    "date": "2026-12-06T22:53:09.000Z",
+    "points": 413
    }
   ],
   "finals": [
@@ -28243,6 +28273,18 @@
     "firstScore": 1
    },
    "hn-50787683": {
+    "firstSeen": "2026-12-07",
+    "firstScore": 1
+   },
+   "hn-50788769": {
+    "firstSeen": "2026-12-07",
+    "firstScore": 1
+   },
+   "hn-50787397": {
+    "firstSeen": "2026-12-07",
+    "firstScore": 1
+   },
+   "hn-50787125": {
     "firstSeen": "2026-12-07",
     "firstScore": 1
    }

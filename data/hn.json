@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-07T00:20:08.003Z",
- "dataAsOf": "2026-12-06T20:59:31.000Z",
+ "fetchedAt": "2026-12-07T09:54:16.819Z",
+ "dataAsOf": "2026-12-06T22:53:09.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 56,
+  "checked": 61,
   "items": [
    {
     "id": "hn-50775641",
@@ -18,20 +18,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
     "source": "Hacker News",
     "site": "anthropic.com",
-    "points": 1218,
-    "comments": 816,
+    "points": 1232,
+    "comments": 825,
     "publishedAt": "2026-12-05T17:22:31.000Z"
-   },
-   {
-    "id": "hn-50768834",
-    "title": "My OpenAI Dot made a discovery without me asking",
-    "url": "https://echo.ls/dots-cwc/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50768834",
-    "source": "Hacker News",
-    "site": "echo.ls",
-    "points": 812,
-    "comments": 428,
-    "publishedAt": "2026-12-05T00:32:42.000Z"
    },
    {
     "id": "hn-50783703",
@@ -40,31 +29,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50783703",
     "source": "Hacker News",
     "site": "gist.github.com",
-    "points": 654,
-    "comments": 274,
+    "points": 954,
+    "comments": 313,
     "publishedAt": "2026-12-06T13:36:11.000Z"
-   },
-   {
-    "id": "hn-50774578",
-    "title": "Mistral Vibe: The coding agent for chonky codebases",
-    "url": "https://mistral.ai/products/vibe/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
-    "source": "Hacker News",
-    "site": "mistral.ai",
-    "points": 481,
-    "comments": 161,
-    "publishedAt": "2026-12-05T15:38:36.000Z"
-   },
-   {
-    "id": "hn-50777628",
-    "title": "Anthropic is not living up to its ideals",
-    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50777628",
-    "source": "Hacker News",
-    "site": "lesswrong.com",
-    "points": 397,
-    "comments": 282,
-    "publishedAt": "2026-12-05T20:43:01.000Z"
    },
    {
     "id": "hn-50787332",
@@ -73,9 +40,42 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50787332",
     "source": "Hacker News",
     "site": "newrepublic.com",
-    "points": 367,
-    "comments": 220,
+    "points": 648,
+    "comments": 362,
     "publishedAt": "2026-12-06T20:21:36.000Z"
+   },
+   {
+    "id": "hn-50774578",
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "url": "https://mistral.ai/products/vibe/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
+    "source": "Hacker News",
+    "site": "mistral.ai",
+    "points": 485,
+    "comments": 160,
+    "publishedAt": "2026-12-05T15:38:36.000Z"
+   },
+   {
+    "id": "hn-50788769",
+    "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+    "url": "https://twitter.com/game00dev/status/2129709935953076495",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50788769",
+    "source": "Hacker News",
+    "site": "twitter.com",
+    "points": 413,
+    "comments": 111,
+    "publishedAt": "2026-12-06T22:53:09.000Z"
+   },
+   {
+    "id": "hn-50777628",
+    "title": "Anthropic is not living up to its ideals",
+    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50777628",
+    "source": "Hacker News",
+    "site": "lesswrong.com",
+    "points": 402,
+    "comments": 287,
+    "publishedAt": "2026-12-05T20:43:01.000Z"
    },
    {
     "id": "hn-50784182",
@@ -84,9 +84,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50784182",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 334,
-    "comments": 191,
+    "points": 348,
+    "comments": 198,
     "publishedAt": "2026-12-06T14:46:23.000Z"
+   },
+   {
+    "id": "hn-50787397",
+    "title": "NSA weighing restrictions on AI-powered cryptography work",
+    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50787397",
+    "source": "Hacker News",
+    "site": "reuters.com",
+    "points": 323,
+    "comments": 312,
+    "publishedAt": "2026-12-06T20:29:13.000Z"
    },
    {
     "id": "hn-50778976",
@@ -95,20 +106,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50778976",
     "source": "Hacker News",
     "site": "oleksgorpynich.com",
-    "points": 318,
-    "comments": 120,
+    "points": 320,
+    "comments": 119,
     "publishedAt": "2026-12-05T23:13:03.000Z"
-   },
-   {
-    "id": "hn-50769342",
-    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50769342",
-    "source": "Hacker News",
-    "site": "github.com",
-    "points": 259,
-    "comments": 160,
-    "publishedAt": "2026-12-05T01:56:13.000Z"
    },
    {
     "id": "hn-50777949",
@@ -117,8 +117,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50777949",
     "source": "Hacker News",
     "site": "latinamericanpost.com",
-    "points": 199,
-    "comments": 91,
+    "points": 203,
+    "comments": 93,
     "publishedAt": "2026-12-05T21:20:56.000Z"
    },
    {
@@ -140,7 +140,7 @@
     "source": "Hacker News",
     "site": "journals.sagepub.com",
     "points": 152,
-    "comments": 69,
+    "comments": 71,
     "publishedAt": "2026-12-05T14:23:49.000Z"
    },
    {
@@ -150,7 +150,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773105",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 135,
+    "points": 136,
     "comments": 59,
     "publishedAt": "2026-12-05T13:06:08.000Z"
    },
@@ -161,8 +161,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50779417",
     "source": "Hacker News",
     "site": "ghollbeck.github.io",
-    "points": 126,
-    "comments": 83,
+    "points": 127,
+    "comments": 85,
     "publishedAt": "2026-12-06T00:06:27.000Z"
    },
    {
@@ -172,7 +172,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773827",
     "source": "Hacker News",
     "site": "rlvrbook.com",
-    "points": 123,
+    "points": 125,
     "comments": 14,
     "publishedAt": "2026-12-05T14:18:04.000Z"
    },
@@ -183,8 +183,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50780294",
     "source": "Hacker News",
     "site": "hazyresearch.stanford.edu",
-    "points": 109,
-    "comments": 35,
+    "points": 110,
+    "comments": 34,
     "publishedAt": "2026-12-06T02:30:00.000Z"
    },
    {
@@ -195,8 +195,19 @@
     "source": "Hacker News",
     "site": "kidger.site",
     "points": 108,
-    "comments": 44,
+    "comments": 45,
     "publishedAt": "2026-12-05T13:36:57.000Z"
+   },
+   {
+    "id": "hn-50787125",
+    "title": "Learnings from running an LLM honeypot network",
+    "url": "https://vectoral.com/blog/llm-honeypot-network",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50787125",
+    "source": "Hacker News",
+    "site": "vectoral.com",
+    "points": 104,
+    "comments": 19,
+    "publishedAt": "2026-12-06T20:02:17.000Z"
    },
    {
     "id": "hn-50787683",
@@ -205,7 +216,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50787683",
     "source": "Hacker News",
     "site": "studybolt.ai",
-    "points": 101,
+    "points": 102,
     "comments": 0,
     "publishedAt": "2026-12-06T20:59:31.000Z"
    }
