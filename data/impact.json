@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-06T17:57:24.218Z",
+ "fetchedAt": "2026-12-07T00:20:16.938Z",
  "dataAsOf": "2026-12-05",
  "status": "ok",
  "note": "",
@@ -2434,11 +2434,12 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=49823348",
     "org": "Inception Labs",
     "model": "Mercury 2.5",
+    "finalizedAt": "2026-12-07",
     "category": "model",
     "rule": "A new AI model in Epoch AI's or METR's records",
     "score": 2,
     "raw": 2.36,
-    "final": false,
+    "final": true,
     "parts": [
      {
       "label": "Listed in Epoch AI's notable models",
@@ -2465,11 +2466,12 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=49614720",
     "org": "OpenAI",
     "model": "ChatGPT Images 2.5",
+    "finalizedAt": "2026-12-07",
     "category": "model",
     "rule": "A new AI model in Epoch AI's or METR's records",
     "score": 3,
     "raw": 3.09,
-    "final": false,
+    "final": true,
     "parts": [
      {
       "label": "Listed in Epoch AI's notable models",
@@ -2495,11 +2497,12 @@
     "discussionUrl": null,
     "org": "OpenAI",
     "model": "GPT-Image-2.5 Flare",
+    "finalizedAt": "2026-12-07",
     "category": "model",
     "rule": "A new AI model in Epoch AI's or METR's records",
     "score": 2,
     "raw": 1.75,
-    "final": false,
+    "final": true,
     "parts": [
      {
       "label": "Listed in Epoch AI's notable models",
@@ -2517,11 +2520,12 @@
     "discussionUrl": null,
     "org": "OpenAI",
     "model": "GPT-Image-2.5 Sunburst",
+    "finalizedAt": "2026-12-07",
     "category": "model",
     "rule": "A new AI model in Epoch AI's or METR's records",
     "score": 2,
     "raw": 1.75,
-    "final": false,
+    "final": true,
     "parts": [
      {
       "label": "Listed in Epoch AI's notable models",
@@ -2538,11 +2542,12 @@
     "url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/",
     "discussionUrl": null,
     "org": "Google DeepMind",
+    "finalizedAt": "2026-12-07",
     "category": "research",
     "rule": "Research result: a science or math topic (\"genome\") from a lab",
     "score": 3,
     "raw": 3,
-    "final": false,
+    "final": true,
     "parts": [
      {
       "label": "Research result, from a lab or a paper",
@@ -3704,7 +3709,7 @@
       "points": 2
      },
      {
-      "label": "254 points on Hacker News",
+      "label": "259 points on Hacker News",
       "points": 0.24
      }
     ],
@@ -3720,18 +3725,18 @@
    "6": 1
   },
   "excluded": {
-   "other": 839,
-   "finance": 62,
-   "product": 101,
-   "business": 48,
-   "opinion": 121,
+   "other": 835,
+   "finance": 61,
+   "product": 100,
+   "business": 47,
+   "opinion": 120,
    "policy": 49,
-   "drama": 13,
+   "drama": 12,
    "marketing": 29,
    "old": 6
   },
-  "minor": 2269,
-  "showFrom": "2025-12-06",
+  "minor": 2278,
+  "showFrom": "2025-12-07",
   "inputs": {
    "missing": [],
    "notFresh": [],

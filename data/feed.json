@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-06T17:57:24.218Z",
- "dataAsOf": "2026-12-06T14:46:23.000Z",
+ "fetchedAt": "2026-12-07T00:20:16.938Z",
+ "dataAsOf": "2026-12-06T20:59:31.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -17,7 +17,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50769342",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 254,
+    "points": 259,
     "comments": 160,
     "publishedAt": "2026-12-05T01:56:13.000Z",
     "kind": "hn",
@@ -35,8 +35,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50768834",
     "source": "Hacker News",
     "site": "echo.ls",
-    "points": 809,
-    "comments": 426,
+    "points": 812,
+    "comments": 428,
     "publishedAt": "2026-12-05T00:32:42.000Z",
     "kind": "hn",
     "impact": {
@@ -44,24 +44,6 @@
      "real": false,
      "rule": "Excluded: opinion or personal story (\"my\")",
      "category": "opinion"
-    }
-   },
-   {
-    "id": "hn-50767519",
-    "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50767519",
-    "source": "Hacker News",
-    "site": "newscientist.com",
-    "points": 244,
-    "comments": 52,
-    "publishedAt": "2026-12-04T22:01:24.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 2,
-     "real": true,
-     "rule": "Research result: the title states one (\"solved\")",
-     "category": "research"
     }
    },
    {
@@ -80,14 +62,50 @@
     }
    },
    {
+    "id": "hn-50787683",
+    "title": "StudyBolt – Every AI study tool combined into one platform",
+    "url": "https://studybolt.ai/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50787683",
+    "source": "Hacker News",
+    "site": "studybolt.ai",
+    "points": 101,
+    "comments": 0,
+    "publishedAt": "2026-12-06T20:59:31.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-50787332",
+    "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+    "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50787332",
+    "source": "Hacker News",
+    "site": "newrepublic.com",
+    "points": 367,
+    "comments": 220,
+    "publishedAt": "2026-12-06T20:21:36.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "hn-50784182",
-    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
     "url": "https://twitter.com/ns123abc/status/2128911006709457268",
     "discussionUrl": "https://news.ycombinator.com/item?id=50784182",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 177,
-    "comments": 83,
+    "points": 334,
+    "comments": 191,
     "publishedAt": "2026-12-06T14:46:23.000Z",
     "kind": "hn",
     "impact": {
@@ -99,13 +117,13 @@
    },
    {
     "id": "hn-50783703",
-    "title": "LLM UI Smells and How to Avoid Them",
+    "title": "LLM UI smells and how to avoid them",
     "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
     "discussionUrl": "https://news.ycombinator.com/item?id=50783703",
     "source": "Hacker News",
     "site": "gist.github.com",
-    "points": 316,
-    "comments": 145,
+    "points": 654,
+    "comments": 274,
     "publishedAt": "2026-12-06T13:36:11.000Z",
     "kind": "hn",
     "impact": {
@@ -122,8 +140,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50780294",
     "source": "Hacker News",
     "site": "hazyresearch.stanford.edu",
-    "points": 102,
-    "comments": 34,
+    "points": 109,
+    "comments": 35,
     "publishedAt": "2026-12-06T02:30:00.000Z",
     "kind": "hn",
     "impact": {
@@ -140,8 +158,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50779417",
     "source": "Hacker News",
     "site": "ghollbeck.github.io",
-    "points": 119,
-    "comments": 77,
+    "points": 126,
+    "comments": 83,
     "publishedAt": "2026-12-06T00:06:27.000Z",
     "kind": "hn",
     "impact": {
@@ -158,8 +176,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50778976",
     "source": "Hacker News",
     "site": "oleksgorpynich.com",
-    "points": 301,
-    "comments": 110,
+    "points": 318,
+    "comments": 120,
     "publishedAt": "2026-12-05T23:13:03.000Z",
     "kind": "hn",
     "impact": {
@@ -176,8 +194,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50777949",
     "source": "Hacker News",
     "site": "latinamericanpost.com",
-    "points": 194,
-    "comments": 85,
+    "points": 199,
+    "comments": 91,
     "publishedAt": "2026-12-05T21:20:56.000Z",
     "kind": "hn",
     "impact": {
@@ -194,8 +212,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50777628",
     "source": "Hacker News",
     "site": "lesswrong.com",
-    "points": 388,
-    "comments": 267,
+    "points": 397,
+    "comments": 282,
     "publishedAt": "2026-12-05T20:43:01.000Z",
     "kind": "hn",
     "impact": {
@@ -212,8 +230,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
     "source": "Hacker News",
     "site": "mistral.ai",
-    "points": 474,
-    "comments": 160,
+    "points": 481,
+    "comments": 161,
     "publishedAt": "2026-12-05T15:38:36.000Z",
     "kind": "hn",
     "impact": {
@@ -230,8 +248,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773867",
     "source": "Hacker News",
     "site": "journals.sagepub.com",
-    "points": 148,
-    "comments": 56,
+    "points": 152,
+    "comments": 69,
     "publishedAt": "2026-12-05T14:23:49.000Z",
     "kind": "hn",
     "impact": {
@@ -248,7 +266,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773827",
     "source": "Hacker News",
     "site": "rlvrbook.com",
-    "points": 122,
+    "points": 123,
     "comments": 14,
     "publishedAt": "2026-12-05T14:18:04.000Z",
     "kind": "hn",
@@ -266,7 +284,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773686",
     "source": "Hacker News",
     "site": "reddit.com",
-    "points": 160,
+    "points": 162,
     "comments": 82,
     "publishedAt": "2026-12-05T14:04:26.000Z",
     "kind": "hn",
@@ -284,7 +302,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773386",
     "source": "Hacker News",
     "site": "kidger.site",
-    "points": 106,
+    "points": 108,
     "comments": 44,
     "publishedAt": "2026-12-05T13:36:57.000Z",
     "kind": "hn",
@@ -302,7 +320,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773105",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 133,
+    "points": 135,
     "comments": 59,
     "publishedAt": "2026-12-05T13:06:08.000Z",
     "kind": "hn",
@@ -321,67 +339,13 @@
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-05T09:00:00.000Z",
     "kind": "lab",
-    "points": 1205,
+    "points": 1218,
     "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
     "impact": {
      "score": 1,
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
-    }
-   },
-   {
-    "id": "hn-50767641",
-    "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-    "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50767641",
-    "source": "Hacker News",
-    "site": "wsj.com",
-    "points": 214,
-    "comments": 187,
-    "publishedAt": "2026-12-04T22:12:40.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: finance (\"quarterly\")",
-     "category": "finance"
-    }
-   },
-   {
-    "id": "hn-50765708",
-    "title": "C64 3D first person game written in assembly by an LLM",
-    "url": "https://github.com/needlestack/lest-c64",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50765708",
-    "source": "Hacker News",
-    "site": "github.com",
-    "points": 129,
-    "comments": 55,
-    "publishedAt": "2026-12-04T19:33:25.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50764475",
-    "title": "Claude still falls for old jailbreak exploits",
-    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50764475",
-    "source": "Hacker News",
-    "site": "spectrum.ieee.org",
-    "points": 405,
-    "comments": 242,
-    "publishedAt": "2026-12-04T18:03:19.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: drama or controversy (\"falls for\")",
-     "category": "drama"
     }
    },
    {
@@ -517,6 +481,36 @@
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://openai.com/business/customer-stories/intuit",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-03T14:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: marketing (a link under \"/customer-stories/\")",
+     "category": "marketing"
+    }
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-03T14:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: product or how-to (\"trends\")",
+     "category": "product"
     }
    }
   ]

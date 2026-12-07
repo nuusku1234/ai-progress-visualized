@@ -4,174 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-06T17:57:24.218Z",
- "dataAsOf": "2026-12-06",
+ "fetchedAt": "2026-12-07T00:20:16.938Z",
+ "dataAsOf": "2026-12-07",
  "status": "ok",
  "note": "",
  "data": {
   "news": [
-   {
-    "id": "lab-https://openai.com/index/1password",
-    "kind": "lab",
-    "title": "1Password increases engineering productivity 21% with Codex",
-    "url": "https://openai.com/index/1password",
-    "source": "OpenAI",
-    "date": "2026-09-08T00:00:00.000Z"
-   },
-   {
-    "id": "hn-49605767",
-    "kind": "hn",
-    "title": "Mistral raises €3B",
-    "url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49605767",
-    "source": "Hacker News",
-    "date": "2026-09-08T05:06:23.000Z",
-    "points": 850
-   },
-   {
-    "id": "hn-49605822",
-    "kind": "hn",
-    "title": "Multi-Agents LLM Financial Trading Framework",
-    "url": "https://github.com/TauricResearch/TradingAgents",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49605822",
-    "source": "Hacker News",
-    "date": "2026-09-08T05:20:23.000Z",
-    "points": 120
-   },
-   {
-    "id": "lab-https://openai.com/index/teen-development-research-grants",
-    "kind": "lab",
-    "title": "Funding grants for new research into AI and teen development",
-    "url": "https://openai.com/index/teen-development-research-grants",
-    "source": "OpenAI",
-    "date": "2026-09-08T09:00:00.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/index/navier-stokes-solution",
-    "kind": "lab",
-    "title": "On the Navier–Stokes Millennium Prize Problem",
-    "url": "https://openai.com/index/navier-stokes-solution",
-    "source": "OpenAI",
-    "date": "2026-09-08T10:00:00.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/index/supporting-journalism-from-classrooms-to-newsrooms",
-    "kind": "lab",
-    "title": "OpenAI expands initiatives to support journalism from classrooms to newsrooms",
-    "url": "https://openai.com/index/supporting-journalism-from-classrooms-to-newsrooms",
-    "source": "OpenAI",
-    "date": "2026-09-08T11:00:00.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/index/introducing-chatgpt-images-2-5",
-    "kind": "lab",
-    "title": "Introducing ChatGPT Images 2.5",
-    "url": "https://openai.com/index/introducing-chatgpt-images-2-5",
-    "source": "OpenAI",
-    "date": "2026-09-08T11:30:00.000Z"
-   },
-   {
-    "id": "lab-https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
-    "kind": "lab",
-    "title": "Mistral raises €3B to make sovereign, open-weight AI the technology frontier",
-    "url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
-    "source": "Mistral AI",
-    "date": "2026-09-08T12:00:22.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/index/the-work-now-within-reach",
-    "kind": "lab",
-    "title": "The Work Now Within Reach",
-    "url": "https://openai.com/index/the-work-now-within-reach",
-    "source": "OpenAI",
-    "date": "2026-09-08T13:00:00.000Z"
-   },
-   {
-    "id": "hn-49610229",
-    "kind": "hn",
-    "title": "We Must Return to the Office to Use AI in Person",
-    "url": "https://www.mcsweeneys.net/articles/why-we-must-return-to-the-office-to-use-ai-in-person",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49610229",
-    "source": "Hacker News",
-    "date": "2026-09-08T13:41:25.000Z",
-    "points": 401
-   },
-   {
-    "id": "lab-https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/",
-    "kind": "lab",
-    "title": "AlphaGenome Atlas: A predictive map of every possible DNA letter change in the human genome",
-    "url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/",
-    "source": "Google DeepMind",
-    "date": "2026-09-08T14:00:15.000Z"
-   },
-   {
-    "id": "hn-49610538",
-    "kind": "hn",
-    "title": "LibreOffice breaks download records after declaring it has no AI features",
-    "url": "https://manualdousuario.net/en/libreoffice-download-record-no-ai/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49610538",
-    "source": "Hacker News",
-    "date": "2026-09-08T14:05:57.000Z",
-    "points": 722
-   },
-   {
-    "id": "hn-49613068",
-    "kind": "hn",
-    "title": "Show HN: LLM Attention Visualization",
-    "url": "https://ishamf.dev/p/llm-attention-visualizer/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49613068",
-    "source": "Hacker News",
-    "date": "2026-09-08T16:59:41.000Z",
-    "points": 177
-   },
-   {
-    "id": "lab-https://openai.com/index/codex-quantum-computing-experiments",
-    "kind": "lab",
-    "title": "How GPT-5.6 Sol helps run quantum computing experiments",
-    "url": "https://openai.com/index/codex-quantum-computing-experiments",
-    "source": "OpenAI",
-    "date": "2026-09-08T17:00:00.000Z"
-   },
-   {
-    "id": "hn-49614720",
-    "kind": "hn",
-    "title": "ChatGPT Images 2.5",
-    "url": "https://openai.com/index/introducing-chatgpt-images-2-5/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49614720",
-    "source": "Hacker News",
-    "date": "2026-09-08T18:37:51.000Z",
-    "points": 384
-   },
-   {
-    "id": "hn-49615537",
-    "kind": "hn",
-    "title": "Muse – Meta’s personal AI agent",
-    "url": "https://ai.meta.com/muse/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49615537",
-    "source": "Hacker News",
-    "date": "2026-09-08T19:25:00.000Z",
-    "points": 666
-   },
-   {
-    "id": "hn-49615926",
-    "kind": "hn",
-    "title": "OpenAI fought dirty on career-making math problem",
-    "url": "https://techcrunch.com/2026/09/08/openai-fought-dirty-on-career-making-math-problem-says-nyu-mathematician/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49615926",
-    "source": "Hacker News",
-    "date": "2026-09-08T19:47:13.000Z",
-    "points": 166
-   },
-   {
-    "id": "hn-49616968",
-    "kind": "hn",
-    "title": "Tao: Open math problems being non-renewably mined by AI",
-    "url": "https://mathstodon.xyz/@tao/117237320796901560",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49616968",
-    "source": "Hacker News",
-    "date": "2026-09-08T21:00:52.000Z",
-    "points": 495
-   },
    {
     "id": "hn-49619227",
     "kind": "hn",
@@ -181,16 +19,6 @@
     "source": "Hacker News",
     "date": "2026-09-09T00:40:40.000Z",
     "points": 740
-   },
-   {
-    "id": "hn-49622561",
-    "kind": "hn",
-    "title": "How GPT‑5.6 Sol helps run quantum computing experiments",
-    "url": "https://openai.com/index/codex-quantum-computing-experiments/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49622561",
-    "source": "Hacker News",
-    "date": "2026-09-09T07:22:46.000Z",
-    "points": 149
    },
    {
     "id": "hn-49623754",
@@ -1897,16 +1725,6 @@
     "source": "Hacker News",
     "date": "2026-09-23T21:31:04.000Z",
     "points": 120
-   },
-   {
-    "id": "hn-49823348",
-    "kind": "hn",
-    "title": "Mercury 2.5 LLM hits 770 tokens per second",
-    "url": "https://artificialanalysis.ai/models/mercury-2-5",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49823348",
-    "source": "Hacker News",
-    "date": "2026-09-23T22:16:19.000Z",
-    "points": 151
    },
    {
     "id": "hn-49824686",
@@ -10450,7 +10268,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50768834",
     "source": "Hacker News",
     "date": "2026-12-05T00:32:42.000Z",
-    "points": 809
+    "points": 812
    },
    {
     "id": "hn-50769342",
@@ -10460,7 +10278,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50769342",
     "source": "Hacker News",
     "date": "2026-12-05T01:56:13.000Z",
-    "points": 254
+    "points": 259
    },
    {
     "id": "lab-https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -10478,7 +10296,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773105",
     "source": "Hacker News",
     "date": "2026-12-05T13:06:08.000Z",
-    "points": 133
+    "points": 135
    },
    {
     "id": "hn-50773386",
@@ -10488,7 +10306,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773386",
     "source": "Hacker News",
     "date": "2026-12-05T13:36:57.000Z",
-    "points": 106
+    "points": 108
    },
    {
     "id": "hn-50773686",
@@ -10498,7 +10316,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773686",
     "source": "Hacker News",
     "date": "2026-12-05T14:04:26.000Z",
-    "points": 160
+    "points": 162
    },
    {
     "id": "hn-50773827",
@@ -10508,7 +10326,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773827",
     "source": "Hacker News",
     "date": "2026-12-05T14:18:04.000Z",
-    "points": 122
+    "points": 123
    },
    {
     "id": "hn-50773867",
@@ -10518,7 +10336,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50773867",
     "source": "Hacker News",
     "date": "2026-12-05T14:23:49.000Z",
-    "points": 148
+    "points": 152
    },
    {
     "id": "hn-50774578",
@@ -10528,7 +10346,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
     "source": "Hacker News",
     "date": "2026-12-05T15:38:36.000Z",
-    "points": 474
+    "points": 481
    },
    {
     "id": "hn-50775641",
@@ -10538,7 +10356,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
     "source": "Hacker News",
     "date": "2026-12-05T17:22:31.000Z",
-    "points": 1205
+    "points": 1218
    },
    {
     "id": "hn-50777628",
@@ -10548,7 +10366,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50777628",
     "source": "Hacker News",
     "date": "2026-12-05T20:43:01.000Z",
-    "points": 388
+    "points": 397
    },
    {
     "id": "hn-50777949",
@@ -10558,7 +10376,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50777949",
     "source": "Hacker News",
     "date": "2026-12-05T21:20:56.000Z",
-    "points": 194
+    "points": 199
    },
    {
     "id": "hn-50778976",
@@ -10568,7 +10386,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50778976",
     "source": "Hacker News",
     "date": "2026-12-05T23:13:03.000Z",
-    "points": 301
+    "points": 318
    },
    {
     "id": "hn-50779417",
@@ -10578,7 +10396,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50779417",
     "source": "Hacker News",
     "date": "2026-12-06T00:06:27.000Z",
-    "points": 119
+    "points": 126
    },
    {
     "id": "hn-50780294",
@@ -10588,27 +10406,47 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50780294",
     "source": "Hacker News",
     "date": "2026-12-06T02:30:00.000Z",
-    "points": 102
+    "points": 109
    },
    {
     "id": "hn-50783703",
     "kind": "hn",
-    "title": "LLM UI Smells and How to Avoid Them",
+    "title": "LLM UI smells and how to avoid them",
     "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
     "discussionUrl": "https://news.ycombinator.com/item?id=50783703",
     "source": "Hacker News",
     "date": "2026-12-06T13:36:11.000Z",
-    "points": 316
+    "points": 654
    },
    {
     "id": "hn-50784182",
     "kind": "hn",
-    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
     "url": "https://twitter.com/ns123abc/status/2128911006709457268",
     "discussionUrl": "https://news.ycombinator.com/item?id=50784182",
     "source": "Hacker News",
     "date": "2026-12-06T14:46:23.000Z",
-    "points": 177
+    "points": 334
+   },
+   {
+    "id": "hn-50787332",
+    "kind": "hn",
+    "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+    "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50787332",
+    "source": "Hacker News",
+    "date": "2026-12-06T20:21:36.000Z",
+    "points": 367
+   },
+   {
+    "id": "hn-50787683",
+    "kind": "hn",
+    "title": "StudyBolt – Every AI study tool combined into one platform",
+    "url": "https://studybolt.ai/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50787683",
+    "source": "Hacker News",
+    "date": "2026-12-06T20:59:31.000Z",
+    "points": 101
    }
   ],
   "finals": [
@@ -20315,6 +20153,253 @@
     "scoredLate": true,
     "category": "old",
     "rule": "Excluded: an older item posted again (2025)"
+   },
+   {
+    "id": "model:mercury 2.5",
+    "kind": "model",
+    "date": "2026-09-08",
+    "title": "Mercury 2.5 (Inception Labs)",
+    "url": "https://epoch.ai/data/ai-models",
+    "model": "Mercury 2.5",
+    "org": "Inception Labs",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49823348",
+    "newsIds": [
+     "hn-49823348"
+    ],
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 2,
+    "raw": 2.36,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     },
+     {
+      "label": "Covered by 2 independent source types (Hacker News, Epoch AI or METR records)",
+      "points": 0.5
+     },
+     {
+      "label": "151 points on Hacker News",
+      "points": 0.11
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-07",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": false
+   },
+   {
+    "id": "model:chatgpt images 2.5",
+    "kind": "model",
+    "date": "2026-09-08",
+    "title": "Introducing ChatGPT Images 2.5",
+    "url": "https://openai.com/index/introducing-chatgpt-images-2-5",
+    "model": "ChatGPT Images 2.5",
+    "org": "OpenAI",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49614720",
+    "newsIds": [
+     "lab-https://openai.com/index/introducing-chatgpt-images-2-5",
+     "hn-49614720"
+    ],
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 3,
+    "raw": 3.09,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     },
+     {
+      "label": "Covered by 3 independent source types (official lab blog, Hacker News, Epoch AI or METR records)",
+      "points": 1
+     },
+     {
+      "label": "384 points on Hacker News",
+      "points": 0.34
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-07",
+    "firstScore": 3,
+    "day30Score": 3,
+    "scoredLate": false
+   },
+   {
+    "id": "model:gpt image 2.5 flare",
+    "kind": "model",
+    "date": "2026-09-08",
+    "title": "GPT-Image-2.5 Flare (OpenAI)",
+    "url": "https://epoch.ai/data/ai-models",
+    "model": "GPT-Image-2.5 Flare",
+    "org": "OpenAI",
+    "discussionUrl": null,
+    "newsIds": [],
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 2,
+    "raw": 1.75,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-07",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": false
+   },
+   {
+    "id": "model:gpt image 2.5 sunburst",
+    "kind": "model",
+    "date": "2026-09-08",
+    "title": "GPT-Image-2.5 Sunburst (OpenAI)",
+    "url": "https://epoch.ai/data/ai-models",
+    "model": "GPT-Image-2.5 Sunburst",
+    "org": "OpenAI",
+    "discussionUrl": null,
+    "newsIds": [],
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 2,
+    "raw": 1.75,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-07",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": false
+   },
+   {
+    "id": "lab-https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
+    "kind": "news",
+    "date": "2026-09-08",
+    "title": "Mistral raises €3B to make sovereign, open-weight AI the technology frontier",
+    "url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
+    "model": null,
+    "org": "Mistral AI",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49605767",
+    "newsIds": [
+     "hn-49605767",
+     "lab-https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/"
+    ],
+    "category": "finance",
+    "rule": "Excluded: finance (\"raises\")",
+    "score": 2,
+    "raw": 2.05,
+    "parts": [
+     {
+      "label": "Covered by 2 independent source types (official lab blog, Hacker News)",
+      "points": 0.5
+     },
+     {
+      "label": "850 points on Hacker News",
+      "points": 0.55
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-07",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": false
+   },
+   {
+    "id": "lab-https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/",
+    "kind": "news",
+    "date": "2026-09-08",
+    "title": "AlphaGenome Atlas: A predictive map of every possible DNA letter change in the human genome",
+    "url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/",
+    "model": null,
+    "org": "Google DeepMind",
+    "discussionUrl": null,
+    "newsIds": [
+     "lab-https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/"
+    ],
+    "category": "research",
+    "rule": "Research result: a science or math topic (\"genome\") from a lab",
+    "score": 3,
+    "raw": 3,
+    "parts": [
+     {
+      "label": "Research result, from a lab or a paper",
+      "points": 2
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-07",
+    "firstScore": 1,
+    "day30Score": 1,
+    "scoredLate": false
+   },
+   {
+    "id": "hn-49610538",
+    "kind": "news",
+    "date": "2026-09-08",
+    "title": "LibreOffice breaks download records after declaring it has no AI features",
+    "url": "https://manualdousuario.net/en/libreoffice-download-record-no-ai/",
+    "model": null,
+    "org": "",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49610538",
+    "newsIds": [
+     "hn-49610538"
+    ],
+    "category": "product",
+    "rule": "Excluded: product or how-to (\"features\")",
+    "score": 2,
+    "raw": 1.51,
+    "parts": [
+     {
+      "label": "722 points on Hacker News",
+      "points": 0.51
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-07",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": false
+   },
+   {
+    "id": "lab-https://openai.com/index/codex-quantum-computing-experiments",
+    "kind": "news",
+    "date": "2026-09-08",
+    "title": "How GPT-5.6 Sol helps run quantum computing experiments",
+    "url": "https://openai.com/index/codex-quantum-computing-experiments",
+    "model": null,
+    "org": "OpenAI",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49622561",
+    "newsIds": [
+     "lab-https://openai.com/index/codex-quantum-computing-experiments",
+     "hn-49622561"
+    ],
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result",
+    "score": 2,
+    "raw": 1.6,
+    "parts": [
+     {
+      "label": "Covered by 2 independent source types (official lab blog, Hacker News)",
+      "points": 0.5
+     },
+     {
+      "label": "149 points on Hacker News",
+      "points": 0.1
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-07",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": false
    }
   ],
   "finalScore1": {
@@ -23136,6 +23221,19 @@
     "Iej_DKc8o9",
     "Y00_SMCWy5",
     "w8pSEZHqRp"
+   ],
+   "2026-09-08": [
+    "-Ekz5K8dRr",
+    "-Q-zaBjBO0",
+    "0MLFiKM5Pp",
+    "135r-GPlsu",
+    "FubPTHbmlc",
+    "MYkLpF5Ii9",
+    "NXOjGxMMHE",
+    "WvZseRpnck",
+    "_vJ2OJU-Pi",
+    "erW-9j1spM",
+    "nIJc2OiKmn"
    ]
   },
   "provisional": {
@@ -23168,11 +23266,6 @@
     "firstSeen": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3
-   },
-   "model:mercury 2.5": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
    },
    "model:mimo v2.6 pro": {
     "firstSeen": "2026-12-05",
@@ -23231,105 +23324,15 @@
     "firstScore": 3,
     "day30Score": 3
    },
-   "model:chatgpt images 2.5": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 3,
-    "day30Score": 3
-   },
    "model:deepseek v4.1 flash": {
     "firstSeen": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3
    },
-   "model:gpt image 2.5 flare": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
-   },
-   "model:gpt image 2.5 sunburst": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
-   },
    "model:deepseek v4.1 flash 1017": {
     "firstSeen": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3
-   },
-   "lab-https://openai.com/index/1password": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
-   },
-   "hn-49605822": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://openai.com/index/teen-development-research-grants": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://openai.com/index/navier-stokes-solution": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://openai.com/index/supporting-journalism-from-classrooms-to-newsrooms": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://openai.com/index/the-work-now-within-reach": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49610229": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49610538": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
-   },
-   "hn-49613068": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://openai.com/index/codex-quantum-computing-experiments": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
-   },
-   "hn-49615537": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49615926": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49616968": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
    },
    "hn-49619227": {
     "firstSeen": "2026-12-05",
@@ -26673,19 +26676,23 @@
    },
    "hn-50401029": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50403153": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50406563": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50407882": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50409856": {
     "firstSeen": "2026-12-05",
@@ -28215,6 +28222,14 @@
     "firstSeen": "2026-12-06",
     "firstScore": 1
    },
+   "hn-50779417": {
+    "firstSeen": "2026-12-06",
+    "firstScore": 1
+   },
+   "hn-50780294": {
+    "firstSeen": "2026-12-06",
+    "firstScore": 1
+   },
    "hn-50783703": {
     "firstSeen": "2026-12-06",
     "firstScore": 1
@@ -28223,12 +28238,12 @@
     "firstSeen": "2026-12-06",
     "firstScore": 1
    },
-   "hn-50779417": {
-    "firstSeen": "2026-12-06",
+   "hn-50787332": {
+    "firstSeen": "2026-12-07",
     "firstScore": 1
    },
-   "hn-50780294": {
-    "firstSeen": "2026-12-06",
+   "hn-50787683": {
+    "firstSeen": "2026-12-07",
     "firstScore": 1
    }
   },
