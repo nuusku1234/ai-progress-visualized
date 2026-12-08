@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-07T17:10:00.725Z",
+ "fetchedAt": "2026-12-08T16:50:27.650Z",
  "dataAsOf": "2026-11-10",
  "status": "ok",
  "note": "",
@@ -5484,11 +5484,6 @@
     "model": "SeamlessM4T",
     "org": "Facebook,INRIA,University of California (UC) Berkeley",
     "date": "2023-12-08"
-   },
-   {
-    "model": "Llama Guard",
-    "org": "Meta AI",
-    "date": "2023-12-07"
    }
   ]
  }
