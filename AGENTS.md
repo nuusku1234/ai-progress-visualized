@@ -58,7 +58,7 @@ Any fetcher alone: `node scripts/sources/arxiv.mjs [--fixtures] [--out dir]`.
 - Hand-made lists: only entries whose source URL was opened and checked. Record `checked:` date.
 - Sources: official APIs, published CSV/JSON/RSS only. No scraping behind logins, no getting around blocks, rate limits or CORS. arXiv: at most one request per 3 seconds. Record every source in `SOURCES.md`.
 - Feed: title, source, date, link only. No article text or images.
-- No analytics, cookies, trackers, ads, third-party fonts or embeds. The visitor's browser loads only this site's own files. `localStorage` only for "new since last visit", the chart-scale choice and the news period, in try/catch.
+- No cookies, trackers, ads, third-party fonts or embeds. The one exception: Cloudflare Web Analytics (cookieless, anonymous visit counts; decision 95), whose script loads from `static.cloudflareinsights.com` and reports to `cloudflareinsights.com`. Otherwise the visitor's browser loads only this site's own files. `localStorage` only for "new since last visit", the chart-scale choice and the news period, in try/catch.
 - Play-money forecasting only. No real-money markets (not even "playful" or "hypothetical"), and no names, links or logos of betting sites anywhere. Permanent.
 - No secrets. The project uses none (Metaculus and its token were removed in version 1.3). Never add one to code, logs, data or the site.
 - A failing source keeps its last good data, gets status `stale`, and the workflow ends failed so GitHub emails the owner.

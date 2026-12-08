@@ -29,6 +29,12 @@ User-Agent for all requests: `ai-progress-visualized/1.1 (static open-source das
 | Hand-checked: famous predictions | 12 URLs in `content/predictions.yaml` | F4 predictions | Links only, own-words summaries | By hand | Link check | all opened and checked 2026-12-04 |
 | Hand-checked: expert forecasts (version 1.2) | 5 URLs in `content/experts.yaml`: ai-2027.com, leap.forecastingresearch.org, metaculus.com/questions/5121 (a plain link; nothing is fetched from Metaculus since version 1.3), aiimpacts.org (ESPAI 2024 paper PDF), 80000hours.org | F5 "What the experts expect" card | Links only, own-words sentences | By hand (owner-editable) | Link check | all opened and checked 2026-12-05; Metaculus answers scripts with HTTP 403 (Cloudflare); the question was confirmed through its API on 2026-12-05 |
 
+## Loaded by the visitor's browser (not data)
+
+| Service | Host | Used for | Terms | Notes |
+|---|---|---|---|---|
+| Cloudflare Web Analytics | `static.cloudflareinsights.com` (script), `cloudflareinsights.com` (reports) | Anonymous visit counts for the owner | Cloudflare Web Analytics, free; no cookies, no personal data | Added 2026-12-08 (decision 95). Public site token in `site/index.html`; not a secret. |
+
 ## Lab pages without a feed (link only, nothing fetched)
 
 Anthropic https://www.anthropic.com/news · Meta https://ai.meta.com/blog/ · xAI https://x.ai/news · DeepSeek https://api-docs.deepseek.com/ (news posts in the sidebar) · Qwen https://qwen.ai/research.

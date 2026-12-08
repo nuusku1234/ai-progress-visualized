@@ -26,7 +26,7 @@
 <!-- Search Console: the build adds the owner's verification tag here when config/site.yaml has one. -->
 {{VERIFY}}
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
@@ -270,16 +270,18 @@
 <footer class="site-foot">
   <div class="wrap">
     <p class="foot-first">I can't code. Everything here was made by AI.</p>
-    <p>Real public data from METR, Epoch AI, Arena, arXiv, Hacker News and AI labs. No cookies, no tracking.</p>
+    <p>Real public data from METR, Epoch AI, Arena, arXiv, Hacker News and AI labs.</p>
+    <p>No cookies, no ads. Anonymous visit counts by Cloudflare Web Analytics.</p>
     <details class="how"><summary>How we know</summary><div class="how-body">
-      <p><strong>Where the data comes from.</strong> Every number on this page is computed from a published source, named under its card: METR, Epoch AI (CC BY 4.0), Arena (CC BY 4.0), Hacker News, arXiv and official lab blogs. Data is fetched on a schedule and saved with the site; your browser only loads files from this site.</p>
+      <p><strong>Where the data comes from.</strong> Every number on this page is computed from a published source, named under its card: METR, Epoch AI (CC BY 4.0), Arena (CC BY 4.0), Hacker News, arXiv and official lab blogs. Data is fetched on a schedule and saved with the site; your browser loads files from this site, plus one small visit-counting script from Cloudflare.</p>
       <p><strong>"Updated" means checked.</strong> Each card's "Updated" time is the last time the scheduled job checked its source successfully, even when nothing was new. A card is marked Stale only when those checks fail or stop.</p>
       <p><strong>Estimates are labelled.</strong> Counters run at a rate measured from the data ("at last week's pace"). "If this pace continues" dates continue a measured trend; they are not measurements or forecasts. Forecasts are people's opinions, not facts. Impact scores come from a published formula, not a person's judgment.</p>
-      <p><strong>Privacy.</strong> No cookies, no tracking, no ads, no analytics. To mark what is new since your last visit and to remember your chart and news choices, this page stores a few values in your own browser; nothing is sent anywhere.</p>
+      <p><strong>Privacy.</strong> No cookies, no ads, no personal tracking. Cloudflare Web Analytics counts visits anonymously; it sets no cookies and keeps no personal data. To mark what is new since your last visit and to remember your chart and news choices, this page stores a few values in your own browser; those values are never sent anywhere.</p>
       <p>Thank you to arXiv for use of its open access interoperability.</p>
     </div></details>
     <details class="how about" id="about"><summary>About this page</summary><div class="how-body faq">{{FAQ}}</div></details>
   </div>
 </footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c0ec170bc6244bacb2796f412812a34a"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

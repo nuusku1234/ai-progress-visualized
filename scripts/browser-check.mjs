@@ -104,6 +104,14 @@ if (minContrast.ratio < 4.5) problems.push(`contrast ${minContrast.fg} on ${minC
 
 const channel = process.env.PW_CHANNEL === 'chromium' ? undefined : 'msedge';
 const browser = await chromium.launch({ channel });
+// Cloudflare Web Analytics (decision 95): the check never loads the real beacon, so local runs add no
+// visits to the owner's counts. Its script is answered with an empty file here; the host stays on the allowed list.
+const newContextReal = browser.newContext.bind(browser);
+browser.newContext = async (opts) => {
+  const c = await newContextReal(opts);
+  await c.route(/^https:\/\/(static\.)?cloudflareinsights\.com\//, (route) => route.fulfill({ status: 200, contentType: 'text/javascript', body: '' }));
+  return c;
+};
 const server = await serve(DIST, 4180);
 const base = 'http://localhost:4180/';
 try {
@@ -119,7 +127,8 @@ try {
     report.viewports[name] = { consoleErrors: errors, horizontalOverflowPx: overflow, hosts, requests: requests.length, transferredKB: Math.round(totalBytes / 1024), cookies: cookies.length, storageKeys };
     if (errors.length) problems.push(`${name}: console errors: ${errors.join(' | ')}`);
     if (overflow > 0) problems.push(`${name}: page is ${overflow}px wider than the screen`);
-    if (hosts.some((h) => h !== 'localhost:4180')) problems.push(`${name}: contacted other hosts: ${hosts.join(', ')}`);
+    const ALLOWED_HOSTS = ['localhost:4180', 'static.cloudflareinsights.com', 'cloudflareinsights.com'];
+    if (hosts.some((h) => !ALLOWED_HOSTS.includes(h))) problems.push(`${name}: contacted other hosts: ${hosts.join(', ')}`);
     if (cookies.length) problems.push(`${name}: cookies set`);
     if (totalBytes > 1.5 * 1024 * 1024) problems.push(`${name}: page weight ${Math.round(totalBytes / 1024)} KB > 1.5 MB`);
     if (requests.some((r) => r.failed)) problems.push(`${name}: failed requests: ${requests.filter((r) => r.failed).map((r) => r.url).join(', ')}`);

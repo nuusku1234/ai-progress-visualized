@@ -160,7 +160,7 @@ export function faq({ metr, compute }) {
   if (month) out.push({ q: 'When could AI do a month of human work?', a: `Around ${month.year}, if this pace continues (range ${monthYear(month.early)} to ${monthYear(month.late)}). Trends can bend, so this is not a forecast.` });
   const c = compute?.largest ? computeComparisons(compute, [2020])[0] : null;
   if (c) out.push({ q: 'How much more computing does training AI use now?', a: `If training ${shortModel(c.base.model)} (${c.year}) took one second, training ${shortModel(c.to.model)} would take about ${c.duration}: ${aboutTimes(c.ratio)} times more computing, from Epoch AI's data.` });
-  out.push({ q: 'Where does this data come from?', a: 'From METR, Epoch AI, Arena, arXiv, Hacker News and official AI lab blogs. It is fetched every hour or every day and saved with the site. No cookies, no tracking.' });
+  out.push({ q: 'Where does this data come from?', a: 'From METR, Epoch AI, Arena, arXiv, Hacker News and official AI lab blogs. It is fetched every hour or every day and saved with the site. No cookies, no ads; Cloudflare Web Analytics counts visits anonymously.' });
   return out;
 }
 
