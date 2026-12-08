@@ -4,106 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-07T23:52:16.605Z",
- "dataAsOf": "2026-12-07",
+ "fetchedAt": "2026-12-08T10:59:21.106Z",
+ "dataAsOf": "2026-12-08",
  "status": "ok",
  "note": "",
  "data": {
   "news": [
-   {
-    "id": "hn-49619227",
-    "kind": "hn",
-    "title": "I resigned from Anthropic today",
-    "url": "https://twitter.com/hilbertspaess/status/2097476196791709843#m",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49619227",
-    "source": "Hacker News",
-    "date": "2026-09-09T00:40:40.000Z",
-    "points": 740
-   },
-   {
-    "id": "hn-49623754",
-    "kind": "hn",
-    "title": "Claude, change the “Add to Cart” button to blue",
-    "url": "https://opusfived.dev/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49623754",
-    "source": "Hacker News",
-    "date": "2026-09-09T09:39:46.000Z",
-    "points": 1215
-   },
-   {
-    "id": "hn-49624163",
-    "kind": "hn",
-    "title": "How An AI math breakthrough ignited a controversy",
-    "url": "https://www.science.org/content/article/how-ai-math-breakthrough-ignited-controversy",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49624163",
-    "source": "Hacker News",
-    "date": "2026-09-09T10:25:41.000Z",
-    "points": 220
-   },
-   {
-    "id": "hn-49624603",
-    "kind": "hn",
-    "title": "DeepSeek launching v4.1 flash cheaper and more capable than v4 pro",
-    "url": "https://news.ycombinator.com/item?id=49624603",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49624603",
-    "source": "Hacker News",
-    "date": "2026-09-09T11:19:26.000Z",
-    "points": 420
-   },
-   {
-    "id": "lab-https://mistral.ai/news/legacy-code-modernization/",
-    "kind": "lab",
-    "title": "Modernizing complex legacy code with AI agents.",
-    "url": "https://mistral.ai/news/legacy-code-modernization/",
-    "source": "Mistral AI",
-    "date": "2026-09-09T12:00:46.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/index/ai-policy-window",
-    "kind": "lab",
-    "title": "The AI policy window is open. We need to act.",
-    "url": "https://openai.com/index/ai-policy-window",
-    "source": "OpenAI",
-    "date": "2026-09-09T13:00:00.000Z"
-   },
-   {
-    "id": "hn-49628704",
-    "kind": "hn",
-    "title": "Anthropic Is Building a Predictive Surveillance System to Monitor Activists",
-    "url": "https://prospect.org/2026/09/09/anthropic-artificial-intelligence-surveillance-system-monitor-activists/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49628704",
-    "source": "Hacker News",
-    "date": "2026-09-09T16:01:41.000Z",
-    "points": 316
-   },
-   {
-    "id": "lab-https://openai.com/index/paul-christiano-joins-openai-foundation-board",
-    "kind": "lab",
-    "title": "Paul Christiano joins OpenAI Foundation Board",
-    "url": "https://openai.com/index/paul-christiano-joins-openai-foundation-board",
-    "source": "OpenAI",
-    "date": "2026-09-09T17:00:00.000Z"
-   },
-   {
-    "id": "hn-49630026",
-    "kind": "hn",
-    "title": "Qwen 3.8 follows GPT-5.5 Pro reasoning prefills",
-    "url": "https://gist.github.com/wsxiaoys/e0286dc6bb624ff5fdf49e7f4c528ba3",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49630026",
-    "source": "Hacker News",
-    "date": "2026-09-09T17:24:28.000Z",
-    "points": 237
-   },
-   {
-    "id": "hn-49636345",
-    "kind": "hn",
-    "title": "Muse, the band, lost its social media handles to Muse, Meta's new AI agent",
-    "url": "https://www.engadget.com/2254419/muse-the-band-lost-its-social-media-handles-to-muse-meta-s-new-ai-agent/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49636345",
-    "source": "Hacker News",
-    "date": "2026-09-09T23:57:29.000Z",
-    "points": 184
-   },
    {
     "id": "lab-https://openai.com/index/introducing-gpt-live-1-in-the-api",
     "kind": "lab",
@@ -155,16 +61,6 @@
     "source": "Hacker News",
     "date": "2026-09-10T04:19:48.000Z",
     "points": 296
-   },
-   {
-    "id": "hn-49639090",
-    "kind": "hn",
-    "title": "DeepSeek v4.1 Flash",
-    "url": "https://twitter.com/deepseek_ai/status/2097930608790167907",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49639090",
-    "source": "Hacker News",
-    "date": "2026-09-10T06:11:05.000Z",
-    "points": 1016
    },
    {
     "id": "hn-49639408",
@@ -831,16 +727,6 @@
     "date": "2026-09-16T12:00:00.000Z"
    },
    {
-    "id": "hn-49725800",
-    "kind": "hn",
-    "title": "DeepSeek v4.1 Flash Is Now Our Best Hacking Model",
-    "url": "https://enclave.ai/blog/deepseek-v41-flash-is-now-our-best-hacking-model",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49725800",
-    "source": "Hacker News",
-    "date": "2026-09-16T12:19:55.000Z",
-    "points": 177
-   },
-   {
     "id": "lab-https://openai.com/index/reimagining-advertising-with-ai",
     "kind": "lab",
     "title": "Reimagining advertising with AI",
@@ -941,16 +827,6 @@
     "source": "Hacker News",
     "date": "2026-09-17T01:02:13.000Z",
     "points": 105
-   },
-   {
-    "id": "hn-49735410",
-    "kind": "hn",
-    "title": "DeepSeek-v4.1 Flash: Pushing the Limits of KV Cache Compression",
-    "url": "https://zartbot.github.io/blog/model_arch/dsv41flash_arch/en.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49735410",
-    "source": "Hacker News",
-    "date": "2026-09-17T01:39:47.000Z",
-    "points": 131
    },
    {
     "id": "hn-49736662",
@@ -10416,7 +10292,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50783703",
     "source": "Hacker News",
     "date": "2026-12-06T13:36:11.000Z",
-    "points": 1087
+    "points": 1115
    },
    {
     "id": "hn-50784182",
@@ -10426,7 +10302,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50784182",
     "source": "Hacker News",
     "date": "2026-12-06T14:46:23.000Z",
-    "points": 358
+    "points": 362
    },
    {
     "id": "hn-50787125",
@@ -10436,7 +10312,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50787125",
     "source": "Hacker News",
     "date": "2026-12-06T20:02:17.000Z",
-    "points": 116
+    "points": 117
    },
    {
     "id": "hn-50787332",
@@ -10446,7 +10322,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50787332",
     "source": "Hacker News",
     "date": "2026-12-06T20:21:36.000Z",
-    "points": 741
+    "points": 755
    },
    {
     "id": "hn-50787397",
@@ -10456,7 +10332,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50787397",
     "source": "Hacker News",
     "date": "2026-12-06T20:29:13.000Z",
-    "points": 471
+    "points": 475
    },
    {
     "id": "hn-50787683",
@@ -10466,7 +10342,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50787683",
     "source": "Hacker News",
     "date": "2026-12-06T20:59:31.000Z",
-    "points": 103
+    "points": 106
    },
    {
     "id": "hn-50788769",
@@ -10476,7 +10352,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50788769",
     "source": "Hacker News",
     "date": "2026-12-06T22:53:09.000Z",
-    "points": 572
+    "points": 591
    },
    {
     "id": "lab-https://huggingface.co/blog/harness-adapters-for-all",
@@ -10494,7 +10370,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50792109",
     "source": "Hacker News",
     "date": "2026-12-07T07:08:03.000Z",
-    "points": 233
+    "points": 248
    },
    {
     "id": "hn-50792703",
@@ -10504,7 +10380,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50792703",
     "source": "Hacker News",
     "date": "2026-12-07T08:28:33.000Z",
-    "points": 106
+    "points": 109
    },
    {
     "id": "hn-50796504",
@@ -10514,7 +10390,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50796504",
     "source": "Hacker News",
     "date": "2026-12-07T15:39:06.000Z",
-    "points": 115
+    "points": 377
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
@@ -10532,7 +10408,15 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50798847",
     "source": "Hacker News",
     "date": "2026-12-07T18:47:02.000Z",
-    "points": 111
+    "points": 117
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/ssh-post-quantum",
+    "kind": "lab",
+    "title": "Post-quantum SSH on the Hub",
+    "url": "https://huggingface.co/blog/ssh-post-quantum",
+    "source": "Hugging Face",
+    "date": "2026-12-08T00:00:00.000Z"
    }
   ],
   "finals": [
@@ -20486,6 +20370,100 @@
     "firstScore": 2,
     "day30Score": 2,
     "scoredLate": false
+   },
+   {
+    "id": "model:deepseek v4.1 flash",
+    "kind": "model",
+    "date": "2026-09-09",
+    "title": "DeepSeek V4.1 Flash (DeepSeek)",
+    "url": "https://epoch.ai/data/ai-models",
+    "model": "DeepSeek V4.1 Flash",
+    "org": "DeepSeek",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49639090",
+    "newsIds": [
+     "hn-49639090",
+     "hn-49725800",
+     "hn-49735410"
+    ],
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 3,
+    "raw": 2.84,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     },
+     {
+      "label": "Covered by 2 independent source types (Hacker News, Epoch AI or METR records)",
+      "points": 0.5
+     },
+     {
+      "label": "1016 points on Hacker News",
+      "points": 0.59
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-08",
+    "firstScore": 3,
+    "day30Score": 3,
+    "scoredLate": false
+   },
+   {
+    "id": "hn-49619227",
+    "kind": "news",
+    "date": "2026-09-09",
+    "title": "I resigned from Anthropic today",
+    "url": "https://twitter.com/hilbertspaess/status/2097476196791709843#m",
+    "model": null,
+    "org": "",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49619227",
+    "newsIds": [
+     "hn-49619227"
+    ],
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"i\")",
+    "score": 2,
+    "raw": 1.51,
+    "parts": [
+     {
+      "label": "740 points on Hacker News",
+      "points": 0.51
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-08",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": false
+   },
+   {
+    "id": "hn-49623754",
+    "kind": "news",
+    "date": "2026-09-09",
+    "title": "Claude, change the “Add to Cart” button to blue",
+    "url": "https://opusfived.dev/",
+    "model": null,
+    "org": "",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49623754",
+    "newsIds": [
+     "hn-49623754"
+    ],
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result",
+    "score": 2,
+    "raw": 1.64,
+    "parts": [
+     {
+      "label": "1215 points on Hacker News",
+      "points": 0.64
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-08",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": false
    }
   ],
   "finalScore1": {
@@ -23320,6 +23298,16 @@
     "_vJ2OJU-Pi",
     "erW-9j1spM",
     "nIJc2OiKmn"
+   ],
+   "2026-09-09": [
+    "2OtkMl76iQ",
+    "Kk2WYiVMDY",
+    "Rik5y8a8rx",
+    "Vsv6d6W4-2",
+    "dNQ2RMSnXW",
+    "leFDQUKMCq",
+    "sAhn3E1p2L",
+    "zmXNkHJex7"
    ]
   },
   "provisional": {
@@ -23410,65 +23398,10 @@
     "firstScore": 3,
     "day30Score": 3
    },
-   "model:deepseek v4.1 flash": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 3,
-    "day30Score": 3
-   },
    "model:deepseek v4.1 flash 1017": {
     "firstSeen": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3
-   },
-   "hn-49619227": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
-   },
-   "hn-49623754": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
-   },
-   "hn-49624163": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49624603": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://mistral.ai/news/legacy-code-modernization/": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://openai.com/index/ai-policy-window": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49628704": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://openai.com/index/paul-christiano-joins-openai-foundation-board": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49630026": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49636345": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
    },
    "lab-https://openai.com/index/introducing-gpt-live-1-in-the-api": {
     "firstSeen": "2026-12-05",
@@ -26782,43 +26715,53 @@
    },
    "hn-50409856": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50410107": {
     "firstSeen": "2026-12-05",
-    "firstScore": 2
+    "firstScore": 2,
+    "day30Score": 2
    },
    "hn-50411961": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50412591": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50413822": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50415628": {
     "firstSeen": "2026-12-05",
-    "firstScore": 2
+    "firstScore": 2,
+    "day30Score": 2
    },
    "hn-50416363": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50416801": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50418016": {
     "firstSeen": "2026-12-05",
-    "firstScore": 2
+    "firstScore": 2,
+    "day30Score": 2
    },
    "hn-50418975": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/ads/customers/vistaprint": {
     "firstSeen": "2026-12-05",
@@ -28344,15 +28287,11 @@
     "firstSeen": "2026-12-07",
     "firstScore": 1
    },
+   "lab-https://huggingface.co/blog/harness-adapters-for-all": {
+    "firstSeen": "2026-12-07",
+    "firstScore": 1
+   },
    "hn-50792109": {
-    "firstSeen": "2026-12-07",
-    "firstScore": 1
-   },
-   "hn-50796504": {
-    "firstSeen": "2026-12-07",
-    "firstScore": 1
-   },
-   "hn-50798847": {
     "firstSeen": "2026-12-07",
     "firstScore": 1
    },
@@ -28360,12 +28299,20 @@
     "firstSeen": "2026-12-07",
     "firstScore": 1
    },
+   "hn-50796504": {
+    "firstSeen": "2026-12-07",
+    "firstScore": 1
+   },
    "lab-https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/": {
     "firstSeen": "2026-12-07",
     "firstScore": 1
    },
-   "lab-https://huggingface.co/blog/harness-adapters-for-all": {
+   "hn-50798847": {
     "firstSeen": "2026-12-07",
+    "firstScore": 1
+   },
+   "lab-https://huggingface.co/blog/ssh-post-quantum": {
+    "firstSeen": "2026-12-08",
     "firstScore": 1
    }
   },

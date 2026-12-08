@@ -4,8 +4,8 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-07T23:52:08.148Z",
- "dataAsOf": "2026-12-07T18:00:00.000Z",
+ "fetchedAt": "2026-12-08T10:59:12.656Z",
+ "dataAsOf": "2026-12-08T00:00:00.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -44,10 +44,18 @@
     "name": "Hugging Face",
     "feed": "https://huggingface.co/blog/feed.xml",
     "ok": true,
-    "newest": "2026-12-07T00:00:00.000Z"
+    "newest": "2026-12-08T00:00:00.000Z"
    }
   ],
   "items": [
+   {
+    "id": "lab-https://huggingface.co/blog/ssh-post-quantum",
+    "title": "Post-quantum SSH on the Hub",
+    "url": "https://huggingface.co/blog/ssh-post-quantum",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-08T00:00:00.000Z"
+   },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
     "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
@@ -497,9 +505,9 @@
     "publishedAt": "2026-11-24T11:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/business/customer-stories/intentful-dots",
-    "title": "How Intentful uses dots to make more time for growth",
-    "url": "https://openai.com/business/customer-stories/intentful-dots",
+    "id": "lab-https://openai.com/business/customer-stories/ifood",
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "url": "https://openai.com/business/customer-stories/ifood",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-11-24T00:00:00.000Z"
@@ -543,14 +551,6 @@
     "source": "Google Research",
     "site": "https://research.google/blog/",
     "publishedAt": "2026-11-20T23:30:30.000Z"
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/inkling2mini",
-    "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-    "url": "https://huggingface.co/blog/inkling2mini",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-11-20T00:00:00.000Z"
    },
    {
     "id": "lab-https://huggingface.co/blog/harness-adapters-at-scale",

@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-07T23:52:16.605Z",
- "dataAsOf": "2026-12-07T18:47:02.000Z",
+ "fetchedAt": "2026-12-08T10:59:21.106Z",
+ "dataAsOf": "2026-12-08T00:00:00.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -17,8 +17,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50787332",
     "source": "Hacker News",
     "site": "newrepublic.com",
-    "points": 741,
-    "comments": 413,
+    "points": 755,
+    "comments": 423,
     "publishedAt": "2026-12-06T20:21:36.000Z",
     "kind": "hn",
     "impact": {
@@ -35,8 +35,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50783703",
     "source": "Hacker News",
     "site": "gist.github.com",
-    "points": 1087,
-    "comments": 349,
+    "points": 1115,
+    "comments": 350,
     "publishedAt": "2026-12-06T13:36:11.000Z",
     "kind": "hn",
     "impact": {
@@ -62,14 +62,29 @@
     }
    },
    {
+    "id": "lab-https://huggingface.co/blog/ssh-post-quantum",
+    "title": "Post-quantum SSH on the Hub",
+    "url": "https://huggingface.co/blog/ssh-post-quantum",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "hn-50798847",
     "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
     "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
     "discussionUrl": "https://news.ycombinator.com/item?id=50798847",
     "source": "Hacker News",
     "site": "thecityreporter.nyc",
-    "points": 111,
-    "comments": 72,
+    "points": 117,
+    "comments": 77,
     "publishedAt": "2026-12-07T18:47:02.000Z",
     "kind": "hn",
     "impact": {
@@ -101,8 +116,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50796504",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 115,
-    "comments": 97,
+    "points": 377,
+    "comments": 338,
     "publishedAt": "2026-12-07T15:39:06.000Z",
     "kind": "hn",
     "impact": {
@@ -119,8 +134,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50792703",
     "source": "Hacker News",
     "site": "doubleai.com",
-    "points": 106,
-    "comments": 34,
+    "points": 109,
+    "comments": 36,
     "publishedAt": "2026-12-07T08:28:33.000Z",
     "kind": "hn",
     "impact": {
@@ -137,8 +152,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50792109",
     "source": "Hacker News",
     "site": "vitalik.eth.limo",
-    "points": 233,
-    "comments": 96,
+    "points": 248,
+    "comments": 99,
     "publishedAt": "2026-12-07T07:08:03.000Z",
     "kind": "hn",
     "impact": {
@@ -170,8 +185,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50788769",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 572,
-    "comments": 162,
+    "points": 591,
+    "comments": 163,
     "publishedAt": "2026-12-06T22:53:09.000Z",
     "kind": "hn",
     "impact": {
@@ -188,7 +203,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50787683",
     "source": "Hacker News",
     "site": "studybolt.ai",
-    "points": 103,
+    "points": 106,
     "comments": 0,
     "publishedAt": "2026-12-06T20:59:31.000Z",
     "kind": "hn",
@@ -206,8 +221,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50787397",
     "source": "Hacker News",
     "site": "reuters.com",
-    "points": 471,
-    "comments": 487,
+    "points": 475,
+    "comments": 498,
     "publishedAt": "2026-12-06T20:29:13.000Z",
     "kind": "hn",
     "impact": {
@@ -224,7 +239,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50787125",
     "source": "Hacker News",
     "site": "vectoral.com",
-    "points": 116,
+    "points": 117,
     "comments": 21,
     "publishedAt": "2026-12-06T20:02:17.000Z",
     "kind": "hn",
@@ -242,7 +257,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50784182",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 358,
+    "points": 362,
     "comments": 199,
     "publishedAt": "2026-12-06T14:46:23.000Z",
     "kind": "hn",
@@ -251,42 +266,6 @@
      "real": false,
      "rule": "Excluded: finance (\"$\")",
      "category": "finance"
-    }
-   },
-   {
-    "id": "hn-50780294",
-    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-    "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50780294",
-    "source": "Hacker News",
-    "site": "hazyresearch.stanford.edu",
-    "points": 112,
-    "comments": 34,
-    "publishedAt": "2026-12-06T02:30:00.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50779417",
-    "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-    "url": "https://ghollbeck.github.io/claude-coke-blog/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50779417",
-    "source": "Hacker News",
-    "site": "ghollbeck.github.io",
-    "points": 134,
-    "comments": 91,
-    "publishedAt": "2026-12-06T00:06:27.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: a question, not a result",
-     "category": "opinion"
     }
    },
    {
@@ -425,21 +404,6 @@
     }
    },
    {
-    "id": "lab-https://huggingface.co/blog/allenai/molmo3",
-    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-    "url": "https://huggingface.co/blog/allenai/molmo3",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-03T15:55:32.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
     "id": "lab-https://openai.com/business/customer-stories/intuit",
     "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
     "url": "https://openai.com/business/customer-stories/intuit",
@@ -491,6 +455,36 @@
     "source": "Mistral AI",
     "site": "https://mistral.ai/news",
     "publishedAt": "2026-12-02T10:43:32.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://mistral.ai/news/glm-5-4/",
+    "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+    "url": "https://mistral.ai/news/glm-5-4/",
+    "source": "Mistral AI",
+    "site": "https://mistral.ai/news",
+    "publishedAt": "2026-12-02T05:19:19.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: product or how-to (\"now available\")",
+     "category": "product"
+    }
+   },
+   {
+    "id": "lab-https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "source": "Google DeepMind",
+    "site": "https://deepmind.google/blog/",
+    "publishedAt": "2026-12-01T17:01:46.000Z",
     "kind": "lab",
     "impact": {
      "score": 1,

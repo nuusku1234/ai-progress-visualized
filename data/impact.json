@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-07T23:52:16.605Z",
+ "fetchedAt": "2026-12-08T10:59:21.106Z",
  "dataAsOf": "2026-12-05",
  "status": "ok",
  "note": "",
@@ -2565,11 +2565,12 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=49639090",
     "org": "DeepSeek",
     "model": "DeepSeek V4.1 Flash",
+    "finalizedAt": "2026-12-08",
     "category": "model",
     "rule": "A new AI model in Epoch AI's or METR's records",
     "score": 3,
     "raw": 2.84,
-    "final": false,
+    "final": true,
     "parts": [
      {
       "label": "Listed in Epoch AI's notable models",
@@ -3725,18 +3726,18 @@
    "6": 1
   },
   "excluded": {
-   "other": 842,
+   "other": 837,
    "finance": 61,
    "product": 101,
    "business": 47,
    "opinion": 121,
-   "policy": 49,
-   "drama": 12,
+   "policy": 47,
+   "drama": 11,
    "marketing": 29,
    "old": 6
   },
-  "minor": 2278,
-  "showFrom": "2025-12-07",
+  "minor": 2283,
+  "showFrom": "2025-12-08",
   "inputs": {
    "missing": [],
    "notFresh": [],
