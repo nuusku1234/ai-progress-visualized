@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-09T07:43:54.166Z",
- "dataAsOf": "2026-12-08T19:57:30.000Z",
+ "fetchedAt": "2026-12-09T23:30:05.943Z",
+ "dataAsOf": "2026-12-09T18:24:12.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 67,
+  "checked": 62,
   "items": [
    {
     "id": "hn-50809071",
@@ -18,31 +18,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50809071",
     "source": "Hacker News",
     "site": "lesswrong.com",
-    "points": 828,
-    "comments": 558,
+    "points": 1077,
+    "comments": 665,
     "publishedAt": "2026-12-08T14:48:53.000Z"
    },
    {
-    "id": "hn-50812001",
-    "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-    "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50812001",
-    "source": "Hacker News",
-    "site": "ibtimes.co.uk",
-    "points": 561,
-    "comments": 296,
-    "publishedAt": "2026-12-08T18:09:27.000Z"
-   },
-   {
-    "id": "hn-50796504",
-    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-    "url": "https://news.ycombinator.com/item?id=50796504",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50796504",
+    "id": "hn-50822944",
+    "title": "Why are we taking AI executives seriously?",
+    "url": "https://news.ycombinator.com/item?id=50822944",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50822944",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 484,
-    "comments": 434,
-    "publishedAt": "2026-12-07T15:39:06.000Z"
+    "points": 702,
+    "comments": 669,
+    "publishedAt": "2026-12-09T14:23:33.000Z"
    },
    {
     "id": "hn-50810899",
@@ -51,9 +40,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50810899",
     "source": "Hacker News",
     "site": "openrouter.ai",
-    "points": 428,
-    "comments": 148,
+    "points": 608,
+    "comments": 195,
     "publishedAt": "2026-12-08T17:00:16.000Z"
+   },
+   {
+    "id": "hn-50812001",
+    "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+    "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50812001",
+    "source": "Hacker News",
+    "site": "ibtimes.co.uk",
+    "points": 587,
+    "comments": 343,
+    "publishedAt": "2026-12-08T18:09:27.000Z"
    },
    {
     "id": "hn-50806994",
@@ -62,8 +62,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50806994",
     "source": "Hacker News",
     "site": "blog.klabbet.com",
-    "points": 337,
-    "comments": 322,
+    "points": 494,
+    "comments": 418,
     "publishedAt": "2026-12-08T11:43:29.000Z"
    },
    {
@@ -73,9 +73,53 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50813672",
     "source": "Hacker News",
     "site": "web.eecs.umich.edu",
-    "points": 315,
-    "comments": 118,
+    "points": 492,
+    "comments": 193,
     "publishedAt": "2026-12-08T19:57:30.000Z"
+   },
+   {
+    "id": "hn-50812260",
+    "title": "I am curious about the anti-AI motivations",
+    "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50812260",
+    "source": "Hacker News",
+    "site": "twitter.com",
+    "points": 485,
+    "comments": 1240,
+    "publishedAt": "2026-12-08T18:25:27.000Z"
+   },
+   {
+    "id": "hn-50823377",
+    "title": "Theta – A foundation model trained on neural network weights directly",
+    "url": "https://weightspacelabs.ai/theta/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50823377",
+    "source": "Hacker News",
+    "site": "weightspacelabs.ai",
+    "points": 453,
+    "comments": 155,
+    "publishedAt": "2026-12-09T14:59:58.000Z"
+   },
+   {
+    "id": "hn-50826435",
+    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50826435",
+    "source": "Hacker News",
+    "site": "aisi.gov.uk",
+    "points": 255,
+    "comments": 89,
+    "publishedAt": "2026-12-09T18:24:12.000Z"
+   },
+   {
+    "id": "hn-50825328",
+    "title": "Anthropic tries to block Claude from being used to crack security systems",
+    "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50825328",
+    "source": "Hacker News",
+    "site": "bbc.com",
+    "points": 199,
+    "comments": 191,
+    "publishedAt": "2026-12-09T17:06:21.000Z"
    },
    {
     "id": "hn-50805459",
@@ -84,7 +128,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50805459",
     "source": "Hacker News",
     "site": "carol-lyh.github.io",
-    "points": 164,
+    "points": 174,
     "comments": 27,
     "publishedAt": "2026-12-08T07:54:20.000Z"
    },
@@ -95,42 +139,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50809692",
     "source": "Hacker News",
     "site": "independent.co.uk",
-    "points": 149,
-    "comments": 103,
+    "points": 158,
+    "comments": 107,
     "publishedAt": "2026-12-08T15:34:23.000Z"
    },
    {
-    "id": "hn-50798847",
-    "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-    "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50798847",
+    "id": "hn-50823054",
+    "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+    "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50823054",
     "source": "Hacker News",
-    "site": "thecityreporter.nyc",
-    "points": 118,
-    "comments": 80,
-    "publishedAt": "2026-12-07T18:47:02.000Z"
+    "site": "reuters.com",
+    "points": 114,
+    "comments": 167,
+    "publishedAt": "2026-12-09T14:33:33.000Z"
    },
    {
-    "id": "hn-50792703",
-    "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-    "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50792703",
+    "id": "hn-50816789",
+    "title": "AI made me quit my developer career",
+    "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50816789",
     "source": "Hacker News",
-    "site": "doubleai.com",
-    "points": 111,
-    "comments": 39,
-    "publishedAt": "2026-12-07T08:28:33.000Z"
-   },
-   {
-    "id": "hn-50812260",
-    "title": "I am curious about the anti-AI motivations",
-    "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50812260",
-    "source": "Hacker News",
-    "site": "twitter.com",
-    "points": 106,
-    "comments": 218,
-    "publishedAt": "2026-12-08T18:25:27.000Z"
+    "site": "isellsoap.net",
+    "points": 109,
+    "comments": 124,
+    "publishedAt": "2026-12-09T00:33:18.000Z"
    }
   ]
  }

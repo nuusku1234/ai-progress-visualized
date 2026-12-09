@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0 (Epoch AI)",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-09T07:44:03.255Z",
+ "fetchedAt": "2026-12-09T23:30:16.106Z",
  "dataAsOf": "2026-11-20",
  "status": "ok",
  "note": "",
@@ -21,9 +21,9 @@
      "daysAgo": 22
     },
     "latestPost": {
-     "title": "Scaling a coordinated response to critical vulnerabilities",
-     "url": "https://openai.com/index/vulnerability-response-with-ai",
-     "publishedAt": "2026-12-08T18:00:00.000Z"
+     "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+     "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+     "publishedAt": "2026-12-09T18:00:00.000Z"
     }
    },
    {
