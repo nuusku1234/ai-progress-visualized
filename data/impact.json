@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-09T07:44:03.255Z",
+ "fetchedAt": "2026-12-09T19:03:41.672Z",
  "dataAsOf": "2026-12-05",
  "status": "ok",
  "note": "",
@@ -2926,6 +2926,28 @@
     "day30Score": 1
    },
    {
+    "id": "model:beam 1.0",
+    "date": "2026-10-05",
+    "title": "Beam 1.0 (Reflection)",
+    "url": "https://epoch.ai/data/ai-models",
+    "discussionUrl": null,
+    "org": "Reflection",
+    "model": "Beam 1.0",
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 2,
+    "raw": 1.75,
+    "final": false,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     }
+    ],
+    "firstScore": 2,
+    "day30Score": 2
+   },
+   {
     "id": "model:mistral large 4",
     "date": "2026-10-06",
     "title": "Mistral Large 4 (Mistral AI)",
@@ -3721,7 +3743,7 @@
    }
   ],
   "counts": {
-   "2": 68,
+   "2": 69,
    "3": 48,
    "4": 15,
    "5": 8,

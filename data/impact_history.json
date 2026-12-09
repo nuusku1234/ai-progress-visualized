@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-09T07:44:03.255Z",
+ "fetchedAt": "2026-12-09T19:03:41.672Z",
  "dataAsOf": "2026-12-09",
  "status": "ok",
  "note": "",
@@ -23373,6 +23373,11 @@
    ]
   },
   "provisional": {
+   "model:beam 1.0": {
+    "firstSeen": "2026-12-09",
+    "firstScore": 2,
+    "day30Score": 2
+   },
    "model:grok 4.7": {
     "firstSeen": "2026-12-05",
     "firstScore": 3,
@@ -28336,16 +28341,16 @@
     "firstSeen": "2026-12-08",
     "firstScore": 1
    },
-   "lab-https://huggingface.co/blog/allenai/specter3": {
-    "firstSeen": "2026-12-08",
+   "hn-50812260": {
+    "firstSeen": "2026-12-09",
     "firstScore": 1
    },
    "hn-50813672": {
     "firstSeen": "2026-12-09",
     "firstScore": 1
    },
-   "hn-50812260": {
-    "firstSeen": "2026-12-09",
+   "lab-https://huggingface.co/blog/allenai/specter3": {
+    "firstSeen": "2026-12-08",
     "firstScore": 1
    },
    "lab-https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/": {

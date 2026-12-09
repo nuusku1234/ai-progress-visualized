@@ -4,7 +4,7 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-09T07:44:03.255Z",
+ "fetchedAt": "2026-12-09T19:03:41.672Z",
  "dataAsOf": "2026-12-08T22:34:04.000Z",
  "status": "ok",
  "note": "",
@@ -9373,6 +9373,16 @@
     "score": 2,
     "category": "policy",
     "event": "B6FyRTcO"
+   },
+   {
+    "title": "Beam 1.0 (Reflection)",
+    "url": "https://epoch.ai/data/ai-models",
+    "source": "Epoch AI records",
+    "kind": "records",
+    "at": "2026-10-05",
+    "score": 2,
+    "category": "model",
+    "event": "WQ3z_bu_"
    },
    {
     "title": "Run Qwen 3.8 Flash Next (125B) on consumer hardware (RTX 4090) at 100T/s",
