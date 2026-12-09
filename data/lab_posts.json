@@ -4,8 +4,8 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-08T22:27:54.285Z",
- "dataAsOf": "2026-12-08T20:06:21.000Z",
+ "fetchedAt": "2026-12-09T07:43:54.565Z",
+ "dataAsOf": "2026-12-08T22:34:04.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -38,7 +38,7 @@
     "name": "Google Research",
     "feed": "https://research.google/blog/rss/",
     "ok": true,
-    "newest": "2026-12-04T16:05:12.000Z"
+    "newest": "2026-12-08T22:34:04.000Z"
    },
    {
     "name": "Hugging Face",
@@ -48,6 +48,14 @@
    }
   ],
   "items": [
+   {
+    "id": "lab-https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+    "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+    "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+    "source": "Google Research",
+    "site": "https://research.google/blog/",
+    "publishedAt": "2026-12-08T22:34:04.000Z"
+   },
    {
     "id": "lab-https://huggingface.co/blog/allenai/specter3",
     "title": "SPECTER3: Embeddings for scientific search and patent retrieval",

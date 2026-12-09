@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-08T22:28:02.360Z",
+ "fetchedAt": "2026-12-09T07:44:03.255Z",
  "dataAsOf": "2026-12-05",
  "status": "ok",
  "note": "",
@@ -2595,11 +2595,12 @@
     "url": "https://openai.com/index/using-codex-chatgpt-to-search-for-new-antimicrobials",
     "discussionUrl": null,
     "org": "OpenAI",
+    "finalizedAt": "2026-12-09",
     "category": "research",
     "rule": "Research result: a science or math topic (\"molecules\") from a lab",
     "score": 3,
     "raw": 3,
-    "final": false,
+    "final": true,
     "parts": [
      {
       "label": "Research result, from a lab or a paper",
@@ -2616,11 +2617,12 @@
     "url": "https://www.johndcook.com/blog/2026/09/09/formal-method-revolution/",
     "discussionUrl": "https://news.ycombinator.com/item?id=49650326",
     "org": "",
+    "finalizedAt": "2026-12-09",
     "category": "research",
     "rule": "Research result: the title states one (\"formal proof\")",
     "score": 2,
     "raw": 2.4,
-    "final": false,
+    "final": true,
     "parts": [
      {
       "label": "Research result",
@@ -3349,7 +3351,7 @@
      }
     ],
     "firstScore": 5,
-    "day30Score": null
+    "day30Score": 5
    },
    {
     "id": "model:claude mythos 5.2",
@@ -3371,7 +3373,7 @@
      }
     ],
     "firstScore": 2,
-    "day30Score": null
+    "day30Score": 2
    },
    {
     "id": "model:gemini 4 carbon",
@@ -3726,18 +3728,18 @@
    "6": 1
   },
   "excluded": {
-   "other": 847,
-   "finance": 62,
-   "product": 101,
-   "business": 47,
-   "opinion": 122,
-   "policy": 47,
-   "drama": 11,
+   "other": 840,
+   "finance": 61,
+   "product": 96,
+   "business": 46,
+   "opinion": 123,
+   "policy": 46,
+   "drama": 10,
    "marketing": 30,
    "old": 6
   },
-  "minor": 2283,
-  "showFrom": "2025-12-08",
+  "minor": 2294,
+  "showFrom": "2025-12-09",
   "inputs": {
    "missing": [],
    "notFresh": [],

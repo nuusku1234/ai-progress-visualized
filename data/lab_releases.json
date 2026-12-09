@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0 (Epoch AI)",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-08T22:28:02.360Z",
+ "fetchedAt": "2026-12-09T07:44:03.255Z",
  "dataAsOf": "2026-11-20",
  "status": "ok",
  "note": "",
@@ -18,7 +18,7 @@
      "date": "2026-11-17",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 21
+     "daysAgo": 22
     },
     "latestPost": {
      "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -34,7 +34,7 @@
      "date": "2026-11-09",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 29
+     "daysAgo": 30
     },
     "latestPost": null
    },
@@ -46,7 +46,7 @@
      "date": "2026-11-18",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 20
+     "daysAgo": 21
     },
     "latestPost": {
      "title": "Nano Banana 3 brings precise creative control to your images",
@@ -62,7 +62,7 @@
      "date": "2026-11-09",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 29
+     "daysAgo": 30
     },
     "latestPost": null
    },
@@ -74,7 +74,7 @@
      "date": "2026-10-14",
      "datedBy": "Epoch AI notable models",
      "datedByUrl": "https://epoch.ai/data/ai-models",
-     "daysAgo": 55
+     "daysAgo": 56
     },
     "latestPost": null
    },
@@ -86,7 +86,7 @@
      "date": "2026-10-17",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 52
+     "daysAgo": 53
     },
     "latestPost": null
    },
@@ -98,7 +98,7 @@
      "date": "2026-11-16",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 22
+     "daysAgo": 23
     },
     "latestPost": null
    },
@@ -110,7 +110,7 @@
      "date": "2026-10-29",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 40
+     "daysAgo": 41
     },
     "latestPost": {
      "title": "Introducing Mistral Crash Dynamics.",
