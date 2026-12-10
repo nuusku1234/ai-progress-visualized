@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-09T23:30:05.943Z",
- "dataAsOf": "2026-12-09T18:24:12.000Z",
+ "fetchedAt": "2026-12-10T14:33:44.362Z",
+ "dataAsOf": "2026-12-10T12:50:21.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 62,
+  "checked": 73,
   "items": [
    {
     "id": "hn-50809071",
@@ -18,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50809071",
     "source": "Hacker News",
     "site": "lesswrong.com",
-    "points": 1077,
-    "comments": 665,
+    "points": 1097,
+    "comments": 673,
     "publishedAt": "2026-12-08T14:48:53.000Z"
    },
    {
@@ -29,8 +29,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50822944",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 702,
-    "comments": 669,
+    "points": 818,
+    "comments": 753,
     "publishedAt": "2026-12-09T14:23:33.000Z"
    },
    {
@@ -40,8 +40,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50810899",
     "source": "Hacker News",
     "site": "openrouter.ai",
-    "points": 608,
-    "comments": 195,
+    "points": 624,
+    "comments": 198,
     "publishedAt": "2026-12-08T17:00:16.000Z"
    },
    {
@@ -51,42 +51,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50812001",
     "source": "Hacker News",
     "site": "ibtimes.co.uk",
-    "points": 587,
-    "comments": 343,
+    "points": 591,
+    "comments": 350,
     "publishedAt": "2026-12-08T18:09:27.000Z"
-   },
-   {
-    "id": "hn-50806994",
-    "title": "Local LLM development is here?",
-    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50806994",
-    "source": "Hacker News",
-    "site": "blog.klabbet.com",
-    "points": 494,
-    "comments": 418,
-    "publishedAt": "2026-12-08T11:43:29.000Z"
-   },
-   {
-    "id": "hn-50813672",
-    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50813672",
-    "source": "Hacker News",
-    "site": "web.eecs.umich.edu",
-    "points": 492,
-    "comments": 193,
-    "publishedAt": "2026-12-08T19:57:30.000Z"
-   },
-   {
-    "id": "hn-50812260",
-    "title": "I am curious about the anti-AI motivations",
-    "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50812260",
-    "source": "Hacker News",
-    "site": "twitter.com",
-    "points": 485,
-    "comments": 1240,
-    "publishedAt": "2026-12-08T18:25:27.000Z"
    },
    {
     "id": "hn-50823377",
@@ -95,9 +62,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50823377",
     "source": "Hacker News",
     "site": "weightspacelabs.ai",
-    "points": 453,
-    "comments": 155,
+    "points": 574,
+    "comments": 185,
     "publishedAt": "2026-12-09T14:59:58.000Z"
+   },
+   {
+    "id": "hn-50812260",
+    "title": "I am curious about the anti-AI motivations",
+    "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50812260",
+    "source": "Hacker News",
+    "site": "twitter.com",
+    "points": 512,
+    "comments": 1323,
+    "publishedAt": "2026-12-08T18:25:27.000Z"
+   },
+   {
+    "id": "hn-50813672",
+    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50813672",
+    "source": "Hacker News",
+    "site": "web.eecs.umich.edu",
+    "points": 502,
+    "comments": 207,
+    "publishedAt": "2026-12-08T19:57:30.000Z"
    },
    {
     "id": "hn-50826435",
@@ -106,9 +95,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50826435",
     "source": "Hacker News",
     "site": "aisi.gov.uk",
-    "points": 255,
-    "comments": 89,
+    "points": 435,
+    "comments": 146,
     "publishedAt": "2026-12-09T18:24:12.000Z"
+   },
+   {
+    "id": "hn-50833479",
+    "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50833479",
+    "source": "Hacker News",
+    "site": "sarajacobs.house.gov",
+    "points": 389,
+    "comments": 284,
+    "publishedAt": "2026-12-10T04:24:35.000Z"
+   },
+   {
+    "id": "hn-50828791",
+    "title": "How much water and electricity does AI use?",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50828791",
+    "source": "Hacker News",
+    "site": "openai.com",
+    "points": 249,
+    "comments": 265,
+    "publishedAt": "2026-12-09T21:02:22.000Z"
    },
    {
     "id": "hn-50825328",
@@ -117,20 +128,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50825328",
     "source": "Hacker News",
     "site": "bbc.com",
-    "points": 199,
-    "comments": 191,
+    "points": 232,
+    "comments": 199,
     "publishedAt": "2026-12-09T17:06:21.000Z"
-   },
-   {
-    "id": "hn-50805459",
-    "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-    "url": "https://carol-lyh.github.io/Jeveration/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50805459",
-    "source": "Hacker News",
-    "site": "carol-lyh.github.io",
-    "points": 174,
-    "comments": 27,
-    "publishedAt": "2026-12-08T07:54:20.000Z"
    },
    {
     "id": "hn-50809692",
@@ -139,9 +139,42 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50809692",
     "source": "Hacker News",
     "site": "independent.co.uk",
-    "points": 158,
-    "comments": 107,
+    "points": 159,
+    "comments": 108,
     "publishedAt": "2026-12-08T15:34:23.000Z"
+   },
+   {
+    "id": "hn-50829443",
+    "title": "Anthropic announces Explore, a Claude artifacts app store",
+    "url": "https://claude.com/resources/articles/explore-artifacts",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50829443",
+    "source": "Hacker News",
+    "site": "claude.com",
+    "points": 151,
+    "comments": 103,
+    "publishedAt": "2026-12-09T21:50:25.000Z"
+   },
+   {
+    "id": "hn-50837516",
+    "title": "Qwen-SVG",
+    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50837516",
+    "source": "Hacker News",
+    "site": "github.com",
+    "points": 148,
+    "comments": 34,
+    "publishedAt": "2026-12-10T12:50:21.000Z"
+   },
+   {
+    "id": "hn-50831621",
+    "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
+    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50831621",
+    "source": "Hacker News",
+    "site": "techcrunch.com",
+    "points": 146,
+    "comments": 66,
+    "publishedAt": "2026-12-10T00:38:34.000Z"
    },
    {
     "id": "hn-50823054",
@@ -150,8 +183,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50823054",
     "source": "Hacker News",
     "site": "reuters.com",
-    "points": 114,
-    "comments": 167,
+    "points": 117,
+    "comments": 173,
     "publishedAt": "2026-12-09T14:33:33.000Z"
    },
    {
@@ -161,8 +194,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50816789",
     "source": "Hacker News",
     "site": "isellsoap.net",
-    "points": 109,
-    "comments": 124,
+    "points": 117,
+    "comments": 138,
     "publishedAt": "2026-12-09T00:33:18.000Z"
    }
   ]

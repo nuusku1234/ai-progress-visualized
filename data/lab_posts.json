@@ -4,8 +4,8 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-09T23:30:07.379Z",
- "dataAsOf": "2026-12-09T22:30:00.000Z",
+ "fetchedAt": "2026-12-10T14:33:45.189Z",
+ "dataAsOf": "2026-12-10T14:00:00.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -14,13 +14,13 @@
     "name": "OpenAI",
     "feed": "https://openai.com/news/rss.xml",
     "ok": true,
-    "newest": "2026-12-09T18:00:00.000Z"
+    "newest": "2026-12-10T14:00:00.000Z"
    },
    {
     "name": "Google DeepMind",
     "feed": "https://deepmind.google/blog/rss.xml",
     "ok": true,
-    "newest": "2026-12-08T14:20:38.000Z"
+    "newest": "2026-12-10T13:59:25.000Z"
    },
    {
     "name": "Mistral AI",
@@ -44,10 +44,42 @@
     "name": "Hugging Face",
     "feed": "https://huggingface.co/blog/feed.xml",
     "ok": true,
-    "newest": "2026-12-09T19:14:53.000Z"
+    "newest": "2026-12-10T09:18:08.000Z"
    }
   ],
   "items": [
+   {
+    "id": "lab-https://openai.com/index/honoring-human-rights-defenders",
+    "title": "Honoring human rights defenders",
+    "url": "https://openai.com/index/honoring-human-rights-defenders",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-10T14:00:00.000Z"
+   },
+   {
+    "id": "lab-https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "source": "Google DeepMind",
+    "site": "https://deepmind.google/blog/",
+    "publishedAt": "2026-12-10T13:59:25.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/qvac/transcribepsy2",
+    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-10T09:18:08.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/evaleval-eu-ai-office",
+    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+    "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-10T00:00:00.000Z"
+   },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
     "title": "Try your Google AI Ultra plan in eligible coding agents",
@@ -313,14 +345,6 @@
     "publishedAt": "2026-12-03T08:00:00.000Z"
    },
    {
-    "id": "lab-https://huggingface.co/blog/qvac/visionpsy2-blog",
-    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-03T05:01:31.000Z"
-   },
-   {
     "id": "lab-https://openai.com/index/the-demand-for-frontier-intelligence",
     "title": "The demand for frontier intelligence",
     "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
@@ -433,14 +457,6 @@
     "publishedAt": "2026-12-01T16:58:29.000Z"
    },
    {
-    "id": "lab-https://openai.com/index/openai-aws-reinvent-2026",
-    "title": "OpenAI and AWS expand partnership at re:Invent",
-    "url": "https://openai.com/index/openai-aws-reinvent-2026",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-01T16:30:00.000Z"
-   },
-   {
     "id": "lab-https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
     "title": "Voxtral Transcribe 3: Under the hood.",
     "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
@@ -551,14 +567,6 @@
     "source": "Google Research",
     "site": "https://research.google/blog/",
     "publishedAt": "2026-11-25T17:10:27.000Z"
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-    "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-    "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-11-25T00:00:00.000Z"
    },
    {
     "id": "lab-https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
@@ -743,22 +751,6 @@
     "source": "Google DeepMind",
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-11-10T16:03:47.000Z"
-   },
-   {
-    "id": "lab-https://deepmind.google/blog/introducing-alphaproof-code/",
-    "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-    "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-    "source": "Google DeepMind",
-    "site": "https://deepmind.google/blog/",
-    "publishedAt": "2026-11-10T12:02:28.000Z"
-   },
-   {
-    "id": "lab-https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-    "title": "Opening the datasets behind our AI weather models",
-    "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-    "source": "Google DeepMind",
-    "site": "https://deepmind.google/blog/",
-    "publishedAt": "2026-11-10T11:13:04.000Z"
    }
   ]
  }

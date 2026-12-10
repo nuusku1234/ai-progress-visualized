@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-09T23:30:16.106Z",
+ "fetchedAt": "2026-12-10T14:33:53.568Z",
  "dataAsOf": "2026-12-05",
  "status": "ok",
  "note": "",
@@ -3430,7 +3430,7 @@
      }
     ],
     "firstScore": 4,
-    "day30Score": null
+    "day30Score": 4
    },
    {
     "id": "lab-https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
@@ -3451,7 +3451,7 @@
      }
     ],
     "firstScore": 1,
-    "day30Score": null
+    "day30Score": 3
    },
    {
     "id": "hn-50447074",
@@ -3476,7 +3476,7 @@
      }
     ],
     "firstScore": 1,
-    "day30Score": null
+    "day30Score": 3
    },
    {
     "id": "lab-https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
@@ -3750,18 +3750,18 @@
    "6": 1
   },
   "excluded": {
-   "other": 849,
-   "finance": 61,
-   "product": 96,
-   "business": 48,
+   "product": 97,
+   "business": 49,
    "opinion": 126,
-   "policy": 46,
+   "finance": 59,
+   "other": 843,
+   "policy": 47,
    "drama": 10,
    "marketing": 30,
    "old": 6
   },
-  "minor": 2294,
-  "showFrom": "2025-12-09",
+  "minor": 2292,
+  "showFrom": "2025-12-10",
   "inputs": {
    "missing": [],
    "notFresh": [],

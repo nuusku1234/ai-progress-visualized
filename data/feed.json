@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-09T23:30:16.106Z",
- "dataAsOf": "2026-12-09T22:30:00.000Z",
+ "fetchedAt": "2026-12-10T14:33:53.568Z",
+ "dataAsOf": "2026-12-10T14:00:00.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -17,8 +17,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50822944",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 702,
-    "comments": 669,
+    "points": 818,
+    "comments": 753,
     "publishedAt": "2026-12-09T14:23:33.000Z",
     "kind": "hn",
     "impact": {
@@ -29,14 +29,31 @@
     }
    },
    {
+    "id": "lab-https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "title": "How much water and electricity does AI use?",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-09T09:00:00.000Z",
+    "kind": "lab",
+    "points": 249,
+    "discussionUrl": "https://news.ycombinator.com/item?id=50828791",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: a question, not a result",
+     "category": "opinion"
+    }
+   },
+   {
     "id": "hn-50809071",
     "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
     "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
     "discussionUrl": "https://news.ycombinator.com/item?id=50809071",
     "source": "Hacker News",
     "site": "lesswrong.com",
-    "points": 1077,
-    "comments": 665,
+    "points": 1097,
+    "comments": 673,
     "publishedAt": "2026-12-08T14:48:53.000Z",
     "kind": "hn",
     "impact": {
@@ -62,6 +79,120 @@
     }
    },
    {
+    "id": "lab-https://openai.com/index/honoring-human-rights-defenders",
+    "title": "Honoring human rights defenders",
+    "url": "https://openai.com/index/honoring-human-rights-defenders",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-10T14:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "source": "Google DeepMind",
+    "site": "https://deepmind.google/blog/",
+    "publishedAt": "2026-12-10T13:59:25.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-50837516",
+    "title": "Qwen-SVG",
+    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50837516",
+    "source": "Hacker News",
+    "site": "github.com",
+    "points": 148,
+    "comments": 34,
+    "publishedAt": "2026-12-10T12:50:21.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/qvac/transcribepsy2",
+    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-10T09:18:08.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-50833479",
+    "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50833479",
+    "source": "Hacker News",
+    "site": "sarajacobs.house.gov",
+    "points": 389,
+    "comments": 284,
+    "publishedAt": "2026-12-10T04:24:35.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: business (\"bill\")",
+     "category": "business"
+    }
+   },
+   {
+    "id": "hn-50831621",
+    "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
+    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50831621",
+    "source": "Hacker News",
+    "site": "techcrunch.com",
+    "points": 146,
+    "comments": 66,
+    "publishedAt": "2026-12-10T00:38:34.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/evaleval-eu-ai-office",
+    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+    "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: policy, law or government (\"eu\")",
+     "category": "policy"
+    }
+   },
+   {
     "id": "lab-https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
     "title": "Try your Google AI Ultra plan in eligible coding agents",
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
@@ -74,6 +205,24 @@
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
+    }
+   },
+   {
+    "id": "hn-50829443",
+    "title": "Anthropic announces Explore, a Claude artifacts app store",
+    "url": "https://claude.com/resources/articles/explore-artifacts",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50829443",
+    "source": "Hacker News",
+    "site": "claude.com",
+    "points": 151,
+    "comments": 103,
+    "publishedAt": "2026-12-09T21:50:25.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: product or how-to (\"app\")",
+     "category": "product"
     }
    },
    {
@@ -98,8 +247,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50826435",
     "source": "Hacker News",
     "site": "aisi.gov.uk",
-    "points": 255,
-    "comments": 89,
+    "points": 435,
+    "comments": 146,
     "publishedAt": "2026-12-09T18:24:12.000Z",
     "kind": "hn",
     "impact": {
@@ -131,8 +280,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50825328",
     "source": "Hacker News",
     "site": "bbc.com",
-    "points": 199,
-    "comments": 191,
+    "points": 232,
+    "comments": 199,
     "publishedAt": "2026-12-09T17:06:21.000Z",
     "kind": "hn",
     "impact": {
@@ -194,8 +343,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50823377",
     "source": "Hacker News",
     "site": "weightspacelabs.ai",
-    "points": 453,
-    "comments": 155,
+    "points": 574,
+    "comments": 185,
     "publishedAt": "2026-12-09T14:59:58.000Z",
     "kind": "hn",
     "impact": {
@@ -212,8 +361,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50823054",
     "source": "Hacker News",
     "site": "reuters.com",
-    "points": 114,
-    "comments": 167,
+    "points": 117,
+    "comments": 173,
     "publishedAt": "2026-12-09T14:33:33.000Z",
     "kind": "hn",
     "impact": {
@@ -224,29 +373,14 @@
     }
    },
    {
-    "id": "lab-https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-    "title": "How much water and electricity does AI use?",
-    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-09T09:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: a question, not a result",
-     "category": "opinion"
-    }
-   },
-   {
     "id": "hn-50816789",
     "title": "AI made me quit my developer career",
     "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
     "discussionUrl": "https://news.ycombinator.com/item?id=50816789",
     "source": "Hacker News",
     "site": "isellsoap.net",
-    "points": 109,
-    "comments": 124,
+    "points": 117,
+    "comments": 138,
     "publishedAt": "2026-12-09T00:33:18.000Z",
     "kind": "hn",
     "impact": {
@@ -254,21 +388,6 @@
      "real": false,
      "rule": "Excluded: opinion or personal story (\"my\")",
      "category": "opinion"
-    }
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/recall-eval",
-    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-    "url": "https://huggingface.co/blog/recall-eval",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-09T00:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
     }
    },
    {
@@ -287,29 +406,14 @@
     }
    },
    {
-    "id": "lab-https://huggingface.co/blog/allenai/specter3",
-    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-    "url": "https://huggingface.co/blog/allenai/specter3",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-08T20:06:21.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
     "id": "hn-50813672",
     "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
     "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
     "discussionUrl": "https://news.ycombinator.com/item?id=50813672",
     "source": "Hacker News",
     "site": "web.eecs.umich.edu",
-    "points": 492,
-    "comments": 193,
+    "points": 502,
+    "comments": 207,
     "publishedAt": "2026-12-08T19:57:30.000Z",
     "kind": "hn",
     "impact": {
@@ -326,8 +430,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50812260",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 485,
-    "comments": 1240,
+    "points": 512,
+    "comments": 1323,
     "publishedAt": "2026-12-08T18:25:27.000Z",
     "kind": "hn",
     "impact": {
@@ -344,8 +448,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50812001",
     "source": "Hacker News",
     "site": "ibtimes.co.uk",
-    "points": 587,
-    "comments": 343,
+    "points": 591,
+    "comments": 350,
     "publishedAt": "2026-12-08T18:09:27.000Z",
     "kind": "hn",
     "impact": {
@@ -356,29 +460,14 @@
     }
    },
    {
-    "id": "lab-https://openai.com/index/vulnerability-response-with-ai",
-    "title": "Scaling a coordinated response to critical vulnerabilities",
-    "url": "https://openai.com/index/vulnerability-response-with-ai",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-08T18:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
     "id": "hn-50810899",
     "title": "State of AI, 2026",
     "url": "https://openrouter.ai/state-of-ai/2026",
     "discussionUrl": "https://news.ycombinator.com/item?id=50810899",
     "source": "Hacker News",
     "site": "openrouter.ai",
-    "points": 608,
-    "comments": 195,
+    "points": 624,
+    "comments": 198,
     "publishedAt": "2026-12-08T17:00:16.000Z",
     "kind": "hn",
     "impact": {
@@ -410,90 +499,6 @@
     "source": "Google AI blog",
     "site": "https://blog.google/technology/ai/",
     "publishedAt": "2026-12-08T17:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50809692",
-    "title": "Anthropic makes first payment in record £1.1B settlement",
-    "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50809692",
-    "source": "Hacker News",
-    "site": "independent.co.uk",
-    "points": 158,
-    "comments": 107,
-    "publishedAt": "2026-12-08T15:34:23.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-    "title": "Nano Banana 3 brings precise creative control to your images",
-    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-    "source": "Google DeepMind",
-    "site": "https://deepmind.google/blog/",
-    "publishedAt": "2026-12-08T14:20:38.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50806994",
-    "title": "Local LLM development is here?",
-    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50806994",
-    "source": "Hacker News",
-    "site": "blog.klabbet.com",
-    "points": 494,
-    "comments": 418,
-    "publishedAt": "2026-12-08T11:43:29.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: a question, not a result",
-     "category": "opinion"
-    }
-   },
-   {
-    "id": "hn-50805459",
-    "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-    "url": "https://carol-lyh.github.io/Jeveration/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50805459",
-    "source": "Hacker News",
-    "site": "carol-lyh.github.io",
-    "points": 174,
-    "comments": 27,
-    "publishedAt": "2026-12-08T07:54:20.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-    "title": "Commitment tuning: Training reasoning models without annotated rationales",
-    "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-    "source": "Google Research",
-    "site": "https://research.google/blog/",
-    "publishedAt": "2026-12-04T16:05:00.000Z",
     "kind": "lab",
     "impact": {
      "score": 1,
