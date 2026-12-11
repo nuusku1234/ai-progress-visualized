@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0 (Epoch AI)",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-10T14:33:53.568Z",
+ "fetchedAt": "2026-12-11T07:39:39.543Z",
  "dataAsOf": "2026-11-20",
  "status": "ok",
  "note": "",
@@ -18,12 +18,12 @@
      "date": "2026-11-17",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 23
+     "daysAgo": 24
     },
     "latestPost": {
-     "title": "Honoring human rights defenders",
-     "url": "https://openai.com/index/honoring-human-rights-defenders",
-     "publishedAt": "2026-12-10T14:00:00.000Z"
+     "title": "Investing in San Francisco",
+     "url": "https://openai.com/index/investing-in-san-francisco-housing",
+     "publishedAt": "2026-12-10T15:00:00.000Z"
     }
    },
    {
@@ -34,7 +34,7 @@
      "date": "2026-11-09",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 31
+     "daysAgo": 32
     },
     "latestPost": null
    },
@@ -46,12 +46,12 @@
      "date": "2026-11-18",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 22
+     "daysAgo": 23
     },
     "latestPost": {
-     "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-     "publishedAt": "2026-12-10T13:59:25.000Z"
+     "title": "Accurate, robust transcription for real-world audio",
+     "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+     "publishedAt": "2026-12-10T17:06:40.000Z"
     }
    },
    {
@@ -62,7 +62,7 @@
      "date": "2026-11-09",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 31
+     "daysAgo": 32
     },
     "latestPost": null
    },
@@ -74,7 +74,7 @@
      "date": "2026-10-14",
      "datedBy": "Epoch AI notable models",
      "datedByUrl": "https://epoch.ai/data/ai-models",
-     "daysAgo": 57
+     "daysAgo": 58
     },
     "latestPost": null
    },
@@ -86,7 +86,7 @@
      "date": "2026-10-17",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 54
+     "daysAgo": 55
     },
     "latestPost": null
    },
@@ -98,7 +98,7 @@
      "date": "2026-11-16",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 24
+     "daysAgo": 25
     },
     "latestPost": null
    },
@@ -110,7 +110,7 @@
      "date": "2026-10-29",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 42
+     "daysAgo": 43
     },
     "latestPost": {
      "title": "Introducing Mistral Crash Dynamics.",

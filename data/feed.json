@@ -4,40 +4,56 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-10T20:57:55.784Z",
- "dataAsOf": "2026-12-10T14:00:00.000Z",
+ "fetchedAt": "2026-12-11T07:39:39.543Z",
+ "dataAsOf": "2026-12-11T05:00:21.000Z",
  "status": "ok",
  "note": "",
  "data": {
   "items": [
    {
-    "id": "hn-50822944",
-    "title": "Why are we taking AI executives seriously?",
-    "url": "https://news.ycombinator.com/item?id=50822944",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50822944",
+    "id": "lab-https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "title": "Reconstructing molecular structures with AI",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-10T08:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 3,
+     "real": true,
+     "rule": "Research result: a science or math topic (\"molecular\") from a lab",
+     "category": "research"
+    }
+   },
+   {
+    "id": "hn-50837516",
+    "title": "Qwen-SVG",
+    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50837516",
     "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 818,
-    "comments": 753,
-    "publishedAt": "2026-12-09T14:23:33.000Z",
+    "site": "github.com",
+    "points": 712,
+    "comments": 102,
+    "publishedAt": "2026-12-10T12:50:21.000Z",
     "kind": "hn",
     "impact": {
      "score": 2,
      "real": false,
-     "rule": "Excluded: opinion or personal story (\"why\")",
-     "category": "opinion"
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
     }
    },
    {
-    "id": "lab-https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "id": "hn-50828791",
     "title": "How much water and electricity does AI use?",
-    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-09T09:00:00.000Z",
-    "kind": "lab",
-    "points": 249,
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
     "discussionUrl": "https://news.ycombinator.com/item?id=50828791",
+    "source": "Hacker News",
+    "site": "openai.com",
+    "points": 259,
+    "comments": 279,
+    "publishedAt": "2026-12-09T21:02:22.000Z",
+    "kind": "hn",
     "impact": {
      "score": 2,
      "real": false,
@@ -46,21 +62,21 @@
     }
    },
    {
-    "id": "hn-50809071",
-    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50809071",
+    "id": "hn-50822944",
+    "title": "Why are we taking AI executives seriously?",
+    "url": "https://news.ycombinator.com/item?id=50822944",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50822944",
     "source": "Hacker News",
-    "site": "lesswrong.com",
-    "points": 1097,
-    "comments": 673,
-    "publishedAt": "2026-12-08T14:48:53.000Z",
+    "site": "news.ycombinator.com",
+    "points": 843,
+    "comments": 781,
+    "publishedAt": "2026-12-09T14:23:33.000Z",
     "kind": "hn",
     "impact": {
      "score": 2,
      "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
+     "rule": "Excluded: opinion or personal story (\"why\")",
+     "category": "opinion"
     }
    },
    {
@@ -73,6 +89,288 @@
     "kind": "lab",
     "impact": {
      "score": 2,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-50848787",
+    "title": "Is your son an open source AI hacker?",
+    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50848787",
+    "source": "Hacker News",
+    "site": "trustmebrocertificateauthority.com",
+    "points": 234,
+    "comments": 40,
+    "publishedAt": "2026-12-11T05:00:21.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: a question, not a result",
+     "category": "opinion"
+    }
+   },
+   {
+    "id": "hn-50847856",
+    "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50847856",
+    "source": "Hacker News",
+    "site": "twitter.com",
+    "points": 472,
+    "comments": 237,
+    "publishedAt": "2026-12-11T02:39:54.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: a question, not a result",
+     "category": "opinion"
+    }
+   },
+   {
+    "id": "hn-50847550",
+    "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+    "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50847550",
+    "source": "Hacker News",
+    "site": "twitter.com",
+    "points": 108,
+    "comments": 81,
+    "publishedAt": "2026-12-11T01:58:35.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-50846892",
+    "title": "Artex: AI autonomous penetration testing system",
+    "url": "https://github.com/BaaRai/ARTEX",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50846892",
+    "source": "Hacker News",
+    "site": "github.com",
+    "points": 110,
+    "comments": 37,
+    "publishedAt": "2026-12-11T00:31:36.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "title": "The Open Data Behind Nemotron Models",
+    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-10T19:15:09.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-50842707",
+    "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+    "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50842707",
+    "source": "Hacker News",
+    "site": "maccus.fr",
+    "points": 340,
+    "comments": 200,
+    "publishedAt": "2026-12-10T19:11:45.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: finance (\"valuation\")",
+     "category": "finance"
+    }
+   },
+   {
+    "id": "hn-50842509",
+    "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+    "url": "https://twitter.com/superalesha/status/2130956967006908910",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50842509",
+    "source": "Hacker News",
+    "site": "twitter.com",
+    "points": 200,
+    "comments": 185,
+    "publishedAt": "2026-12-10T18:59:11.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: policy, law or government (\"bans\")",
+     "category": "policy"
+    }
+   },
+   {
+    "id": "hn-50841671",
+    "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+    "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50841671",
+    "source": "Hacker News",
+    "site": "youtube.com",
+    "points": 122,
+    "comments": 87,
+    "publishedAt": "2026-12-10T18:03:56.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: opinion or personal story (\"i\")",
+     "category": "opinion"
+    }
+   },
+   {
+    "id": "hn-50841026",
+    "title": "Gemini Transcribe 1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50841026",
+    "source": "Hacker News",
+    "site": "blog.google",
+    "points": 494,
+    "comments": 262,
+    "publishedAt": "2026-12-10T17:17:34.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "title": "Accurate, robust transcription for real-world audio",
+    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "source": "Google DeepMind",
+    "site": "https://deepmind.google/blog/",
+    "publishedAt": "2026-12-10T17:06:40.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+    "title": "Search Live adds new visual responses for your voice conversations.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-10T17:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-10T17:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "title": "New updates to SynthID Detector",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-10T17:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-50840177",
+    "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+    "url": "https://news.ycombinator.com/item?id=50840177",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50840177",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 137,
+    "comments": 137,
+    "publishedAt": "2026-12-10T16:14:23.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: business (\"startups\")",
+     "category": "business"
+    }
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+    "title": "Our work with the Farm Bureau to support U.S. farmers",
+    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-10T16:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-10T15:05:52.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://openai.com/index/investing-in-san-francisco-housing",
+    "title": "Investing in San Francisco",
+    "url": "https://openai.com/index/investing-in-san-francisco-housing",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-10T15:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
@@ -109,16 +407,13 @@
     }
    },
    {
-    "id": "hn-50837516",
-    "title": "Qwen-SVG",
-    "url": "https://github.com/QwenLM/Qwen-SVG",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50837516",
-    "source": "Hacker News",
-    "site": "github.com",
-    "points": 148,
-    "comments": 34,
-    "publishedAt": "2026-12-10T12:50:21.000Z",
-    "kind": "hn",
+    "id": "lab-https://openai.com/policies/au-privacy-information",
+    "title": "Additional privacy information for Australian users",
+    "url": "https://openai.com/policies/au-privacy-information",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "kind": "lab",
     "impact": {
      "score": 1,
      "real": false,
@@ -142,14 +437,32 @@
     }
    },
    {
+    "id": "hn-50835309",
+    "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+    "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50835309",
+    "source": "Hacker News",
+    "site": "ollyconn.com",
+    "points": 198,
+    "comments": 89,
+    "publishedAt": "2026-12-10T08:34:00.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: finance (\"$\")",
+     "category": "finance"
+    }
+   },
+   {
     "id": "hn-50833479",
     "title": "A bill to provide for federal oversight of frontier AI [pdf]",
     "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
     "discussionUrl": "https://news.ycombinator.com/item?id=50833479",
     "source": "Hacker News",
     "site": "sarajacobs.house.gov",
-    "points": 389,
-    "comments": 284,
+    "points": 435,
+    "comments": 340,
     "publishedAt": "2026-12-10T04:24:35.000Z",
     "kind": "hn",
     "impact": {
@@ -166,8 +479,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50831621",
     "source": "Hacker News",
     "site": "techcrunch.com",
-    "points": 146,
-    "comments": 66,
+    "points": 161,
+    "comments": 88,
     "publishedAt": "2026-12-10T00:38:34.000Z",
     "kind": "hn",
     "impact": {
@@ -178,327 +491,12 @@
     }
    },
    {
-    "id": "lab-https://huggingface.co/blog/evaleval-eu-ai-office",
-    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-    "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+    "id": "lab-https://huggingface.co/blog/phonon-15-languages",
+    "title": "Phonon TTS now speaks 15 languages",
+    "url": "https://huggingface.co/blog/phonon-15-languages",
     "source": "Hugging Face",
     "site": "https://huggingface.co/blog",
     "publishedAt": "2026-12-10T00:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: policy, law or government (\"eu\")",
-     "category": "policy"
-    }
-   },
-   {
-    "id": "lab-https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-    "title": "Try your Google AI Ultra plan in eligible coding agents",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-12-09T22:30:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50829443",
-    "title": "Anthropic announces Explore, a Claude artifacts app store",
-    "url": "https://claude.com/resources/articles/explore-artifacts",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50829443",
-    "source": "Hacker News",
-    "site": "claude.com",
-    "points": 151,
-    "comments": 103,
-    "publishedAt": "2026-12-09T21:50:25.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: product or how-to (\"app\")",
-     "category": "product"
-    }
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-    "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-09T19:14:53.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50826435",
-    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50826435",
-    "source": "Hacker News",
-    "site": "aisi.gov.uk",
-    "points": 435,
-    "comments": 146,
-    "publishedAt": "2026-12-09T18:24:12.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://openai.com/index/violence-interventions-in-chatgpt",
-    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-09T18:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: business (\"partner\")",
-     "category": "business"
-    }
-   },
-   {
-    "id": "hn-50825328",
-    "title": "Anthropic tries to block Claude from being used to crack security systems",
-    "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50825328",
-    "source": "Hacker News",
-    "site": "bbc.com",
-    "points": 232,
-    "comments": 199,
-    "publishedAt": "2026-12-09T17:06:21.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-    "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-09T17:04:49.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-    "title": "We’re co-designing an AI research assistant for policymakers.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-12-09T17:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://openai.com/index/mazda-openai-automotive-design-astra",
-    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-09T16:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50823377",
-    "title": "Theta – A foundation model trained on neural network weights directly",
-    "url": "https://weightspacelabs.ai/theta/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50823377",
-    "source": "Hacker News",
-    "site": "weightspacelabs.ai",
-    "points": 574,
-    "comments": 185,
-    "publishedAt": "2026-12-09T14:59:58.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50823054",
-    "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
-    "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50823054",
-    "source": "Hacker News",
-    "site": "reuters.com",
-    "points": 117,
-    "comments": 173,
-    "publishedAt": "2026-12-09T14:33:33.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: business (\"ceo\")",
-     "category": "business"
-    }
-   },
-   {
-    "id": "hn-50816789",
-    "title": "AI made me quit my developer career",
-    "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50816789",
-    "source": "Hacker News",
-    "site": "isellsoap.net",
-    "points": 117,
-    "comments": 138,
-    "publishedAt": "2026-12-09T00:33:18.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: opinion or personal story (\"my\")",
-     "category": "opinion"
-    }
-   },
-   {
-    "id": "lab-https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
-    "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
-    "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
-    "source": "Google Research",
-    "site": "https://research.google/blog/",
-    "publishedAt": "2026-12-08T22:34:04.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50813672",
-    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50813672",
-    "source": "Hacker News",
-    "site": "web.eecs.umich.edu",
-    "points": 502,
-    "comments": 207,
-    "publishedAt": "2026-12-08T19:57:30.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50812260",
-    "title": "I am curious about the anti-AI motivations",
-    "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50812260",
-    "source": "Hacker News",
-    "site": "twitter.com",
-    "points": 512,
-    "comments": 1323,
-    "publishedAt": "2026-12-08T18:25:27.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: opinion or personal story (\"i\")",
-     "category": "opinion"
-    }
-   },
-   {
-    "id": "hn-50812001",
-    "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-    "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50812001",
-    "source": "Hacker News",
-    "site": "ibtimes.co.uk",
-    "points": 591,
-    "comments": 350,
-    "publishedAt": "2026-12-08T18:09:27.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: finance (\"$\")",
-     "category": "finance"
-    }
-   },
-   {
-    "id": "hn-50810899",
-    "title": "State of AI, 2026",
-    "url": "https://openrouter.ai/state-of-ai/2026",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50810899",
-    "source": "Hacker News",
-    "site": "openrouter.ai",
-    "points": 624,
-    "comments": 198,
-    "publishedAt": "2026-12-08T17:00:16.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-12-08T17:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-12-08T17:00:00.000Z",
     "kind": "lab",
     "impact": {
      "score": 1,

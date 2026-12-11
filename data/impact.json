@@ -4,8 +4,8 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-10T14:33:53.568Z",
- "dataAsOf": "2026-12-05",
+ "fetchedAt": "2026-12-11T07:39:39.543Z",
+ "dataAsOf": "2026-12-10",
  "status": "ok",
  "note": "",
  "data": {
@@ -3497,7 +3497,7 @@
      }
     ],
     "firstScore": 1,
-    "day30Score": null
+    "day30Score": 3
    },
    {
     "id": "hn-50486748",
@@ -3740,28 +3740,49 @@
     ],
     "firstScore": 1,
     "day30Score": null
+   },
+   {
+    "id": "lab-https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "date": "2026-12-10",
+    "title": "Reconstructing molecular structures with AI",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "discussionUrl": null,
+    "org": "OpenAI",
+    "category": "research",
+    "rule": "Research result: a science or math topic (\"molecular\") from a lab",
+    "score": 3,
+    "raw": 3,
+    "final": false,
+    "parts": [
+     {
+      "label": "Research result, from a lab or a paper",
+      "points": 2
+     }
+    ],
+    "firstScore": 3,
+    "day30Score": null
    }
   ],
   "counts": {
    "2": 69,
-   "3": 48,
+   "3": 49,
    "4": 15,
    "5": 8,
    "6": 1
   },
   "excluded": {
-   "product": 97,
-   "business": 49,
-   "opinion": 126,
-   "finance": 59,
-   "other": 843,
-   "policy": 47,
+   "business": 50,
+   "opinion": 129,
+   "finance": 61,
+   "other": 854,
+   "product": 95,
+   "policy": 48,
    "drama": 10,
    "marketing": 30,
-   "old": 6
+   "old": 5
   },
   "minor": 2292,
-  "showFrom": "2025-12-10",
+  "showFrom": "2025-12-11",
   "inputs": {
    "missing": [],
    "notFresh": [],

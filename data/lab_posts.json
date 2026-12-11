@@ -4,8 +4,8 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-10T14:33:45.189Z",
- "dataAsOf": "2026-12-10T14:00:00.000Z",
+ "fetchedAt": "2026-12-11T07:39:31.616Z",
+ "dataAsOf": "2026-12-10T19:15:09.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -14,13 +14,13 @@
     "name": "OpenAI",
     "feed": "https://openai.com/news/rss.xml",
     "ok": true,
-    "newest": "2026-12-10T14:00:00.000Z"
+    "newest": "2026-12-10T15:00:00.000Z"
    },
    {
     "name": "Google DeepMind",
     "feed": "https://deepmind.google/blog/rss.xml",
     "ok": true,
-    "newest": "2026-12-10T13:59:25.000Z"
+    "newest": "2026-12-10T17:06:40.000Z"
    },
    {
     "name": "Mistral AI",
@@ -32,7 +32,7 @@
     "name": "Google AI blog",
     "feed": "https://blog.google/technology/ai/rss/",
     "ok": true,
-    "newest": "2026-12-09T22:30:00.000Z"
+    "newest": "2026-12-10T17:00:00.000Z"
    },
    {
     "name": "Google Research",
@@ -44,10 +44,74 @@
     "name": "Hugging Face",
     "feed": "https://huggingface.co/blog/feed.xml",
     "ok": true,
-    "newest": "2026-12-10T09:18:08.000Z"
+    "newest": "2026-12-10T19:15:09.000Z"
    }
   ],
   "items": [
+   {
+    "id": "lab-https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "title": "The Open Data Behind Nemotron Models",
+    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-10T19:15:09.000Z"
+   },
+   {
+    "id": "lab-https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "title": "Accurate, robust transcription for real-world audio",
+    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "source": "Google DeepMind",
+    "site": "https://deepmind.google/blog/",
+    "publishedAt": "2026-12-10T17:06:40.000Z"
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "title": "New updates to SynthID Detector",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-10T17:00:00.000Z"
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-10T17:00:00.000Z"
+   },
+   {
+    "id": "lab-https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+    "title": "Search Live adds new visual responses for your voice conversations.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-10T17:00:00.000Z"
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+    "title": "Our work with the Farm Bureau to support U.S. farmers",
+    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-10T16:00:00.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-10T15:05:52.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/index/investing-in-san-francisco-housing",
+    "title": "Investing in San Francisco",
+    "url": "https://openai.com/index/investing-in-san-francisco-housing",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-10T15:00:00.000Z"
+   },
    {
     "id": "lab-https://openai.com/index/honoring-human-rights-defenders",
     "title": "Honoring human rights defenders",
@@ -65,12 +129,44 @@
     "publishedAt": "2026-12-10T13:59:25.000Z"
    },
    {
+    "id": "lab-https://openai.com/policies/au-privacy-information",
+    "title": "Additional privacy information for Australian users",
+    "url": "https://openai.com/policies/au-privacy-information",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-10T12:00:00.000Z"
+   },
+   {
     "id": "lab-https://huggingface.co/blog/qvac/transcribepsy2",
     "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
     "url": "https://huggingface.co/blog/qvac/transcribepsy2",
     "source": "Hugging Face",
     "site": "https://huggingface.co/blog",
     "publishedAt": "2026-12-10T09:18:08.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "title": "Reconstructing molecular structures with AI",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-10T08:00:00.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/phonon-15-languages",
+    "title": "Phonon TTS now speaks 15 languages",
+    "url": "https://huggingface.co/blog/phonon-15-languages",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-10T00:00:00.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/color-speech",
+    "title": "Accelerating Color’s beta development with open models",
+    "url": "https://huggingface.co/blog/color-speech",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-10T00:00:00.000Z"
    },
    {
     "id": "lab-https://huggingface.co/blog/evaleval-eu-ai-office",
@@ -151,14 +247,6 @@
     "source": "Google Research",
     "site": "https://research.google/blog/",
     "publishedAt": "2026-12-08T22:34:04.000Z"
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/allenai/specter3",
-    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-    "url": "https://huggingface.co/blog/allenai/specter3",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-08T20:06:21.000Z"
    },
    {
     "id": "lab-https://openai.com/index/vulnerability-response-with-ai",
@@ -417,30 +505,6 @@
     "publishedAt": "2026-12-02T00:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/business/customer-stories/godaddy",
-    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-    "url": "https://openai.com/business/customer-stories/godaddy",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-02T00:00:00.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-    "title": "Bringing dots to more people in ChatGPT",
-    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-02T00:00:00.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/business/customer-stories/momentic",
-    "title": "Momentic builds software tests that adapt as products change",
-    "url": "https://openai.com/business/customer-stories/momentic",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-02T00:00:00.000Z"
-   },
-   {
     "id": "lab-https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
     "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
     "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
@@ -505,14 +569,6 @@
     "publishedAt": "2026-11-30T15:00:00.000Z"
    },
    {
-    "id": "lab-https://huggingface.co/blog/nvidia/autofa",
-    "title": "AutoFA: Towards Targeted AI Improvement",
-    "url": "https://huggingface.co/blog/nvidia/autofa",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-11-30T13:56:10.000Z"
-   },
-   {
     "id": "lab-https://mistral.ai/news/mistral-multimodal-embed/",
     "title": "Introducing Mistral Multimodal Embed",
     "url": "https://mistral.ai/news/mistral-multimodal-embed/",
@@ -543,22 +599,6 @@
     "source": "Hugging Face",
     "site": "https://huggingface.co/blog",
     "publishedAt": "2026-11-27T00:00:00.000Z"
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-    "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-11-26T11:37:17.000Z"
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/training-swarms",
-    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-    "url": "https://huggingface.co/blog/training-swarms",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-11-26T00:00:00.000Z"
    },
    {
     "id": "lab-https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
@@ -681,14 +721,6 @@
     "publishedAt": "2026-11-17T17:00:00.000Z"
    },
    {
-    "id": "lab-https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
-    "title": "New Ask Maps features to help with holiday travel and prep",
-    "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-11-16T14:00:00.000Z"
-   },
-   {
     "id": "lab-https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
     "title": "Advancing science & engineering with Antigravity’s /teamwork",
     "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
@@ -705,14 +737,6 @@
     "publishedAt": "2026-11-12T18:00:50.000Z"
    },
    {
-    "id": "lab-https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-    "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-    "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-11-12T18:00:00.000Z"
-   },
-   {
     "id": "lab-https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
     "title": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
     "url": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
@@ -721,36 +745,12 @@
     "publishedAt": "2026-11-11T19:54:00.000Z"
    },
    {
-    "id": "lab-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-    "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-11-11T18:00:00.000Z"
-   },
-   {
-    "id": "lab-https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
-    "title": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-11-11T16:00:00.000Z"
-   },
-   {
     "id": "lab-https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
     "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
     "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
     "source": "Google DeepMind",
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-11-11T15:00:15.000Z"
-   },
-   {
-    "id": "lab-https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-    "title": "Gemini 4 Carbon is now available",
-    "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-    "source": "Google DeepMind",
-    "site": "https://deepmind.google/blog/",
-    "publishedAt": "2026-11-10T16:03:47.000Z"
    }
   ]
  }
