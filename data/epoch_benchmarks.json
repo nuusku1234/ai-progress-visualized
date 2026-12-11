@@ -4,8 +4,8 @@
  "sourceUrl": "https://epoch.ai/benchmarks",
  "license": "CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-10T20:57:54.440Z",
- "dataAsOf": "2026-12-01",
+ "fetchedAt": "2026-12-11T22:04:01.571Z",
+ "dataAsOf": "2026-12-08",
  "status": "ok",
  "note": "",
  "data": {
@@ -2373,7 +2373,7 @@
      "date": "2026-11-09",
      "value": 0.9508771929824561
     },
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-08",
     "points": [
      {
       "model": "GPT-3.5 Turbo (Jan 2024)",
@@ -3178,6 +3178,18 @@
       "org": "Amazon",
       "date": "2026-12-01",
       "value": 0.6982456140350877
+     },
+     {
+      "model": "Qwen4-35B-A3B (xhigh)",
+      "org": "Alibaba",
+      "date": "2026-12-04",
+      "value": 0.49473684210526314
+     },
+     {
+      "model": "Muse Ember 1.1 (max)",
+      "org": "Meta AI",
+      "date": "2026-12-08",
+      "value": 0.8
      }
     ],
     "records": [

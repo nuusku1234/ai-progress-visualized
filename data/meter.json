@@ -4,12 +4,12 @@
  "sourceUrl": "https://metr.org/time-horizons/",
  "license": "",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-09T23:30:16.106Z",
- "dataAsOf": "2026-11-20",
+ "fetchedAt": "2026-12-11T22:04:02.877Z",
+ "dataAsOf": "2026-12-08",
  "status": "ok",
  "note": "",
  "data": {
-  "value": 69.7391496457255,
+  "value": 69.4791496457255,
   "components": [
    {
     "id": "horizon",
@@ -24,8 +24,8 @@
    {
     "id": "eci",
     "label": "Epoch Capabilities Index (top model)",
-    "input": 172.87,
-    "score": 72.9,
+    "input": 172.35,
+    "score": 72.4,
     "measured": {
      "model": "Claude Fable 5.2",
      "date": "2026-11-09"

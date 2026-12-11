@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-11T07:39:39.543Z",
+ "fetchedAt": "2026-12-11T22:04:02.877Z",
  "dataAsOf": "2026-12-11",
  "status": "ok",
  "note": "",
@@ -28696,6 +28696,14 @@
     "firstSeen": "2026-12-10",
     "firstScore": 1
    },
+   "lab-https://huggingface.co/blog/phonon-15-languages": {
+    "firstSeen": "2026-12-11",
+    "firstScore": 1
+   },
+   "lab-https://huggingface.co/blog/color-speech": {
+    "firstSeen": "2026-12-11",
+    "firstScore": 1
+   },
    "hn-50831621": {
     "firstSeen": "2026-12-10",
     "firstScore": 1
@@ -28704,8 +28712,20 @@
     "firstSeen": "2026-12-10",
     "firstScore": 1
    },
+   "lab-https://openai.com/index/reconstructing-molecular-structures-with-ai": {
+    "firstSeen": "2026-12-11",
+    "firstScore": 3
+   },
+   "hn-50835309": {
+    "firstSeen": "2026-12-11",
+    "firstScore": 1
+   },
    "lab-https://huggingface.co/blog/qvac/transcribepsy2": {
     "firstSeen": "2026-12-10",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/policies/au-privacy-information": {
+    "firstSeen": "2026-12-11",
     "firstScore": 1
    },
    "hn-50837516": {
@@ -28720,51 +28740,19 @@
     "firstSeen": "2026-12-10",
     "firstScore": 1
    },
-   "hn-50841026": {
+   "lab-https://openai.com/index/investing-in-san-francisco-housing": {
     "firstSeen": "2026-12-11",
     "firstScore": 1
    },
-   "hn-50847856": {
+   "lab-https://huggingface.co/blog/allenai/google-cloud-neurips": {
     "firstSeen": "2026-12-11",
     "firstScore": 1
    },
-   "hn-50842707": {
-    "firstSeen": "2026-12-11",
-    "firstScore": 1
-   },
-   "hn-50848787": {
-    "firstSeen": "2026-12-11",
-    "firstScore": 1
-   },
-   "hn-50842509": {
-    "firstSeen": "2026-12-11",
-    "firstScore": 1
-   },
-   "hn-50835309": {
+   "lab-https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/": {
     "firstSeen": "2026-12-11",
     "firstScore": 1
    },
    "hn-50840177": {
-    "firstSeen": "2026-12-11",
-    "firstScore": 1
-   },
-   "hn-50841671": {
-    "firstSeen": "2026-12-11",
-    "firstScore": 1
-   },
-   "hn-50846892": {
-    "firstSeen": "2026-12-11",
-    "firstScore": 1
-   },
-   "hn-50847550": {
-    "firstSeen": "2026-12-11",
-    "firstScore": 1
-   },
-   "lab-https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": {
-    "firstSeen": "2026-12-11",
-    "firstScore": 1
-   },
-   "lab-https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/": {
     "firstSeen": "2026-12-11",
     "firstScore": 1
    },
@@ -28780,31 +28768,43 @@
     "firstSeen": "2026-12-11",
     "firstScore": 1
    },
-   "lab-https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/": {
+   "lab-https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/": {
     "firstSeen": "2026-12-11",
     "firstScore": 1
    },
-   "lab-https://huggingface.co/blog/allenai/google-cloud-neurips": {
+   "hn-50841026": {
     "firstSeen": "2026-12-11",
     "firstScore": 1
    },
-   "lab-https://openai.com/index/investing-in-san-francisco-housing": {
+   "hn-50841671": {
     "firstSeen": "2026-12-11",
     "firstScore": 1
    },
-   "lab-https://openai.com/policies/au-privacy-information": {
+   "hn-50842509": {
     "firstSeen": "2026-12-11",
     "firstScore": 1
    },
-   "lab-https://openai.com/index/reconstructing-molecular-structures-with-ai": {
-    "firstSeen": "2026-12-11",
-    "firstScore": 3
-   },
-   "lab-https://huggingface.co/blog/phonon-15-languages": {
+   "hn-50842707": {
     "firstSeen": "2026-12-11",
     "firstScore": 1
    },
-   "lab-https://huggingface.co/blog/color-speech": {
+   "lab-https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": {
+    "firstSeen": "2026-12-11",
+    "firstScore": 1
+   },
+   "hn-50846892": {
+    "firstSeen": "2026-12-11",
+    "firstScore": 1
+   },
+   "hn-50847550": {
+    "firstSeen": "2026-12-11",
+    "firstScore": 1
+   },
+   "hn-50847856": {
+    "firstSeen": "2026-12-11",
+    "firstScore": 1
+   },
+   "hn-50848787": {
     "firstSeen": "2026-12-11",
     "firstScore": 1
    }

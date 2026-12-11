@@ -4,8 +4,8 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0 (Epoch AI)",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-11T07:39:39.543Z",
- "dataAsOf": "2026-11-20",
+ "fetchedAt": "2026-12-11T22:04:02.877Z",
+ "dataAsOf": "2026-12-08",
  "status": "ok",
  "note": "",
  "data": {
@@ -58,11 +58,11 @@
     "lab": "Meta",
     "site": "https://ai.meta.com/blog/",
     "latestModel": {
-     "model": "Muse Ember",
-     "date": "2026-11-09",
+     "model": "Muse Ember 1.1",
+     "date": "2026-12-08",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 32
+     "daysAgo": 3
     },
     "latestPost": null
    },
@@ -94,11 +94,11 @@
     "lab": "Alibaba (Qwen)",
     "site": "https://qwen.ai/research",
     "latestModel": {
-     "model": "Qwen4-Max",
-     "date": "2026-11-16",
+     "model": "Qwen4-35B-A3B",
+     "date": "2026-12-04",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 25
+     "daysAgo": 7
     },
     "latestPost": null
    },
