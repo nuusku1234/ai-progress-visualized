@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-12T01:36:08.670Z",
- "dataAsOf": "2026-12-11T21:12:51.000Z",
+ "fetchedAt": "2026-12-12T16:58:38.633Z",
+ "dataAsOf": "2026-12-12T06:09:21.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -17,8 +17,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50859326",
     "source": "Hacker News",
     "site": "artificialanalysis.ai",
-    "points": 225,
-    "comments": 87,
+    "points": 471,
+    "comments": 215,
     "publishedAt": "2026-12-11T21:12:51.000Z",
     "kind": "hn",
     "impact": {
@@ -36,7 +36,7 @@
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-11T19:00:00.000Z",
     "kind": "lab",
-    "points": 1101,
+    "points": 1633,
     "discussionUrl": "https://news.ycombinator.com/item?id=50857431",
     "impact": {
      "score": 2,
@@ -52,8 +52,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50852005",
     "source": "Hacker News",
     "site": "impidev.substack.com",
-    "points": 1805,
-    "comments": 885,
+    "points": 2039,
+    "comments": 985,
     "publishedAt": "2026-12-11T12:28:05.000Z",
     "kind": "hn",
     "impact": {
@@ -70,8 +70,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50850418",
     "source": "Hacker News",
     "site": "openface.co",
-    "points": 871,
-    "comments": 178,
+    "points": 969,
+    "comments": 185,
     "publishedAt": "2026-12-11T08:57:01.000Z",
     "kind": "hn",
     "impact": {
@@ -88,8 +88,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50848787",
     "source": "Hacker News",
     "site": "trustmebrocertificateauthority.com",
-    "points": 1093,
-    "comments": 192,
+    "points": 1131,
+    "comments": 197,
     "publishedAt": "2026-12-11T05:00:21.000Z",
     "kind": "hn",
     "impact": {
@@ -106,8 +106,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50847856",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 929,
-    "comments": 481,
+    "points": 959,
+    "comments": 495,
     "publishedAt": "2026-12-11T02:39:54.000Z",
     "kind": "hn",
     "impact": {
@@ -115,24 +115,6 @@
      "real": false,
      "rule": "Excluded: a question, not a result",
      "category": "opinion"
-    }
-   },
-   {
-    "id": "hn-50837516",
-    "title": "Qwen-SVG",
-    "url": "https://github.com/QwenLM/Qwen-SVG",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50837516",
-    "source": "Hacker News",
-    "site": "github.com",
-    "points": 749,
-    "comments": 107,
-    "publishedAt": "2026-12-10T12:50:21.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 2,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
     }
    },
    {
@@ -151,14 +133,32 @@
     }
    },
    {
+    "id": "hn-50863065",
+    "title": "Search smuggling: AI rigs its research to prove its point",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50863065",
+    "source": "Hacker News",
+    "site": "danshapiro.com",
+    "points": 490,
+    "comments": 140,
+    "publishedAt": "2026-12-12T06:09:21.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "hn-50855968",
     "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
     "url": "https://arxiv.org/abs/2509.24372",
     "discussionUrl": "https://news.ycombinator.com/item?id=50855968",
     "source": "Hacker News",
     "site": "arxiv.org",
-    "points": 175,
-    "comments": 37,
+    "points": 220,
+    "comments": 41,
     "publishedAt": "2026-12-11T17:12:56.000Z",
     "kind": "hn",
     "impact": {
@@ -190,8 +190,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50855390",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 337,
-    "comments": 247,
+    "points": 483,
+    "comments": 339,
     "publishedAt": "2026-12-11T16:36:22.000Z",
     "kind": "hn",
     "impact": {
@@ -208,8 +208,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50854831",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 109,
-    "comments": 78,
+    "points": 297,
+    "comments": 126,
     "publishedAt": "2026-12-11T15:57:15.000Z",
     "kind": "hn",
     "impact": {
@@ -241,8 +241,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50850547",
     "source": "Hacker News",
     "site": "anthropic.com",
-    "points": 120,
-    "comments": 105,
+    "points": 124,
+    "comments": 109,
     "publishedAt": "2026-12-11T09:13:04.000Z",
     "kind": "hn",
     "impact": {
@@ -259,8 +259,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50849320",
     "source": "Hacker News",
     "site": "mopan.ai",
-    "points": 241,
-    "comments": 165,
+    "points": 243,
+    "comments": 166,
     "publishedAt": "2026-12-11T06:19:26.000Z",
     "kind": "hn",
     "impact": {
@@ -277,8 +277,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50847550",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 516,
-    "comments": 280,
+    "points": 527,
+    "comments": 287,
     "publishedAt": "2026-12-11T01:58:35.000Z",
     "kind": "hn",
     "impact": {
@@ -295,8 +295,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50846892",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 196,
-    "comments": 76,
+    "points": 209,
+    "comments": 77,
     "publishedAt": "2026-12-11T00:31:36.000Z",
     "kind": "hn",
     "impact": {
@@ -367,14 +367,32 @@
     }
    },
    {
+    "id": "hn-50842707",
+    "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
+    "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50842707",
+    "source": "Hacker News",
+    "site": "reuters.com",
+    "points": 349,
+    "comments": 10,
+    "publishedAt": "2026-12-10T19:11:45.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: finance (\"ipo\")",
+     "category": "finance"
+    }
+   },
+   {
     "id": "hn-50842509",
     "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
     "url": "https://twitter.com/superalesha/status/2130956967006908910",
     "discussionUrl": "https://news.ycombinator.com/item?id=50842509",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 212,
-    "comments": 196,
+    "points": 216,
+    "comments": 197,
     "publishedAt": "2026-12-10T18:59:11.000Z",
     "kind": "hn",
     "impact": {
@@ -391,7 +409,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50841671",
     "source": "Hacker News",
     "site": "youtube.com",
-    "points": 127,
+    "points": 128,
     "comments": 88,
     "publishedAt": "2026-12-10T18:03:56.000Z",
     "kind": "hn",
@@ -409,8 +427,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50841026",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 581,
-    "comments": 294,
+    "points": 584,
+    "comments": 295,
     "publishedAt": "2026-12-10T17:17:34.000Z",
     "kind": "hn",
     "impact": {
@@ -478,24 +496,6 @@
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
-    }
-   },
-   {
-    "id": "hn-50840177",
-    "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
-    "url": "https://news.ycombinator.com/item?id=50840177",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50840177",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 150,
-    "comments": 148,
-    "publishedAt": "2026-12-10T16:14:23.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: business (\"startups\")",
-     "category": "business"
     }
    },
    {
