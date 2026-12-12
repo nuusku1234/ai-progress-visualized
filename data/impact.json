@@ -4,48 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-11T07:39:39.543Z",
+ "fetchedAt": "2026-12-12T01:36:08.670Z",
  "dataAsOf": "2026-12-10",
  "status": "ok",
  "note": "",
  "data": {
   "items": [
-   {
-    "id": "model:gpt 5.2",
-    "date": "2025-12-11",
-    "title": "GPT-5.2 (OpenAI)",
-    "postTitle": "Introducing GPT-5.2",
-    "url": "https://openai.com/index/introducing-gpt-5-2",
-    "discussionUrl": "https://news.ycombinator.com/item?id=46234788",
-    "org": "OpenAI",
-    "model": "GPT-5.2",
-    "finalizedAt": "2026-12-05",
-    "category": "model",
-    "rule": "A new AI model in Epoch AI's or METR's records",
-    "score": 5,
-    "raw": 5.38,
-    "final": true,
-    "parts": [
-     {
-      "label": "New record: METR task length, Epoch's Capabilities Index, FrontierMath (tiers 1-3)",
-      "points": 2
-     },
-     {
-      "label": "Listed in Epoch AI's notable models",
-      "points": 0.75
-     },
-     {
-      "label": "Covered by 3 independent source types (official lab blog, Hacker News, Epoch AI or METR records)",
-      "points": 1
-     },
-     {
-      "label": "1195 points on Hacker News",
-      "points": 0.63
-     }
-    ],
-    "firstScore": 5,
-    "day30Score": 5
-   },
    {
     "id": "model:nemotron 3 nano 30b a3b",
     "date": "2025-12-15",
@@ -3767,22 +3731,22 @@
    "2": 69,
    "3": 49,
    "4": 15,
-   "5": 8,
+   "5": 7,
    "6": 1
   },
   "excluded": {
-   "business": 50,
-   "opinion": 129,
+   "opinion": 132,
    "finance": 61,
-   "other": 854,
-   "product": 95,
+   "other": 857,
+   "product": 96,
+   "business": 49,
    "policy": 48,
    "drama": 10,
-   "marketing": 30,
+   "marketing": 31,
    "old": 5
   },
-  "minor": 2292,
-  "showFrom": "2025-12-11",
+  "minor": 2289,
+  "showFrom": "2025-12-12",
   "inputs": {
    "missing": [],
    "notFresh": [],

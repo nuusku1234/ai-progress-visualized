@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0 (Epoch AI)",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-11T22:04:02.877Z",
+ "fetchedAt": "2026-12-12T01:36:08.670Z",
  "dataAsOf": "2026-12-08",
  "status": "ok",
  "note": "",
@@ -18,12 +18,12 @@
      "date": "2026-11-17",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 24
+     "daysAgo": 25
     },
     "latestPost": {
-     "title": "Investing in San Francisco",
-     "url": "https://openai.com/index/investing-in-san-francisco-housing",
-     "publishedAt": "2026-12-10T15:00:00.000Z"
+     "title": "Introducing GPT‑6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+     "publishedAt": "2026-12-11T19:00:00.000Z"
     }
    },
    {
@@ -34,7 +34,7 @@
      "date": "2026-11-09",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 32
+     "daysAgo": 33
     },
     "latestPost": null
    },
@@ -46,12 +46,12 @@
      "date": "2026-11-18",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 23
+     "daysAgo": 24
     },
     "latestPost": {
-     "title": "Accurate, robust transcription for real-world audio",
-     "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-     "publishedAt": "2026-12-10T17:06:40.000Z"
+     "title": "Easing power grid congestion",
+     "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+     "publishedAt": "2026-12-11T14:59:34.000Z"
     }
    },
    {
@@ -62,7 +62,7 @@
      "date": "2026-12-08",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 3
+     "daysAgo": 4
     },
     "latestPost": null
    },
@@ -74,7 +74,7 @@
      "date": "2026-10-14",
      "datedBy": "Epoch AI notable models",
      "datedByUrl": "https://epoch.ai/data/ai-models",
-     "daysAgo": 58
+     "daysAgo": 59
     },
     "latestPost": null
    },
@@ -86,7 +86,7 @@
      "date": "2026-10-17",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 55
+     "daysAgo": 56
     },
     "latestPost": null
    },
@@ -98,7 +98,7 @@
      "date": "2026-12-04",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 7
+     "daysAgo": 8
     },
     "latestPost": null
    },
@@ -110,7 +110,7 @@
      "date": "2026-10-29",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 43
+     "daysAgo": 44
     },
     "latestPost": {
      "title": "Introducing Mistral Crash Dynamics.",

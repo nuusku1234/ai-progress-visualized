@@ -4,72 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-11T22:04:02.877Z",
- "dataAsOf": "2026-12-11",
+ "fetchedAt": "2026-12-12T01:36:08.670Z",
+ "dataAsOf": "2026-12-12",
  "status": "ok",
  "note": "",
  "data": {
   "news": [
-   {
-    "id": "hn-49678683",
-    "kind": "hn",
-    "title": "Everyone should slow down AI development except for me",
-    "url": "https://xeiaso.net/notes/2026/everyone-slowdown-but-me/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49678683",
-    "source": "Hacker News",
-    "date": "2026-09-13T00:30:44.000Z",
-    "points": 813
-   },
-   {
-    "id": "hn-49678969",
-    "kind": "hn",
-    "title": "Why are AI agents lying, cheating and coordinating?",
-    "url": "https://yoshuabengio.org/en/publication/why-are-ai-agents-lying-cheating-and-coordinating",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49678969",
-    "source": "Hacker News",
-    "date": "2026-09-13T01:22:31.000Z",
-    "points": 660
-   },
-   {
-    "id": "hn-49682319",
-    "kind": "hn",
-    "title": "Nvidia dismisses \"circular financing\", says every $1 it invests brings back $100",
-    "url": "https://invezz.com/news/2026/09/11/nvidia-says-every-1-it-invests-brings-back-100-so-why-does-the-stock-keep-falling/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49682319",
-    "source": "Hacker News",
-    "date": "2026-09-13T10:29:18.000Z",
-    "points": 138
-   },
-   {
-    "id": "hn-49684266",
-    "kind": "hn",
-    "title": "Houthis used Claude Code to develop missile guidance software: Anthropic",
-    "url": "https://clashreport.com/world/articles/houthis-used-claude-code-to-develop-missile-guidance-software-anthropic-s52mnx4pwpo",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49684266",
-    "source": "Hacker News",
-    "date": "2026-09-13T14:15:40.000Z",
-    "points": 105
-   },
-   {
-    "id": "hn-49685253",
-    "kind": "hn",
-    "title": "Garry Tan wants US open-weight AI labs to 'distill' frontier models, too",
-    "url": "https://techcrunch.com/2026/09/11/y-combinators-garry-tan-wants-u-s-open-weight-ai-labs-to-distill-frontier-models-too/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49685253",
-    "source": "Hacker News",
-    "date": "2026-09-13T15:44:38.000Z",
-    "points": 418
-   },
-   {
-    "id": "hn-49685991",
-    "kind": "hn",
-    "title": "David Sacks: OpenAI and Anthropic Don't Need Regulations to Pace Frontier Models",
-    "url": "https://twitter.com/DavidSacks/status/2098973625252708460",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49685991",
-    "source": "Hacker News",
-    "date": "2026-09-13T16:52:33.000Z",
-    "points": 334
-   },
    {
     "id": "hn-49690260",
     "kind": "hn",
@@ -10380,7 +10320,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50833479",
     "source": "Hacker News",
     "date": "2026-12-10T04:24:35.000Z",
-    "points": 435
+    "points": 445
    },
    {
     "id": "lab-https://openai.com/index/reconstructing-molecular-structures-with-ai",
@@ -10398,7 +10338,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50835309",
     "source": "Hacker News",
     "date": "2026-12-10T08:34:00.000Z",
-    "points": 198
+    "points": 210
    },
    {
     "id": "lab-https://huggingface.co/blog/qvac/transcribepsy2",
@@ -10407,6 +10347,16 @@
     "url": "https://huggingface.co/blog/qvac/transcribepsy2",
     "source": "Hugging Face",
     "date": "2026-12-10T09:18:08.000Z"
+   },
+   {
+    "id": "hn-50836838",
+    "kind": "hn",
+    "title": "DeepSeek weighs $250B IPO, filing by February",
+    "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50836838",
+    "source": "Hacker News",
+    "date": "2026-12-10T11:40:19.000Z",
+    "points": 461
    },
    {
     "id": "lab-https://openai.com/policies/au-privacy-information",
@@ -10424,7 +10374,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50837516",
     "source": "Hacker News",
     "date": "2026-12-10T12:50:21.000Z",
-    "points": 712
+    "points": 749
    },
    {
     "id": "lab-https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
@@ -10474,7 +10424,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50840177",
     "source": "Hacker News",
     "date": "2026-12-10T16:14:23.000Z",
-    "points": 137
+    "points": 150
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
@@ -10516,7 +10466,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50841026",
     "source": "Hacker News",
     "date": "2026-12-10T17:17:34.000Z",
-    "points": 494
+    "points": 581
    },
    {
     "id": "hn-50841671",
@@ -10526,7 +10476,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50841671",
     "source": "Hacker News",
     "date": "2026-12-10T18:03:56.000Z",
-    "points": 122
+    "points": 127
    },
    {
     "id": "hn-50842509",
@@ -10536,17 +10486,17 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50842509",
     "source": "Hacker News",
     "date": "2026-12-10T18:59:11.000Z",
-    "points": 200
+    "points": 212
    },
    {
     "id": "hn-50842707",
     "kind": "hn",
-    "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
-    "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+    "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
+    "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
     "discussionUrl": "https://news.ycombinator.com/item?id=50842707",
     "source": "Hacker News",
     "date": "2026-12-10T19:11:45.000Z",
-    "points": 340
+    "points": 349
    },
    {
     "id": "lab-https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
@@ -10557,6 +10507,30 @@
     "date": "2026-12-10T19:15:09.000Z"
    },
    {
+    "id": "lab-https://huggingface.co/blog/training-swarms-part-2",
+    "kind": "lab",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "source": "Hugging Face",
+    "date": "2026-12-11T00:00:00.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/hf-s3ream",
+    "kind": "lab",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "url": "https://huggingface.co/blog/hf-s3ream",
+    "source": "Hugging Face",
+    "date": "2026-12-11T00:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "kind": "lab",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "source": "OpenAI",
+    "date": "2026-12-11T00:00:00.000Z"
+   },
+   {
     "id": "hn-50846892",
     "kind": "hn",
     "title": "Artex: AI autonomous penetration testing system",
@@ -10564,7 +10538,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50846892",
     "source": "Hacker News",
     "date": "2026-12-11T00:31:36.000Z",
-    "points": 110
+    "points": 196
    },
    {
     "id": "hn-50847550",
@@ -10574,7 +10548,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50847550",
     "source": "Hacker News",
     "date": "2026-12-11T01:58:35.000Z",
-    "points": 108
+    "points": 516
    },
    {
     "id": "hn-50847856",
@@ -10584,7 +10558,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50847856",
     "source": "Hacker News",
     "date": "2026-12-11T02:39:54.000Z",
-    "points": 472
+    "points": 929
    },
    {
     "id": "hn-50848787",
@@ -10594,36 +10568,124 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50848787",
     "source": "Hacker News",
     "date": "2026-12-11T05:00:21.000Z",
-    "points": 234
+    "points": 1093
+   },
+   {
+    "id": "hn-50849320",
+    "kind": "hn",
+    "title": "How to make real pixel art games with AI",
+    "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50849320",
+    "source": "Hacker News",
+    "date": "2026-12-11T06:19:26.000Z",
+    "points": 241
+   },
+   {
+    "id": "hn-50850418",
+    "kind": "hn",
+    "title": "OpenFace – A permanent archive for open-source AI models",
+    "url": "https://openface.co/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50850418",
+    "source": "Hacker News",
+    "date": "2026-12-11T08:57:01.000Z",
+    "points": 871
+   },
+   {
+    "id": "hn-50850547",
+    "kind": "hn",
+    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50850547",
+    "source": "Hacker News",
+    "date": "2026-12-11T09:13:04.000Z",
+    "points": 120
+   },
+   {
+    "id": "hn-50852005",
+    "kind": "hn",
+    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50852005",
+    "source": "Hacker News",
+    "date": "2026-12-11T12:28:05.000Z",
+    "points": 1805
+   },
+   {
+    "id": "lab-https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "kind": "lab",
+    "title": "Easing power grid congestion",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "source": "Google DeepMind",
+    "date": "2026-12-11T14:59:34.000Z"
+   },
+   {
+    "id": "hn-50854831",
+    "kind": "hn",
+    "title": "Ask HN: Technical books for learning AI?",
+    "url": "https://news.ycombinator.com/item?id=50854831",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50854831",
+    "source": "Hacker News",
+    "date": "2026-12-11T15:57:15.000Z",
+    "points": 109
+   },
+   {
+    "id": "hn-50855390",
+    "kind": "hn",
+    "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+    "url": "https://twitter.com/jcenters/status/2131159012800626885",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50855390",
+    "source": "Hacker News",
+    "date": "2026-12-11T16:36:22.000Z",
+    "points": 337
+   },
+   {
+    "id": "lab-https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+    "kind": "lab",
+    "title": "10 years: From a landmark paper to one million AI eye screenings",
+    "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+    "source": "Google Research",
+    "date": "2026-12-11T17:00:02.000Z"
+   },
+   {
+    "id": "hn-50855968",
+    "kind": "hn",
+    "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+    "url": "https://arxiv.org/abs/2509.24372",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50855968",
+    "source": "Hacker News",
+    "date": "2026-12-11T17:12:56.000Z",
+    "points": 175
+   },
+   {
+    "id": "hn-50857431",
+    "kind": "hn",
+    "title": "GPT-6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50857431",
+    "source": "Hacker News",
+    "date": "2026-12-11T18:57:48.000Z",
+    "points": 1101
+   },
+   {
+    "id": "lab-https://openai.com/index/introducing-gpt-6-3-astra",
+    "kind": "lab",
+    "title": "Introducing GPT‑6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "source": "OpenAI",
+    "date": "2026-12-11T19:00:00.000Z"
+   },
+   {
+    "id": "hn-50859326",
+    "kind": "hn",
+    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50859326",
+    "source": "Hacker News",
+    "date": "2026-12-11T21:12:51.000Z",
+    "points": 225
    }
   ],
   "finals": [
-   {
-    "id": "model:kimi k2 thinking",
-    "kind": "model",
-    "date": "2025-11-06",
-    "title": "Kimi K2 Thinking (Moonshot)",
-    "url": "https://epoch.ai/data/ai-models",
-    "model": "Kimi K2 Thinking",
-    "org": "Moonshot",
-    "discussionUrl": null,
-    "newsIds": [],
-    "score": 2,
-    "raw": 1.75,
-    "parts": [
-     {
-      "label": "Listed in Epoch AI's notable models",
-      "points": 0.75
-     }
-    ],
-    "final": true,
-    "finalizedAt": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2,
-    "scoredLate": true,
-    "category": "model",
-    "rule": "A new AI model in Epoch AI's or METR's records"
-   },
    {
     "id": "model:kaiju large",
     "kind": "model",
@@ -20814,6 +20876,34 @@
     "firstScore": 2,
     "day30Score": 2,
     "scoredLate": false
+   },
+   {
+    "id": "hn-49678683",
+    "kind": "news",
+    "date": "2026-09-13",
+    "title": "Everyone should slow down AI development except for me",
+    "url": "https://xeiaso.net/notes/2026/everyone-slowdown-but-me/",
+    "model": null,
+    "org": "",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49678683",
+    "newsIds": [
+     "hn-49678683"
+    ],
+    "category": "opinion",
+    "rule": "Excluded: opinion or personal story (\"me\")",
+    "score": 2,
+    "raw": 1.54,
+    "parts": [
+     {
+      "label": "813 points on Hacker News",
+      "points": 0.54
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-12",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": false
    }
   ],
   "finalScore1": {
@@ -23697,6 +23787,13 @@
     "OV4y9CHgpq",
     "l_tk6R4ULg",
     "sDUHSE5hxo"
+   ],
+   "2026-09-13": [
+    "-tbMdvGrsr",
+    "cANS-W-q2N",
+    "dwP4JEsfZi",
+    "iA15bFekPE",
+    "tDsVy73IDQ"
    ]
   },
   "provisional": {
@@ -23799,36 +23896,6 @@
     "firstSeen": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3
-   },
-   "hn-49678683": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
-   },
-   "hn-49678969": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49682319": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49684266": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49685253": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49685991": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
    },
    "hn-49690260": {
     "firstSeen": "2026-12-05",
@@ -27222,91 +27289,113 @@
    },
    "lab-https://openai.com/index/children-first-declaration": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/gilbert-tobin-sam-nickless": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://huggingface.co/blog/3d-lora-finetuning": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50463399": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/business/customer-stories/holidays-extras-codex": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50465829": {
     "firstSeen": "2026-12-05",
-    "firstScore": 2
+    "firstScore": 2,
+    "day30Score": 2
    },
    "lab-https://openai.com/business/customer-stories/gondola": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50467132": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50467139": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50468888": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://deepmind.google/blog/introducing-gemini-4-hydrogen/": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50471431": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50472260": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50473190": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/business/customer-stories/amplitude": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50474311": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50474883": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50475713": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50475735": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50477231": {
     "firstSeen": "2026-12-05",
@@ -28806,6 +28895,58 @@
    },
    "hn-50848787": {
     "firstSeen": "2026-12-11",
+    "firstScore": 1
+   },
+   "hn-50852005": {
+    "firstSeen": "2026-12-12",
+    "firstScore": 2
+   },
+   "lab-https://openai.com/index/introducing-gpt-6-3-astra": {
+    "firstSeen": "2026-12-12",
+    "firstScore": 2
+   },
+   "hn-50850418": {
+    "firstSeen": "2026-12-12",
+    "firstScore": 2
+   },
+   "hn-50855390": {
+    "firstSeen": "2026-12-12",
+    "firstScore": 1
+   },
+   "hn-50849320": {
+    "firstSeen": "2026-12-12",
+    "firstScore": 1
+   },
+   "hn-50855968": {
+    "firstSeen": "2026-12-12",
+    "firstScore": 1
+   },
+   "hn-50850547": {
+    "firstSeen": "2026-12-12",
+    "firstScore": 1
+   },
+   "hn-50854831": {
+    "firstSeen": "2026-12-12",
+    "firstScore": 1
+   },
+   "lab-https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/": {
+    "firstSeen": "2026-12-12",
+    "firstScore": 1
+   },
+   "lab-https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/": {
+    "firstSeen": "2026-12-12",
+    "firstScore": 1
+   },
+   "lab-https://huggingface.co/blog/training-swarms-part-2": {
+    "firstSeen": "2026-12-12",
+    "firstScore": 1
+   },
+   "lab-https://huggingface.co/blog/hf-s3ream": {
+    "firstSeen": "2026-12-12",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/business/customer-stories/mozilla-firefox-security": {
+    "firstSeen": "2026-12-12",
     "firstScore": 1
    }
   },

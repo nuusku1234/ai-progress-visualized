@@ -4,38 +4,40 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-11T22:04:02.877Z",
- "dataAsOf": "2026-12-11T05:00:21.000Z",
+ "fetchedAt": "2026-12-12T01:36:08.670Z",
+ "dataAsOf": "2026-12-11T21:12:51.000Z",
  "status": "ok",
  "note": "",
  "data": {
   "items": [
    {
-    "id": "lab-https://openai.com/index/reconstructing-molecular-structures-with-ai",
-    "title": "Reconstructing molecular structures with AI",
-    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-10T08:00:00.000Z",
-    "kind": "lab",
+    "id": "hn-50859326",
+    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50859326",
+    "source": "Hacker News",
+    "site": "artificialanalysis.ai",
+    "points": 225,
+    "comments": 87,
+    "publishedAt": "2026-12-11T21:12:51.000Z",
+    "kind": "hn",
     "impact": {
-     "score": 3,
+     "score": 5,
      "real": true,
-     "rule": "Research result: a science or math topic (\"molecular\") from a lab",
-     "category": "research"
+     "rule": "A new AI model in Epoch AI's or METR's records",
+     "category": "model"
     }
    },
    {
-    "id": "hn-50837516",
-    "title": "Qwen-SVG",
-    "url": "https://github.com/QwenLM/Qwen-SVG",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50837516",
-    "source": "Hacker News",
-    "site": "github.com",
-    "points": 712,
-    "comments": 102,
-    "publishedAt": "2026-12-10T12:50:21.000Z",
-    "kind": "hn",
+    "id": "lab-https://openai.com/index/introducing-gpt-6-3-astra",
+    "title": "Introducing GPT‑6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-11T19:00:00.000Z",
+    "kind": "lab",
+    "points": 1101,
+    "discussionUrl": "https://news.ycombinator.com/item?id=50857431",
     "impact": {
      "score": 2,
      "real": false,
@@ -44,15 +46,15 @@
     }
    },
    {
-    "id": "hn-50828791",
-    "title": "How much water and electricity does AI use?",
-    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50828791",
+    "id": "hn-50852005",
+    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50852005",
     "source": "Hacker News",
-    "site": "openai.com",
-    "points": 259,
-    "comments": 279,
-    "publishedAt": "2026-12-09T21:02:22.000Z",
+    "site": "impidev.substack.com",
+    "points": 1805,
+    "comments": 885,
+    "publishedAt": "2026-12-11T12:28:05.000Z",
     "kind": "hn",
     "impact": {
      "score": 2,
@@ -62,21 +64,75 @@
     }
    },
    {
-    "id": "hn-50822944",
-    "title": "Why are we taking AI executives seriously?",
-    "url": "https://news.ycombinator.com/item?id=50822944",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50822944",
+    "id": "hn-50850418",
+    "title": "OpenFace – A permanent archive for open-source AI models",
+    "url": "https://openface.co/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50850418",
     "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 843,
-    "comments": 781,
-    "publishedAt": "2026-12-09T14:23:33.000Z",
+    "site": "openface.co",
+    "points": 871,
+    "comments": 178,
+    "publishedAt": "2026-12-11T08:57:01.000Z",
     "kind": "hn",
     "impact": {
      "score": 2,
      "real": false,
-     "rule": "Excluded: opinion or personal story (\"why\")",
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-50848787",
+    "title": "Is your son an open source AI hacker?",
+    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50848787",
+    "source": "Hacker News",
+    "site": "trustmebrocertificateauthority.com",
+    "points": 1093,
+    "comments": 192,
+    "publishedAt": "2026-12-11T05:00:21.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: a question, not a result",
      "category": "opinion"
+    }
+   },
+   {
+    "id": "hn-50847856",
+    "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50847856",
+    "source": "Hacker News",
+    "site": "twitter.com",
+    "points": 929,
+    "comments": 481,
+    "publishedAt": "2026-12-11T02:39:54.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: a question, not a result",
+     "category": "opinion"
+    }
+   },
+   {
+    "id": "hn-50837516",
+    "title": "Qwen-SVG",
+    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50837516",
+    "source": "Hacker News",
+    "site": "github.com",
+    "points": 749,
+    "comments": 107,
+    "publishedAt": "2026-12-10T12:50:21.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
     }
    },
    {
@@ -95,15 +151,66 @@
     }
    },
    {
-    "id": "hn-50848787",
-    "title": "Is your son an open source AI hacker?",
-    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50848787",
+    "id": "hn-50855968",
+    "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+    "url": "https://arxiv.org/abs/2509.24372",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50855968",
     "source": "Hacker News",
-    "site": "trustmebrocertificateauthority.com",
-    "points": 234,
-    "comments": 40,
-    "publishedAt": "2026-12-11T05:00:21.000Z",
+    "site": "arxiv.org",
+    "points": 175,
+    "comments": 37,
+    "publishedAt": "2026-12-11T17:12:56.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+    "title": "10 years: From a landmark paper to one million AI eye screenings",
+    "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+    "source": "Google Research",
+    "site": "https://research.google/blog/",
+    "publishedAt": "2026-12-11T17:00:02.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: finance (\"million\")",
+     "category": "finance"
+    }
+   },
+   {
+    "id": "hn-50855390",
+    "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+    "url": "https://twitter.com/jcenters/status/2131159012800626885",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50855390",
+    "source": "Hacker News",
+    "site": "twitter.com",
+    "points": 337,
+    "comments": 247,
+    "publishedAt": "2026-12-11T16:36:22.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: opinion or personal story (\"i\")",
+     "category": "opinion"
+    }
+   },
+   {
+    "id": "hn-50854831",
+    "title": "Ask HN: Technical books for learning AI?",
+    "url": "https://news.ycombinator.com/item?id=50854831",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50854831",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 109,
+    "comments": 78,
+    "publishedAt": "2026-12-11T15:57:15.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
@@ -113,21 +220,54 @@
     }
    },
    {
-    "id": "hn-50847856",
-    "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50847856",
+    "id": "lab-https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "title": "Easing power grid congestion",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "source": "Google DeepMind",
+    "site": "https://deepmind.google/blog/",
+    "publishedAt": "2026-12-11T14:59:34.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-50850547",
+    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50850547",
     "source": "Hacker News",
-    "site": "twitter.com",
-    "points": 472,
-    "comments": 237,
-    "publishedAt": "2026-12-11T02:39:54.000Z",
+    "site": "anthropic.com",
+    "points": 120,
+    "comments": 105,
+    "publishedAt": "2026-12-11T09:13:04.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
      "real": false,
-     "rule": "Excluded: a question, not a result",
-     "category": "opinion"
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-50849320",
+    "title": "How to make real pixel art games with AI",
+    "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50849320",
+    "source": "Hacker News",
+    "site": "mopan.ai",
+    "points": 241,
+    "comments": 165,
+    "publishedAt": "2026-12-11T06:19:26.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: product or how-to (\"how to\")",
+     "category": "product"
     }
    },
    {
@@ -137,8 +277,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50847550",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 108,
-    "comments": 81,
+    "points": 516,
+    "comments": 280,
     "publishedAt": "2026-12-11T01:58:35.000Z",
     "kind": "hn",
     "impact": {
@@ -155,8 +295,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50846892",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 110,
-    "comments": 37,
+    "points": 196,
+    "comments": 76,
     "publishedAt": "2026-12-11T00:31:36.000Z",
     "kind": "hn",
     "impact": {
@@ -164,6 +304,51 @@
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: marketing (a link under \"/customer-stories/\")",
+     "category": "marketing"
+    }
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/hf-s3ream",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "url": "https://huggingface.co/blog/hf-s3ream",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/training-swarms-part-2",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: a question, not a result",
+     "category": "opinion"
     }
    },
    {
@@ -182,32 +367,14 @@
     }
    },
    {
-    "id": "hn-50842707",
-    "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
-    "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50842707",
-    "source": "Hacker News",
-    "site": "maccus.fr",
-    "points": 340,
-    "comments": 200,
-    "publishedAt": "2026-12-10T19:11:45.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: finance (\"valuation\")",
-     "category": "finance"
-    }
-   },
-   {
     "id": "hn-50842509",
     "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
     "url": "https://twitter.com/superalesha/status/2130956967006908910",
     "discussionUrl": "https://news.ycombinator.com/item?id=50842509",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 200,
-    "comments": 185,
+    "points": 212,
+    "comments": 196,
     "publishedAt": "2026-12-10T18:59:11.000Z",
     "kind": "hn",
     "impact": {
@@ -224,8 +391,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50841671",
     "source": "Hacker News",
     "site": "youtube.com",
-    "points": 122,
-    "comments": 87,
+    "points": 127,
+    "comments": 88,
     "publishedAt": "2026-12-10T18:03:56.000Z",
     "kind": "hn",
     "impact": {
@@ -242,8 +409,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50841026",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 494,
-    "comments": 262,
+    "points": 581,
+    "comments": 294,
     "publishedAt": "2026-12-10T17:17:34.000Z",
     "kind": "hn",
     "impact": {
@@ -320,8 +487,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50840177",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 137,
-    "comments": 137,
+    "points": 150,
+    "comments": 148,
     "publishedAt": "2026-12-10T16:14:23.000Z",
     "kind": "hn",
     "impact": {
@@ -338,165 +505,6 @@
     "source": "Google AI blog",
     "site": "https://blog.google/technology/ai/",
     "publishedAt": "2026-12-10T16:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/allenai/google-cloud-neurips",
-    "title": "Training the next Olmo with Google Cloud TPUs",
-    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-10T15:05:52.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://openai.com/index/investing-in-san-francisco-housing",
-    "title": "Investing in San Francisco",
-    "url": "https://openai.com/index/investing-in-san-francisco-housing",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-10T15:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://openai.com/index/honoring-human-rights-defenders",
-    "title": "Honoring human rights defenders",
-    "url": "https://openai.com/index/honoring-human-rights-defenders",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-10T14:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-    "source": "Google DeepMind",
-    "site": "https://deepmind.google/blog/",
-    "publishedAt": "2026-12-10T13:59:25.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://openai.com/policies/au-privacy-information",
-    "title": "Additional privacy information for Australian users",
-    "url": "https://openai.com/policies/au-privacy-information",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-10T12:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/qvac/transcribepsy2",
-    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-10T09:18:08.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50835309",
-    "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-    "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50835309",
-    "source": "Hacker News",
-    "site": "ollyconn.com",
-    "points": 198,
-    "comments": 89,
-    "publishedAt": "2026-12-10T08:34:00.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: finance (\"$\")",
-     "category": "finance"
-    }
-   },
-   {
-    "id": "hn-50833479",
-    "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50833479",
-    "source": "Hacker News",
-    "site": "sarajacobs.house.gov",
-    "points": 435,
-    "comments": 340,
-    "publishedAt": "2026-12-10T04:24:35.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: business (\"bill\")",
-     "category": "business"
-    }
-   },
-   {
-    "id": "hn-50831621",
-    "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
-    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50831621",
-    "source": "Hacker News",
-    "site": "techcrunch.com",
-    "points": 161,
-    "comments": 88,
-    "publishedAt": "2026-12-10T00:38:34.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/phonon-15-languages",
-    "title": "Phonon TTS now speaks 15 languages",
-    "url": "https://huggingface.co/blog/phonon-15-languages",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-10T00:00:00.000Z",
     "kind": "lab",
     "impact": {
      "score": 1,

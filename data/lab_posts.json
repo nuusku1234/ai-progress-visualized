@@ -4,8 +4,8 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-11T07:39:31.616Z",
- "dataAsOf": "2026-12-10T19:15:09.000Z",
+ "fetchedAt": "2026-12-12T01:36:00.181Z",
+ "dataAsOf": "2026-12-11T19:00:00.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -14,13 +14,13 @@
     "name": "OpenAI",
     "feed": "https://openai.com/news/rss.xml",
     "ok": true,
-    "newest": "2026-12-10T15:00:00.000Z"
+    "newest": "2026-12-11T19:00:00.000Z"
    },
    {
     "name": "Google DeepMind",
     "feed": "https://deepmind.google/blog/rss.xml",
     "ok": true,
-    "newest": "2026-12-10T17:06:40.000Z"
+    "newest": "2026-12-11T14:59:34.000Z"
    },
    {
     "name": "Mistral AI",
@@ -38,16 +38,64 @@
     "name": "Google Research",
     "feed": "https://research.google/blog/rss/",
     "ok": true,
-    "newest": "2026-12-08T22:34:04.000Z"
+    "newest": "2026-12-11T17:00:02.000Z"
    },
    {
     "name": "Hugging Face",
     "feed": "https://huggingface.co/blog/feed.xml",
     "ok": true,
-    "newest": "2026-12-10T19:15:09.000Z"
+    "newest": "2026-12-11T00:00:00.000Z"
    }
   ],
   "items": [
+   {
+    "id": "lab-https://openai.com/index/introducing-gpt-6-3-astra",
+    "title": "Introducing GPT‑6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-11T19:00:00.000Z"
+   },
+   {
+    "id": "lab-https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+    "title": "10 years: From a landmark paper to one million AI eye screenings",
+    "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+    "source": "Google Research",
+    "site": "https://research.google/blog/",
+    "publishedAt": "2026-12-11T17:00:02.000Z"
+   },
+   {
+    "id": "lab-https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "title": "Easing power grid congestion",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "source": "Google DeepMind",
+    "site": "https://deepmind.google/blog/",
+    "publishedAt": "2026-12-11T14:59:34.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/training-swarms-part-2",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-11T00:00:00.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/hf-s3ream",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "url": "https://huggingface.co/blog/hf-s3ream",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-11T00:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-11T00:00:00.000Z"
+   },
    {
     "id": "lab-https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
     "title": "The Open Data Behind Nemotron Models",
@@ -473,28 +521,12 @@
     "publishedAt": "2026-12-02T10:43:32.000Z"
    },
    {
-    "id": "lab-https://openai.com/index/joint-statement-post-quantum-cryptography",
-    "title": "Joint statement on transition to post-quantum cryptography",
-    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-02T08:00:00.000Z"
-   },
-   {
     "id": "lab-https://mistral.ai/news/glm-5-4/",
     "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
     "url": "https://mistral.ai/news/glm-5-4/",
     "source": "Mistral AI",
     "site": "https://mistral.ai/news",
     "publishedAt": "2026-12-02T05:19:19.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/index/expanding-our-salesforce-partnership",
-    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-02T01:05:00.000Z"
    },
    {
     "id": "lab-https://huggingface.co/blog/voice-code-bench",
@@ -583,22 +615,6 @@
     "source": "Hugging Face",
     "site": "https://huggingface.co/blog",
     "publishedAt": "2026-11-30T11:16:32.000Z"
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/agent-evals-on-the-hub",
-    "title": "Evaluating agents entirely on the Hub",
-    "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-11-28T00:00:00.000Z"
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/video-trainium3",
-    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-    "url": "https://huggingface.co/blog/video-trainium3",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-11-27T00:00:00.000Z"
    },
    {
     "id": "lab-https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
@@ -735,22 +751,6 @@
     "source": "Google DeepMind",
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-11-12T18:00:50.000Z"
-   },
-   {
-    "id": "lab-https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
-    "title": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
-    "url": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
-    "source": "Google Research",
-    "site": "https://research.google/blog/",
-    "publishedAt": "2026-11-11T19:54:00.000Z"
-   },
-   {
-    "id": "lab-https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-    "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-    "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-    "source": "Google DeepMind",
-    "site": "https://deepmind.google/blog/",
-    "publishedAt": "2026-11-11T15:00:15.000Z"
    }
   ]
  }
