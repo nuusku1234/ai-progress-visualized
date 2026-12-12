@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-11T22:04:02.091Z",
+ "fetchedAt": "2026-12-12T20:50:52.245Z",
  "dataAsOf": "2026-11-10",
  "status": "ok",
  "note": "",
@@ -5481,16 +5481,6 @@
     "model": "VILA-13B",
     "org": "Nvidia,Massachusetts Institute of Technology (MIT)",
     "date": "2023-12-12"
-   },
-   {
-    "model": "Mixtral 8x7B",
-    "org": "Mistral AI",
-    "date": "2023-12-11"
-   },
-   {
-    "model": "W.A.L.T",
-    "org": "Stanford University,Google Research,Georgia Institute of Technology",
-    "date": "2023-12-11"
    }
   ]
  }
