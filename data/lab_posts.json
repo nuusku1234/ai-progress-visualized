@@ -4,7 +4,7 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-12T16:58:30.471Z",
+ "fetchedAt": "2026-12-13T06:53:37.926Z",
  "dataAsOf": "2026-12-11T19:00:00.000Z",
  "status": "ok",
  "note": "",
@@ -743,14 +743,6 @@
     "source": "Google Research",
     "site": "https://research.google/blog/",
     "publishedAt": "2026-11-13T20:47:18.000Z"
-   },
-   {
-    "id": "lab-https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-    "title": "Introducing Gemini 4 Hydrogen",
-    "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-    "source": "Google DeepMind",
-    "site": "https://deepmind.google/blog/",
-    "publishedAt": "2026-11-12T18:00:50.000Z"
    }
   ]
  }

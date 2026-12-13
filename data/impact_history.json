@@ -4,140 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-12T16:58:38.633Z",
- "dataAsOf": "2026-12-12",
+ "fetchedAt": "2026-12-13T06:53:46.047Z",
+ "dataAsOf": "2026-12-13",
  "status": "ok",
  "note": "",
  "data": {
   "news": [
-   {
-    "id": "hn-49690260",
-    "kind": "hn",
-    "title": "Open-source AI and open models reading list",
-    "url": "https://www.interconnects.ai/p/open-source-ai-reading-list",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49690260",
-    "source": "Hacker News",
-    "date": "2026-09-14T00:22:51.000Z",
-    "points": 162
-   },
-   {
-    "id": "hn-49693384",
-    "kind": "hn",
-    "title": "OpenArch – PyTorch implementations of modern LLM architectures",
-    "url": "https://github.com/anuj0456/OpenArch",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49693384",
-    "source": "Hacker News",
-    "date": "2026-09-14T07:55:19.000Z",
-    "points": 140
-   },
-   {
-    "id": "hn-49694035",
-    "kind": "hn",
-    "title": "Intelligence per Watt: Measuring Intelligence Efficiency of Local AI",
-    "url": "https://arxiv.org/abs/2511.07885",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49694035",
-    "source": "Hacker News",
-    "date": "2026-09-14T09:16:39.000Z",
-    "points": 169
-   },
-   {
-    "id": "hn-49694596",
-    "kind": "hn",
-    "title": "Big AI sets out its terms for regulatory capture",
-    "url": "https://www.theregister.com/ai-and-ml/2026/09/14/big-ai-sets-out-its-terms-for-regulatory-capture-and-calls-it-pace-the-frontier/5296067",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49694596",
-    "source": "Hacker News",
-    "date": "2026-09-14T10:28:28.000Z",
-    "points": 121
-   },
-   {
-    "id": "lab-https://openai.com/index/fyxer",
-    "kind": "lab",
-    "title": "How Fyxer built an AI executive assistant people trust",
-    "url": "https://openai.com/index/fyxer",
-    "source": "OpenAI",
-    "date": "2026-09-14T12:00:00.000Z"
-   },
-   {
-    "id": "hn-49695409",
-    "kind": "hn",
-    "title": "Apple's Siri AI Can Be Swapped Out for Claude, ChatGPT, Code Shows",
-    "url": "https://www.macrumors.com/2026/09/14/siri-can-be-swapped-out-for-chatgpt-claude/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49695409",
-    "source": "Hacker News",
-    "date": "2026-09-14T12:01:32.000Z",
-    "points": 228
-   },
-   {
-    "id": "hn-49695876",
-    "kind": "hn",
-    "title": "OpenAI bots knew about the RubyGems caching vulnerability",
-    "url": "https://tenderlovemaking.com/2026/09/11/what-a-time-to-be-alive/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49695876",
-    "source": "Hacker News",
-    "date": "2026-09-14T12:40:57.000Z",
-    "points": 512
-   },
-   {
-    "id": "hn-49697094",
-    "kind": "hn",
-    "title": "Adversarial Fashion Makes a Statement on AI Panopticon",
-    "url": "https://spectrum.ieee.org/adversarial-fashion",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49697094",
-    "source": "Hacker News",
-    "date": "2026-09-14T14:04:53.000Z",
-    "points": 113
-   },
-   {
-    "id": "hn-49697477",
-    "kind": "hn",
-    "title": "Dropping eBPF CPU Cost by About 90% with Memoization (Not AI Gen)",
-    "url": "https://nathannaveen.dev/posts/dropping-ebpf-cpu-cost-by-90/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49697477",
-    "source": "Hacker News",
-    "date": "2026-09-14T14:29:23.000Z",
-    "points": 155
-   },
-   {
-    "id": "hn-49699373",
-    "kind": "hn",
-    "title": "Claude is a Contrarian",
-    "url": "https://medium.com/@rdsubhas/claude-is-a-contrarian-dbce4de5cada",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49699373",
-    "source": "Hacker News",
-    "date": "2026-09-14T16:14:24.000Z",
-    "points": 134
-   },
-   {
-    "id": "hn-49699384",
-    "kind": "hn",
-    "title": "For AI leaders Doom is a form of hype",
-    "url": "https://erkansaka.net/2026/09/10/ai-doom-rhetoric-safety-hype/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49699384",
-    "source": "Hacker News",
-    "date": "2026-09-14T16:15:05.000Z",
-    "points": 132
-   },
-   {
-    "id": "hn-49699648",
-    "kind": "hn",
-    "title": "Why don't machine learning research agents overfit?",
-    "url": "https://www.amazon.science/blog/why-dont-machine-learning-research-agents-overfit",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49699648",
-    "source": "Hacker News",
-    "date": "2026-09-14T16:32:23.000Z",
-    "points": 136
-   },
-   {
-    "id": "hn-49704132",
-    "kind": "hn",
-    "title": "A single firm is behind OpenAI, Anthropic, and Meta hacking scandals",
-    "url": "https://www.effort.news/irregular",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49704132",
-    "source": "Hacker News",
-    "date": "2026-09-14T21:15:01.000Z",
-    "points": 694
-   },
    {
     "id": "hn-49706223",
     "kind": "hn",
@@ -10588,7 +10460,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50850418",
     "source": "Hacker News",
     "date": "2026-12-11T08:57:01.000Z",
-    "points": 969
+    "points": 991
    },
    {
     "id": "hn-50850547",
@@ -10598,7 +10470,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50850547",
     "source": "Hacker News",
     "date": "2026-12-11T09:13:04.000Z",
-    "points": 124
+    "points": 125
    },
    {
     "id": "hn-50852005",
@@ -10608,7 +10480,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50852005",
     "source": "Hacker News",
     "date": "2026-12-11T12:28:05.000Z",
-    "points": 2039
+    "points": 2083
    },
    {
     "id": "lab-https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
@@ -10626,7 +10498,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50854831",
     "source": "Hacker News",
     "date": "2026-12-11T15:57:15.000Z",
-    "points": 297
+    "points": 357
    },
    {
     "id": "hn-50855390",
@@ -10636,7 +10508,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50855390",
     "source": "Hacker News",
     "date": "2026-12-11T16:36:22.000Z",
-    "points": 483
+    "points": 517
    },
    {
     "id": "lab-https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
@@ -10654,7 +10526,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50855968",
     "source": "Hacker News",
     "date": "2026-12-11T17:12:56.000Z",
-    "points": 220
+    "points": 223
    },
    {
     "id": "hn-50857431",
@@ -10664,7 +10536,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50857431",
     "source": "Hacker News",
     "date": "2026-12-11T18:57:48.000Z",
-    "points": 1633
+    "points": 1723
    },
    {
     "id": "lab-https://openai.com/index/introducing-gpt-6-3-astra",
@@ -10682,7 +10554,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50859326",
     "source": "Hacker News",
     "date": "2026-12-11T21:12:51.000Z",
-    "points": 471
+    "points": 507
    },
    {
     "id": "hn-50863065",
@@ -10692,88 +10564,40 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50863065",
     "source": "Hacker News",
     "date": "2026-12-12T06:09:21.000Z",
-    "points": 490
+    "points": 719
+   },
+   {
+    "id": "hn-50869544",
+    "kind": "hn",
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50869544",
+    "source": "Hacker News",
+    "date": "2026-12-12T21:00:02.000Z",
+    "points": 156
+   },
+   {
+    "id": "hn-50869920",
+    "kind": "hn",
+    "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50869920",
+    "source": "Hacker News",
+    "date": "2026-12-12T21:35:37.000Z",
+    "points": 116
+   },
+   {
+    "id": "hn-50870672",
+    "kind": "hn",
+    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+    "url": "https://math.mit.edu/~drew/erh/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50870672",
+    "source": "Hacker News",
+    "date": "2026-12-12T22:48:46.000Z",
+    "points": 307
    }
   ],
   "finals": [
-   {
-    "id": "model:kaiju large",
-    "kind": "model",
-    "date": "2025-11-07",
-    "title": "Kaiju Large (Character.ai)",
-    "url": "https://epoch.ai/data/ai-models",
-    "model": "Kaiju Large",
-    "org": "Character.ai",
-    "discussionUrl": null,
-    "newsIds": [],
-    "score": 2,
-    "raw": 1.75,
-    "parts": [
-     {
-      "label": "Listed in Epoch AI's notable models",
-      "points": 0.75
-     }
-    ],
-    "final": true,
-    "finalizedAt": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2,
-    "scoredLate": true,
-    "category": "model",
-    "rule": "A new AI model in Epoch AI's or METR's records"
-   },
-   {
-    "id": "model:kaiju small",
-    "kind": "model",
-    "date": "2025-11-07",
-    "title": "Kaiju Small (Character.ai)",
-    "url": "https://epoch.ai/data/ai-models",
-    "model": "Kaiju Small",
-    "org": "Character.ai",
-    "discussionUrl": null,
-    "newsIds": [],
-    "score": 2,
-    "raw": 1.75,
-    "parts": [
-     {
-      "label": "Listed in Epoch AI's notable models",
-      "points": 0.75
-     }
-    ],
-    "final": true,
-    "finalizedAt": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2,
-    "scoredLate": true,
-    "category": "model",
-    "rule": "A new AI model in Epoch AI's or METR's records"
-   },
-   {
-    "id": "model:kaiju medium",
-    "kind": "model",
-    "date": "2025-11-07",
-    "title": "Kaiju Medium (Character.ai)",
-    "url": "https://epoch.ai/data/ai-models",
-    "model": "Kaiju Medium",
-    "org": "Character.ai",
-    "discussionUrl": null,
-    "newsIds": [],
-    "score": 2,
-    "raw": 1.75,
-    "parts": [
-     {
-      "label": "Listed in Epoch AI's notable models",
-      "points": 0.75
-     }
-    ],
-    "final": true,
-    "finalizedAt": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2,
-    "scoredLate": true,
-    "category": "model",
-    "rule": "A new AI model in Epoch AI's or METR's records"
-   },
    {
     "id": "model:meta s generative ads model",
     "kind": "model",
@@ -20914,6 +20738,34 @@
     "firstScore": 2,
     "day30Score": 2,
     "scoredLate": false
+   },
+   {
+    "id": "hn-49704132",
+    "kind": "news",
+    "date": "2026-09-14",
+    "title": "A single firm is behind OpenAI, Anthropic, and Meta hacking scandals",
+    "url": "https://www.effort.news/irregular",
+    "model": null,
+    "org": "",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49704132",
+    "newsIds": [
+     "hn-49704132"
+    ],
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result",
+    "score": 2,
+    "raw": 1.5,
+    "parts": [
+     {
+      "label": "694 points on Hacker News",
+      "points": 0.5
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-13",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": false
    }
   ],
   "finalScore1": {
@@ -23804,6 +23656,20 @@
     "dwP4JEsfZi",
     "iA15bFekPE",
     "tDsVy73IDQ"
+   ],
+   "2026-09-14": [
+    "-Yt-xiswgo",
+    "ACX7mMtbPU",
+    "HfTKCN3ewQ",
+    "Ied3xSbBvU",
+    "MRA8SLGIOX",
+    "UMAvPxeN4p",
+    "UbJ9fYJnA5",
+    "YAGPO6H0Na",
+    "bjpuNh-xi9",
+    "leSbSNFZlc",
+    "u6kDYdlnzL",
+    "zTgwDbNyZM"
    ]
   },
   "provisional": {
@@ -23906,71 +23772,6 @@
     "firstSeen": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3
-   },
-   "hn-49690260": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49693384": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49694035": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49694596": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://openai.com/index/fyxer": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49695409": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49695876": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49697094": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49697477": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49699373": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49699384": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49699648": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49704132": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
    },
    "hn-49706223": {
     "firstSeen": "2026-12-05",
@@ -27409,67 +27210,83 @@
    },
    "hn-50477231": {
     "firstSeen": "2026-12-05",
-    "firstScore": 2
+    "firstScore": 2,
+    "day30Score": 2
    },
    "hn-50477649": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/business/customer-stories/shield": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50481187": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50481220": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50481321": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50481870": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/introducing-chatgpt-wallet": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50484658": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50484960": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50486748": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 3
    },
    "hn-50487184": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50487864": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50488769": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50491097": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50492141": {
     "firstSeen": "2026-12-05",
@@ -28962,6 +28779,18 @@
    "hn-50863065": {
     "firstSeen": "2026-12-12",
     "firstScore": 1
+   },
+   "hn-50870672": {
+    "firstSeen": "2026-12-13",
+    "firstScore": 3
+   },
+   "hn-50869544": {
+    "firstSeen": "2026-12-13",
+    "firstScore": 1
+   },
+   "hn-50869920": {
+    "firstSeen": "2026-12-13",
+    "firstScore": 3
    }
   },
   "backfill": {

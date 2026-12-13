@@ -4,8 +4,8 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-12T16:58:38.633Z",
- "dataAsOf": "2026-12-10",
+ "fetchedAt": "2026-12-13T06:53:46.047Z",
+ "dataAsOf": "2026-12-12",
  "status": "ok",
  "note": "",
  "data": {
@@ -3486,7 +3486,7 @@
      }
     ],
     "firstScore": 1,
-    "day30Score": null
+    "day30Score": 3
    },
    {
     "id": "hn-50563148",
@@ -3725,19 +3725,69 @@
     ],
     "firstScore": 3,
     "day30Score": null
+   },
+   {
+    "id": "hn-50870672",
+    "date": "2026-12-12",
+    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+    "url": "https://math.mit.edu/~drew/erh/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50870672",
+    "org": "",
+    "category": "research",
+    "rule": "Research result: the title states one (\"proof of\")",
+    "score": 3,
+    "raw": 2.54,
+    "final": false,
+    "parts": [
+     {
+      "label": "Research result",
+      "points": 1.25
+     },
+     {
+      "label": "307 points on Hacker News",
+      "points": 0.29
+     }
+    ],
+    "firstScore": 3,
+    "day30Score": null
+   },
+   {
+    "id": "hn-50869920",
+    "date": "2026-12-12",
+    "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50869920",
+    "org": "",
+    "category": "research",
+    "rule": "Research result: the title states one (\"proof of\"), from a lab",
+    "score": 3,
+    "raw": 3.04,
+    "final": false,
+    "parts": [
+     {
+      "label": "Research result, from a lab or a paper",
+      "points": 2
+     },
+     {
+      "label": "116 points on Hacker News",
+      "points": 0.04
+     }
+    ],
+    "firstScore": 3,
+    "day30Score": null
    }
   ],
   "counts": {
    "2": 69,
-   "3": 49,
+   "3": 51,
    "4": 15,
    "5": 7,
    "6": 1
   },
   "excluded": {
-   "opinion": 132,
-   "finance": 61,
-   "other": 858,
+   "opinion": 130,
+   "finance": 62,
+   "other": 848,
    "product": 96,
    "business": 49,
    "policy": 48,
@@ -3745,8 +3795,8 @@
    "marketing": 31,
    "old": 5
   },
-  "minor": 2289,
-  "showFrom": "2025-12-12",
+  "minor": 2293,
+  "showFrom": "2025-12-13",
   "inputs": {
    "missing": [],
    "notFresh": [],

@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-12T20:50:53.072Z",
- "dataAsOf": "2026-12-12T06:09:21.000Z",
+ "fetchedAt": "2026-12-13T06:53:46.047Z",
+ "dataAsOf": "2026-12-12T22:48:46.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -17,8 +17,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50859326",
     "source": "Hacker News",
     "site": "artificialanalysis.ai",
-    "points": 471,
-    "comments": 215,
+    "points": 507,
+    "comments": 233,
     "publishedAt": "2026-12-11T21:12:51.000Z",
     "kind": "hn",
     "impact": {
@@ -29,6 +29,60 @@
     }
    },
    {
+    "id": "hn-50870672",
+    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+    "url": "https://math.mit.edu/~drew/erh/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50870672",
+    "source": "Hacker News",
+    "site": "math.mit.edu",
+    "points": 307,
+    "comments": 170,
+    "publishedAt": "2026-12-12T22:48:46.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 3,
+     "real": true,
+     "rule": "Research result: the title states one (\"proof of\")",
+     "category": "research"
+    }
+   },
+   {
+    "id": "hn-50869920",
+    "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50869920",
+    "source": "Hacker News",
+    "site": "github.com",
+    "points": 116,
+    "comments": 73,
+    "publishedAt": "2026-12-12T21:35:37.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 3,
+     "real": true,
+     "rule": "Research result: the title states one (\"proof of\"), from a lab",
+     "category": "research"
+    }
+   },
+   {
+    "id": "hn-50863065",
+    "title": "Search smuggling: AI rigs its research to prove its point",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50863065",
+    "source": "Hacker News",
+    "site": "danshapiro.com",
+    "points": 719,
+    "comments": 202,
+    "publishedAt": "2026-12-12T06:09:21.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "lab-https://openai.com/index/introducing-gpt-6-3-astra",
     "title": "Introducing GPT‑6.3 Astra",
     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
@@ -36,7 +90,7 @@
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-11T19:00:00.000Z",
     "kind": "lab",
-    "points": 1633,
+    "points": 1723,
     "discussionUrl": "https://news.ycombinator.com/item?id=50857431",
     "impact": {
      "score": 2,
@@ -52,8 +106,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50852005",
     "source": "Hacker News",
     "site": "impidev.substack.com",
-    "points": 2039,
-    "comments": 985,
+    "points": 2083,
+    "comments": 1005,
     "publishedAt": "2026-12-11T12:28:05.000Z",
     "kind": "hn",
     "impact": {
@@ -70,8 +124,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50850418",
     "source": "Hacker News",
     "site": "openface.co",
-    "points": 969,
-    "comments": 185,
+    "points": 991,
+    "comments": 183,
     "publishedAt": "2026-12-11T08:57:01.000Z",
     "kind": "hn",
     "impact": {
@@ -79,42 +133,6 @@
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
-    }
-   },
-   {
-    "id": "hn-50848787",
-    "title": "Is your son an open source AI hacker?",
-    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50848787",
-    "source": "Hacker News",
-    "site": "trustmebrocertificateauthority.com",
-    "points": 1131,
-    "comments": 197,
-    "publishedAt": "2026-12-11T05:00:21.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 2,
-     "real": false,
-     "rule": "Excluded: a question, not a result",
-     "category": "opinion"
-    }
-   },
-   {
-    "id": "hn-50847856",
-    "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50847856",
-    "source": "Hacker News",
-    "site": "twitter.com",
-    "points": 959,
-    "comments": 495,
-    "publishedAt": "2026-12-11T02:39:54.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 2,
-     "real": false,
-     "rule": "Excluded: a question, not a result",
-     "category": "opinion"
     }
    },
    {
@@ -133,21 +151,21 @@
     }
    },
    {
-    "id": "hn-50863065",
-    "title": "Search smuggling: AI rigs its research to prove its point",
-    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50863065",
+    "id": "hn-50869544",
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50869544",
     "source": "Hacker News",
-    "site": "danshapiro.com",
-    "points": 490,
-    "comments": 140,
-    "publishedAt": "2026-12-12T06:09:21.000Z",
+    "site": "wsj.com",
+    "points": 156,
+    "comments": 143,
+    "publishedAt": "2026-12-12T21:00:02.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
      "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
+     "rule": "Excluded: finance (\"revenue\")",
+     "category": "finance"
     }
    },
    {
@@ -157,8 +175,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50855968",
     "source": "Hacker News",
     "site": "arxiv.org",
-    "points": 220,
-    "comments": 41,
+    "points": 223,
+    "comments": 42,
     "publishedAt": "2026-12-11T17:12:56.000Z",
     "kind": "hn",
     "impact": {
@@ -190,8 +208,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50855390",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 483,
-    "comments": 339,
+    "points": 517,
+    "comments": 355,
     "publishedAt": "2026-12-11T16:36:22.000Z",
     "kind": "hn",
     "impact": {
@@ -208,8 +226,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50854831",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 297,
-    "comments": 126,
+    "points": 357,
+    "comments": 146,
     "publishedAt": "2026-12-11T15:57:15.000Z",
     "kind": "hn",
     "impact": {
@@ -241,63 +259,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50850547",
     "source": "Hacker News",
     "site": "anthropic.com",
-    "points": 124,
-    "comments": 109,
+    "points": 125,
+    "comments": 110,
     "publishedAt": "2026-12-11T09:13:04.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50849320",
-    "title": "How to make real pixel art games with AI",
-    "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50849320",
-    "source": "Hacker News",
-    "site": "mopan.ai",
-    "points": 243,
-    "comments": 166,
-    "publishedAt": "2026-12-11T06:19:26.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: product or how-to (\"how to\")",
-     "category": "product"
-    }
-   },
-   {
-    "id": "hn-50847550",
-    "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-    "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50847550",
-    "source": "Hacker News",
-    "site": "twitter.com",
-    "points": 527,
-    "comments": 287,
-    "publishedAt": "2026-12-11T01:58:35.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50846892",
-    "title": "Artex: AI autonomous penetration testing system",
-    "url": "https://github.com/BaaRai/ARTEX",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50846892",
-    "source": "Hacker News",
-    "site": "github.com",
-    "points": 209,
-    "comments": 77,
-    "publishedAt": "2026-12-11T00:31:36.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
@@ -359,78 +323,6 @@
     "site": "https://huggingface.co/blog",
     "publishedAt": "2026-12-10T19:15:09.000Z",
     "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50842707",
-    "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
-    "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50842707",
-    "source": "Hacker News",
-    "site": "reuters.com",
-    "points": 349,
-    "comments": 10,
-    "publishedAt": "2026-12-10T19:11:45.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: finance (\"ipo\")",
-     "category": "finance"
-    }
-   },
-   {
-    "id": "hn-50842509",
-    "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
-    "url": "https://twitter.com/superalesha/status/2130956967006908910",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50842509",
-    "source": "Hacker News",
-    "site": "twitter.com",
-    "points": 216,
-    "comments": 197,
-    "publishedAt": "2026-12-10T18:59:11.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: policy, law or government (\"bans\")",
-     "category": "policy"
-    }
-   },
-   {
-    "id": "hn-50841671",
-    "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
-    "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50841671",
-    "source": "Hacker News",
-    "site": "youtube.com",
-    "points": 128,
-    "comments": 88,
-    "publishedAt": "2026-12-10T18:03:56.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: opinion or personal story (\"i\")",
-     "category": "opinion"
-    }
-   },
-   {
-    "id": "hn-50841026",
-    "title": "Gemini Transcribe 1",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50841026",
-    "source": "Hacker News",
-    "site": "blog.google",
-    "points": 584,
-    "comments": 295,
-    "publishedAt": "2026-12-10T17:17:34.000Z",
-    "kind": "hn",
     "impact": {
      "score": 1,
      "real": false,
@@ -505,6 +397,96 @@
     "source": "Google AI blog",
     "site": "https://blog.google/technology/ai/",
     "publishedAt": "2026-12-10T16:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-10T15:05:52.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://openai.com/index/investing-in-san-francisco-housing",
+    "title": "Investing in San Francisco",
+    "url": "https://openai.com/index/investing-in-san-francisco-housing",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-10T15:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://openai.com/index/honoring-human-rights-defenders",
+    "title": "Honoring human rights defenders",
+    "url": "https://openai.com/index/honoring-human-rights-defenders",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-10T14:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "source": "Google DeepMind",
+    "site": "https://deepmind.google/blog/",
+    "publishedAt": "2026-12-10T13:59:25.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+    "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+    "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+    "source": "Google Research",
+    "site": "https://research.google/blog/",
+    "publishedAt": "2026-12-08T22:34:04.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "source": "Google DeepMind",
+    "site": "https://deepmind.google/blog/",
+    "publishedAt": "2026-12-08T14:20:38.000Z",
     "kind": "lab",
     "impact": {
      "score": 1,
