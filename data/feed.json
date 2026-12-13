@@ -4,7 +4,7 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-13T06:53:46.047Z",
+ "fetchedAt": "2026-12-13T20:00:15.980Z",
  "dataAsOf": "2026-12-12T22:48:46.000Z",
  "status": "ok",
  "note": "",
@@ -128,21 +128,6 @@
     "comments": 183,
     "publishedAt": "2026-12-11T08:57:01.000Z",
     "kind": "hn",
-    "impact": {
-     "score": 2,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://mistral.ai/news/mistral-crash-dynamics/",
-    "title": "Introducing Mistral Crash Dynamics.",
-    "url": "https://mistral.ai/news/mistral-crash-dynamics/",
-    "source": "Mistral AI",
-    "site": "https://mistral.ai/news",
-    "publishedAt": "2026-12-03T12:00:09.000Z",
-    "kind": "lab",
     "impact": {
      "score": 2,
      "real": false,
@@ -487,6 +472,21 @@
     "source": "Google DeepMind",
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-12-08T14:20:38.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+    "title": "Commitment tuning: Training reasoning models without annotated rationales",
+    "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+    "source": "Google Research",
+    "site": "https://research.google/blog/",
+    "publishedAt": "2026-12-04T16:05:00.000Z",
     "kind": "lab",
     "impact": {
      "score": 1,

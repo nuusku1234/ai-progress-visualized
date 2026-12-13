@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-13T06:53:46.047Z",
+ "fetchedAt": "2026-12-13T20:00:15.980Z",
  "dataAsOf": "2026-12-12",
  "status": "ok",
  "note": "",
@@ -3727,31 +3727,6 @@
     "day30Score": null
    },
    {
-    "id": "hn-50870672",
-    "date": "2026-12-12",
-    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-    "url": "https://math.mit.edu/~drew/erh/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50870672",
-    "org": "",
-    "category": "research",
-    "rule": "Research result: the title states one (\"proof of\")",
-    "score": 3,
-    "raw": 2.54,
-    "final": false,
-    "parts": [
-     {
-      "label": "Research result",
-      "points": 1.25
-     },
-     {
-      "label": "307 points on Hacker News",
-      "points": 0.29
-     }
-    ],
-    "firstScore": 3,
-    "day30Score": null
-   },
-   {
     "id": "hn-50869920",
     "date": "2026-12-12",
     "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
@@ -3771,6 +3746,31 @@
      {
       "label": "116 points on Hacker News",
       "points": 0.04
+     }
+    ],
+    "firstScore": 3,
+    "day30Score": null
+   },
+   {
+    "id": "hn-50870672",
+    "date": "2026-12-12",
+    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+    "url": "https://math.mit.edu/~drew/erh/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50870672",
+    "org": "",
+    "category": "research",
+    "rule": "Research result: the title states one (\"proof of\")",
+    "score": 3,
+    "raw": 2.54,
+    "final": false,
+    "parts": [
+     {
+      "label": "Research result",
+      "points": 1.25
+     },
+     {
+      "label": "307 points on Hacker News",
+      "points": 0.29
      }
     ],
     "firstScore": 3,
