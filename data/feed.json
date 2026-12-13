@@ -4,48 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-13T20:00:15.980Z",
- "dataAsOf": "2026-12-12T22:48:46.000Z",
+ "fetchedAt": "2026-12-13T22:55:25.711Z",
+ "dataAsOf": "2026-12-13T19:06:06.000Z",
  "status": "ok",
  "note": "",
  "data": {
   "items": [
-   {
-    "id": "hn-50859326",
-    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50859326",
-    "source": "Hacker News",
-    "site": "artificialanalysis.ai",
-    "points": 507,
-    "comments": 233,
-    "publishedAt": "2026-12-11T21:12:51.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 5,
-     "real": true,
-     "rule": "A new AI model in Epoch AI's or METR's records",
-     "category": "model"
-    }
-   },
-   {
-    "id": "hn-50870672",
-    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-    "url": "https://math.mit.edu/~drew/erh/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50870672",
-    "source": "Hacker News",
-    "site": "math.mit.edu",
-    "points": 307,
-    "comments": 170,
-    "publishedAt": "2026-12-12T22:48:46.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 3,
-     "real": true,
-     "rule": "Research result: the title states one (\"proof of\")",
-     "category": "research"
-    }
-   },
    {
     "id": "hn-50869920",
     "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
@@ -53,8 +17,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50869920",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 116,
-    "comments": 73,
+    "points": 121,
+    "comments": 87,
     "publishedAt": "2026-12-12T21:35:37.000Z",
     "kind": "hn",
     "impact": {
@@ -71,8 +35,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50863065",
     "source": "Hacker News",
     "site": "danshapiro.com",
-    "points": 719,
-    "comments": 202,
+    "points": 763,
+    "comments": 212,
     "publishedAt": "2026-12-12T06:09:21.000Z",
     "kind": "hn",
     "impact": {
@@ -90,8 +54,6 @@
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-11T19:00:00.000Z",
     "kind": "lab",
-    "points": 1723,
-    "discussionUrl": "https://news.ycombinator.com/item?id=50857431",
     "impact": {
      "score": 2,
      "real": false,
@@ -100,36 +62,36 @@
     }
    },
    {
-    "id": "hn-50852005",
-    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50852005",
+    "id": "hn-50879862",
+    "title": "AI is writing the equivalent of the public internet every 15 days",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50879862",
     "source": "Hacker News",
-    "site": "impidev.substack.com",
-    "points": 2083,
-    "comments": 1005,
-    "publishedAt": "2026-12-11T12:28:05.000Z",
+    "site": "sid.ai",
+    "points": 267,
+    "comments": 205,
+    "publishedAt": "2026-12-13T19:06:06.000Z",
     "kind": "hn",
     "impact": {
-     "score": 2,
+     "score": 1,
      "real": false,
-     "rule": "Excluded: a question, not a result",
-     "category": "opinion"
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
     }
    },
    {
-    "id": "hn-50850418",
-    "title": "OpenFace – A permanent archive for open-source AI models",
-    "url": "https://openface.co/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50850418",
+    "id": "hn-50869724",
+    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50869724",
     "source": "Hacker News",
-    "site": "openface.co",
-    "points": 991,
-    "comments": 183,
-    "publishedAt": "2026-12-11T08:57:01.000Z",
+    "site": "mlq.ai",
+    "points": 291,
+    "comments": 77,
+    "publishedAt": "2026-12-12T21:18:38.000Z",
     "kind": "hn",
     "impact": {
-     "score": 2,
+     "score": 1,
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
@@ -142,8 +104,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50869544",
     "source": "Hacker News",
     "site": "wsj.com",
-    "points": 156,
-    "comments": 143,
+    "points": 204,
+    "comments": 167,
     "publishedAt": "2026-12-12T21:00:02.000Z",
     "kind": "hn",
     "impact": {
@@ -151,24 +113,6 @@
      "real": false,
      "rule": "Excluded: finance (\"revenue\")",
      "category": "finance"
-    }
-   },
-   {
-    "id": "hn-50855968",
-    "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-    "url": "https://arxiv.org/abs/2509.24372",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50855968",
-    "source": "Hacker News",
-    "site": "arxiv.org",
-    "points": 223,
-    "comments": 42,
-    "publishedAt": "2026-12-11T17:12:56.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
     }
    },
    {
@@ -187,42 +131,6 @@
     }
    },
    {
-    "id": "hn-50855390",
-    "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-    "url": "https://twitter.com/jcenters/status/2131159012800626885",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50855390",
-    "source": "Hacker News",
-    "site": "twitter.com",
-    "points": 517,
-    "comments": 355,
-    "publishedAt": "2026-12-11T16:36:22.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: opinion or personal story (\"i\")",
-     "category": "opinion"
-    }
-   },
-   {
-    "id": "hn-50854831",
-    "title": "Ask HN: Technical books for learning AI?",
-    "url": "https://news.ycombinator.com/item?id=50854831",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50854831",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 357,
-    "comments": 146,
-    "publishedAt": "2026-12-11T15:57:15.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: a question, not a result",
-     "category": "opinion"
-    }
-   },
-   {
     "id": "lab-https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
     "title": "Easing power grid congestion",
     "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
@@ -230,24 +138,6 @@
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-12-11T14:59:34.000Z",
     "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50850547",
-    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-    "url": "https://www.anthropic.com/news/risk-report-updates",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50850547",
-    "source": "Hacker News",
-    "site": "anthropic.com",
-    "points": 125,
-    "comments": 110,
-    "publishedAt": "2026-12-11T09:13:04.000Z",
-    "kind": "hn",
     "impact": {
      "score": 1,
      "real": false,

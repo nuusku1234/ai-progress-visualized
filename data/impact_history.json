@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-13T20:00:15.980Z",
+ "fetchedAt": "2026-12-13T22:55:25.711Z",
  "dataAsOf": "2026-12-13",
  "status": "ok",
  "note": "",
@@ -10564,7 +10564,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50863065",
     "source": "Hacker News",
     "date": "2026-12-12T06:09:21.000Z",
-    "points": 719
+    "points": 763
    },
    {
     "id": "hn-50869544",
@@ -10574,7 +10574,17 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50869544",
     "source": "Hacker News",
     "date": "2026-12-12T21:00:02.000Z",
-    "points": 156
+    "points": 204
+   },
+   {
+    "id": "hn-50869724",
+    "kind": "hn",
+    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50869724",
+    "source": "Hacker News",
+    "date": "2026-12-12T21:18:38.000Z",
+    "points": 291
    },
    {
     "id": "hn-50869920",
@@ -10584,7 +10594,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50869920",
     "source": "Hacker News",
     "date": "2026-12-12T21:35:37.000Z",
-    "points": 116
+    "points": 121
    },
    {
     "id": "hn-50870672",
@@ -10595,6 +10605,16 @@
     "source": "Hacker News",
     "date": "2026-12-12T22:48:46.000Z",
     "points": 307
+   },
+   {
+    "id": "hn-50879862",
+    "kind": "hn",
+    "title": "AI is writing the equivalent of the public internet every 15 days",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50879862",
+    "source": "Hacker News",
+    "date": "2026-12-13T19:06:06.000Z",
+    "points": 267
    }
   ],
   "finals": [
@@ -28791,6 +28811,14 @@
    "hn-50870672": {
     "firstSeen": "2026-12-13",
     "firstScore": 3
+   },
+   "hn-50869724": {
+    "firstSeen": "2026-12-13",
+    "firstScore": 1
+   },
+   "hn-50879862": {
+    "firstSeen": "2026-12-13",
+    "firstScore": 1
    }
   },
   "backfill": {
