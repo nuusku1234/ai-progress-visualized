@@ -4,24 +4,13 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-13T22:55:16.390Z",
- "dataAsOf": "2026-12-13T19:06:06.000Z",
+ "fetchedAt": "2026-12-14T10:49:36.474Z",
+ "dataAsOf": "2026-12-14T01:37:28.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
   "checked": 53,
   "items": [
-   {
-    "id": "hn-50863065",
-    "title": "Search smuggling: AI rigs its research to prove its point",
-    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50863065",
-    "source": "Hacker News",
-    "site": "danshapiro.com",
-    "points": 763,
-    "comments": 212,
-    "publishedAt": "2026-12-12T06:09:21.000Z"
-   },
    {
     "id": "hn-50869724",
     "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
@@ -29,9 +18,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50869724",
     "source": "Hacker News",
     "site": "mlq.ai",
-    "points": 291,
-    "comments": 77,
+    "points": 618,
+    "comments": 198,
     "publishedAt": "2026-12-12T21:18:38.000Z"
+   },
+   {
+    "id": "hn-50883914",
+    "title": "Young viewers are losing interest in AI-made content",
+    "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50883914",
+    "source": "Hacker News",
+    "site": "kidscreen.com",
+    "points": 511,
+    "comments": 619,
+    "publishedAt": "2026-12-14T01:37:28.000Z"
    },
    {
     "id": "hn-50879862",
@@ -40,8 +40,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50879862",
     "source": "Hacker News",
     "site": "sid.ai",
-    "points": 267,
-    "comments": 205,
+    "points": 412,
+    "comments": 262,
     "publishedAt": "2026-12-13T19:06:06.000Z"
    },
    {
@@ -51,8 +51,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50869544",
     "source": "Hacker News",
     "site": "wsj.com",
-    "points": 204,
-    "comments": 167,
+    "points": 210,
+    "comments": 172,
     "publishedAt": "2026-12-12T21:00:02.000Z"
    },
    {
@@ -62,8 +62,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50869920",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 121,
-    "comments": 87,
+    "points": 123,
+    "comments": 89,
     "publishedAt": "2026-12-12T21:35:37.000Z"
    }
   ]

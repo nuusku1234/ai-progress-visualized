@@ -4,118 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-13T22:55:25.711Z",
- "dataAsOf": "2026-12-13",
+ "fetchedAt": "2026-12-14T10:49:44.695Z",
+ "dataAsOf": "2026-12-14",
  "status": "ok",
  "note": "",
  "data": {
   "news": [
-   {
-    "id": "hn-49706223",
-    "kind": "hn",
-    "title": "Ex-FTC boss Khan: break out the handcuffs for AI CEOs, citing 1934 precedent",
-    "url": "https://www.theregister.com/ai-and-ml/2026/09/14/ex-ftc-boss-khan-urges-uncle-sam-to-break-out-the-handcuffs-for-ai-ceos-citing-1934-precedent/5296325",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49706223",
-    "source": "Hacker News",
-    "date": "2026-09-15T00:40:14.000Z",
-    "points": 230
-   },
-   {
-    "id": "hn-49710015",
-    "kind": "hn",
-    "title": "How much of F-Droid is LLM generated?",
-    "url": "https://tintotint.eu/whacky-corner/f-droid_slop/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49710015",
-    "source": "Hacker News",
-    "date": "2026-09-15T09:47:48.000Z",
-    "points": 147
-   },
-   {
-    "id": "hn-49711240",
-    "kind": "hn",
-    "title": "OpenAI buys smartphone camera maker Glass Imaging for $300M",
-    "url": "https://techcrunch.com/2026/09/14/openai-buys-smartphone-camera-maker-glass-imaging-for-300-million-report-says/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49711240",
-    "source": "Hacker News",
-    "date": "2026-09-15T12:01:31.000Z",
-    "points": 131
-   },
-   {
-    "id": "hn-49713024",
-    "kind": "hn",
-    "title": "The Inference Hardware Revolution of 2026",
-    "url": "https://spectrum.ieee.org/inference-hardware-revolution",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49713024",
-    "source": "Hacker News",
-    "date": "2026-09-15T14:24:08.000Z",
-    "points": 168
-   },
-   {
-    "id": "hn-49713999",
-    "kind": "hn",
-    "title": "Cartesian – AI 3D Modeling for Design",
-    "url": "https://www.formas.ai/cartesian",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49713999",
-    "source": "Hacker News",
-    "date": "2026-09-15T15:26:45.000Z",
-    "points": 116
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/ibm-research/altk-evolve-consistency",
-    "kind": "lab",
-    "title": "Your Agent Aced the Task. Will It Do It Again?",
-    "url": "https://huggingface.co/blog/ibm-research/altk-evolve-consistency",
-    "source": "Hugging Face",
-    "date": "2026-09-15T16:00:44.000Z"
-   },
-   {
-    "id": "hn-49715113",
-    "kind": "hn",
-    "title": "There's a 100% Chance AI Agents Are Ruining the Internet",
-    "url": "https://www.404media.co/theres-a-100-chance-ai-agents-are-already-ruining-the-internet/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49715113",
-    "source": "Hacker News",
-    "date": "2026-09-15T16:38:45.000Z",
-    "points": 234
-   },
-   {
-    "id": "hn-49715927",
-    "kind": "hn",
-    "title": "Why I'm still bearish on LLMs after Navier-Stokes",
-    "url": "https://dank.systems/posts/2026-09-15-ai-bear.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49715927",
-    "source": "Hacker News",
-    "date": "2026-09-15T17:37:12.000Z",
-    "points": 496
-   },
-   {
-    "id": "hn-49716241",
-    "kind": "hn",
-    "title": "Hugging Face is billing OpenAI $100M for hacking it",
-    "url": "https://thenextweb.com/news/hugging-face-delangue-openai-100m-compute-traces-demand",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49716241",
-    "source": "Hacker News",
-    "date": "2026-09-15T17:56:10.000Z",
-    "points": 152
-   },
-   {
-    "id": "hn-49717280",
-    "kind": "hn",
-    "title": "Learning to solve hard problems in RL for LLMs by never giving up",
-    "url": "https://mnoukhov.github.io/posts/ngu/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49717280",
-    "source": "Hacker News",
-    "date": "2026-09-15T19:07:38.000Z",
-    "points": 119
-   },
-   {
-    "id": "lab-https://research.google/blog/bypassing-inference-bottlenecks-accelerating-complex-ai-search-with-retrieve-for-train/",
-    "kind": "lab",
-    "title": "Bypassing inference bottlenecks: Accelerating complex AI search with Retrieve-for-Train",
-    "url": "https://research.google/blog/bypassing-inference-bottlenecks-accelerating-complex-ai-search-with-retrieve-for-train/",
-    "source": "Google Research",
-    "date": "2026-09-15T20:00:00.000Z"
-   },
    {
     "id": "hn-49723408",
     "kind": "hn",
@@ -10574,7 +10468,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50869544",
     "source": "Hacker News",
     "date": "2026-12-12T21:00:02.000Z",
-    "points": 204
+    "points": 210
    },
    {
     "id": "hn-50869724",
@@ -10584,7 +10478,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50869724",
     "source": "Hacker News",
     "date": "2026-12-12T21:18:38.000Z",
-    "points": 291
+    "points": 618
    },
    {
     "id": "hn-50869920",
@@ -10594,7 +10488,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50869920",
     "source": "Hacker News",
     "date": "2026-12-12T21:35:37.000Z",
-    "points": 121
+    "points": 123
    },
    {
     "id": "hn-50870672",
@@ -10614,7 +10508,17 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50879862",
     "source": "Hacker News",
     "date": "2026-12-13T19:06:06.000Z",
-    "points": 267
+    "points": 412
+   },
+   {
+    "id": "hn-50883914",
+    "kind": "hn",
+    "title": "Young viewers are losing interest in AI-made content",
+    "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50883914",
+    "source": "Hacker News",
+    "date": "2026-12-14T01:37:28.000Z",
+    "points": 511
    }
   ],
   "finals": [
@@ -23690,6 +23594,19 @@
     "leSbSNFZlc",
     "u6kDYdlnzL",
     "zTgwDbNyZM"
+   ],
+   "2026-09-15": [
+    "CrM18q_jxO",
+    "OmIj9JUHxd",
+    "Q5O9HidmoL",
+    "QFebPrDjPo",
+    "RU9_Ubx-iN",
+    "RcYXH3GCFd",
+    "WnMFD4Uxp1",
+    "ZOjj2JXWm7",
+    "h0MVSqRRiC",
+    "tvVFzzv8G-",
+    "vAJ9NA_E92"
    ]
   },
   "provisional": {
@@ -23792,61 +23709,6 @@
     "firstSeen": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3
-   },
-   "hn-49706223": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49710015": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49711240": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49713024": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49713999": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://huggingface.co/blog/ibm-research/altk-evolve-consistency": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49715113": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49715927": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49716241": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49717280": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://research.google/blog/bypassing-inference-bottlenecks-accelerating-complex-ai-search-with-retrieve-for-train/": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
    },
    "lab-https://mistral.ai/news/mistral-x-mozilla/": {
     "firstSeen": "2026-12-05",
@@ -27310,35 +27172,43 @@
    },
    "hn-50492141": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50492993": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50493251": {
     "firstSeen": "2026-12-05",
-    "firstScore": 2
+    "firstScore": 2,
+    "day30Score": 2
    },
    "hn-50496885": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50496921": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50497155": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50497589": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50501631": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50506376": {
     "firstSeen": "2026-12-05",
@@ -28804,6 +28674,10 @@
     "firstSeen": "2026-12-13",
     "firstScore": 1
    },
+   "hn-50869724": {
+    "firstSeen": "2026-12-13",
+    "firstScore": 1
+   },
    "hn-50869920": {
     "firstSeen": "2026-12-13",
     "firstScore": 3
@@ -28812,12 +28686,12 @@
     "firstSeen": "2026-12-13",
     "firstScore": 3
    },
-   "hn-50869724": {
+   "hn-50879862": {
     "firstSeen": "2026-12-13",
     "firstScore": 1
    },
-   "hn-50879862": {
-    "firstSeen": "2026-12-13",
+   "hn-50883914": {
+    "firstSeen": "2026-12-14",
     "firstScore": 1
    }
   },
