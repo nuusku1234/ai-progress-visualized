@@ -4,7 +4,7 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-14T10:49:44.695Z",
+ "fetchedAt": "2026-12-14T22:51:21.098Z",
  "dataAsOf": "2026-12-14T01:37:28.000Z",
  "status": "ok",
  "note": "",
@@ -362,21 +362,6 @@
     "source": "Google DeepMind",
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-12-08T14:20:38.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-    "title": "Commitment tuning: Training reasoning models without annotated rationales",
-    "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-    "source": "Google Research",
-    "site": "https://research.google/blog/",
-    "publishedAt": "2026-12-04T16:05:00.000Z",
     "kind": "lab",
     "impact": {
      "score": 1,

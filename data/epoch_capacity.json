@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-data-centers",
  "license": "CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-12T20:50:52.512Z",
+ "fetchedAt": "2026-12-14T22:51:20.715Z",
  "dataAsOf": "2026-06-30",
  "status": "ok",
  "note": "",
@@ -25,18 +25,18 @@
     "powerMW": 824
    },
    {
+    "name": "Meta Prometheus",
+    "owner": "Meta",
+    "country": "United States",
+    "h100e": 962034.6134411319,
+    "powerMW": 833
+   },
+   {
     "name": "Anthropic-Amazon New Carlisle",
     "owner": "Amazon",
     "country": "United States",
     "h100e": 818428.4992420415,
     "powerMW": 1037
-   },
-   {
-    "name": "Meta Prometheus",
-    "owner": "Meta",
-    "country": "United States",
-    "h100e": 770145.528044467,
-    "powerMW": 676
    },
    {
     "name": "Microsoft Fairwater Atlanta",
