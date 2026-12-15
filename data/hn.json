@@ -4,23 +4,34 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-14T10:49:36.474Z",
- "dataAsOf": "2026-12-14T01:37:28.000Z",
+ "fetchedAt": "2026-12-15T08:44:28.142Z",
+ "dataAsOf": "2026-12-15T00:41:50.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 53,
+  "checked": 59,
   "items": [
    {
-    "id": "hn-50869724",
-    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50869724",
+    "id": "hn-50889013",
+    "title": "DeepSeek-v4.1-Flash-1214",
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50889013",
     "source": "Hacker News",
-    "site": "mlq.ai",
-    "points": 618,
-    "comments": 198,
-    "publishedAt": "2026-12-12T21:18:38.000Z"
+    "site": "api-docs.deepseek.com",
+    "points": 2124,
+    "comments": 892,
+    "publishedAt": "2026-12-14T12:40:17.000Z"
+   },
+   {
+    "id": "hn-50890747",
+    "title": "Ask HN: How do you deal with AI anxiety?",
+    "url": "https://news.ycombinator.com/item?id=50890747",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50890747",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 621,
+    "comments": 706,
+    "publishedAt": "2026-12-14T14:50:12.000Z"
    },
    {
     "id": "hn-50883914",
@@ -29,9 +40,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50883914",
     "source": "Hacker News",
     "site": "kidscreen.com",
-    "points": 511,
-    "comments": 619,
+    "points": 574,
+    "comments": 791,
     "publishedAt": "2026-12-14T01:37:28.000Z"
+   },
+   {
+    "id": "hn-50899404",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50899404",
+    "source": "Hacker News",
+    "site": "simonwillison.net",
+    "points": 561,
+    "comments": 243,
+    "publishedAt": "2026-12-15T00:41:50.000Z"
+   },
+   {
+    "id": "hn-50893169",
+    "title": "Gemini Agent",
+    "url": "https://gemini.google/overview/agent/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50893169",
+    "source": "Hacker News",
+    "site": "gemini.google",
+    "points": 520,
+    "comments": 256,
+    "publishedAt": "2026-12-14T17:12:31.000Z"
    },
    {
     "id": "hn-50879862",
@@ -40,31 +73,64 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50879862",
     "source": "Hacker News",
     "site": "sid.ai",
-    "points": 412,
-    "comments": 262,
+    "points": 445,
+    "comments": 293,
     "publishedAt": "2026-12-13T19:06:06.000Z"
    },
    {
-    "id": "hn-50869544",
-    "title": "OpenAI reportedly sees major revenue slowdown",
-    "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50869544",
+    "id": "hn-50894420",
+    "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+    "url": "https://twitter.com/paulg/status/2132515722815316160",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50894420",
     "source": "Hacker News",
-    "site": "wsj.com",
-    "points": 210,
-    "comments": 172,
-    "publishedAt": "2026-12-12T21:00:02.000Z"
+    "site": "twitter.com",
+    "points": 178,
+    "comments": 228,
+    "publishedAt": "2026-12-14T18:25:33.000Z"
    },
    {
-    "id": "hn-50869920",
-    "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-    "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50869920",
+    "id": "hn-50890044",
+    "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50890044",
     "source": "Hacker News",
-    "site": "github.com",
-    "points": 123,
-    "comments": 89,
-    "publishedAt": "2026-12-12T21:35:37.000Z"
+    "site": "openrouter.ai",
+    "points": 174,
+    "comments": 66,
+    "publishedAt": "2026-12-14T13:59:18.000Z"
+   },
+   {
+    "id": "hn-50891904",
+    "title": "LLM Memory Calculator",
+    "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50891904",
+    "source": "Hacker News",
+    "site": "sebastianraschka.com",
+    "points": 108,
+    "comments": 18,
+    "publishedAt": "2026-12-14T16:01:18.000Z"
+   },
+   {
+    "id": "hn-50879674",
+    "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+    "url": "https://www.air.security/blog-posts/ai-hulud",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50879674",
+    "source": "Hacker News",
+    "site": "air.security",
+    "points": 106,
+    "comments": 75,
+    "publishedAt": "2026-12-13T18:47:49.000Z"
+   },
+   {
+    "id": "hn-50899093",
+    "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50899093",
+    "source": "Hacker News",
+    "site": "math.mit.edu",
+    "points": 102,
+    "comments": 72,
+    "publishedAt": "2026-12-15T00:05:28.000Z"
    }
   ]
  }

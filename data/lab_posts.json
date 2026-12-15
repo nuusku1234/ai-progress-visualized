@@ -4,8 +4,8 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-14T10:49:36.824Z",
- "dataAsOf": "2026-12-11T19:00:00.000Z",
+ "fetchedAt": "2026-12-15T08:44:28.641Z",
+ "dataAsOf": "2026-12-14T21:49:44.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -14,7 +14,7 @@
     "name": "OpenAI",
     "feed": "https://openai.com/news/rss.xml",
     "ok": true,
-    "newest": "2026-12-11T19:00:00.000Z"
+    "newest": "2026-12-14T20:00:00.000Z"
    },
    {
     "name": "Google DeepMind",
@@ -44,10 +44,74 @@
     "name": "Hugging Face",
     "feed": "https://huggingface.co/blog/feed.xml",
     "ok": true,
-    "newest": "2026-12-11T00:00:00.000Z"
+    "newest": "2026-12-14T21:49:44.000Z"
    }
   ],
   "items": [
+   {
+    "id": "lab-https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-14T21:49:44.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/index/norad-tracks-santa-2026",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-14T20:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/index/meet-skydive",
+    "title": "Meet Skydive",
+    "url": "https://openai.com/index/meet-skydive",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-14T18:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/index/is-insurance-the-answer",
+    "title": "Is insurance the answer?",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-14T18:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/index/preserving-human-understanding",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-14T12:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/business/customer-stories/mixi-codex",
+    "title": "How teams across MIXI build software with Codex",
+    "url": "https://openai.com/business/customer-stories/mixi-codex",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-14T00:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-14T00:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-14T00:00:00.000Z"
+   },
    {
     "id": "lab-https://openai.com/index/introducing-gpt-6-3-astra",
     "title": "Introducing GPT‑6.3 Astra",
@@ -249,14 +313,6 @@
     "publishedAt": "2026-12-09T18:00:00.000Z"
    },
    {
-    "id": "lab-https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-    "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-09T17:04:49.000Z"
-   },
-   {
     "id": "lab-https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
     "title": "We’re co-designing an AI research assistant for policymakers.",
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
@@ -385,14 +441,6 @@
     "publishedAt": "2026-12-04T16:05:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/index/expanding-ai-access-california-government",
-    "title": "Expanding AI access for California’s public servants",
-    "url": "https://openai.com/index/expanding-ai-access-california-government",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-04T16:00:00.000Z"
-   },
-   {
     "id": "lab-https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
     "title": "Ash: a leading Physical AI model built for the edge",
     "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
@@ -406,14 +454,6 @@
     "url": "https://huggingface.co/blog/qwen4",
     "source": "Hugging Face",
     "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-04T00:00:00.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-    "title": "Sierra completes 3 months of work in 2 days with Codex",
-    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
     "publishedAt": "2026-12-04T00:00:00.000Z"
    },
    {
@@ -449,52 +489,12 @@
     "publishedAt": "2026-12-03T14:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/business/customer-stories/intuit",
-    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-    "url": "https://openai.com/business/customer-stories/intuit",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-03T14:00:00.000Z"
-   },
-   {
     "id": "lab-https://mistral.ai/news/mistral-crash-dynamics/",
     "title": "Introducing Mistral Crash Dynamics.",
     "url": "https://mistral.ai/news/mistral-crash-dynamics/",
     "source": "Mistral AI",
     "site": "https://mistral.ai/news",
     "publishedAt": "2026-12-03T12:00:09.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/index/how-we-measure-alignment",
-    "title": "How we measure alignment",
-    "url": "https://openai.com/index/how-we-measure-alignment",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-03T12:00:00.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/business/customer-stories/pillsbury",
-    "title": "Pillsbury is rethinking access to its collective legal knowledge",
-    "url": "https://openai.com/business/customer-stories/pillsbury",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-03T08:00:00.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/index/the-demand-for-frontier-intelligence",
-    "title": "The demand for frontier intelligence",
-    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-02T20:00:00.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/business/customer-stories/leave-a-nest",
-    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-    "url": "https://openai.com/business/customer-stories/leave-a-nest",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-02T20:00:00.000Z"
    },
    {
     "id": "lab-https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",

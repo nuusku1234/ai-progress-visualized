@@ -4,150 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-14T10:49:44.695Z",
- "dataAsOf": "2026-12-14",
+ "fetchedAt": "2026-12-15T08:44:36.697Z",
+ "dataAsOf": "2026-12-15",
  "status": "ok",
  "note": "",
  "data": {
   "news": [
-   {
-    "id": "hn-49723408",
-    "kind": "hn",
-    "title": "Mistral X Mozilla: Private, Multilingual AI Browsing",
-    "url": "https://mistral.ai/news/mistral-x-mozilla/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49723408",
-    "source": "Hacker News",
-    "date": "2026-09-16T08:08:57.000Z",
-    "points": 591
-   },
-   {
-    "id": "lab-https://openai.com/index/unlocking-new-ways-of-working",
-    "kind": "lab",
-    "title": "How workers are unlocking new ways of working",
-    "url": "https://openai.com/index/unlocking-new-ways-of-working",
-    "source": "OpenAI",
-    "date": "2026-09-16T09:00:00.000Z"
-   },
-   {
-    "id": "hn-49723873",
-    "kind": "hn",
-    "title": "Learning Programming in an Age of LLMs",
-    "url": "https://blog.ploeh.dk/2026/09/16/on-learning-programming-in-an-age-of-llms/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49723873",
-    "source": "Hacker News",
-    "date": "2026-09-16T09:12:34.000Z",
-    "points": 263
-   },
-   {
-    "id": "hn-49724881",
-    "kind": "hn",
-    "title": "Nvidia announces native GPU programming in Rust",
-    "url": "https://developer.nvidia.com/blog/introducing-cuda-rust-two-tracks-for-writing-gpu-kernels/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49724881",
-    "source": "Hacker News",
-    "date": "2026-09-16T11:15:53.000Z",
-    "points": 970
-   },
-   {
-    "id": "lab-https://openai.com/index/how-to-connect-ai-usage-to-business-value",
-    "kind": "lab",
-    "title": "How to connect AI usage to business value",
-    "url": "https://openai.com/index/how-to-connect-ai-usage-to-business-value",
-    "source": "OpenAI",
-    "date": "2026-09-16T12:00:00.000Z"
-   },
-   {
-    "id": "lab-https://mistral.ai/news/mistral-x-mozilla/",
-    "kind": "lab",
-    "title": "Mistral and Mozilla are bringing open, private and multilingual AI to your web browser",
-    "url": "https://mistral.ai/news/mistral-x-mozilla/",
-    "source": "Mistral AI",
-    "date": "2026-09-16T12:00:00.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/index/reimagining-advertising-with-ai",
-    "kind": "lab",
-    "title": "Reimagining advertising with AI",
-    "url": "https://openai.com/index/reimagining-advertising-with-ai",
-    "source": "OpenAI",
-    "date": "2026-09-16T13:00:00.000Z"
-   },
-   {
-    "id": "hn-49727041",
-    "kind": "hn",
-    "title": "OpenAI expands ChatGPT ads with Sponsored Agents",
-    "url": "https://openai.com/index/reimagining-advertising-with-ai/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49727041",
-    "source": "Hacker News",
-    "date": "2026-09-16T13:51:15.000Z",
-    "points": 159
-   },
-   {
-    "id": "hn-49727627",
-    "kind": "hn",
-    "title": "PS5 Linux lead quits: \"a bunch of noobs using LLMs\" that \"they don't understand\"",
-    "url": "https://frvr.com/blog/news/ps5-linux-lead-quits-as-open-source-projects-have-become-a-bunch-of-noobs-using-llms-that-they-dont-even-understand/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49727627",
-    "source": "Hacker News",
-    "date": "2026-09-16T14:30:36.000Z",
-    "points": 344
-   },
-   {
-    "id": "hn-49727659",
-    "kind": "hn",
-    "title": "The DeepMind Institute",
-    "url": "https://institute.deepmind.com/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49727659",
-    "source": "Hacker News",
-    "date": "2026-09-16T14:32:11.000Z",
-    "points": 186
-   },
-   {
-    "id": "lab-https://openai.com/index/helping-older-adults-use-ai-in-everyday-life",
-    "kind": "lab",
-    "title": "Helping older adults use AI in everyday life",
-    "url": "https://openai.com/index/helping-older-adults-use-ai-in-everyday-life",
-    "source": "OpenAI",
-    "date": "2026-09-16T16:00:00.000Z"
-   },
-   {
-    "id": "hn-49729412",
-    "kind": "hn",
-    "title": "Claude Cowork and chat are now one Claude",
-    "url": "https://claude.com/blog/cowork-is-now-claude",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49729412",
-    "source": "Hacker News",
-    "date": "2026-09-16T16:26:25.000Z",
-    "points": 234
-   },
-   {
-    "id": "lab-https://openai.com/index/model-misalignment-reporting-framework",
-    "kind": "lab",
-    "title": "Our framework for reporting model misalignment",
-    "url": "https://openai.com/index/model-misalignment-reporting-framework",
-    "source": "OpenAI",
-    "date": "2026-09-16T17:00:00.000Z"
-   },
-   {
-    "id": "hn-49732931",
-    "kind": "hn",
-    "title": "Breaking the 1.58-bit Barrier for Ternary LLMs",
-    "url": "https://arxiv.org/abs/2609.16338",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49732931",
-    "source": "Hacker News",
-    "date": "2026-09-16T20:59:24.000Z",
-    "points": 245
-   },
-   {
-    "id": "hn-49734264",
-    "kind": "hn",
-    "title": "OpenSpec – A lightweight and configurable AI spec framework",
-    "url": "https://openspec.dev/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49734264",
-    "source": "Hacker News",
-    "date": "2026-09-16T23:06:39.000Z",
-    "points": 204
-   },
    {
     "id": "lab-https://openai.com/index/astra-for-law",
     "kind": "lab",
@@ -10501,6 +10363,16 @@
     "points": 307
    },
    {
+    "id": "hn-50879674",
+    "kind": "hn",
+    "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+    "url": "https://www.air.security/blog-posts/ai-hulud",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50879674",
+    "source": "Hacker News",
+    "date": "2026-12-13T18:47:49.000Z",
+    "points": 106
+   },
+   {
     "id": "hn-50879862",
     "kind": "hn",
     "title": "AI is writing the equivalent of the public internet every 15 days",
@@ -10508,7 +10380,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50879862",
     "source": "Hacker News",
     "date": "2026-12-13T19:06:06.000Z",
-    "points": 412
+    "points": 445
+   },
+   {
+    "id": "lab-https://openai.com/business/customer-stories/mixi-codex",
+    "kind": "lab",
+    "title": "How teams across MIXI build software with Codex",
+    "url": "https://openai.com/business/customer-stories/mixi-codex",
+    "source": "OpenAI",
+    "date": "2026-12-14T00:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "kind": "lab",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "source": "OpenAI",
+    "date": "2026-12-14T00:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "kind": "lab",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "source": "OpenAI",
+    "date": "2026-12-14T00:00:00.000Z"
    },
    {
     "id": "hn-50883914",
@@ -10518,7 +10414,127 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50883914",
     "source": "Hacker News",
     "date": "2026-12-14T01:37:28.000Z",
-    "points": 511
+    "points": 574
+   },
+   {
+    "id": "lab-https://openai.com/index/preserving-human-understanding",
+    "kind": "lab",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "source": "OpenAI",
+    "date": "2026-12-14T12:00:00.000Z"
+   },
+   {
+    "id": "hn-50889013",
+    "kind": "hn",
+    "title": "DeepSeek-v4.1-Flash-1214",
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50889013",
+    "source": "Hacker News",
+    "date": "2026-12-14T12:40:17.000Z",
+    "points": 2124
+   },
+   {
+    "id": "hn-50890044",
+    "kind": "hn",
+    "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50890044",
+    "source": "Hacker News",
+    "date": "2026-12-14T13:59:18.000Z",
+    "points": 174
+   },
+   {
+    "id": "hn-50890747",
+    "kind": "hn",
+    "title": "Ask HN: How do you deal with AI anxiety?",
+    "url": "https://news.ycombinator.com/item?id=50890747",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50890747",
+    "source": "Hacker News",
+    "date": "2026-12-14T14:50:12.000Z",
+    "points": 621
+   },
+   {
+    "id": "hn-50891904",
+    "kind": "hn",
+    "title": "LLM Memory Calculator",
+    "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50891904",
+    "source": "Hacker News",
+    "date": "2026-12-14T16:01:18.000Z",
+    "points": 108
+   },
+   {
+    "id": "hn-50893169",
+    "kind": "hn",
+    "title": "Gemini Agent",
+    "url": "https://gemini.google/overview/agent/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50893169",
+    "source": "Hacker News",
+    "date": "2026-12-14T17:12:31.000Z",
+    "points": 520
+   },
+   {
+    "id": "lab-https://openai.com/index/meet-skydive",
+    "kind": "lab",
+    "title": "Meet Skydive",
+    "url": "https://openai.com/index/meet-skydive",
+    "source": "OpenAI",
+    "date": "2026-12-14T18:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/index/is-insurance-the-answer",
+    "kind": "lab",
+    "title": "Is insurance the answer?",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "source": "OpenAI",
+    "date": "2026-12-14T18:00:00.000Z"
+   },
+   {
+    "id": "hn-50894420",
+    "kind": "hn",
+    "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+    "url": "https://twitter.com/paulg/status/2132515722815316160",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50894420",
+    "source": "Hacker News",
+    "date": "2026-12-14T18:25:33.000Z",
+    "points": 178
+   },
+   {
+    "id": "lab-https://openai.com/index/norad-tracks-santa-2026",
+    "kind": "lab",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "source": "OpenAI",
+    "date": "2026-12-14T20:00:00.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "kind": "lab",
+    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "source": "Hugging Face",
+    "date": "2026-12-14T21:49:44.000Z"
+   },
+   {
+    "id": "hn-50899093",
+    "kind": "hn",
+    "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50899093",
+    "source": "Hacker News",
+    "date": "2026-12-15T00:05:28.000Z",
+    "points": 102
+   },
+   {
+    "id": "hn-50899404",
+    "kind": "hn",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50899404",
+    "source": "Hacker News",
+    "date": "2026-12-15T00:41:50.000Z",
+    "points": 561
    }
   ],
   "finals": [
@@ -20690,6 +20706,100 @@
     "firstScore": 2,
     "day30Score": 2,
     "scoredLate": false
+   },
+   {
+    "id": "lab-https://mistral.ai/news/mistral-x-mozilla/",
+    "kind": "news",
+    "date": "2026-09-16",
+    "title": "Mistral and Mozilla are bringing open, private and multilingual AI to your web browser",
+    "url": "https://mistral.ai/news/mistral-x-mozilla/",
+    "model": null,
+    "org": "Mistral AI",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49723408",
+    "newsIds": [
+     "hn-49723408",
+     "lab-https://mistral.ai/news/mistral-x-mozilla/"
+    ],
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result",
+    "score": 2,
+    "raw": 1.95,
+    "parts": [
+     {
+      "label": "Covered by 2 independent source types (official lab blog, Hacker News)",
+      "points": 0.5
+     },
+     {
+      "label": "591 points on Hacker News",
+      "points": 0.45
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-15",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": false
+   },
+   {
+    "id": "hn-49724881",
+    "kind": "news",
+    "date": "2026-09-16",
+    "title": "Nvidia announces native GPU programming in Rust",
+    "url": "https://developer.nvidia.com/blog/introducing-cuda-rust-two-tracks-for-writing-gpu-kernels/",
+    "model": null,
+    "org": "",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49724881",
+    "newsIds": [
+     "hn-49724881"
+    ],
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result",
+    "score": 2,
+    "raw": 1.58,
+    "parts": [
+     {
+      "label": "970 points on Hacker News",
+      "points": 0.58
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-15",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": false
+   },
+   {
+    "id": "lab-https://openai.com/index/reimagining-advertising-with-ai",
+    "kind": "news",
+    "date": "2026-09-16",
+    "title": "Reimagining advertising with AI",
+    "url": "https://openai.com/index/reimagining-advertising-with-ai",
+    "model": null,
+    "org": "OpenAI",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49727041",
+    "newsIds": [
+     "lab-https://openai.com/index/reimagining-advertising-with-ai",
+     "hn-49727041"
+    ],
+    "category": "marketing",
+    "rule": "Excluded: marketing (\"advertising\")",
+    "score": 2,
+    "raw": 1.62,
+    "parts": [
+     {
+      "label": "Covered by 2 independent source types (official lab blog, Hacker News)",
+      "points": 0.5
+     },
+     {
+      "label": "159 points on Hacker News",
+      "points": 0.12
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-15",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": false
    }
   ],
   "finalScore1": {
@@ -23607,6 +23717,18 @@
     "h0MVSqRRiC",
     "tvVFzzv8G-",
     "vAJ9NA_E92"
+   ],
+   "2026-09-16": [
+    "9AO4jEFHMg",
+    "ADCZ2uAzev",
+    "TJrt0TWAqs",
+    "WP3H9PGHxe",
+    "_OeoBqEOeS",
+    "jIEXriRu34",
+    "qsVuKJkzn9",
+    "u67ebshpNy",
+    "vXeJTwA1wO",
+    "xGbMysaLLG"
    ]
   },
   "provisional": {
@@ -23709,71 +23831,6 @@
     "firstSeen": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3
-   },
-   "lab-https://mistral.ai/news/mistral-x-mozilla/": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
-   },
-   "lab-https://openai.com/index/unlocking-new-ways-of-working": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49723873": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49724881": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
-   },
-   "lab-https://openai.com/index/how-to-connect-ai-usage-to-business-value": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://openai.com/index/reimagining-advertising-with-ai": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
-   },
-   "hn-49727627": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49727659": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://openai.com/index/helping-older-adults-use-ai-in-everyday-life": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49729412": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://openai.com/index/model-misalignment-reporting-framework": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49732931": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49734264": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
    },
    "lab-https://openai.com/index/astra-for-law": {
     "firstSeen": "2026-12-05",
@@ -27212,31 +27269,38 @@
    },
    "hn-50506376": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50507303": {
     "firstSeen": "2026-12-05",
-    "firstScore": 2
+    "firstScore": 2,
+    "day30Score": 2
    },
    "hn-50509883": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/our-new-blog-for-science": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/step-toward-defining-the-standard-model": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50511982": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50512235": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/the-kings-trust-and-openai": {
     "firstSeen": "2026-12-05",
@@ -28692,6 +28756,74 @@
    },
    "hn-50883914": {
     "firstSeen": "2026-12-14",
+    "firstScore": 1
+   },
+   "hn-50889013": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 2
+   },
+   "hn-50890747": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "hn-50899404": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "hn-50893169": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "hn-50894420": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "hn-50890044": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "hn-50891904": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "hn-50879674": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "hn-50899093": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "lab-https://huggingface.co/blog/ibm-research/programmatic-inference": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/index/norad-tracks-santa-2026": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/index/meet-skydive": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/index/is-insurance-the-answer": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/index/preserving-human-understanding": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/business/customer-stories/mixi-codex": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/business/customer-stories/coderabbit-design-production-codex": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/business/customer-stories/ollive-ai-decisions-api": {
+    "firstSeen": "2026-12-15",
     "firstScore": 1
    }
   },
