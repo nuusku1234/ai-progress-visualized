@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-16T04:23:42.451Z",
+ "fetchedAt": "2026-12-16T16:02:16.904Z",
  "dataAsOf": "2026-12-16",
  "status": "ok",
  "note": "",
@@ -10328,7 +10328,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50893169",
     "source": "Hacker News",
     "date": "2026-12-14T17:12:31.000Z",
-    "points": 625
+    "points": 629
    },
    {
     "id": "lab-https://openai.com/index/meet-skydive",
@@ -10354,7 +10354,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50894420",
     "source": "Hacker News",
     "date": "2026-12-14T18:25:33.000Z",
-    "points": 326
+    "points": 331
    },
    {
     "id": "lab-https://openai.com/index/norad-tracks-santa-2026",
@@ -10396,7 +10396,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50899093",
     "source": "Hacker News",
     "date": "2026-12-15T00:05:28.000Z",
-    "points": 147
+    "points": 152
    },
    {
     "id": "hn-50899404",
@@ -10406,7 +10406,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50899404",
     "source": "Hacker News",
     "date": "2026-12-15T00:41:50.000Z",
-    "points": 907
+    "points": 930
    },
    {
     "id": "hn-50899739",
@@ -10416,7 +10416,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50899739",
     "source": "Hacker News",
     "date": "2026-12-15T01:24:02.000Z",
-    "points": 126
+    "points": 131
    },
    {
     "id": "lab-https://openai.com/index/enterprise-ai-in-2027",
@@ -10458,7 +10458,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50905666",
     "source": "Hacker News",
     "date": "2026-12-15T14:53:47.000Z",
-    "points": 363
+    "points": 494
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
@@ -10492,7 +10492,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50906767",
     "source": "Hacker News",
     "date": "2026-12-15T16:19:24.000Z",
-    "points": 176
+    "points": 241
    },
    {
     "id": "hn-50906936",
@@ -10502,7 +10502,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50906936",
     "source": "Hacker News",
     "date": "2026-12-15T16:30:49.000Z",
-    "points": 146
+    "points": 154
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
@@ -10576,7 +10576,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50911359",
     "source": "Hacker News",
     "date": "2026-12-15T21:57:34.000Z",
-    "points": 130
+    "points": 347
    },
    {
     "id": "hn-50911482",
@@ -10586,7 +10586,79 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50911482",
     "source": "Hacker News",
     "date": "2026-12-15T22:07:20.000Z",
-    "points": 269
+    "points": 541
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/tokenizers-v1-release",
+    "kind": "lab",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "source": "Hugging Face",
+    "date": "2026-12-16T00:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "kind": "lab",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "source": "OpenAI",
+    "date": "2026-12-16T00:00:00.000Z"
+   },
+   {
+    "id": "hn-50913660",
+    "kind": "hn",
+    "title": "Way faster lossless compression with LLMs",
+    "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50913660",
+    "source": "Hacker News",
+    "date": "2026-12-16T01:42:12.000Z",
+    "points": 180
+   },
+   {
+    "id": "hn-50914441",
+    "kind": "hn",
+    "title": "AI attack tools are making margin calls on tech debt",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50914441",
+    "source": "Hacker News",
+    "date": "2026-12-16T03:26:39.000Z",
+    "points": 384
+   },
+   {
+    "id": "hn-50916885",
+    "kind": "hn",
+    "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+    "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50916885",
+    "source": "Hacker News",
+    "date": "2026-12-16T09:15:56.000Z",
+    "points": 101
+   },
+   {
+    "id": "hn-50917761",
+    "kind": "hn",
+    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50917761",
+    "source": "Hacker News",
+    "date": "2026-12-16T11:02:32.000Z",
+    "points": 537
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "kind": "lab",
+    "title": "Hugging Face Memo Series",
+    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "source": "Hugging Face",
+    "date": "2026-12-16T12:20:44.000Z"
+   },
+   {
+    "id": "lab-https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "kind": "lab",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "source": "Google DeepMind",
+    "date": "2026-12-16T16:00:35.000Z"
    }
   ],
   "finals": [
@@ -28779,6 +28851,10 @@
     "firstSeen": "2026-12-14",
     "firstScore": 1
    },
+   "hn-50886353": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
    "lab-https://openai.com/index/preserving-human-understanding": {
     "firstSeen": "2026-12-15",
     "firstScore": 1
@@ -28823,15 +28899,51 @@
     "firstSeen": "2026-12-15",
     "firstScore": 1
    },
+   "lab-https://huggingface.co/blog/diffusersjs": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://huggingface.co/blog/phonon-small": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
    "hn-50899093": {
     "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "hn-50899739": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/index/enterprise-ai-in-2027": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/business/customer-stories/meesho-code-review-codex": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/": {
+    "firstSeen": "2026-12-16",
     "firstScore": 1
    },
    "hn-50905666": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
-   "hn-50911482": {
+   "lab-https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://huggingface.co/blog/ibm-research/rad-tfm": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
@@ -28843,27 +28955,11 @@
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
-   "hn-50911359": {
+   "lab-https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
-   "hn-50899739": {
-    "firstSeen": "2026-12-16",
-    "firstScore": 1
-   },
-   "hn-50886353": {
-    "firstSeen": "2026-12-16",
-    "firstScore": 1
-   },
-   "lab-https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/": {
-    "firstSeen": "2026-12-16",
-    "firstScore": 1
-   },
-   "lab-https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/": {
-    "firstSeen": "2026-12-16",
-    "firstScore": 1
-   },
-   "lab-https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
+   "lab-https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
@@ -28879,47 +28975,55 @@
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
-   "lab-https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/": {
+   "lab-https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
-   "lab-https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/": {
+   "lab-https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
-   "lab-https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": {
+   "lab-https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
-   "lab-https://huggingface.co/blog/ibm-research/rad-tfm": {
+   "hn-50911359": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
-   "lab-https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/": {
+   "hn-50911482": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
-   "lab-https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/": {
+   "hn-50917761": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
-   "lab-https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/": {
+   "hn-50914441": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
-   "lab-https://openai.com/business/customer-stories/meesho-code-review-codex": {
+   "hn-50913660": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
-   "lab-https://openai.com/index/enterprise-ai-in-2027": {
+   "hn-50916885": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
-   "lab-https://huggingface.co/blog/diffusersjs": {
+   "lab-https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
-   "lab-https://huggingface.co/blog/phonon-small": {
+   "lab-https://huggingface.co/blog/huggingface/hugging-face-memo-series-security": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://huggingface.co/blog/tokenizers-v1-release": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    }

@@ -6,8 +6,8 @@
  "staleAfterHours": 6,
  "fetchedAt": "2026-12-16T04:23:38.406Z",
  "dataAsOf": "2026-12-15",
- "status": "ok",
- "note": "",
+ "status": "stale",
+ "note": "Last update failed: HTTP 429 from export.arxiv.org",
  "data": {
   "categories": [
    "cs.AI",
@@ -39,5 +39,6 @@
    "2026-12-14": 488,
    "2026-12-15": 944
   }
- }
+ },
+ "lastFailedAt": "2026-12-16T16:02:13.054Z"
 }
