@@ -4,8 +4,8 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-15T08:44:28.641Z",
- "dataAsOf": "2026-12-14T21:49:44.000Z",
+ "fetchedAt": "2026-12-16T04:23:33.873Z",
+ "dataAsOf": "2026-12-15T20:59:02.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -14,13 +14,13 @@
     "name": "OpenAI",
     "feed": "https://openai.com/news/rss.xml",
     "ok": true,
-    "newest": "2026-12-14T20:00:00.000Z"
+    "newest": "2026-12-15T18:00:00.000Z"
    },
    {
     "name": "Google DeepMind",
     "feed": "https://deepmind.google/blog/rss.xml",
     "ok": true,
-    "newest": "2026-12-11T14:59:34.000Z"
+    "newest": "2026-12-15T18:01:30.000Z"
    },
    {
     "name": "Mistral AI",
@@ -32,29 +32,157 @@
     "name": "Google AI blog",
     "feed": "https://blog.google/technology/ai/rss/",
     "ok": true,
-    "newest": "2026-12-10T17:00:00.000Z"
+    "newest": "2026-12-15T18:00:00.000Z"
    },
    {
     "name": "Google Research",
     "feed": "https://research.google/blog/rss/",
     "ok": true,
-    "newest": "2026-12-11T17:00:02.000Z"
+    "newest": "2026-12-15T20:59:02.000Z"
    },
    {
     "name": "Hugging Face",
     "feed": "https://huggingface.co/blog/feed.xml",
     "ok": true,
-    "newest": "2026-12-14T21:49:44.000Z"
+    "newest": "2026-12-15T18:00:53.000Z"
    }
   ],
   "items": [
    {
-    "id": "lab-https://huggingface.co/blog/ibm-research/programmatic-inference",
-    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "id": "lab-https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+    "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+    "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+    "source": "Google Research",
+    "site": "https://research.google/blog/",
+    "publishedAt": "2026-12-15T20:59:02.000Z"
+   },
+   {
+    "id": "lab-https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "source": "Google DeepMind",
+    "site": "https://deepmind.google/blog/",
+    "publishedAt": "2026-12-15T18:01:30.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
     "source": "Hugging Face",
     "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-14T21:49:44.000Z"
+    "publishedAt": "2026-12-15T18:00:53.000Z"
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "title": "A more helpful creative agent in Google Flow",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-15T18:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/index/the-judgement-bubble",
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-15T18:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/index/dynamic-weird-machine-programming",
+    "title": "Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-15T18:00:00.000Z"
+   },
+   {
+    "id": "lab-https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "source": "Google DeepMind",
+    "site": "https://deepmind.google/blog/",
+    "publishedAt": "2026-12-15T17:53:30.000Z"
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-15T17:30:00.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-15T15:47:52.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/ibm-research/rad-tfm",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-15T15:13:08.000Z"
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+    "title": "How scientists really use AI, according to new data",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-15T15:00:00.000Z"
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+    "title": "3 things we learned from 60 million AI interactions",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-15T14:00:00.000Z"
+   },
+   {
+    "id": "lab-https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "source": "Google DeepMind",
+    "site": "https://deepmind.google/blog/",
+    "publishedAt": "2026-12-15T09:55:26.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-15T08:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/index/enterprise-ai-in-2027",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-15T06:00:00.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/diffusersjs",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "url": "https://huggingface.co/blog/diffusersjs",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-15T00:00:00.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/phonon-small",
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "url": "https://huggingface.co/blog/phonon-small",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-15T00:00:00.000Z"
    },
    {
     "id": "lab-https://openai.com/index/norad-tracks-santa-2026",
@@ -89,9 +217,9 @@
     "publishedAt": "2026-12-14T12:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/business/customer-stories/mixi-codex",
-    "title": "How teams across MIXI build software with Codex",
-    "url": "https://openai.com/business/customer-stories/mixi-codex",
+    "id": "lab-https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-14T00:00:00.000Z"
@@ -105,9 +233,9 @@
     "publishedAt": "2026-12-14T00:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "id": "lab-https://openai.com/business/customer-stories/mixi-codex",
+    "title": "How teams across MIXI build software with Codex",
+    "url": "https://openai.com/business/customer-stories/mixi-codex",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-14T00:00:00.000Z"
@@ -159,14 +287,6 @@
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-11T00:00:00.000Z"
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-    "title": "The Open Data Behind Nemotron Models",
-    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-10T19:15:09.000Z"
    },
    {
     "id": "lab-https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
@@ -353,25 +473,17 @@
     "publishedAt": "2026-12-08T22:34:04.000Z"
    },
    {
-    "id": "lab-https://openai.com/index/vulnerability-response-with-ai",
-    "title": "Scaling a coordinated response to critical vulnerabilities",
-    "url": "https://openai.com/index/vulnerability-response-with-ai",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-08T18:00:00.000Z"
-   },
-   {
-    "id": "lab-https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "id": "lab-https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
     "source": "Google AI blog",
     "site": "https://blog.google/technology/ai/",
     "publishedAt": "2026-12-08T17:00:00.000Z"
    },
    {
-    "id": "lab-https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "id": "lab-https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
     "source": "Google AI blog",
     "site": "https://blog.google/technology/ai/",
     "publishedAt": "2026-12-08T17:00:00.000Z"
@@ -383,22 +495,6 @@
     "source": "Google DeepMind",
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-12-08T14:20:38.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-08T08:00:00.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/index/millennium-expands-openai-access",
-    "title": "Millennium expands access to OpenAI models and expertise",
-    "url": "https://openai.com/index/millennium-expands-openai-access",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-08T05:00:00.000Z"
    },
    {
     "id": "lab-https://huggingface.co/blog/ssh-post-quantum",
@@ -425,28 +521,12 @@
     "publishedAt": "2026-12-07T00:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/index/joint-statement-recent-advances-cryptography",
-    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-05T09:00:00.000Z"
-   },
-   {
     "id": "lab-https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
     "title": "Commitment tuning: Training reasoning models without annotated rationales",
     "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
     "source": "Google Research",
     "site": "https://research.google/blog/",
     "publishedAt": "2026-12-04T16:05:00.000Z"
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-    "title": "Ash: a leading Physical AI model built for the edge",
-    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-04T15:30:06.000Z"
    },
    {
     "id": "lab-https://huggingface.co/blog/qwen4",
@@ -585,14 +665,6 @@
     "publishedAt": "2026-11-30T17:00:00.000Z"
    },
    {
-    "id": "lab-https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-11-30T15:10:01.000Z"
-   },
-   {
     "id": "lab-https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
     "title": "We're rolling out a new model training control for Search Services History.",
     "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
@@ -607,14 +679,6 @@
     "source": "Mistral AI",
     "site": "https://mistral.ai/news",
     "publishedAt": "2026-11-30T12:00:18.000Z"
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-    "title": "Edge AI in wonderland",
-    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-11-30T11:16:32.000Z"
    },
    {
     "id": "lab-https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
@@ -681,22 +745,6 @@
     "publishedAt": "2026-11-19T20:03:00.000Z"
    },
    {
-    "id": "lab-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-    "title": "Introducing Tool Retrieval in the Gemini API",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-11-19T18:00:00.000Z"
-   },
-   {
-    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-    "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-11-19T17:00:00.000Z"
-   },
-   {
     "id": "lab-https://deepmind.google/blog/introducing-gemini-4-neon/",
     "title": "Introducing Gemini 4 Neon",
     "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
@@ -719,22 +767,6 @@
     "source": "Google DeepMind",
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-11-18T18:13:42.000Z"
-   },
-   {
-    "id": "lab-https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-    "title": "The Gemini app is now available on lower-memory Android devices.",
-    "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-11-18T17:00:00.000Z"
-   },
-   {
-    "id": "lab-https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-    "title": "Put Gemini to work for you",
-    "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-11-17T17:00:00.000Z"
    }
   ]
  }

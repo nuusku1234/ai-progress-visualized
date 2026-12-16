@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-15T08:44:28.142Z",
- "dataAsOf": "2026-12-15T00:41:50.000Z",
+ "fetchedAt": "2026-12-16T04:23:33.163Z",
+ "dataAsOf": "2026-12-15T22:07:20.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 59,
+  "checked": 63,
   "items": [
    {
     "id": "hn-50889013",
@@ -18,31 +18,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50889013",
     "source": "Hacker News",
     "site": "api-docs.deepseek.com",
-    "points": 2124,
-    "comments": 892,
+    "points": 2331,
+    "comments": 998,
     "publishedAt": "2026-12-14T12:40:17.000Z"
-   },
-   {
-    "id": "hn-50890747",
-    "title": "Ask HN: How do you deal with AI anxiety?",
-    "url": "https://news.ycombinator.com/item?id=50890747",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50890747",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 621,
-    "comments": 706,
-    "publishedAt": "2026-12-14T14:50:12.000Z"
-   },
-   {
-    "id": "hn-50883914",
-    "title": "Young viewers are losing interest in AI-made content",
-    "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50883914",
-    "source": "Hacker News",
-    "site": "kidscreen.com",
-    "points": 574,
-    "comments": 791,
-    "publishedAt": "2026-12-14T01:37:28.000Z"
    },
    {
     "id": "hn-50899404",
@@ -51,9 +29,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50899404",
     "source": "Hacker News",
     "site": "simonwillison.net",
-    "points": 561,
-    "comments": 243,
+    "points": 907,
+    "comments": 434,
     "publishedAt": "2026-12-15T00:41:50.000Z"
+   },
+   {
+    "id": "hn-50890747",
+    "title": "Ask HN: How do you deal with AI anxiety?",
+    "url": "https://news.ycombinator.com/item?id=50890747",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50890747",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 670,
+    "comments": 751,
+    "publishedAt": "2026-12-14T14:50:12.000Z"
    },
    {
     "id": "hn-50893169",
@@ -62,20 +51,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50893169",
     "source": "Hacker News",
     "site": "gemini.google",
-    "points": 520,
-    "comments": 256,
+    "points": 625,
+    "comments": 315,
     "publishedAt": "2026-12-14T17:12:31.000Z"
    },
    {
-    "id": "hn-50879862",
-    "title": "AI is writing the equivalent of the public internet every 15 days",
-    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50879862",
+    "id": "hn-50905666",
+    "title": "Go Contributions in the LLM Era",
+    "url": "https://go.dev/blog/llm-era",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50905666",
     "source": "Hacker News",
-    "site": "sid.ai",
-    "points": 445,
-    "comments": 293,
-    "publishedAt": "2026-12-13T19:06:06.000Z"
+    "site": "go.dev",
+    "points": 363,
+    "comments": 123,
+    "publishedAt": "2026-12-15T14:53:47.000Z"
    },
    {
     "id": "hn-50894420",
@@ -84,9 +73,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50894420",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 178,
-    "comments": 228,
+    "points": 326,
+    "comments": 553,
     "publishedAt": "2026-12-14T18:25:33.000Z"
+   },
+   {
+    "id": "hn-50911482",
+    "title": "Gemini Decision 2",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50911482",
+    "source": "Hacker News",
+    "site": "blog.google",
+    "points": 269,
+    "comments": 89,
+    "publishedAt": "2026-12-15T22:07:20.000Z"
    },
    {
     "id": "hn-50890044",
@@ -95,9 +95,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50890044",
     "source": "Hacker News",
     "site": "openrouter.ai",
-    "points": 174,
-    "comments": 66,
+    "points": 186,
+    "comments": 79,
     "publishedAt": "2026-12-14T13:59:18.000Z"
+   },
+   {
+    "id": "hn-50906767",
+    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+    "url": "https://jo3-l.dev/posts/chonky-sdk/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50906767",
+    "source": "Hacker News",
+    "site": "jo3-l.dev",
+    "points": 176,
+    "comments": 106,
+    "publishedAt": "2026-12-15T16:19:24.000Z"
    },
    {
     "id": "hn-50891904",
@@ -106,20 +117,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50891904",
     "source": "Hacker News",
     "site": "sebastianraschka.com",
-    "points": 108,
-    "comments": 18,
+    "points": 157,
+    "comments": 30,
     "publishedAt": "2026-12-14T16:01:18.000Z"
-   },
-   {
-    "id": "hn-50879674",
-    "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-    "url": "https://www.air.security/blog-posts/ai-hulud",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50879674",
-    "source": "Hacker News",
-    "site": "air.security",
-    "points": 106,
-    "comments": 75,
-    "publishedAt": "2026-12-13T18:47:49.000Z"
    },
    {
     "id": "hn-50899093",
@@ -128,9 +128,53 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50899093",
     "source": "Hacker News",
     "site": "math.mit.edu",
-    "points": 102,
-    "comments": 72,
+    "points": 147,
+    "comments": 138,
     "publishedAt": "2026-12-15T00:05:28.000Z"
+   },
+   {
+    "id": "hn-50906936",
+    "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50906936",
+    "source": "Hacker News",
+    "site": "help.openai.com",
+    "points": 146,
+    "comments": 102,
+    "publishedAt": "2026-12-15T16:30:49.000Z"
+   },
+   {
+    "id": "hn-50911359",
+    "title": "AI was cheap until we couldn't work without it",
+    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50911359",
+    "source": "Hacker News",
+    "site": "thepricer.org",
+    "points": 130,
+    "comments": 174,
+    "publishedAt": "2026-12-15T21:57:34.000Z"
+   },
+   {
+    "id": "hn-50899739",
+    "title": "Brazil's Nubank will provide an MCP server for AI agents",
+    "url": "https://nu-mcp.nubank.com.br/?lang=en",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50899739",
+    "source": "Hacker News",
+    "site": "nu-mcp.nubank.com.br",
+    "points": 126,
+    "comments": 61,
+    "publishedAt": "2026-12-15T01:24:02.000Z"
+   },
+   {
+    "id": "hn-50886353",
+    "title": "How AI is impacting Math 55 at Harvard",
+    "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50886353",
+    "source": "Hacker News",
+    "site": "wsj.com",
+    "points": 106,
+    "comments": 123,
+    "publishedAt": "2026-12-14T06:52:28.000Z"
    }
   ]
  }

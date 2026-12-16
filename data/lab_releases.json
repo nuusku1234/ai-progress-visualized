@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0 (Epoch AI)",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-16T01:18:42.924Z",
+ "fetchedAt": "2026-12-16T04:23:42.451Z",
  "dataAsOf": "2026-12-11",
  "status": "ok",
  "note": "",
@@ -21,9 +21,9 @@
      "daysAgo": 5
     },
     "latestPost": {
-     "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-     "url": "https://openai.com/index/norad-tracks-santa-2026",
-     "publishedAt": "2026-12-14T20:00:00.000Z"
+     "title": "The judgement bubble",
+     "url": "https://openai.com/index/the-judgement-bubble",
+     "publishedAt": "2026-12-15T18:00:00.000Z"
     }
    },
    {
@@ -49,9 +49,9 @@
      "daysAgo": 28
     },
     "latestPost": {
-     "title": "Easing power grid congestion",
-     "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-     "publishedAt": "2026-12-11T14:59:34.000Z"
+     "title": "Lyria 4: Evolving music generation into co-production",
+     "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+     "publishedAt": "2026-12-15T18:01:30.000Z"
     }
    },
    {

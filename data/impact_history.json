@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-16T01:18:42.924Z",
+ "fetchedAt": "2026-12-16T04:23:42.451Z",
  "dataAsOf": "2026-12-16",
  "status": "ok",
  "note": "",
@@ -10263,6 +10263,16 @@
     "points": 574
    },
    {
+    "id": "hn-50886353",
+    "kind": "hn",
+    "title": "How AI is impacting Math 55 at Harvard",
+    "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50886353",
+    "source": "Hacker News",
+    "date": "2026-12-14T06:52:28.000Z",
+    "points": 106
+   },
+   {
     "id": "lab-https://openai.com/index/preserving-human-understanding",
     "kind": "lab",
     "title": "Preserving human understanding in the age of superintelligence",
@@ -10278,7 +10288,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50889013",
     "source": "Hacker News",
     "date": "2026-12-14T12:40:17.000Z",
-    "points": 2124
+    "points": 2331
    },
    {
     "id": "hn-50890044",
@@ -10288,7 +10298,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50890044",
     "source": "Hacker News",
     "date": "2026-12-14T13:59:18.000Z",
-    "points": 174
+    "points": 186
    },
    {
     "id": "hn-50890747",
@@ -10298,7 +10308,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50890747",
     "source": "Hacker News",
     "date": "2026-12-14T14:50:12.000Z",
-    "points": 621
+    "points": 670
    },
    {
     "id": "hn-50891904",
@@ -10308,7 +10318,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50891904",
     "source": "Hacker News",
     "date": "2026-12-14T16:01:18.000Z",
-    "points": 108
+    "points": 157
    },
    {
     "id": "hn-50893169",
@@ -10318,7 +10328,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50893169",
     "source": "Hacker News",
     "date": "2026-12-14T17:12:31.000Z",
-    "points": 520
+    "points": 625
    },
    {
     "id": "lab-https://openai.com/index/meet-skydive",
@@ -10344,7 +10354,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50894420",
     "source": "Hacker News",
     "date": "2026-12-14T18:25:33.000Z",
-    "points": 178
+    "points": 326
    },
    {
     "id": "lab-https://openai.com/index/norad-tracks-santa-2026",
@@ -10363,6 +10373,22 @@
     "date": "2026-12-14T21:49:44.000Z"
    },
    {
+    "id": "lab-https://huggingface.co/blog/diffusersjs",
+    "kind": "lab",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "url": "https://huggingface.co/blog/diffusersjs",
+    "source": "Hugging Face",
+    "date": "2026-12-15T00:00:00.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/phonon-small",
+    "kind": "lab",
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "url": "https://huggingface.co/blog/phonon-small",
+    "source": "Hugging Face",
+    "date": "2026-12-15T00:00:00.000Z"
+   },
+   {
     "id": "hn-50899093",
     "kind": "hn",
     "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
@@ -10370,7 +10396,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50899093",
     "source": "Hacker News",
     "date": "2026-12-15T00:05:28.000Z",
-    "points": 102
+    "points": 147
    },
    {
     "id": "hn-50899404",
@@ -10380,7 +10406,187 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50899404",
     "source": "Hacker News",
     "date": "2026-12-15T00:41:50.000Z",
-    "points": 561
+    "points": 907
+   },
+   {
+    "id": "hn-50899739",
+    "kind": "hn",
+    "title": "Brazil's Nubank will provide an MCP server for AI agents",
+    "url": "https://nu-mcp.nubank.com.br/?lang=en",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50899739",
+    "source": "Hacker News",
+    "date": "2026-12-15T01:24:02.000Z",
+    "points": 126
+   },
+   {
+    "id": "lab-https://openai.com/index/enterprise-ai-in-2027",
+    "kind": "lab",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "source": "OpenAI",
+    "date": "2026-12-15T06:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "kind": "lab",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "source": "OpenAI",
+    "date": "2026-12-15T08:00:00.000Z"
+   },
+   {
+    "id": "lab-https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "kind": "lab",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "source": "Google DeepMind",
+    "date": "2026-12-15T09:55:26.000Z"
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+    "kind": "lab",
+    "title": "3 things we learned from 60 million AI interactions",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+    "source": "Google AI blog",
+    "date": "2026-12-15T14:00:00.000Z"
+   },
+   {
+    "id": "hn-50905666",
+    "kind": "hn",
+    "title": "Go Contributions in the LLM Era",
+    "url": "https://go.dev/blog/llm-era",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50905666",
+    "source": "Hacker News",
+    "date": "2026-12-15T14:53:47.000Z",
+    "points": 363
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+    "kind": "lab",
+    "title": "How scientists really use AI, according to new data",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+    "source": "Google AI blog",
+    "date": "2026-12-15T15:00:00.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/ibm-research/rad-tfm",
+    "kind": "lab",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "source": "Hugging Face",
+    "date": "2026-12-15T15:13:08.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "kind": "lab",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "source": "Hugging Face",
+    "date": "2026-12-15T15:47:52.000Z"
+   },
+   {
+    "id": "hn-50906767",
+    "kind": "hn",
+    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+    "url": "https://jo3-l.dev/posts/chonky-sdk/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50906767",
+    "source": "Hacker News",
+    "date": "2026-12-15T16:19:24.000Z",
+    "points": 176
+   },
+   {
+    "id": "hn-50906936",
+    "kind": "hn",
+    "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50906936",
+    "source": "Hacker News",
+    "date": "2026-12-15T16:30:49.000Z",
+    "points": 146
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "kind": "lab",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "source": "Google AI blog",
+    "date": "2026-12-15T17:30:00.000Z"
+   },
+   {
+    "id": "lab-https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "kind": "lab",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "source": "Google DeepMind",
+    "date": "2026-12-15T17:53:30.000Z"
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "kind": "lab",
+    "title": "A more helpful creative agent in Google Flow",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "source": "Google AI blog",
+    "date": "2026-12-15T18:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/index/the-judgement-bubble",
+    "kind": "lab",
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "source": "OpenAI",
+    "date": "2026-12-15T18:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/index/dynamic-weird-machine-programming",
+    "kind": "lab",
+    "title": "Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "source": "OpenAI",
+    "date": "2026-12-15T18:00:00.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "kind": "lab",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "source": "Hugging Face",
+    "date": "2026-12-15T18:00:53.000Z"
+   },
+   {
+    "id": "lab-https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "kind": "lab",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "source": "Google DeepMind",
+    "date": "2026-12-15T18:01:30.000Z"
+   },
+   {
+    "id": "lab-https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+    "kind": "lab",
+    "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+    "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+    "source": "Google Research",
+    "date": "2026-12-15T20:59:02.000Z"
+   },
+   {
+    "id": "hn-50911359",
+    "kind": "hn",
+    "title": "AI was cheap until we couldn't work without it",
+    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50911359",
+    "source": "Hacker News",
+    "date": "2026-12-15T21:57:34.000Z",
+    "points": 130
+   },
+   {
+    "id": "hn-50911482",
+    "kind": "hn",
+    "title": "Gemini Decision 2",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50911482",
+    "source": "Hacker News",
+    "date": "2026-12-15T22:07:20.000Z",
+    "points": 269
    }
   ],
   "finals": [
@@ -28619,6 +28825,102 @@
    },
    "hn-50899093": {
     "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "hn-50905666": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "hn-50911482": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "hn-50906767": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "hn-50906936": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "hn-50911359": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "hn-50899739": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "hn-50886353": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/index/the-judgement-bubble": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/index/dynamic-weird-machine-programming": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://huggingface.co/blog/ibm-research/rad-tfm": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/business/customer-stories/meesho-code-review-codex": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/index/enterprise-ai-in-2027": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://huggingface.co/blog/diffusersjs": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://huggingface.co/blog/phonon-small": {
+    "firstSeen": "2026-12-16",
     "firstScore": 1
    }
   },
