@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/benchmarks",
  "license": "CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-16T01:18:41.777Z",
+ "fetchedAt": "2026-12-16T16:03:27.493Z",
  "dataAsOf": "2026-12-11",
  "status": "ok",
  "note": "",
@@ -2712,6 +2712,12 @@
       "value": 0.32280701754385965
      },
      {
+      "model": "Gemma 4 31B IT (thinking)",
+      "org": "Google DeepMind",
+      "date": "2026-04-02",
+      "value": 0.4
+     },
+     {
       "model": "GLM-5.1",
       "org": "Z.ai (Zhipu AI)",
       "date": "2026-04-07",
@@ -2824,6 +2830,12 @@
       "org": "Alibaba",
       "date": "2026-06-02",
       "value": 0.34385964912280703
+     },
+     {
+      "model": "Gemma 4 31B IT QAT (thinking)",
+      "org": "Google DeepMind",
+      "date": "2026-06-05",
+      "value": 0.3087719298245614
      },
      {
       "model": "Claude Fable 5 (max)",

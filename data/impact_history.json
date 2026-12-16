@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-16T16:02:16.904Z",
+ "fetchedAt": "2026-12-16T16:03:28.453Z",
  "dataAsOf": "2026-12-16",
  "status": "ok",
  "note": "",
@@ -28995,11 +28995,11 @@
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
-   "hn-50917761": {
+   "lab-https://huggingface.co/blog/tokenizers-v1-release": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
-   "hn-50914441": {
+   "lab-https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
@@ -29007,11 +29007,15 @@
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
+   "hn-50914441": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
    "hn-50916885": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
-   "lab-https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/": {
+   "hn-50917761": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
@@ -29019,11 +29023,7 @@
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
-   "lab-https://huggingface.co/blog/tokenizers-v1-release": {
-    "firstSeen": "2026-12-16",
-    "firstScore": 1
-   },
-   "lab-https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
+   "lab-https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    }
