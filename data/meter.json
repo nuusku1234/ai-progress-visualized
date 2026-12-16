@@ -4,12 +4,12 @@
  "sourceUrl": "https://metr.org/time-horizons/",
  "license": "",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-15T08:44:36.697Z",
- "dataAsOf": "2026-12-08",
+ "fetchedAt": "2026-12-16T01:18:42.924Z",
+ "dataAsOf": "2026-12-11",
  "status": "ok",
  "note": "",
  "data": {
-  "value": 69.4791496457255,
+  "value": 70.7591496457255,
   "components": [
    {
     "id": "horizon",
@@ -24,11 +24,11 @@
    {
     "id": "eci",
     "label": "Epoch Capabilities Index (top model)",
-    "input": 172.35,
-    "score": 72.4,
+    "input": 174.91,
+    "score": 74.9,
     "measured": {
-     "model": "Claude Fable 5.2",
-     "date": "2026-11-09"
+     "model": "GPT-6.3 Astra",
+     "date": "2026-12-11"
     }
    }
   ],
@@ -36,8 +36,8 @@
   "inputs": {
    "horizonModel": "GPT-6 Astra",
    "horizonDate": "2026-09-03",
-   "eciModel": "Claude Fable 5.2",
-   "eciDate": "2026-11-09"
+   "eciModel": "GPT-6.3 Astra",
+   "eciDate": "2026-12-11"
   }
  }
 }

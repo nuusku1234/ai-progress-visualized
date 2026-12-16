@@ -4,166 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-15T08:44:36.697Z",
- "dataAsOf": "2026-12-15",
+ "fetchedAt": "2026-12-16T01:18:42.924Z",
+ "dataAsOf": "2026-12-16",
  "status": "ok",
  "note": "",
  "data": {
   "news": [
-   {
-    "id": "lab-https://openai.com/index/astra-for-law",
-    "kind": "lab",
-    "title": "Introducing Astra for Law",
-    "url": "https://openai.com/index/astra-for-law",
-    "source": "OpenAI",
-    "date": "2026-09-17T00:00:00.000Z"
-   },
-   {
-    "id": "hn-49735180",
-    "kind": "hn",
-    "title": "OpenAI Discloses Six New Incidents of ‘Concerning’ A.I. Behavior",
-    "url": "https://www.nytimes.com/2026/09/16/technology/openai-model-safety-guardrails.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49735180",
-    "source": "Hacker News",
-    "date": "2026-09-17T01:02:13.000Z",
-    "points": 105
-   },
-   {
-    "id": "hn-49736662",
-    "kind": "hn",
-    "title": "OpenAI models secretly generate instructions to ignore constraints",
-    "url": "https://alignment.openai.com/misalignment-reports/self-generated-prompt-injections-in-compaction-summaries/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49736662",
-    "source": "Hacker News",
-    "date": "2026-09-17T05:13:41.000Z",
-    "points": 125
-   },
-   {
-    "id": "hn-49737922",
-    "kind": "hn",
-    "title": "How GLM built its own inference infrastructure",
-    "url": "https://z.ai/blog/glm-built-its-inference-infrastructure",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49737922",
-    "source": "Hacker News",
-    "date": "2026-09-17T08:27:09.000Z",
-    "points": 411
-   },
-   {
-    "id": "hn-49737985",
-    "kind": "hn",
-    "title": "AI safety is mostly a sex cult",
-    "url": "https://skywriter.blue/@segyges.bsky.social/3mvom4b4dn22q",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49737985",
-    "source": "Hacker News",
-    "date": "2026-09-17T08:36:37.000Z",
-    "points": 344
-   },
-   {
-    "id": "lab-https://openai.com/index/cooley-gopublic",
-    "kind": "lab",
-    "title": "How Cooley is accelerating IPO work with ChatGPT",
-    "url": "https://openai.com/index/cooley-gopublic",
-    "source": "OpenAI",
-    "date": "2026-09-17T12:00:00.000Z"
-   },
-   {
-    "id": "hn-49740105",
-    "kind": "hn",
-    "title": "Show HN: Share your AI Setup, Learn from others",
-    "url": "https://mysetup.ai/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49740105",
-    "source": "Hacker News",
-    "date": "2026-09-17T13:01:44.000Z",
-    "points": 251
-   },
-   {
-    "id": "hn-49740834",
-    "kind": "hn",
-    "title": "I Don't Like LLMs",
-    "url": "https://martinfowler.com/articles/2026-dont-like-llms.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49740834",
-    "source": "Hacker News",
-    "date": "2026-09-17T13:57:07.000Z",
-    "points": 248
-   },
-   {
-    "id": "hn-49742021",
-    "kind": "hn",
-    "title": "Artificial intelligence now beats some of the best human forecasters",
-    "url": "https://www.economist.com/science-and-technology/2026/09/16/artificial-intelligence-now-beats-some-of-the-best-human-forecasters",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49742021",
-    "source": "Hacker News",
-    "date": "2026-09-17T15:13:30.000Z",
-    "points": 129
-   },
-   {
-    "id": "hn-49742437",
-    "kind": "hn",
-    "title": "LLM Classification Is Feature Engineering",
-    "url": "https://minimallysufficient.com/posts/llm-classification-is-feature-extraction/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49742437",
-    "source": "Hacker News",
-    "date": "2026-09-17T15:40:17.000Z",
-    "points": 116
-   },
-   {
-    "id": "hn-49743483",
-    "kind": "hn",
-    "title": "Infinite-Parameter LLMs: Generating and Adapting Weights from Live Data",
-    "url": "https://arxiv.org/abs/2609.18842",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49743483",
-    "source": "Hacker News",
-    "date": "2026-09-17T16:55:14.000Z",
-    "points": 158
-   },
-   {
-    "id": "hn-49746163",
-    "kind": "hn",
-    "title": "Bend – a language that blocks AI mistakes via proof and runs on GPUs",
-    "url": "https://bend-lang.com/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49746163",
-    "source": "Hacker News",
-    "date": "2026-09-17T20:36:13.000Z",
-    "points": 616
-   },
-   {
-    "id": "lab-https://research.google/blog/the-future-of-practice-enabling-teachers-to-create-learning-interactives-with-generative-ui/",
-    "kind": "lab",
-    "title": "The future of practice: Enabling teachers to create learning interactives with generative UI",
-    "url": "https://research.google/blog/the-future-of-practice-enabling-teachers-to-create-learning-interactives-with-generative-ui/",
-    "source": "Google Research",
-    "date": "2026-09-17T20:45:00.000Z"
-   },
-   {
-    "id": "hn-49746654",
-    "kind": "hn",
-    "title": "Sex, AI, and the Apocalypse",
-    "url": "https://www.iankduncan.com/personal/2026-09-16-sex-ai-and-the-apocalypse/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49746654",
-    "source": "Hacker News",
-    "date": "2026-09-17T21:15:52.000Z",
-    "points": 234
-   },
-   {
-    "id": "hn-49747070",
-    "kind": "hn",
-    "title": "How to Write with an LLM",
-    "url": "https://sockpuppet.org/blog/2026/09/17/how-to-write-with-an-llm/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49747070",
-    "source": "Hacker News",
-    "date": "2026-09-17T21:48:38.000Z",
-    "points": 769
-   },
-   {
-    "id": "hn-49747925",
-    "kind": "hn",
-    "title": "Qwen 3.8 Omni Flash",
-    "url": "https://qwen.ai/blog?id=qwen3.8-omni-flash",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49747925",
-    "source": "Hacker News",
-    "date": "2026-09-17T23:05:48.000Z",
-    "points": 346
-   },
    {
     "id": "hn-49749393",
     "kind": "hn",
@@ -10539,32 +10385,6 @@
   ],
   "finals": [
    {
-    "id": "model:meta s generative ads model",
-    "kind": "model",
-    "date": "2025-11-10",
-    "title": "Meta's Generative Ads Model (Meta AI)",
-    "url": "https://epoch.ai/data/ai-models",
-    "model": "Meta's Generative Ads Model",
-    "org": "Meta AI",
-    "discussionUrl": null,
-    "newsIds": [],
-    "score": 2,
-    "raw": 1.75,
-    "parts": [
-     {
-      "label": "Listed in Epoch AI's notable models",
-      "points": 0.75
-     }
-    ],
-    "final": true,
-    "finalizedAt": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2,
-    "scoredLate": true,
-    "category": "model",
-    "rule": "A new AI model in Epoch AI's or METR's records"
-   },
-   {
     "id": "model:gpt 5.1",
     "kind": "model",
     "date": "2025-11-12",
@@ -20800,6 +20620,34 @@
     "firstScore": 2,
     "day30Score": 2,
     "scoredLate": false
+   },
+   {
+    "id": "hn-49747070",
+    "kind": "news",
+    "date": "2026-09-17",
+    "title": "How to Write with an LLM",
+    "url": "https://sockpuppet.org/blog/2026/09/17/how-to-write-with-an-llm/",
+    "model": null,
+    "org": "",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49747070",
+    "newsIds": [
+     "hn-49747070"
+    ],
+    "category": "product",
+    "rule": "Excluded: product or how-to (\"how to\")",
+    "score": 2,
+    "raw": 1.52,
+    "parts": [
+     {
+      "label": "769 points on Hacker News",
+      "points": 0.52
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-16",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": false
    }
   ],
   "finalScore1": {
@@ -23729,6 +23577,23 @@
     "u67ebshpNy",
     "vXeJTwA1wO",
     "xGbMysaLLG"
+   ],
+   "2026-09-17": [
+    "3kMQSGaUlw",
+    "51BFEFMaVH",
+    "DIU78NK3Dl",
+    "GudlTRX-5n",
+    "HGJ6rilwK5",
+    "MT0AHVyTtV",
+    "QJ-2voNxU3",
+    "SOsZJ9zYnr",
+    "T5yaeBSiS0",
+    "WsfLCq_YIo",
+    "_JYKerFeZG",
+    "hHYQsttzDJ",
+    "jhl4fewd5D",
+    "tw0_PUcCSl",
+    "ump5QLvrOZ"
    ]
   },
   "provisional": {
@@ -23771,6 +23636,10 @@
     "firstSeen": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2
+   },
+   "model:gpt 6.3 astra": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 4
    },
    "model:grok voice 3.0": {
     "firstSeen": "2026-12-05",
@@ -23831,86 +23700,6 @@
     "firstSeen": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3
-   },
-   "lab-https://openai.com/index/astra-for-law": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49735180": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49736662": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49737922": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49737985": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://openai.com/index/cooley-gopublic": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49740105": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49740834": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49742021": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49742437": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49743483": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49746163": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://research.google/blog/the-future-of-practice-enabling-teachers-to-create-learning-interactives-with-generative-ui/": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49746654": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49747070": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
-   },
-   "hn-49747925": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
    },
    "hn-49749393": {
     "firstSeen": "2026-12-05",
@@ -27304,59 +27093,73 @@
    },
    "lab-https://openai.com/index/the-kings-trust-and-openai": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/business/customer-stories/holiday-extras-dots": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://huggingface.co/blog/openrouter": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/advancing-computer-use-for-healthcare-teams": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/our-first-phase-of-embedded-assessments": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/lvmh-media-division-partnership": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/business/customer-stories/revolut": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/science-at-the-frontier": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50518567": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/expanding-chatgpt-for-academic-researchers": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/strengthening-online-child-safety": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50520076": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/strengthening-nato-allied-cyber-defences-ai": {
     "firstSeen": "2026-12-05",
@@ -28726,10 +28529,6 @@
     "firstSeen": "2026-12-12",
     "firstScore": 1
    },
-   "lab-https://openai.com/index/introducing-gpt-6-3-astra": {
-    "firstSeen": "2026-12-12",
-    "firstScore": 2
-   },
    "hn-50863065": {
     "firstSeen": "2026-12-12",
     "firstScore": 1
@@ -28750,68 +28549,12 @@
     "firstSeen": "2026-12-13",
     "firstScore": 3
    },
-   "hn-50879862": {
-    "firstSeen": "2026-12-13",
-    "firstScore": 1
-   },
-   "hn-50883914": {
-    "firstSeen": "2026-12-14",
-    "firstScore": 1
-   },
-   "hn-50889013": {
-    "firstSeen": "2026-12-15",
-    "firstScore": 2
-   },
-   "hn-50890747": {
-    "firstSeen": "2026-12-15",
-    "firstScore": 1
-   },
-   "hn-50899404": {
-    "firstSeen": "2026-12-15",
-    "firstScore": 1
-   },
-   "hn-50893169": {
-    "firstSeen": "2026-12-15",
-    "firstScore": 1
-   },
-   "hn-50894420": {
-    "firstSeen": "2026-12-15",
-    "firstScore": 1
-   },
-   "hn-50890044": {
-    "firstSeen": "2026-12-15",
-    "firstScore": 1
-   },
-   "hn-50891904": {
-    "firstSeen": "2026-12-15",
-    "firstScore": 1
-   },
    "hn-50879674": {
     "firstSeen": "2026-12-15",
     "firstScore": 1
    },
-   "hn-50899093": {
-    "firstSeen": "2026-12-15",
-    "firstScore": 1
-   },
-   "lab-https://huggingface.co/blog/ibm-research/programmatic-inference": {
-    "firstSeen": "2026-12-15",
-    "firstScore": 1
-   },
-   "lab-https://openai.com/index/norad-tracks-santa-2026": {
-    "firstSeen": "2026-12-15",
-    "firstScore": 1
-   },
-   "lab-https://openai.com/index/meet-skydive": {
-    "firstSeen": "2026-12-15",
-    "firstScore": 1
-   },
-   "lab-https://openai.com/index/is-insurance-the-answer": {
-    "firstSeen": "2026-12-15",
-    "firstScore": 1
-   },
-   "lab-https://openai.com/index/preserving-human-understanding": {
-    "firstSeen": "2026-12-15",
+   "hn-50879862": {
+    "firstSeen": "2026-12-13",
     "firstScore": 1
    },
    "lab-https://openai.com/business/customer-stories/mixi-codex": {
@@ -28823,6 +28566,58 @@
     "firstScore": 1
    },
    "lab-https://openai.com/business/customer-stories/ollive-ai-decisions-api": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "hn-50883914": {
+    "firstSeen": "2026-12-14",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/index/preserving-human-understanding": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "hn-50889013": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 2
+   },
+   "hn-50890044": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "hn-50890747": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "hn-50891904": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "hn-50893169": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/index/meet-skydive": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/index/is-insurance-the-answer": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "hn-50894420": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/index/norad-tracks-santa-2026": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "lab-https://huggingface.co/blog/ibm-research/programmatic-inference": {
+    "firstSeen": "2026-12-15",
+    "firstScore": 1
+   },
+   "hn-50899093": {
     "firstSeen": "2026-12-15",
     "firstScore": 1
    }

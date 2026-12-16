@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-13T20:00:15.414Z",
+ "fetchedAt": "2026-12-16T01:18:42.061Z",
  "dataAsOf": "2026-11-10",
  "status": "ok",
  "note": "",
@@ -5466,16 +5466,6 @@
     "model": "Gemini Nano-2",
     "org": "Google DeepMind",
     "date": "2023-12-19"
-   },
-   {
-    "model": "CogAgent",
-    "org": "Tsinghua University,Z.ai (Zhipu AI)",
-    "date": "2023-12-14"
-   },
-   {
-    "model": "FunSearch",
-    "org": "Google DeepMind",
-    "date": "2023-12-14"
    }
   ]
  }

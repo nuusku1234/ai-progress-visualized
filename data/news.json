@@ -4,13 +4,13 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-15T08:44:36.697Z",
+ "fetchedAt": "2026-12-16T01:18:42.924Z",
  "dataAsOf": "2026-12-15T00:41:50.000Z",
  "status": "ok",
  "note": "",
  "data": {
-  "from": "2025-12-15",
-  "headlinesFrom": "2026-09-17",
+  "from": "2025-12-16",
+  "headlinesFrom": "2026-09-18",
   "items": [
    {
     "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
@@ -20,9 +20,9 @@
     "at": "2026-12-15T00:41:50.000Z",
     "points": 561,
     "hn": 50899404,
-    "score": 1,
-    "category": "other",
-    "event": "AQiaePpM"
+    "score": 4,
+    "category": "model",
+    "event": "ldKnS7au"
    },
    {
     "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
@@ -302,9 +302,9 @@
     "source": "OpenAI",
     "kind": "lab",
     "at": "2026-12-11T19:00:00.000Z",
-    "score": 2,
-    "category": "other",
-    "event": "aFannXS1",
+    "score": 4,
+    "category": "model",
+    "event": "ldKnS7au",
     "points": 1723,
     "hn": 50857431
    },
@@ -12389,190 +12389,17 @@
     "event": "ItErg1aY"
    },
    {
-    "title": "Qwen 3.8 Omni Flash",
-    "url": "https://qwen.ai/blog?id=qwen3.8-omni-flash",
-    "source": "qwen.ai",
-    "kind": "hn",
-    "at": "2026-09-17T23:05:48.000Z",
-    "points": 346,
-    "hn": 49747925,
-    "score": 1,
-    "category": "other",
-    "event": "_JYKerFe"
-   },
-   {
     "title": "How to Write with an LLM",
     "url": "https://sockpuppet.org/blog/2026/09/17/how-to-write-with-an-llm/",
     "source": "sockpuppet.org",
     "kind": "hn",
-    "at": "2026-09-17T21:48:38.000Z",
+    "at": "2026-09-17",
     "points": 769,
     "hn": 49747070,
     "score": 2,
     "category": "product",
+    "final": true,
     "event": "_u2hDo9y"
-   },
-   {
-    "title": "Sex, AI, and the Apocalypse",
-    "url": "https://www.iankduncan.com/personal/2026-09-16-sex-ai-and-the-apocalypse/",
-    "source": "iankduncan.com",
-    "kind": "hn",
-    "at": "2026-09-17T21:15:52.000Z",
-    "points": 234,
-    "hn": 49746654,
-    "score": 1,
-    "category": "other",
-    "event": "T5yaeBSi"
-   },
-   {
-    "title": "The future of practice: Enabling teachers to create learning interactives with generative UI",
-    "url": "https://research.google/blog/the-future-of-practice-enabling-teachers-to-create-learning-interactives-with-generative-ui/",
-    "source": "Google Research",
-    "kind": "lab",
-    "at": "2026-09-17T20:45:00.000Z",
-    "score": 1,
-    "category": "other",
-    "event": "SOsZJ9zY"
-   },
-   {
-    "title": "Bend – a language that blocks AI mistakes via proof and runs on GPUs",
-    "url": "https://bend-lang.com/",
-    "source": "bend-lang.com",
-    "kind": "hn",
-    "at": "2026-09-17T20:36:13.000Z",
-    "points": 616,
-    "hn": 49746163,
-    "score": 1,
-    "category": "other",
-    "event": "QJ-2voNx"
-   },
-   {
-    "title": "Infinite-Parameter LLMs: Generating and Adapting Weights from Live Data",
-    "url": "https://arxiv.org/abs/2609.18842",
-    "source": "arxiv.org",
-    "kind": "hn",
-    "at": "2026-09-17T16:55:14.000Z",
-    "points": 158,
-    "hn": 49743483,
-    "score": 1,
-    "category": "other",
-    "event": "hHYQsttz"
-   },
-   {
-    "title": "LLM Classification Is Feature Engineering",
-    "url": "https://minimallysufficient.com/posts/llm-classification-is-feature-extraction/",
-    "source": "minimallysufficient.com",
-    "kind": "hn",
-    "at": "2026-09-17T15:40:17.000Z",
-    "points": 116,
-    "hn": 49742437,
-    "score": 1,
-    "category": "product",
-    "event": "ump5QLvr"
-   },
-   {
-    "title": "Artificial intelligence now beats some of the best human forecasters",
-    "url": "https://www.economist.com/science-and-technology/2026/09/16/artificial-intelligence-now-beats-some-of-the-best-human-forecasters",
-    "source": "economist.com",
-    "kind": "hn",
-    "at": "2026-09-17T15:13:30.000Z",
-    "points": 129,
-    "hn": 49742021,
-    "score": 1,
-    "category": "other",
-    "event": "GudlTRX-"
-   },
-   {
-    "title": "I Don't Like LLMs",
-    "url": "https://martinfowler.com/articles/2026-dont-like-llms.html",
-    "source": "martinfowler.com",
-    "kind": "hn",
-    "at": "2026-09-17T13:57:07.000Z",
-    "points": 248,
-    "hn": 49740834,
-    "score": 1,
-    "category": "opinion",
-    "event": "DIU78NK3"
-   },
-   {
-    "title": "Show HN: Share your AI Setup, Learn from others",
-    "url": "https://mysetup.ai/",
-    "source": "mysetup.ai",
-    "kind": "hn",
-    "at": "2026-09-17T13:01:44.000Z",
-    "points": 251,
-    "hn": 49740105,
-    "score": 1,
-    "category": "other",
-    "event": "WsfLCq_Y"
-   },
-   {
-    "title": "How Cooley is accelerating IPO work with ChatGPT",
-    "url": "https://openai.com/index/cooley-gopublic",
-    "source": "OpenAI",
-    "kind": "lab",
-    "at": "2026-09-17T12:00:00.000Z",
-    "score": 1,
-    "category": "product",
-    "event": "3kMQSGaU"
-   },
-   {
-    "title": "AI safety is mostly a sex cult",
-    "url": "https://skywriter.blue/@segyges.bsky.social/3mvom4b4dn22q",
-    "source": "skywriter.blue",
-    "kind": "hn",
-    "at": "2026-09-17T08:36:37.000Z",
-    "points": 344,
-    "hn": 49737985,
-    "score": 1,
-    "category": "other",
-    "event": "tw0_PUcC"
-   },
-   {
-    "title": "How GLM built its own inference infrastructure",
-    "url": "https://z.ai/blog/glm-built-its-inference-infrastructure",
-    "source": "z.ai",
-    "kind": "hn",
-    "at": "2026-09-17T08:27:09.000Z",
-    "points": 411,
-    "hn": 49737922,
-    "score": 1,
-    "category": "other",
-    "event": "51BFEFMa"
-   },
-   {
-    "title": "OpenAI models secretly generate instructions to ignore constraints",
-    "url": "https://alignment.openai.com/misalignment-reports/self-generated-prompt-injections-in-compaction-summaries/",
-    "source": "alignment.openai.com",
-    "kind": "hn",
-    "at": "2026-09-17T05:13:41.000Z",
-    "points": 125,
-    "hn": 49736662,
-    "score": 1,
-    "category": "drama",
-    "event": "HGJ6rilw"
-   },
-   {
-    "title": "OpenAI Discloses Six New Incidents of ‘Concerning’ A.I. Behavior",
-    "url": "https://www.nytimes.com/2026/09/16/technology/openai-model-safety-guardrails.html",
-    "source": "nytimes.com",
-    "kind": "hn",
-    "at": "2026-09-17T01:02:13.000Z",
-    "points": 105,
-    "hn": 49735180,
-    "score": 1,
-    "category": "opinion",
-    "event": "MT0AHVyT"
-   },
-   {
-    "title": "Introducing Astra for Law",
-    "url": "https://openai.com/index/astra-for-law",
-    "source": "OpenAI",
-    "kind": "lab",
-    "at": "2026-09-17T00:00:00.000Z",
-    "score": 1,
-    "category": "policy",
-    "event": "jhl4fewd"
    },
    {
     "title": "Mistral and Mozilla are bringing open, private and multilingual AI to your web browser",
@@ -16673,32 +16500,6 @@
     "category": "other",
     "final": true,
     "event": "WmgTXgUY"
-   },
-   {
-    "title": "The Open Evaluation Standard: Benchmarking NVIDIA Nemotron 3 Nano with NeMo Evaluator",
-    "url": "https://huggingface.co/blog/nvidia/nemotron-3-nano-evaluation-recipe",
-    "source": "Nvidia",
-    "kind": "lab",
-    "at": "2025-12-15",
-    "points": 257,
-    "hn": 46275111,
-    "score": 3,
-    "category": "model",
-    "final": true,
-    "event": "mTZyz9Jr"
-   },
-   {
-    "title": "I'm Kenyan. I don't write like ChatGPT, ChatGPT writes like me",
-    "url": "https://marcusolang.substack.com/p/im-kenyan-i-dont-write-like-chatgpt",
-    "source": "marcusolang.substack.com",
-    "kind": "hn",
-    "at": "2025-12-15",
-    "points": 800,
-    "hn": 46273466,
-    "score": 2,
-    "category": "opinion",
-    "final": true,
-    "event": "Yj-Jp-R_"
    }
   ]
  }

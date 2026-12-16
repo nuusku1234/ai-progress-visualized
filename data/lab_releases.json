@@ -4,8 +4,8 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0 (Epoch AI)",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-15T08:44:36.697Z",
- "dataAsOf": "2026-12-08",
+ "fetchedAt": "2026-12-16T01:18:42.924Z",
+ "dataAsOf": "2026-12-11",
  "status": "ok",
  "note": "",
  "data": {
@@ -14,11 +14,11 @@
     "lab": "OpenAI",
     "site": "https://openai.com/news/",
     "latestModel": {
-     "model": "GPT-6.2 Astra",
-     "date": "2026-11-17",
+     "model": "GPT-6.3 Astra",
+     "date": "2026-12-11",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 28
+     "daysAgo": 5
     },
     "latestPost": {
      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
@@ -34,7 +34,7 @@
      "date": "2026-11-09",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 36
+     "daysAgo": 37
     },
     "latestPost": null
    },
@@ -46,7 +46,7 @@
      "date": "2026-11-18",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 27
+     "daysAgo": 28
     },
     "latestPost": {
      "title": "Easing power grid congestion",
@@ -62,7 +62,7 @@
      "date": "2026-12-08",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 7
+     "daysAgo": 8
     },
     "latestPost": null
    },
@@ -74,7 +74,7 @@
      "date": "2026-10-14",
      "datedBy": "Epoch AI notable models",
      "datedByUrl": "https://epoch.ai/data/ai-models",
-     "daysAgo": 62
+     "daysAgo": 63
     },
     "latestPost": null
    },
@@ -86,7 +86,7 @@
      "date": "2026-10-17",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 59
+     "daysAgo": 60
     },
     "latestPost": null
    },
@@ -98,7 +98,7 @@
      "date": "2026-12-04",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 11
+     "daysAgo": 12
     },
     "latestPost": null
    },
@@ -110,7 +110,7 @@
      "date": "2026-10-29",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 47
+     "daysAgo": 48
     },
     "latestPost": {
      "title": "Introducing Mistral Crash Dynamics.",

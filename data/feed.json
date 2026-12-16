@@ -4,12 +4,30 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-15T08:44:36.697Z",
+ "fetchedAt": "2026-12-16T01:18:42.924Z",
  "dataAsOf": "2026-12-15T00:41:50.000Z",
  "status": "ok",
  "note": "",
  "data": {
   "items": [
+   {
+    "id": "hn-50899404",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50899404",
+    "source": "Hacker News",
+    "site": "simonwillison.net",
+    "points": 561,
+    "comments": 243,
+    "publishedAt": "2026-12-15T00:41:50.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 4,
+     "real": true,
+     "rule": "A new AI model in Epoch AI's or METR's records",
+     "category": "model"
+    }
+   },
    {
     "id": "hn-50889013",
     "title": "DeepSeek-v4.1-Flash-1214",
@@ -23,24 +41,6 @@
     "kind": "hn",
     "impact": {
      "score": 2,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50899404",
-    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50899404",
-    "source": "Hacker News",
-    "site": "simonwillison.net",
-    "points": 561,
-    "comments": 243,
-    "publishedAt": "2026-12-15T00:41:50.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
