@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-16T16:03:28.453Z",
+ "fetchedAt": "2026-12-16T23:06:16.485Z",
  "dataAsOf": "2026-12-16",
  "status": "ok",
  "note": "",
@@ -10406,7 +10406,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50899404",
     "source": "Hacker News",
     "date": "2026-12-15T00:41:50.000Z",
-    "points": 930
+    "points": 940
    },
    {
     "id": "hn-50899739",
@@ -10416,7 +10416,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50899739",
     "source": "Hacker News",
     "date": "2026-12-15T01:24:02.000Z",
-    "points": 131
+    "points": 132
    },
    {
     "id": "lab-https://openai.com/index/enterprise-ai-in-2027",
@@ -10458,7 +10458,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50905666",
     "source": "Hacker News",
     "date": "2026-12-15T14:53:47.000Z",
-    "points": 494
+    "points": 514
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
@@ -10492,7 +10492,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50906767",
     "source": "Hacker News",
     "date": "2026-12-15T16:19:24.000Z",
-    "points": 241
+    "points": 245
    },
    {
     "id": "hn-50906936",
@@ -10502,7 +10502,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50906936",
     "source": "Hacker News",
     "date": "2026-12-15T16:30:49.000Z",
-    "points": 154
+    "points": 156
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
@@ -10566,7 +10566,7 @@
     "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
     "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
     "source": "Google Research",
-    "date": "2026-12-15T20:59:02.000Z"
+    "date": "2026-12-15T20:59:00.000Z"
    },
    {
     "id": "hn-50911359",
@@ -10576,7 +10576,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50911359",
     "source": "Hacker News",
     "date": "2026-12-15T21:57:34.000Z",
-    "points": 347
+    "points": 380
    },
    {
     "id": "hn-50911482",
@@ -10586,7 +10586,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50911482",
     "source": "Hacker News",
     "date": "2026-12-15T22:07:20.000Z",
-    "points": 541
+    "points": 605
    },
    {
     "id": "lab-https://huggingface.co/blog/tokenizers-v1-release",
@@ -10605,6 +10605,14 @@
     "date": "2026-12-16T00:00:00.000Z"
    },
    {
+    "id": "lab-https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "kind": "lab",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "source": "OpenAI",
+    "date": "2026-12-16T00:00:00.000Z"
+   },
+   {
     "id": "hn-50913660",
     "kind": "hn",
     "title": "Way faster lossless compression with LLMs",
@@ -10612,7 +10620,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50913660",
     "source": "Hacker News",
     "date": "2026-12-16T01:42:12.000Z",
-    "points": 180
+    "points": 190
    },
    {
     "id": "hn-50914441",
@@ -10622,7 +10630,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50914441",
     "source": "Hacker News",
     "date": "2026-12-16T03:26:39.000Z",
-    "points": 384
+    "points": 498
    },
    {
     "id": "hn-50916885",
@@ -10632,7 +10640,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50916885",
     "source": "Hacker News",
     "date": "2026-12-16T09:15:56.000Z",
-    "points": 101
+    "points": 114
    },
    {
     "id": "hn-50917761",
@@ -10642,7 +10650,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50917761",
     "source": "Hacker News",
     "date": "2026-12-16T11:02:32.000Z",
-    "points": 537
+    "points": 558
    },
    {
     "id": "lab-https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
@@ -10653,12 +10661,146 @@
     "date": "2026-12-16T12:20:44.000Z"
    },
    {
+    "id": "hn-50920909",
+    "kind": "hn",
+    "title": "Opensky – Open-source alternative to OpenAI Skydive",
+    "url": "https://github.com/saadkamal/opensky",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50920909",
+    "source": "Hacker News",
+    "date": "2026-12-16T15:19:06.000Z",
+    "points": 385
+   },
+   {
+    "id": "hn-50921426",
+    "kind": "hn",
+    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50921426",
+    "source": "Hacker News",
+    "date": "2026-12-16T15:54:59.000Z",
+    "points": 529
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "kind": "lab",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "source": "Google AI blog",
+    "date": "2026-12-16T16:00:00.000Z"
+   },
+   {
     "id": "lab-https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
     "kind": "lab",
     "title": "Advancing frontier cyber defense with Gemini Titanium",
     "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
     "source": "Google DeepMind",
     "date": "2026-12-16T16:00:35.000Z"
+   },
+   {
+    "id": "hn-50921547",
+    "kind": "hn",
+    "title": "Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50921547",
+    "source": "Hacker News",
+    "date": "2026-12-16T16:03:28.000Z",
+    "points": 600
+   },
+   {
+    "id": "hn-50921788",
+    "kind": "hn",
+    "title": "Allstate has been attacked almost continuously by AI tools",
+    "url": "https://www.allstate.com/serviceupdate",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50921788",
+    "source": "Hacker News",
+    "date": "2026-12-16T16:22:03.000Z",
+    "points": 375
+   },
+   {
+    "id": "hn-50921804",
+    "kind": "hn",
+    "title": "AI undermines decades of research on effective problem solving",
+    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50921804",
+    "source": "Hacker News",
+    "date": "2026-12-16T16:23:17.000Z",
+    "points": 317
+   },
+   {
+    "id": "hn-50921838",
+    "kind": "hn",
+    "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+    "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50921838",
+    "source": "Hacker News",
+    "date": "2026-12-16T16:24:50.000Z",
+    "points": 185
+   },
+   {
+    "id": "hn-50922254",
+    "kind": "hn",
+    "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+    "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50922254",
+    "source": "Hacker News",
+    "date": "2026-12-16T16:53:55.000Z",
+    "points": 198
+   },
+   {
+    "id": "hn-50922488",
+    "kind": "hn",
+    "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+    "url": "https://news.ycombinator.com/item?id=50922488",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50922488",
+    "source": "Hacker News",
+    "date": "2026-12-16T17:10:35.000Z",
+    "points": 131
+   },
+   {
+    "id": "hn-50922761",
+    "kind": "hn",
+    "title": "Why I believe Anthropic is not trustworthy",
+    "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50922761",
+    "source": "Hacker News",
+    "date": "2026-12-16T17:29:10.000Z",
+    "points": 120
+   },
+   {
+    "id": "hn-50924467",
+    "kind": "hn",
+    "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50924467",
+    "source": "Hacker News",
+    "date": "2026-12-16T19:15:05.000Z",
+    "points": 114
+   },
+   {
+    "id": "lab-https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "kind": "lab",
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "source": "Google DeepMind",
+    "date": "2026-12-16T20:03:38.000Z"
+   },
+   {
+    "id": "hn-50925298",
+    "kind": "hn",
+    "title": "Gemini Live 1 and Gemini Live Duplex 1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50925298",
+    "source": "Hacker News",
+    "date": "2026-12-16T20:07:25.000Z",
+    "points": 181
+   },
+   {
+    "id": "lab-https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+    "kind": "lab",
+    "title": "Building planetary resilience against disease outbreaks",
+    "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+    "source": "Google Research",
+    "date": "2026-12-16T21:50:44.000Z"
    }
   ],
   "finals": [
@@ -29024,6 +29166,62 @@
     "firstScore": 1
    },
    "lab-https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 2
+   },
+   "hn-50921426": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "hn-50920909": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "hn-50921788": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "hn-50921804": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "hn-50922254": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "hn-50921838": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "hn-50925298": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "hn-50922488": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "hn-50922761": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "hn-50924467": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 2
+   },
+   "lab-https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    }
