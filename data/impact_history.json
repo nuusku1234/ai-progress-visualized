@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-17T11:00:56.172Z",
+ "fetchedAt": "2026-12-17T11:44:43.273Z",
  "dataAsOf": "2026-12-17",
  "status": "ok",
  "note": "",
@@ -29197,11 +29197,11 @@
     "firstSeen": "2026-12-17",
     "firstScore": 2
    },
-   "hn-50930674": {
+   "lab-https://openai.com/business/customer-stories/perfectted": {
     "firstSeen": "2026-12-17",
     "firstScore": 1
    },
-   "lab-https://openai.com/business/customer-stories/perfectted": {
+   "hn-50930674": {
     "firstSeen": "2026-12-17",
     "firstScore": 1
    }

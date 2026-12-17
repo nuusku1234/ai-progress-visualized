@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/benchmarks",
  "license": "CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-16T16:03:27.493Z",
+ "fetchedAt": "2026-12-17T11:44:42.537Z",
  "dataAsOf": "2026-12-11",
  "status": "ok",
  "note": "",
@@ -3124,6 +3124,12 @@
       "org": "OpenAI",
       "date": "2026-10-26",
       "value": 0.9087719298245615
+     },
+     {
+      "model": "Tencent Hy4 (FP8, high)",
+      "org": "Tencent",
+      "date": "2026-11-04",
+      "value": 0.8315789473684211
      },
      {
       "model": "Muse Ember (max)",
