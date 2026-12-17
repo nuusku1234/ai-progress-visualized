@@ -4,128 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-16T23:06:16.485Z",
- "dataAsOf": "2026-12-16",
+ "fetchedAt": "2026-12-17T03:17:41.960Z",
+ "dataAsOf": "2026-12-17",
  "status": "ok",
  "note": "",
  "data": {
   "news": [
-   {
-    "id": "hn-49749393",
-    "kind": "hn",
-    "title": "Shapelearn Qwen 3.8 27B (13.1 GB VRAM)",
-    "url": "https://byteshape.com/blogs/Qwen3.8-27B/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49749393",
-    "source": "Hacker News",
-    "date": "2026-09-18T02:04:19.000Z",
-    "points": 104
-   },
-   {
-    "id": "hn-49749656",
-    "kind": "hn",
-    "title": "A heap overflow and SSO misconfiguration to compromise OpenAI internal repos",
-    "url": "https://www.hacktron.ai/blog/hacking-openai",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49749656",
-    "source": "Hacker News",
-    "date": "2026-09-18T02:47:24.000Z",
-    "points": 491
-   },
-   {
-    "id": "hn-49752056",
-    "kind": "hn",
-    "title": "Microsoft exec called AI scraping 'the largest theft of labor in human history'",
-    "url": "https://techcrunch.com/2026/09/17/microsoft-exec-called-ai-scraping-the-largest-theft-of-labor-in-human-history-new-unredacted-filings-reveal/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49752056",
-    "source": "Hacker News",
-    "date": "2026-09-18T09:45:07.000Z",
-    "points": 955
-   },
-   {
-    "id": "lab-https://openai.com/index/australian-youth-safety-blueprint",
-    "kind": "lab",
-    "title": "Introducing the Australian Youth Safety Blueprint",
-    "url": "https://openai.com/index/australian-youth-safety-blueprint",
-    "source": "OpenAI",
-    "date": "2026-09-18T12:00:00.000Z"
-   },
-   {
-    "id": "hn-49754250",
-    "kind": "hn",
-    "title": "AI chatbots are becoming experts at changing people's minds",
-    "url": "https://www.science.org/content/article/ai-chatbots-are-becoming-experts-changing-people-s-minds-what-s-their-secret",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49754250",
-    "source": "Hacker News",
-    "date": "2026-09-18T13:39:27.000Z",
-    "points": 139
-   },
-   {
-    "id": "hn-49755590",
-    "kind": "hn",
-    "title": "AI is an elite crime spree",
-    "url": "https://www.thebignewsletter.com/p/ai-is-an-elite-crime-spree",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49755590",
-    "source": "Hacker News",
-    "date": "2026-09-18T15:15:33.000Z",
-    "points": 124
-   },
-   {
-    "id": "hn-49757520",
-    "kind": "hn",
-    "title": "US Military had close call after using AI for hallucinated intelligence report",
-    "url": "https://www.cnn.com/2026/09/18/politics/us-military-ai-false-intelligence-china-ship",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49757520",
-    "source": "Hacker News",
-    "date": "2026-09-18T17:28:01.000Z",
-    "points": 519
-   },
-   {
-    "id": "lab-https://research.google/blog/millemiglia-a-realistic-instance-generator-for-middle-mile-logistics/",
-    "kind": "lab",
-    "title": "MilleMiglia: A realistic instance generator for middle-mile logistics",
-    "url": "https://research.google/blog/millemiglia-a-realistic-instance-generator-for-middle-mile-logistics/",
-    "source": "Google Research",
-    "date": "2026-09-18T17:46:09.000Z"
-   },
-   {
-    "id": "hn-49758615",
-    "kind": "hn",
-    "title": "Cache-to-Cache: Direct Semantic Communication Between LLMs (2025)",
-    "url": "https://arxiv.org/abs/2510.03215",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49758615",
-    "source": "Hacker News",
-    "date": "2026-09-18T18:55:35.000Z",
-    "points": 109
-   },
-   {
-    "id": "hn-49760187",
-    "kind": "hn",
-    "title": "Claude Code now reads AGENTS.md if there is no Claude.md",
-    "url": "https://code.claude.com/docs/en/changelog",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49760187",
-    "source": "Hacker News",
-    "date": "2026-09-18T21:00:32.000Z",
-    "points": 741
-   },
-   {
-    "id": "hn-49761432",
-    "kind": "hn",
-    "title": "How OpenAI Used Its Own LLMs to Design Its Jalapeño Chip",
-    "url": "https://spectrum.ieee.org/llms-for-chip-design",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49761432",
-    "source": "Hacker News",
-    "date": "2026-09-18T23:04:17.000Z",
-    "points": 206
-   },
-   {
-    "id": "hn-49761840",
-    "kind": "hn",
-    "title": "Alibaba open-sources AI model that can detect cancer and nearly 150 conditions",
-    "url": "https://www.scmp.com/tech/big-tech/article/3368055/alibaba-open-sources-medical-ai-model-can-detect-cancer-and-nearly-150-conditions",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49761840",
-    "source": "Hacker News",
-    "date": "2026-09-18T23:54:42.000Z",
-    "points": 153
-   },
    {
     "id": "hn-49764791",
     "kind": "hn",
@@ -10458,7 +10342,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50905666",
     "source": "Hacker News",
     "date": "2026-12-15T14:53:47.000Z",
-    "points": 514
+    "points": 520
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
@@ -10492,7 +10376,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50906767",
     "source": "Hacker News",
     "date": "2026-12-15T16:19:24.000Z",
-    "points": 245
+    "points": 246
    },
    {
     "id": "hn-50906936",
@@ -10502,7 +10386,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50906936",
     "source": "Hacker News",
     "date": "2026-12-15T16:30:49.000Z",
-    "points": 156
+    "points": 158
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
@@ -10576,7 +10460,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50911359",
     "source": "Hacker News",
     "date": "2026-12-15T21:57:34.000Z",
-    "points": 380
+    "points": 388
    },
    {
     "id": "hn-50911482",
@@ -10586,7 +10470,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50911482",
     "source": "Hacker News",
     "date": "2026-12-15T22:07:20.000Z",
-    "points": 605
+    "points": 607
    },
    {
     "id": "lab-https://huggingface.co/blog/tokenizers-v1-release",
@@ -10620,7 +10504,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50913660",
     "source": "Hacker News",
     "date": "2026-12-16T01:42:12.000Z",
-    "points": 190
+    "points": 193
    },
    {
     "id": "hn-50914441",
@@ -10630,7 +10514,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50914441",
     "source": "Hacker News",
     "date": "2026-12-16T03:26:39.000Z",
-    "points": 498
+    "points": 502
    },
    {
     "id": "hn-50916885",
@@ -10640,7 +10524,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50916885",
     "source": "Hacker News",
     "date": "2026-12-16T09:15:56.000Z",
-    "points": 114
+    "points": 115
    },
    {
     "id": "hn-50917761",
@@ -10650,7 +10534,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50917761",
     "source": "Hacker News",
     "date": "2026-12-16T11:02:32.000Z",
-    "points": 558
+    "points": 560
    },
    {
     "id": "lab-https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
@@ -10668,7 +10552,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50920909",
     "source": "Hacker News",
     "date": "2026-12-16T15:19:06.000Z",
-    "points": 385
+    "points": 445
    },
    {
     "id": "hn-50921426",
@@ -10678,7 +10562,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921426",
     "source": "Hacker News",
     "date": "2026-12-16T15:54:59.000Z",
-    "points": 529
+    "points": 568
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -10704,7 +10588,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921547",
     "source": "Hacker News",
     "date": "2026-12-16T16:03:28.000Z",
-    "points": 600
+    "points": 651
    },
    {
     "id": "hn-50921788",
@@ -10714,7 +10598,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921788",
     "source": "Hacker News",
     "date": "2026-12-16T16:22:03.000Z",
-    "points": 375
+    "points": 436
    },
    {
     "id": "hn-50921804",
@@ -10724,7 +10608,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921804",
     "source": "Hacker News",
     "date": "2026-12-16T16:23:17.000Z",
-    "points": 317
+    "points": 392
    },
    {
     "id": "hn-50921838",
@@ -10734,7 +10618,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921838",
     "source": "Hacker News",
     "date": "2026-12-16T16:24:50.000Z",
-    "points": 185
+    "points": 198
    },
    {
     "id": "hn-50922254",
@@ -10744,7 +10628,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922254",
     "source": "Hacker News",
     "date": "2026-12-16T16:53:55.000Z",
-    "points": 198
+    "points": 213
    },
    {
     "id": "hn-50922488",
@@ -10754,7 +10638,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922488",
     "source": "Hacker News",
     "date": "2026-12-16T17:10:35.000Z",
-    "points": 131
+    "points": 137
    },
    {
     "id": "hn-50922761",
@@ -10764,7 +10648,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922761",
     "source": "Hacker News",
     "date": "2026-12-16T17:29:10.000Z",
-    "points": 120
+    "points": 126
    },
    {
     "id": "hn-50924467",
@@ -10774,7 +10658,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50924467",
     "source": "Hacker News",
     "date": "2026-12-16T19:15:05.000Z",
-    "points": 114
+    "points": 135
    },
    {
     "id": "lab-https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -10792,7 +10676,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50925298",
     "source": "Hacker News",
     "date": "2026-12-16T20:07:25.000Z",
-    "points": 181
+    "points": 243
    },
    {
     "id": "lab-https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
@@ -10801,6 +10685,26 @@
     "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
     "source": "Google Research",
     "date": "2026-12-16T21:50:44.000Z"
+   },
+   {
+    "id": "hn-50927560",
+    "kind": "hn",
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "url": "https://wisdomtable.ai/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50927560",
+    "source": "Hacker News",
+    "date": "2026-12-16T23:02:25.000Z",
+    "points": 143
+   },
+   {
+    "id": "hn-50927814",
+    "kind": "hn",
+    "title": "I don't want your goddamn Claude output",
+    "url": "https://news.ycombinator.com/item?id=50927814",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50927814",
+    "source": "Hacker News",
+    "date": "2026-12-16T23:28:40.000Z",
+    "points": 1059
    }
   ],
   "finals": [
@@ -21068,6 +20972,88 @@
     "firstScore": 2,
     "day30Score": 2,
     "scoredLate": false
+   },
+   {
+    "id": "model:step 5 preview",
+    "kind": "model",
+    "date": "2026-09-18",
+    "title": "Step 5 Preview (StepFun)",
+    "url": "https://epoch.ai/data/ai-models",
+    "model": "Step 5 Preview",
+    "org": "StepFun",
+    "discussionUrl": null,
+    "newsIds": [],
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 2,
+    "raw": 1.75,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-17",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": false
+   },
+   {
+    "id": "hn-49752056",
+    "kind": "news",
+    "date": "2026-09-18",
+    "title": "Microsoft exec called AI scraping 'the largest theft of labor in human history'",
+    "url": "https://techcrunch.com/2026/09/17/microsoft-exec-called-ai-scraping-the-largest-theft-of-labor-in-human-history-new-unredacted-filings-reveal/",
+    "model": null,
+    "org": "",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49752056",
+    "newsIds": [
+     "hn-49752056"
+    ],
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result",
+    "score": 2,
+    "raw": 1.58,
+    "parts": [
+     {
+      "label": "955 points on Hacker News",
+      "points": 0.58
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-17",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": false
+   },
+   {
+    "id": "hn-49760187",
+    "kind": "news",
+    "date": "2026-09-18",
+    "title": "Claude Code now reads AGENTS.md if there is no Claude.md",
+    "url": "https://code.claude.com/docs/en/changelog",
+    "model": null,
+    "org": "",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49760187",
+    "newsIds": [
+     "hn-49760187"
+    ],
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result",
+    "score": 2,
+    "raw": 1.51,
+    "parts": [
+     {
+      "label": "741 points on Hacker News",
+      "points": 0.51
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-17",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": false
    }
   ],
   "finalScore1": {
@@ -24014,6 +24000,18 @@
     "jhl4fewd5D",
     "tw0_PUcCSl",
     "ump5QLvrOZ"
+   ],
+   "2026-09-18": [
+    "JDo4x8Zfsp",
+    "KQ6wyB7AuC",
+    "MwvH5ib-PD",
+    "QQ_x3KSDvk",
+    "Tb6YdKl6L0",
+    "j9pp5Uve9K",
+    "lF43IQwSWd",
+    "slLw8wC-Mp",
+    "y0UQ79kbN8",
+    "yYNz_1PP1Q"
    ]
   },
   "provisional": {
@@ -24071,11 +24069,6 @@
     "firstScore": 3,
     "day30Score": 3
    },
-   "model:step 5 preview": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
-   },
    "model:gemini 4 carbon": {
     "firstSeen": "2026-12-05",
     "firstScore": 4,
@@ -24120,66 +24113,6 @@
     "firstSeen": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3
-   },
-   "hn-49749393": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49749656": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49752056": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
-   },
-   "lab-https://openai.com/index/australian-youth-safety-blueprint": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49754250": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49755590": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49757520": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://research.google/blog/millemiglia-a-realistic-instance-generator-for-middle-mile-logistics/": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49758615": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49760187": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
-   },
-   "hn-49761432": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49761840": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
    },
    "hn-49764791": {
     "firstSeen": "2026-12-05",
@@ -27583,55 +27516,68 @@
    },
    "lab-https://openai.com/index/strengthening-nato-allied-cyber-defences-ai": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/introducing-openai-for-chile": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/astra-law-6-2": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/introducing-chatgpt-for-sales": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50529612": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50530450": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50531751": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50534631": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/introducing-gpt-6-2-astra-sol": {
     "firstSeen": "2026-12-05",
-    "firstScore": 2
+    "firstScore": 2,
+    "day30Score": 2
    },
    "hn-50535740": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50536565": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50538303": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership": {
     "firstSeen": "2026-12-05",
@@ -29145,6 +29091,10 @@
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
+   "lab-https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
    "hn-50913660": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
@@ -29165,7 +29115,11 @@
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
-   "lab-https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/": {
+   "hn-50920909": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "hn-50921426": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
@@ -29173,11 +29127,7 @@
     "firstSeen": "2026-12-16",
     "firstScore": 2
    },
-   "hn-50921426": {
-    "firstSeen": "2026-12-16",
-    "firstScore": 1
-   },
-   "hn-50920909": {
+   "lab-https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
@@ -29189,15 +29139,11 @@
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
-   "hn-50922254": {
-    "firstSeen": "2026-12-16",
-    "firstScore": 1
-   },
    "hn-50921838": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
-   "hn-50925298": {
+   "hn-50922254": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
@@ -29213,16 +29159,24 @@
     "firstSeen": "2026-12-16",
     "firstScore": 2
    },
-   "lab-https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/": {
-    "firstSeen": "2026-12-16",
-    "firstScore": 1
-   },
    "lab-https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
-   "lab-https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
+   "hn-50925298": {
     "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "lab-https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 1
+   },
+   "hn-50927814": {
+    "firstSeen": "2026-12-17",
+    "firstScore": 2
+   },
+   "hn-50927560": {
+    "firstSeen": "2026-12-17",
     "firstScore": 1
    }
   },

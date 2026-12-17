@@ -4,34 +4,23 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-16T23:06:07.861Z",
- "dataAsOf": "2026-12-16T20:07:25.000Z",
+ "fetchedAt": "2026-12-17T03:17:32.723Z",
+ "dataAsOf": "2026-12-16T23:28:40.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 73,
+  "checked": 77,
   "items": [
    {
-    "id": "hn-50899404",
-    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50899404",
+    "id": "hn-50927814",
+    "title": "I don't want your goddamn Claude output",
+    "url": "https://news.ycombinator.com/item?id=50927814",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50927814",
     "source": "Hacker News",
-    "site": "simonwillison.net",
-    "points": 940,
-    "comments": 453,
-    "publishedAt": "2026-12-15T00:41:50.000Z"
-   },
-   {
-    "id": "hn-50911482",
-    "title": "Gemini Decision 2",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50911482",
-    "source": "Hacker News",
-    "site": "blog.google",
-    "points": 605,
-    "comments": 177,
-    "publishedAt": "2026-12-15T22:07:20.000Z"
+    "site": "news.ycombinator.com",
+    "points": 1059,
+    "comments": 486,
+    "publishedAt": "2026-12-16T23:28:40.000Z"
    },
    {
     "id": "hn-50921547",
@@ -40,20 +29,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921547",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 600,
-    "comments": 289,
+    "points": 651,
+    "comments": 307,
     "publishedAt": "2026-12-16T16:03:28.000Z"
    },
    {
-    "id": "hn-50917761",
-    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50917761",
+    "id": "hn-50911482",
+    "title": "Gemini Decision 2",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50911482",
     "source": "Hacker News",
-    "site": "radaibench.org",
-    "points": 558,
-    "comments": 335,
-    "publishedAt": "2026-12-16T11:02:32.000Z"
+    "site": "blog.google",
+    "points": 607,
+    "comments": 180,
+    "publishedAt": "2026-12-15T22:07:20.000Z"
    },
    {
     "id": "hn-50921426",
@@ -62,9 +51,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921426",
     "source": "Hacker News",
     "site": "reuters.com",
-    "points": 529,
-    "comments": 211,
+    "points": 568,
+    "comments": 226,
     "publishedAt": "2026-12-16T15:54:59.000Z"
+   },
+   {
+    "id": "hn-50917761",
+    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50917761",
+    "source": "Hacker News",
+    "site": "radaibench.org",
+    "points": 560,
+    "comments": 339,
+    "publishedAt": "2026-12-16T11:02:32.000Z"
    },
    {
     "id": "hn-50905666",
@@ -73,7 +73,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50905666",
     "source": "Hacker News",
     "site": "go.dev",
-    "points": 514,
+    "points": 520,
     "comments": 198,
     "publishedAt": "2026-12-15T14:53:47.000Z"
    },
@@ -84,8 +84,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50914441",
     "source": "Hacker News",
     "site": "krebsonsecurity.com",
-    "points": 498,
-    "comments": 285,
+    "points": 502,
+    "comments": 288,
     "publishedAt": "2026-12-16T03:26:39.000Z"
    },
    {
@@ -95,20 +95,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50920909",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 385,
-    "comments": 102,
+    "points": 445,
+    "comments": 117,
     "publishedAt": "2026-12-16T15:19:06.000Z"
-   },
-   {
-    "id": "hn-50911359",
-    "title": "AI was cheap until we couldn't work without it",
-    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50911359",
-    "source": "Hacker News",
-    "site": "thepricer.org",
-    "points": 380,
-    "comments": 429,
-    "publishedAt": "2026-12-15T21:57:34.000Z"
    },
    {
     "id": "hn-50921788",
@@ -117,8 +106,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921788",
     "source": "Hacker News",
     "site": "allstate.com",
-    "points": 375,
-    "comments": 286,
+    "points": 436,
+    "comments": 336,
     "publishedAt": "2026-12-16T16:22:03.000Z"
    },
    {
@@ -128,9 +117,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921804",
     "source": "Hacker News",
     "site": "fast.ai",
-    "points": 317,
-    "comments": 129,
+    "points": 392,
+    "comments": 177,
     "publishedAt": "2026-12-16T16:23:17.000Z"
+   },
+   {
+    "id": "hn-50911359",
+    "title": "AI was cheap until we couldn't work without it",
+    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50911359",
+    "source": "Hacker News",
+    "site": "thepricer.org",
+    "points": 388,
+    "comments": 439,
+    "publishedAt": "2026-12-15T21:57:34.000Z"
    },
    {
     "id": "hn-50906767",
@@ -139,42 +139,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50906767",
     "source": "Hacker News",
     "site": "jo3-l.dev",
-    "points": 245,
+    "points": 246,
     "comments": 127,
     "publishedAt": "2026-12-15T16:19:24.000Z"
-   },
-   {
-    "id": "hn-50922254",
-    "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-    "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50922254",
-    "source": "Hacker News",
-    "site": "requesty.ai",
-    "points": 198,
-    "comments": 81,
-    "publishedAt": "2026-12-16T16:53:55.000Z"
-   },
-   {
-    "id": "hn-50913660",
-    "title": "Way faster lossless compression with LLMs",
-    "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50913660",
-    "source": "Hacker News",
-    "site": "blog.voyageai.com",
-    "points": 190,
-    "comments": 100,
-    "publishedAt": "2026-12-16T01:42:12.000Z"
-   },
-   {
-    "id": "hn-50921838",
-    "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-    "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50921838",
-    "source": "Hacker News",
-    "site": "techspot.com",
-    "points": 185,
-    "comments": 181,
-    "publishedAt": "2026-12-16T16:24:50.000Z"
    },
    {
     "id": "hn-50925298",
@@ -183,9 +150,42 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50925298",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 181,
-    "comments": 68,
+    "points": 243,
+    "comments": 99,
     "publishedAt": "2026-12-16T20:07:25.000Z"
+   },
+   {
+    "id": "hn-50922254",
+    "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+    "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50922254",
+    "source": "Hacker News",
+    "site": "requesty.ai",
+    "points": 213,
+    "comments": 88,
+    "publishedAt": "2026-12-16T16:53:55.000Z"
+   },
+   {
+    "id": "hn-50921838",
+    "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+    "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50921838",
+    "source": "Hacker News",
+    "site": "techspot.com",
+    "points": 198,
+    "comments": 191,
+    "publishedAt": "2026-12-16T16:24:50.000Z"
+   },
+   {
+    "id": "hn-50913660",
+    "title": "Way faster lossless compression with LLMs",
+    "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50913660",
+    "source": "Hacker News",
+    "site": "blog.voyageai.com",
+    "points": 193,
+    "comments": 101,
+    "publishedAt": "2026-12-16T01:42:12.000Z"
    },
    {
     "id": "hn-50906936",
@@ -194,31 +194,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50906936",
     "source": "Hacker News",
     "site": "help.openai.com",
-    "points": 156,
+    "points": 158,
     "comments": 109,
     "publishedAt": "2026-12-15T16:30:49.000Z"
    },
    {
-    "id": "hn-50899093",
-    "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50899093",
+    "id": "hn-50927560",
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "url": "https://wisdomtable.ai/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50927560",
     "source": "Hacker News",
-    "site": "math.mit.edu",
-    "points": 152,
-    "comments": 140,
-    "publishedAt": "2026-12-15T00:05:28.000Z"
-   },
-   {
-    "id": "hn-50899739",
-    "title": "Brazil's Nubank will provide an MCP server for AI agents",
-    "url": "https://nu-mcp.nubank.com.br/?lang=en",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50899739",
-    "source": "Hacker News",
-    "site": "nu-mcp.nubank.com.br",
-    "points": 132,
-    "comments": 64,
-    "publishedAt": "2026-12-15T01:24:02.000Z"
+    "site": "wisdomtable.ai",
+    "points": 143,
+    "comments": 32,
+    "publishedAt": "2026-12-16T23:02:25.000Z"
    },
    {
     "id": "hn-50922488",
@@ -227,9 +216,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922488",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 131,
-    "comments": 202,
+    "points": 137,
+    "comments": 228,
     "publishedAt": "2026-12-16T17:10:35.000Z"
+   },
+   {
+    "id": "hn-50924467",
+    "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50924467",
+    "source": "Hacker News",
+    "site": "math.mit.edu",
+    "points": 135,
+    "comments": 94,
+    "publishedAt": "2026-12-16T19:15:05.000Z"
    },
    {
     "id": "hn-50922761",
@@ -238,8 +238,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922761",
     "source": "Hacker News",
     "site": "mrinank.substack.com",
-    "points": 120,
-    "comments": 56,
+    "points": 126,
+    "comments": 58,
     "publishedAt": "2026-12-16T17:29:10.000Z"
    },
    {
@@ -249,20 +249,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50916885",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 114,
+    "points": 115,
     "comments": 63,
     "publishedAt": "2026-12-16T09:15:56.000Z"
-   },
-   {
-    "id": "hn-50924467",
-    "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50924467",
-    "source": "Hacker News",
-    "site": "math.mit.edu",
-    "points": 114,
-    "comments": 61,
-    "publishedAt": "2026-12-16T19:15:05.000Z"
    }
   ]
  }

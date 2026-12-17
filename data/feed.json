@@ -4,28 +4,28 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-16T23:06:16.485Z",
- "dataAsOf": "2026-12-16T21:50:44.000Z",
+ "fetchedAt": "2026-12-17T03:17:41.960Z",
+ "dataAsOf": "2026-12-16T23:28:40.000Z",
  "status": "ok",
  "note": "",
  "data": {
   "items": [
    {
-    "id": "hn-50899404",
-    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50899404",
+    "id": "hn-50927814",
+    "title": "I don't want your goddamn Claude output",
+    "url": "https://news.ycombinator.com/item?id=50927814",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50927814",
     "source": "Hacker News",
-    "site": "simonwillison.net",
-    "points": 940,
-    "comments": 453,
-    "publishedAt": "2026-12-15T00:41:50.000Z",
+    "site": "news.ycombinator.com",
+    "points": 1059,
+    "comments": 486,
+    "publishedAt": "2026-12-16T23:28:40.000Z",
     "kind": "hn",
     "impact": {
-     "score": 4,
-     "real": true,
-     "rule": "A new AI model in Epoch AI's or METR's records",
-     "category": "model"
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: opinion or personal story (\"i\")",
+     "category": "opinion"
     }
    },
    {
@@ -35,8 +35,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50924467",
     "source": "Hacker News",
     "site": "math.mit.edu",
-    "points": 114,
-    "comments": 61,
+    "points": 135,
+    "comments": 94,
     "publishedAt": "2026-12-16T19:15:05.000Z",
     "kind": "hn",
     "impact": {
@@ -53,8 +53,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921547",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 600,
-    "comments": 289,
+    "points": 651,
+    "comments": 307,
     "publishedAt": "2026-12-16T16:03:28.000Z",
     "kind": "hn",
     "impact": {
@@ -62,6 +62,24 @@
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
+    }
+   },
+   {
+    "id": "hn-50927560",
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "url": "https://wisdomtable.ai/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50927560",
+    "source": "Hacker News",
+    "site": "wisdomtable.ai",
+    "points": 143,
+    "comments": 32,
+    "publishedAt": "2026-12-16T23:02:25.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: opinion or personal story (\"i\")",
+     "category": "opinion"
     }
    },
    {
@@ -86,8 +104,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50925298",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 181,
-    "comments": 68,
+    "points": 243,
+    "comments": 99,
     "publishedAt": "2026-12-16T20:07:25.000Z",
     "kind": "hn",
     "impact": {
@@ -119,8 +137,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922761",
     "source": "Hacker News",
     "site": "mrinank.substack.com",
-    "points": 120,
-    "comments": 56,
+    "points": 126,
+    "comments": 58,
     "publishedAt": "2026-12-16T17:29:10.000Z",
     "kind": "hn",
     "impact": {
@@ -137,8 +155,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922488",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 131,
-    "comments": 202,
+    "points": 137,
+    "comments": 228,
     "publishedAt": "2026-12-16T17:10:35.000Z",
     "kind": "hn",
     "impact": {
@@ -155,8 +173,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922254",
     "source": "Hacker News",
     "site": "requesty.ai",
-    "points": 198,
-    "comments": 81,
+    "points": 213,
+    "comments": 88,
     "publishedAt": "2026-12-16T16:53:55.000Z",
     "kind": "hn",
     "impact": {
@@ -173,8 +191,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921838",
     "source": "Hacker News",
     "site": "techspot.com",
-    "points": 185,
-    "comments": 181,
+    "points": 198,
+    "comments": 191,
     "publishedAt": "2026-12-16T16:24:50.000Z",
     "kind": "hn",
     "impact": {
@@ -191,8 +209,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921804",
     "source": "Hacker News",
     "site": "fast.ai",
-    "points": 317,
-    "comments": 129,
+    "points": 392,
+    "comments": 177,
     "publishedAt": "2026-12-16T16:23:17.000Z",
     "kind": "hn",
     "impact": {
@@ -209,8 +227,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921788",
     "source": "Hacker News",
     "site": "allstate.com",
-    "points": 375,
-    "comments": 286,
+    "points": 436,
+    "comments": 336,
     "publishedAt": "2026-12-16T16:22:03.000Z",
     "kind": "hn",
     "impact": {
@@ -242,8 +260,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921426",
     "source": "Hacker News",
     "site": "reuters.com",
-    "points": 529,
-    "comments": 211,
+    "points": 568,
+    "comments": 226,
     "publishedAt": "2026-12-16T15:54:59.000Z",
     "kind": "hn",
     "impact": {
@@ -260,8 +278,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50920909",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 385,
-    "comments": 102,
+    "points": 445,
+    "comments": 117,
     "publishedAt": "2026-12-16T15:19:06.000Z",
     "kind": "hn",
     "impact": {
@@ -293,8 +311,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50917761",
     "source": "Hacker News",
     "site": "radaibench.org",
-    "points": 558,
-    "comments": 335,
+    "points": 560,
+    "comments": 339,
     "publishedAt": "2026-12-16T11:02:32.000Z",
     "kind": "hn",
     "impact": {
@@ -311,7 +329,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50916885",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 114,
+    "points": 115,
     "comments": 63,
     "publishedAt": "2026-12-16T09:15:56.000Z",
     "kind": "hn",
@@ -329,8 +347,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50914441",
     "source": "Hacker News",
     "site": "krebsonsecurity.com",
-    "points": 498,
-    "comments": 285,
+    "points": 502,
+    "comments": 288,
     "publishedAt": "2026-12-16T03:26:39.000Z",
     "kind": "hn",
     "impact": {
@@ -347,8 +365,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50913660",
     "source": "Hacker News",
     "site": "blog.voyageai.com",
-    "points": 190,
-    "comments": 100,
+    "points": 193,
+    "comments": 101,
     "publishedAt": "2026-12-16T01:42:12.000Z",
     "kind": "hn",
     "impact": {
@@ -410,8 +428,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50911482",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 605,
-    "comments": 177,
+    "points": 607,
+    "comments": 180,
     "publishedAt": "2026-12-15T22:07:20.000Z",
     "kind": "hn",
     "impact": {
@@ -428,8 +446,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50911359",
     "source": "Hacker News",
     "site": "thepricer.org",
-    "points": 380,
-    "comments": 429,
+    "points": 388,
+    "comments": 439,
     "publishedAt": "2026-12-15T21:57:34.000Z",
     "kind": "hn",
     "impact": {
@@ -497,21 +515,6 @@
      "real": false,
      "rule": "Excluded: finance (\"bubble\")",
      "category": "finance"
-    }
-   },
-   {
-    "id": "lab-https://openai.com/index/dynamic-weird-machine-programming",
-    "title": "Dynamic Weird Machine Programming",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-15T18:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
     }
    }
   ]

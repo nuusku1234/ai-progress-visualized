@@ -4,44 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-16T23:06:16.485Z",
+ "fetchedAt": "2026-12-17T03:17:41.960Z",
  "dataAsOf": "2026-12-16",
  "status": "ok",
  "note": "",
  "data": {
   "items": [
-   {
-    "id": "model:gpt image 1.5",
-    "date": "2025-12-16",
-    "title": "GPT Image 1.5 (OpenAI)",
-    "postTitle": "Introducing ChatGPT Images and GPT‑Image‑1.5",
-    "url": "https://openai.com/index/new-chatgpt-images-is-here",
-    "discussionUrl": "https://news.ycombinator.com/item?id=46291941",
-    "org": "OpenAI",
-    "model": "GPT Image 1.5",
-    "finalizedAt": "2026-12-05",
-    "category": "model",
-    "rule": "A new AI model in Epoch AI's or METR's records",
-    "score": 3,
-    "raw": 3.17,
-    "final": true,
-    "parts": [
-     {
-      "label": "Listed in Epoch AI's notable models",
-      "points": 0.75
-     },
-     {
-      "label": "Covered by 3 independent source types (official lab blog, Hacker News, Epoch AI or METR records)",
-      "points": 1
-     },
-     {
-      "label": "522 points on Hacker News",
-      "points": 0.42
-     }
-    ],
-    "firstScore": 3,
-    "day30Score": 3
-   },
    {
     "id": "model:glm 4.7",
     "date": "2025-12-22",
@@ -2576,11 +2544,12 @@
     "discussionUrl": null,
     "org": "StepFun",
     "model": "Step 5 Preview",
+    "finalizedAt": "2026-12-17",
     "category": "model",
     "rule": "A new AI model in Epoch AI's or METR's records",
     "score": 2,
     "raw": 1.75,
-    "final": false,
+    "final": true,
     "parts": [
      {
       "label": "Listed in Epoch AI's notable models",
@@ -3785,7 +3754,7 @@
     "category": "research",
     "rule": "Research result: the title states one (\"theorems\")",
     "score": 2,
-    "raw": 2.28,
+    "raw": 2.33,
     "final": false,
     "parts": [
      {
@@ -3793,8 +3762,8 @@
       "points": 1.25
      },
      {
-      "label": "114 points on Hacker News",
-      "points": 0.03
+      "label": "135 points on Hacker News",
+      "points": 0.08
      }
     ],
     "firstScore": 2,
@@ -3803,24 +3772,24 @@
   ],
   "counts": {
    "2": 70,
-   "3": 50,
+   "3": 49,
    "4": 16,
    "5": 7,
    "6": 1
   },
   "excluded": {
-   "finance": 64,
-   "other": 870,
    "product": 94,
+   "other": 861,
    "business": 50,
-   "opinion": 129,
-   "policy": 47,
+   "finance": 63,
+   "opinion": 131,
+   "policy": 46,
    "drama": 8,
    "marketing": 38,
-   "old": 5
+   "old": 4
   },
-  "minor": 2319,
-  "showFrom": "2025-12-16",
+  "minor": 2322,
+  "showFrom": "2025-12-17",
   "inputs": {
    "missing": [],
    "notFresh": [],
