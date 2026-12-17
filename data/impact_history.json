@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-17T03:17:41.960Z",
+ "fetchedAt": "2026-12-17T11:00:56.172Z",
  "dataAsOf": "2026-12-17",
  "status": "ok",
  "note": "",
@@ -10342,7 +10342,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50905666",
     "source": "Hacker News",
     "date": "2026-12-15T14:53:47.000Z",
-    "points": 520
+    "points": 523
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
@@ -10376,7 +10376,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50906767",
     "source": "Hacker News",
     "date": "2026-12-15T16:19:24.000Z",
-    "points": 246
+    "points": 247
    },
    {
     "id": "hn-50906936",
@@ -10460,7 +10460,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50911359",
     "source": "Hacker News",
     "date": "2026-12-15T21:57:34.000Z",
-    "points": 388
+    "points": 397
    },
    {
     "id": "hn-50911482",
@@ -10470,7 +10470,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50911482",
     "source": "Hacker News",
     "date": "2026-12-15T22:07:20.000Z",
-    "points": 607
+    "points": 608
    },
    {
     "id": "lab-https://huggingface.co/blog/tokenizers-v1-release",
@@ -10504,7 +10504,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50913660",
     "source": "Hacker News",
     "date": "2026-12-16T01:42:12.000Z",
-    "points": 193
+    "points": 194
    },
    {
     "id": "hn-50914441",
@@ -10514,7 +10514,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50914441",
     "source": "Hacker News",
     "date": "2026-12-16T03:26:39.000Z",
-    "points": 502
+    "points": 506
    },
    {
     "id": "hn-50916885",
@@ -10534,7 +10534,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50917761",
     "source": "Hacker News",
     "date": "2026-12-16T11:02:32.000Z",
-    "points": 560
+    "points": 569
    },
    {
     "id": "lab-https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
@@ -10552,7 +10552,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50920909",
     "source": "Hacker News",
     "date": "2026-12-16T15:19:06.000Z",
-    "points": 445
+    "points": 526
    },
    {
     "id": "hn-50921426",
@@ -10562,7 +10562,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921426",
     "source": "Hacker News",
     "date": "2026-12-16T15:54:59.000Z",
-    "points": 568
+    "points": 599
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -10588,7 +10588,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921547",
     "source": "Hacker News",
     "date": "2026-12-16T16:03:28.000Z",
-    "points": 651
+    "points": 710
    },
    {
     "id": "hn-50921788",
@@ -10598,7 +10598,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921788",
     "source": "Hacker News",
     "date": "2026-12-16T16:22:03.000Z",
-    "points": 436
+    "points": 506
    },
    {
     "id": "hn-50921804",
@@ -10608,7 +10608,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921804",
     "source": "Hacker News",
     "date": "2026-12-16T16:23:17.000Z",
-    "points": 392
+    "points": 525
    },
    {
     "id": "hn-50921838",
@@ -10618,7 +10618,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921838",
     "source": "Hacker News",
     "date": "2026-12-16T16:24:50.000Z",
-    "points": 198
+    "points": 211
    },
    {
     "id": "hn-50922254",
@@ -10628,7 +10628,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922254",
     "source": "Hacker News",
     "date": "2026-12-16T16:53:55.000Z",
-    "points": 213
+    "points": 228
    },
    {
     "id": "hn-50922488",
@@ -10638,7 +10638,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922488",
     "source": "Hacker News",
     "date": "2026-12-16T17:10:35.000Z",
-    "points": 137
+    "points": 153
    },
    {
     "id": "hn-50922761",
@@ -10648,7 +10648,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922761",
     "source": "Hacker News",
     "date": "2026-12-16T17:29:10.000Z",
-    "points": 126
+    "points": 134
    },
    {
     "id": "hn-50924467",
@@ -10658,7 +10658,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50924467",
     "source": "Hacker News",
     "date": "2026-12-16T19:15:05.000Z",
-    "points": 135
+    "points": 167
    },
    {
     "id": "lab-https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -10676,7 +10676,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50925298",
     "source": "Hacker News",
     "date": "2026-12-16T20:07:25.000Z",
-    "points": 243
+    "points": 322
    },
    {
     "id": "lab-https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
@@ -10694,7 +10694,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50927560",
     "source": "Hacker News",
     "date": "2026-12-16T23:02:25.000Z",
-    "points": 143
+    "points": 318
    },
    {
     "id": "hn-50927814",
@@ -10704,7 +10704,25 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50927814",
     "source": "Hacker News",
     "date": "2026-12-16T23:28:40.000Z",
-    "points": 1059
+    "points": 1576
+   },
+   {
+    "id": "lab-https://openai.com/business/customer-stories/perfectted",
+    "kind": "lab",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "source": "OpenAI",
+    "date": "2026-12-17T00:00:00.000Z"
+   },
+   {
+    "id": "hn-50930674",
+    "kind": "hn",
+    "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+    "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50930674",
+    "source": "Hacker News",
+    "date": "2026-12-17T04:20:49.000Z",
+    "points": 271
    }
   ],
   "finals": [
@@ -29171,11 +29189,19 @@
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
+   "hn-50927560": {
+    "firstSeen": "2026-12-17",
+    "firstScore": 1
+   },
    "hn-50927814": {
     "firstSeen": "2026-12-17",
     "firstScore": 2
    },
-   "hn-50927560": {
+   "hn-50930674": {
+    "firstSeen": "2026-12-17",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/business/customer-stories/perfectted": {
     "firstSeen": "2026-12-17",
     "firstScore": 1
    }

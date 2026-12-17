@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0 (Epoch AI)",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-17T03:17:41.960Z",
+ "fetchedAt": "2026-12-17T11:00:56.172Z",
  "dataAsOf": "2026-12-11",
  "status": "ok",
  "note": "",
@@ -21,9 +21,9 @@
      "daysAgo": 6
     },
     "latestPost": {
-     "title": "How Deutsche Telekom turns conversation into connection",
-     "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-     "publishedAt": "2026-12-16T00:00:00.000Z"
+     "title": "PerfectTed is making AI everyone’s advantage",
+     "url": "https://openai.com/business/customer-stories/perfectted",
+     "publishedAt": "2026-12-17T00:00:00.000Z"
     }
    },
    {

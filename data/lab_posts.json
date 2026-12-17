@@ -4,8 +4,8 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-17T03:17:33.171Z",
- "dataAsOf": "2026-12-16T21:50:44.000Z",
+ "fetchedAt": "2026-12-17T11:00:38.480Z",
+ "dataAsOf": "2026-12-17T00:00:00.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -14,7 +14,7 @@
     "name": "OpenAI",
     "feed": "https://openai.com/news/rss.xml",
     "ok": true,
-    "newest": "2026-12-16T00:00:00.000Z"
+    "newest": "2026-12-17T00:00:00.000Z"
    },
    {
     "name": "Google DeepMind",
@@ -48,6 +48,14 @@
    }
   ],
   "items": [
+   {
+    "id": "lab-https://openai.com/business/customer-stories/perfectted",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-17T00:00:00.000Z"
+   },
    {
     "id": "lab-https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
     "title": "Building planetary resilience against disease outbreaks",
@@ -145,17 +153,17 @@
     "publishedAt": "2026-12-15T18:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/index/dynamic-weird-machine-programming",
-    "title": "Dynamic Weird Machine Programming",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "id": "lab-https://openai.com/index/the-judgement-bubble",
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-15T18:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/index/the-judgement-bubble",
-    "title": "The judgement bubble",
-    "url": "https://openai.com/index/the-judgement-bubble",
+    "id": "lab-https://openai.com/index/dynamic-weird-machine-programming",
+    "title": "Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-15T18:00:00.000Z"
@@ -281,9 +289,9 @@
     "publishedAt": "2026-12-14T12:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "id": "lab-https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-14T00:00:00.000Z"
@@ -297,9 +305,9 @@
     "publishedAt": "2026-12-14T00:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "id": "lab-https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-14T00:00:00.000Z"
@@ -487,14 +495,6 @@
     "source": "Hugging Face",
     "site": "https://huggingface.co/blog",
     "publishedAt": "2026-12-09T19:14:53.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/index/violence-interventions-in-chatgpt",
-    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-09T18:00:00.000Z"
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
