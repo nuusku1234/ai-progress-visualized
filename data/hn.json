@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-17T11:00:30.384Z",
- "dataAsOf": "2026-12-17T04:20:49.000Z",
+ "fetchedAt": "2026-12-17T17:14:35.470Z",
+ "dataAsOf": "2026-12-17T16:05:10.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 80,
+  "checked": 77,
   "items": [
    {
     "id": "hn-50927814",
@@ -18,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50927814",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1576,
-    "comments": 709,
+    "points": 1725,
+    "comments": 775,
     "publishedAt": "2026-12-16T23:28:40.000Z"
    },
    {
@@ -29,20 +29,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921547",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 710,
-    "comments": 323,
+    "points": 732,
+    "comments": 331,
     "publishedAt": "2026-12-16T16:03:28.000Z"
-   },
-   {
-    "id": "hn-50911482",
-    "title": "Gemini Decision 2",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50911482",
-    "source": "Hacker News",
-    "site": "blog.google",
-    "points": 608,
-    "comments": 184,
-    "publishedAt": "2026-12-15T22:07:20.000Z"
    },
    {
     "id": "hn-50921426",
@@ -51,31 +40,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921426",
     "source": "Hacker News",
     "site": "reuters.com",
-    "points": 599,
-    "comments": 235,
+    "points": 615,
+    "comments": 250,
     "publishedAt": "2026-12-16T15:54:59.000Z"
    },
    {
-    "id": "hn-50917761",
-    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50917761",
+    "id": "hn-50911482",
+    "title": "Gemini Decision 2",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50911482",
     "source": "Hacker News",
-    "site": "radaibench.org",
-    "points": 569,
-    "comments": 344,
-    "publishedAt": "2026-12-16T11:02:32.000Z"
-   },
-   {
-    "id": "hn-50920909",
-    "title": "Opensky – Open-source alternative to OpenAI Skydive",
-    "url": "https://github.com/saadkamal/opensky",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50920909",
-    "source": "Hacker News",
-    "site": "github.com",
-    "points": 526,
-    "comments": 136,
-    "publishedAt": "2026-12-16T15:19:06.000Z"
+    "site": "blog.google",
+    "points": 613,
+    "comments": 184,
+    "publishedAt": "2026-12-15T22:07:20.000Z"
    },
    {
     "id": "hn-50921804",
@@ -84,20 +62,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921804",
     "source": "Hacker News",
     "site": "fast.ai",
-    "points": 525,
-    "comments": 216,
+    "points": 594,
+    "comments": 251,
     "publishedAt": "2026-12-16T16:23:17.000Z"
    },
    {
-    "id": "hn-50905666",
-    "title": "Go Contributions in the LLM Era",
-    "url": "https://go.dev/blog/llm-era",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50905666",
+    "id": "hn-50920909",
+    "title": "Opensky – Open-source alternative to OpenAI Skydive",
+    "url": "https://github.com/saadkamal/opensky",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50920909",
     "source": "Hacker News",
-    "site": "go.dev",
-    "points": 523,
-    "comments": 199,
-    "publishedAt": "2026-12-15T14:53:47.000Z"
+    "site": "github.com",
+    "points": 581,
+    "comments": 151,
+    "publishedAt": "2026-12-16T15:19:06.000Z"
+   },
+   {
+    "id": "hn-50917761",
+    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50917761",
+    "source": "Hacker News",
+    "site": "radaibench.org",
+    "points": 575,
+    "comments": 347,
+    "publishedAt": "2026-12-16T11:02:32.000Z"
    },
    {
     "id": "hn-50921788",
@@ -106,8 +95,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921788",
     "source": "Hacker News",
     "site": "allstate.com",
-    "points": 506,
-    "comments": 375,
+    "points": 542,
+    "comments": 393,
     "publishedAt": "2026-12-16T16:22:03.000Z"
    },
    {
@@ -117,9 +106,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50914441",
     "source": "Hacker News",
     "site": "krebsonsecurity.com",
-    "points": 506,
-    "comments": 293,
+    "points": 514,
+    "comments": 296,
     "publishedAt": "2026-12-16T03:26:39.000Z"
+   },
+   {
+    "id": "hn-50927560",
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "url": "https://wisdomtable.ai/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50927560",
+    "source": "Hacker News",
+    "site": "wisdomtable.ai",
+    "points": 442,
+    "comments": 124,
+    "publishedAt": "2026-12-16T23:02:25.000Z"
    },
    {
     "id": "hn-50911359",
@@ -128,8 +128,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50911359",
     "source": "Hacker News",
     "site": "thepricer.org",
-    "points": 397,
-    "comments": 446,
+    "points": 399,
+    "comments": 452,
     "publishedAt": "2026-12-15T21:57:34.000Z"
    },
    {
@@ -139,20 +139,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50925298",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 322,
-    "comments": 120,
+    "points": 352,
+    "comments": 137,
     "publishedAt": "2026-12-16T20:07:25.000Z"
-   },
-   {
-    "id": "hn-50927560",
-    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-    "url": "https://wisdomtable.ai/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50927560",
-    "source": "Hacker News",
-    "site": "wisdomtable.ai",
-    "points": 318,
-    "comments": 79,
-    "publishedAt": "2026-12-16T23:02:25.000Z"
    },
    {
     "id": "hn-50930674",
@@ -161,20 +150,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50930674",
     "source": "Hacker News",
     "site": "proofsandprompts.com",
-    "points": 271,
-    "comments": 261,
+    "points": 286,
+    "comments": 288,
     "publishedAt": "2026-12-17T04:20:49.000Z"
-   },
-   {
-    "id": "hn-50906767",
-    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-    "url": "https://jo3-l.dev/posts/chonky-sdk/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50906767",
-    "source": "Hacker News",
-    "site": "jo3-l.dev",
-    "points": 247,
-    "comments": 128,
-    "publishedAt": "2026-12-15T16:19:24.000Z"
    },
    {
     "id": "hn-50922254",
@@ -183,8 +161,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922254",
     "source": "Hacker News",
     "site": "requesty.ai",
-    "points": 228,
-    "comments": 92,
+    "points": 232,
+    "comments": 96,
     "publishedAt": "2026-12-16T16:53:55.000Z"
    },
    {
@@ -194,8 +172,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921838",
     "source": "Hacker News",
     "site": "techspot.com",
-    "points": 211,
-    "comments": 212,
+    "points": 218,
+    "comments": 220,
     "publishedAt": "2026-12-16T16:24:50.000Z"
    },
    {
@@ -205,8 +183,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50913660",
     "source": "Hacker News",
     "site": "blog.voyageai.com",
-    "points": 194,
-    "comments": 101,
+    "points": 198,
+    "comments": 104,
     "publishedAt": "2026-12-16T01:42:12.000Z"
    },
    {
@@ -216,20 +194,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50924467",
     "source": "Hacker News",
     "site": "math.mit.edu",
-    "points": 167,
-    "comments": 117,
+    "points": 173,
+    "comments": 125,
     "publishedAt": "2026-12-16T19:15:05.000Z"
-   },
-   {
-    "id": "hn-50906936",
-    "title": "ChatGPT: Chat, Work and Codex now share usage limits",
-    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50906936",
-    "source": "Hacker News",
-    "site": "help.openai.com",
-    "points": 158,
-    "comments": 109,
-    "publishedAt": "2026-12-15T16:30:49.000Z"
    },
    {
     "id": "hn-50922488",
@@ -238,9 +205,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922488",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 153,
-    "comments": 246,
+    "points": 161,
+    "comments": 260,
     "publishedAt": "2026-12-16T17:10:35.000Z"
+   },
+   {
+    "id": "hn-50937919",
+    "title": "Mistral 5 Flash and Nano",
+    "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50937919",
+    "source": "Hacker News",
+    "site": "huggingnews.com",
+    "points": 140,
+    "comments": 41,
+    "publishedAt": "2026-12-17T16:05:10.000Z"
    },
    {
     "id": "hn-50922761",
@@ -249,8 +227,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922761",
     "source": "Hacker News",
     "site": "mrinank.substack.com",
-    "points": 134,
-    "comments": 60,
+    "points": 135,
+    "comments": 61,
     "publishedAt": "2026-12-16T17:29:10.000Z"
    },
    {
@@ -261,7 +239,7 @@
     "source": "Hacker News",
     "site": "twitter.com",
     "points": 115,
-    "comments": 63,
+    "comments": 65,
     "publishedAt": "2026-12-16T09:15:56.000Z"
    }
   ]

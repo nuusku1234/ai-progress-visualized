@@ -4,8 +4,8 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-17T11:00:38.480Z",
- "dataAsOf": "2026-12-17T00:00:00.000Z",
+ "fetchedAt": "2026-12-17T17:14:36.626Z",
+ "dataAsOf": "2026-12-17T17:00:00.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -32,7 +32,7 @@
     "name": "Google AI blog",
     "feed": "https://blog.google/technology/ai/rss/",
     "ok": true,
-    "newest": "2026-12-16T16:00:00.000Z"
+    "newest": "2026-12-17T17:00:00.000Z"
    },
    {
     "name": "Google Research",
@@ -44,10 +44,42 @@
     "name": "Hugging Face",
     "feed": "https://huggingface.co/blog/feed.xml",
     "ok": true,
-    "newest": "2026-12-16T12:20:44.000Z"
+    "newest": "2026-12-17T00:00:00.000Z"
    }
   ],
   "items": [
+   {
+    "id": "lab-https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-17T17:00:00.000Z"
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "title": "What artists taught us about creative tools in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-17T14:00:00.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-17T00:00:00.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/smolswarm",
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "url": "https://huggingface.co/blog/smolswarm",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-17T00:00:00.000Z"
+   },
    {
     "id": "lab-https://openai.com/business/customer-stories/perfectted",
     "title": "PerfectTed is making AI everyone’s advantage",
@@ -71,6 +103,14 @@
     "source": "Google DeepMind",
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-12-16T20:03:38.000Z"
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-16T17:00:00.000Z"
    },
    {
     "id": "lab-https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
@@ -577,14 +617,6 @@
     "publishedAt": "2026-12-04T16:05:00.000Z"
    },
    {
-    "id": "lab-https://huggingface.co/blog/qwen4",
-    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-    "url": "https://huggingface.co/blog/qwen4",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-04T00:00:00.000Z"
-   },
-   {
     "id": "lab-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
     "title": "Introducing mid-conversation instructions in the Gemini API",
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
@@ -623,14 +655,6 @@
     "source": "Mistral AI",
     "site": "https://mistral.ai/news",
     "publishedAt": "2026-12-03T12:00:09.000Z"
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-02T15:06:47.000Z"
    },
    {
     "id": "lab-https://mistral.ai/news/keyrings-textorca-watermark/",
@@ -689,22 +713,6 @@
     "publishedAt": "2026-11-30T19:25:53.000Z"
    },
    {
-    "id": "lab-https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-    "title": "How agents are reshaping software engineering",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-11-30T17:00:00.000Z"
-   },
-   {
-    "id": "lab-https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-    "title": "We're rolling out a new model training control for Search Services History.",
-    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-11-30T15:00:00.000Z"
-   },
-   {
     "id": "lab-https://mistral.ai/news/mistral-multimodal-embed/",
     "title": "Introducing Mistral Multimodal Embed",
     "url": "https://mistral.ai/news/mistral-multimodal-embed/",
@@ -719,14 +727,6 @@
     "source": "Google Research",
     "site": "https://research.google/blog/",
     "publishedAt": "2026-11-25T17:10:27.000Z"
-   },
-   {
-    "id": "lab-https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-    "title": "How Gemini is changing the game for Golden State's organization and fans.",
-    "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-11-24T16:00:00.000Z"
    },
    {
     "id": "lab-https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",

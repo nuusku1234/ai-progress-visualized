@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-17T11:00:56.172Z",
+ "fetchedAt": "2026-12-17T17:14:45.672Z",
  "dataAsOf": "2026-12-16",
  "status": "ok",
  "note": "",
@@ -3754,7 +3754,7 @@
     "category": "research",
     "rule": "Research result: the title states one (\"theorems\")",
     "score": 2,
-    "raw": 2.38,
+    "raw": 2.39,
     "final": false,
     "parts": [
      {
@@ -3762,8 +3762,8 @@
       "points": 1.25
      },
      {
-      "label": "167 points on Hacker News",
-      "points": 0.13
+      "label": "173 points on Hacker News",
+      "points": 0.14
      }
     ],
     "firstScore": 2,
@@ -3778,8 +3778,8 @@
    "6": 1
   },
   "excluded": {
-   "product": 94,
-   "other": 862,
+   "product": 95,
+   "other": 867,
    "business": 50,
    "finance": 63,
    "opinion": 131,

@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-17T11:44:43.273Z",
+ "fetchedAt": "2026-12-17T17:14:45.672Z",
  "dataAsOf": "2026-12-17",
  "status": "ok",
  "note": "",
@@ -10460,7 +10460,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50911359",
     "source": "Hacker News",
     "date": "2026-12-15T21:57:34.000Z",
-    "points": 397
+    "points": 399
    },
    {
     "id": "hn-50911482",
@@ -10470,7 +10470,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50911482",
     "source": "Hacker News",
     "date": "2026-12-15T22:07:20.000Z",
-    "points": 608
+    "points": 613
    },
    {
     "id": "lab-https://huggingface.co/blog/tokenizers-v1-release",
@@ -10504,7 +10504,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50913660",
     "source": "Hacker News",
     "date": "2026-12-16T01:42:12.000Z",
-    "points": 194
+    "points": 198
    },
    {
     "id": "hn-50914441",
@@ -10514,7 +10514,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50914441",
     "source": "Hacker News",
     "date": "2026-12-16T03:26:39.000Z",
-    "points": 506
+    "points": 514
    },
    {
     "id": "hn-50916885",
@@ -10534,7 +10534,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50917761",
     "source": "Hacker News",
     "date": "2026-12-16T11:02:32.000Z",
-    "points": 569
+    "points": 575
    },
    {
     "id": "lab-https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
@@ -10552,7 +10552,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50920909",
     "source": "Hacker News",
     "date": "2026-12-16T15:19:06.000Z",
-    "points": 526
+    "points": 581
    },
    {
     "id": "hn-50921426",
@@ -10562,7 +10562,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921426",
     "source": "Hacker News",
     "date": "2026-12-16T15:54:59.000Z",
-    "points": 599
+    "points": 615
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -10588,7 +10588,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921547",
     "source": "Hacker News",
     "date": "2026-12-16T16:03:28.000Z",
-    "points": 710
+    "points": 732
    },
    {
     "id": "hn-50921788",
@@ -10598,7 +10598,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921788",
     "source": "Hacker News",
     "date": "2026-12-16T16:22:03.000Z",
-    "points": 506
+    "points": 542
    },
    {
     "id": "hn-50921804",
@@ -10608,7 +10608,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921804",
     "source": "Hacker News",
     "date": "2026-12-16T16:23:17.000Z",
-    "points": 525
+    "points": 594
    },
    {
     "id": "hn-50921838",
@@ -10618,7 +10618,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921838",
     "source": "Hacker News",
     "date": "2026-12-16T16:24:50.000Z",
-    "points": 211
+    "points": 218
    },
    {
     "id": "hn-50922254",
@@ -10628,7 +10628,15 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922254",
     "source": "Hacker News",
     "date": "2026-12-16T16:53:55.000Z",
-    "points": 228
+    "points": 232
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "kind": "lab",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "source": "Google AI blog",
+    "date": "2026-12-16T17:00:00.000Z"
    },
    {
     "id": "hn-50922488",
@@ -10638,7 +10646,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922488",
     "source": "Hacker News",
     "date": "2026-12-16T17:10:35.000Z",
-    "points": 153
+    "points": 161
    },
    {
     "id": "hn-50922761",
@@ -10648,7 +10656,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922761",
     "source": "Hacker News",
     "date": "2026-12-16T17:29:10.000Z",
-    "points": 134
+    "points": 135
    },
    {
     "id": "hn-50924467",
@@ -10658,7 +10666,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50924467",
     "source": "Hacker News",
     "date": "2026-12-16T19:15:05.000Z",
-    "points": 167
+    "points": 173
    },
    {
     "id": "lab-https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -10676,7 +10684,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50925298",
     "source": "Hacker News",
     "date": "2026-12-16T20:07:25.000Z",
-    "points": 322
+    "points": 352
    },
    {
     "id": "lab-https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
@@ -10694,7 +10702,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50927560",
     "source": "Hacker News",
     "date": "2026-12-16T23:02:25.000Z",
-    "points": 318
+    "points": 442
    },
    {
     "id": "hn-50927814",
@@ -10704,7 +10712,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50927814",
     "source": "Hacker News",
     "date": "2026-12-16T23:28:40.000Z",
-    "points": 1576
+    "points": 1725
    },
    {
     "id": "lab-https://openai.com/business/customer-stories/perfectted",
@@ -10715,6 +10723,22 @@
     "date": "2026-12-17T00:00:00.000Z"
    },
    {
+    "id": "lab-https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "kind": "lab",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "source": "Hugging Face",
+    "date": "2026-12-17T00:00:00.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/smolswarm",
+    "kind": "lab",
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "url": "https://huggingface.co/blog/smolswarm",
+    "source": "Hugging Face",
+    "date": "2026-12-17T00:00:00.000Z"
+   },
+   {
     "id": "hn-50930674",
     "kind": "hn",
     "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
@@ -10722,7 +10746,33 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50930674",
     "source": "Hacker News",
     "date": "2026-12-17T04:20:49.000Z",
-    "points": 271
+    "points": 286
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "kind": "lab",
+    "title": "What artists taught us about creative tools in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "source": "Google AI blog",
+    "date": "2026-12-17T14:00:00.000Z"
+   },
+   {
+    "id": "hn-50937919",
+    "kind": "hn",
+    "title": "Mistral 5 Flash and Nano",
+    "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50937919",
+    "source": "Hacker News",
+    "date": "2026-12-17T16:05:10.000Z",
+    "points": 140
+   },
+   {
+    "id": "lab-https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "kind": "lab",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "source": "Google AI blog",
+    "date": "2026-12-17T17:00:00.000Z"
    }
   ],
   "finals": [
@@ -29202,6 +29252,30 @@
     "firstScore": 1
    },
    "hn-50930674": {
+    "firstSeen": "2026-12-17",
+    "firstScore": 1
+   },
+   "hn-50937919": {
+    "firstSeen": "2026-12-17",
+    "firstScore": 1
+   },
+   "lab-https://blog.google/products-and-platforms/products/search/google-finance-ios-app/": {
+    "firstSeen": "2026-12-17",
+    "firstScore": 1
+   },
+   "lab-https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/": {
+    "firstSeen": "2026-12-17",
+    "firstScore": 1
+   },
+   "lab-https://huggingface.co/blog/mapping-evaluation-ecosystem": {
+    "firstSeen": "2026-12-17",
+    "firstScore": 1
+   },
+   "lab-https://huggingface.co/blog/smolswarm": {
+    "firstSeen": "2026-12-17",
+    "firstScore": 1
+   },
+   "lab-https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": {
     "firstSeen": "2026-12-17",
     "firstScore": 1
    }

@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-17T11:00:56.172Z",
- "dataAsOf": "2026-12-17T04:20:49.000Z",
+ "fetchedAt": "2026-12-17T17:14:45.672Z",
+ "dataAsOf": "2026-12-17T17:00:00.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -17,8 +17,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50927814",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1576,
-    "comments": 709,
+    "points": 1725,
+    "comments": 775,
     "publishedAt": "2026-12-16T23:28:40.000Z",
     "kind": "hn",
     "impact": {
@@ -35,8 +35,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50924467",
     "source": "Hacker News",
     "site": "math.mit.edu",
-    "points": 167,
-    "comments": 117,
+    "points": 173,
+    "comments": 125,
     "publishedAt": "2026-12-16T19:15:05.000Z",
     "kind": "hn",
     "impact": {
@@ -53,12 +53,60 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921547",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 710,
-    "comments": 323,
+    "points": 732,
+    "comments": 331,
     "publishedAt": "2026-12-16T16:03:28.000Z",
     "kind": "hn",
     "impact": {
      "score": 2,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-17T17:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: product or how-to (\"app\")",
+     "category": "product"
+    }
+   },
+   {
+    "id": "hn-50937919",
+    "title": "Mistral 5 Flash and Nano",
+    "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50937919",
+    "source": "Hacker News",
+    "site": "huggingnews.com",
+    "points": 140,
+    "comments": 41,
+    "publishedAt": "2026-12-17T16:05:10.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "title": "What artists taught us about creative tools in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-17T14:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
@@ -71,8 +119,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50930674",
     "source": "Hacker News",
     "site": "proofsandprompts.com",
-    "points": 271,
-    "comments": 261,
+    "points": 286,
+    "comments": 288,
     "publishedAt": "2026-12-17T04:20:49.000Z",
     "kind": "hn",
     "impact": {
@@ -98,14 +146,44 @@
     }
    },
    {
+    "id": "lab-https://huggingface.co/blog/smolswarm",
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "url": "https://huggingface.co/blog/smolswarm",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "hn-50927560",
     "title": "Show HN: I'm 80 and built a wisdom playground with AI",
     "url": "https://wisdomtable.ai/",
     "discussionUrl": "https://news.ycombinator.com/item?id=50927560",
     "source": "Hacker News",
     "site": "wisdomtable.ai",
-    "points": 318,
-    "comments": 79,
+    "points": 442,
+    "comments": 124,
     "publishedAt": "2026-12-16T23:02:25.000Z",
     "kind": "hn",
     "impact": {
@@ -137,8 +215,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50925298",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 322,
-    "comments": 120,
+    "points": 352,
+    "comments": 137,
     "publishedAt": "2026-12-16T20:07:25.000Z",
     "kind": "hn",
     "impact": {
@@ -170,8 +248,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922761",
     "source": "Hacker News",
     "site": "mrinank.substack.com",
-    "points": 134,
-    "comments": 60,
+    "points": 135,
+    "comments": 61,
     "publishedAt": "2026-12-16T17:29:10.000Z",
     "kind": "hn",
     "impact": {
@@ -188,8 +266,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922488",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 153,
-    "comments": 246,
+    "points": 161,
+    "comments": 260,
     "publishedAt": "2026-12-16T17:10:35.000Z",
     "kind": "hn",
     "impact": {
@@ -200,14 +278,29 @@
     }
    },
    {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-16T17:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "hn-50922254",
     "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
     "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
     "discussionUrl": "https://news.ycombinator.com/item?id=50922254",
     "source": "Hacker News",
     "site": "requesty.ai",
-    "points": 228,
-    "comments": 92,
+    "points": 232,
+    "comments": 96,
     "publishedAt": "2026-12-16T16:53:55.000Z",
     "kind": "hn",
     "impact": {
@@ -224,8 +317,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921838",
     "source": "Hacker News",
     "site": "techspot.com",
-    "points": 211,
-    "comments": 212,
+    "points": 218,
+    "comments": 220,
     "publishedAt": "2026-12-16T16:24:50.000Z",
     "kind": "hn",
     "impact": {
@@ -242,8 +335,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921804",
     "source": "Hacker News",
     "site": "fast.ai",
-    "points": 525,
-    "comments": 216,
+    "points": 594,
+    "comments": 251,
     "publishedAt": "2026-12-16T16:23:17.000Z",
     "kind": "hn",
     "impact": {
@@ -260,8 +353,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921788",
     "source": "Hacker News",
     "site": "allstate.com",
-    "points": 506,
-    "comments": 375,
+    "points": 542,
+    "comments": 393,
     "publishedAt": "2026-12-16T16:22:03.000Z",
     "kind": "hn",
     "impact": {
@@ -293,8 +386,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921426",
     "source": "Hacker News",
     "site": "reuters.com",
-    "points": 599,
-    "comments": 235,
+    "points": 615,
+    "comments": 250,
     "publishedAt": "2026-12-16T15:54:59.000Z",
     "kind": "hn",
     "impact": {
@@ -311,8 +404,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50920909",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 526,
-    "comments": 136,
+    "points": 581,
+    "comments": 151,
     "publishedAt": "2026-12-16T15:19:06.000Z",
     "kind": "hn",
     "impact": {
@@ -344,8 +437,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50917761",
     "source": "Hacker News",
     "site": "radaibench.org",
-    "points": 569,
-    "comments": 344,
+    "points": 575,
+    "comments": 347,
     "publishedAt": "2026-12-16T11:02:32.000Z",
     "kind": "hn",
     "impact": {
@@ -363,7 +456,7 @@
     "source": "Hacker News",
     "site": "twitter.com",
     "points": 115,
-    "comments": 63,
+    "comments": 65,
     "publishedAt": "2026-12-16T09:15:56.000Z",
     "kind": "hn",
     "impact": {
@@ -380,8 +473,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50914441",
     "source": "Hacker News",
     "site": "krebsonsecurity.com",
-    "points": 506,
-    "comments": 293,
+    "points": 514,
+    "comments": 296,
     "publishedAt": "2026-12-16T03:26:39.000Z",
     "kind": "hn",
     "impact": {
@@ -398,8 +491,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50913660",
     "source": "Hacker News",
     "site": "blog.voyageai.com",
-    "points": 194,
-    "comments": 101,
+    "points": 198,
+    "comments": 104,
     "publishedAt": "2026-12-16T01:42:12.000Z",
     "kind": "hn",
     "impact": {
@@ -422,102 +515,6 @@
      "real": false,
      "rule": "Excluded: marketing (a link under \"/customer-stories/\")",
      "category": "marketing"
-    }
-   },
-   {
-    "id": "lab-https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-    "title": "How Deutsche Telekom turns conversation into connection",
-    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-16T00:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: marketing (a link under \"/customer-stories/\")",
-     "category": "marketing"
-    }
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/tokenizers-v1-release",
-    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-    "url": "https://huggingface.co/blog/tokenizers-v1-release",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-16T00:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50911482",
-    "title": "Gemini Decision 2",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50911482",
-    "source": "Hacker News",
-    "site": "blog.google",
-    "points": 608,
-    "comments": 184,
-    "publishedAt": "2026-12-15T22:07:20.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50911359",
-    "title": "AI was cheap until we couldn't work without it",
-    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50911359",
-    "source": "Hacker News",
-    "site": "thepricer.org",
-    "points": 397,
-    "comments": 446,
-    "publishedAt": "2026-12-15T21:57:34.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
-    "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
-    "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
-    "source": "Google Research",
-    "site": "https://research.google/blog/",
-    "publishedAt": "2026-12-15T20:59:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-    "title": "Lyria 4: Evolving music generation into co-production",
-    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-    "source": "Google DeepMind",
-    "site": "https://deepmind.google/blog/",
-    "publishedAt": "2026-12-15T18:01:30.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
     }
    }
   ]
