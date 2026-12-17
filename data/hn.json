@@ -4,22 +4,22 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-17T17:14:35.470Z",
- "dataAsOf": "2026-12-17T16:05:10.000Z",
+ "fetchedAt": "2026-12-17T21:20:30.454Z",
+ "dataAsOf": "2026-12-17T18:33:57.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 77,
+  "checked": 87,
   "items": [
    {
     "id": "hn-50927814",
-    "title": "I don't want your goddamn Claude output",
+    "title": "I don't want your Claude output",
     "url": "https://news.ycombinator.com/item?id=50927814",
     "discussionUrl": "https://news.ycombinator.com/item?id=50927814",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1725,
-    "comments": 775,
+    "points": 1780,
+    "comments": 790,
     "publishedAt": "2026-12-16T23:28:40.000Z"
    },
    {
@@ -29,8 +29,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921547",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 732,
-    "comments": 331,
+    "points": 735,
+    "comments": 334,
     "publishedAt": "2026-12-16T16:03:28.000Z"
    },
    {
@@ -40,8 +40,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921426",
     "source": "Hacker News",
     "site": "reuters.com",
-    "points": 615,
-    "comments": 250,
+    "points": 617,
+    "comments": 254,
     "publishedAt": "2026-12-16T15:54:59.000Z"
    },
    {
@@ -62,8 +62,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921804",
     "source": "Hacker News",
     "site": "fast.ai",
-    "points": 594,
-    "comments": 251,
+    "points": 605,
+    "comments": 258,
     "publishedAt": "2026-12-16T16:23:17.000Z"
    },
    {
@@ -73,18 +73,18 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50920909",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 581,
-    "comments": 151,
+    "points": 588,
+    "comments": 154,
     "publishedAt": "2026-12-16T15:19:06.000Z"
    },
    {
     "id": "hn-50917761",
-    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+    "title": "Are radiologists out of a job? I tested 8 AI models to find out",
     "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
     "discussionUrl": "https://news.ycombinator.com/item?id=50917761",
     "source": "Hacker News",
     "site": "radaibench.org",
-    "points": 575,
+    "points": 576,
     "comments": 347,
     "publishedAt": "2026-12-16T11:02:32.000Z"
    },
@@ -95,8 +95,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921788",
     "source": "Hacker News",
     "site": "allstate.com",
-    "points": 542,
-    "comments": 393,
+    "points": 548,
+    "comments": 396,
     "publishedAt": "2026-12-16T16:22:03.000Z"
    },
    {
@@ -106,9 +106,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50914441",
     "source": "Hacker News",
     "site": "krebsonsecurity.com",
-    "points": 514,
+    "points": 517,
     "comments": 296,
     "publishedAt": "2026-12-16T03:26:39.000Z"
+   },
+   {
+    "id": "hn-50940325",
+    "title": "Mistral 5 Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50940325",
+    "source": "Hacker News",
+    "site": "mistral.ai",
+    "points": 499,
+    "comments": 171,
+    "publishedAt": "2026-12-17T18:33:57.000Z"
    },
    {
     "id": "hn-50927560",
@@ -117,8 +128,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50927560",
     "source": "Hacker News",
     "site": "wisdomtable.ai",
-    "points": 442,
-    "comments": 124,
+    "points": 470,
+    "comments": 137,
     "publishedAt": "2026-12-16T23:02:25.000Z"
    },
    {
@@ -128,9 +139,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50911359",
     "source": "Hacker News",
     "site": "thepricer.org",
-    "points": 399,
-    "comments": 452,
+    "points": 402,
+    "comments": 456,
     "publishedAt": "2026-12-15T21:57:34.000Z"
+   },
+   {
+    "id": "hn-50938539",
+    "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+    "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50938539",
+    "source": "Hacker News",
+    "site": "canarics.com",
+    "points": 362,
+    "comments": 173,
+    "publishedAt": "2026-12-17T16:45:43.000Z"
    },
    {
     "id": "hn-50925298",
@@ -139,9 +161,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50925298",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 352,
-    "comments": 137,
+    "points": 356,
+    "comments": 140,
     "publishedAt": "2026-12-16T20:07:25.000Z"
+   },
+   {
+    "id": "hn-50938868",
+    "title": "Claude Conjectures",
+    "url": "https://www.anthropic.com/conjectures",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50938868",
+    "source": "Hacker News",
+    "site": "anthropic.com",
+    "points": 351,
+    "comments": 197,
+    "publishedAt": "2026-12-17T17:05:34.000Z"
+   },
+   {
+    "id": "hn-50937919",
+    "title": "Mistral 5 Flash and Nano",
+    "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50937919",
+    "source": "Hacker News",
+    "site": "huggingnews.com",
+    "points": 304,
+    "comments": 9,
+    "publishedAt": "2026-12-17T16:05:10.000Z"
    },
    {
     "id": "hn-50930674",
@@ -150,8 +194,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50930674",
     "source": "Hacker News",
     "site": "proofsandprompts.com",
-    "points": 286,
-    "comments": 288,
+    "points": 299,
+    "comments": 320,
     "publishedAt": "2026-12-17T04:20:49.000Z"
    },
    {
@@ -161,7 +205,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922254",
     "source": "Hacker News",
     "site": "requesty.ai",
-    "points": 232,
+    "points": 233,
     "comments": 96,
     "publishedAt": "2026-12-16T16:53:55.000Z"
    },
@@ -173,7 +217,7 @@
     "source": "Hacker News",
     "site": "techspot.com",
     "points": 218,
-    "comments": 220,
+    "comments": 225,
     "publishedAt": "2026-12-16T16:24:50.000Z"
    },
    {
@@ -183,7 +227,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50913660",
     "source": "Hacker News",
     "site": "blog.voyageai.com",
-    "points": 198,
+    "points": 200,
     "comments": 104,
     "publishedAt": "2026-12-16T01:42:12.000Z"
    },
@@ -195,7 +239,7 @@
     "source": "Hacker News",
     "site": "math.mit.edu",
     "points": 173,
-    "comments": 125,
+    "comments": 127,
     "publishedAt": "2026-12-16T19:15:05.000Z"
    },
    {
@@ -205,20 +249,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922488",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 161,
-    "comments": 260,
+    "points": 164,
+    "comments": 268,
     "publishedAt": "2026-12-16T17:10:35.000Z"
-   },
-   {
-    "id": "hn-50937919",
-    "title": "Mistral 5 Flash and Nano",
-    "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50937919",
-    "source": "Hacker News",
-    "site": "huggingnews.com",
-    "points": 140,
-    "comments": 41,
-    "publishedAt": "2026-12-17T16:05:10.000Z"
    },
    {
     "id": "hn-50922761",
@@ -227,9 +260,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922761",
     "source": "Hacker News",
     "site": "mrinank.substack.com",
-    "points": 135,
+    "points": 136,
     "comments": 61,
     "publishedAt": "2026-12-16T17:29:10.000Z"
+   },
+   {
+    "id": "hn-50937281",
+    "title": "New Mistral Model",
+    "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50937281",
+    "source": "Hacker News",
+    "site": "twitter.com",
+    "points": 124,
+    "comments": 25,
+    "publishedAt": "2026-12-17T15:30:01.000Z"
    },
    {
     "id": "hn-50916885",

@@ -4,21 +4,38 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-17T17:14:45.672Z",
- "dataAsOf": "2026-12-17T17:00:00.000Z",
+ "fetchedAt": "2026-12-17T21:20:39.727Z",
+ "dataAsOf": "2026-12-17T19:24:18.000Z",
  "status": "ok",
  "note": "",
  "data": {
   "items": [
    {
+    "id": "lab-https://mistral.ai/news/mistral-5/",
+    "title": "Mistral 5. Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "source": "Mistral AI",
+    "site": "https://mistral.ai/news",
+    "publishedAt": "2026-12-17T12:00:06.000Z",
+    "kind": "lab",
+    "points": 499,
+    "discussionUrl": "https://news.ycombinator.com/item?id=50940325",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "hn-50927814",
-    "title": "I don't want your goddamn Claude output",
+    "title": "I don't want your Claude output",
     "url": "https://news.ycombinator.com/item?id=50927814",
     "discussionUrl": "https://news.ycombinator.com/item?id=50927814",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1725,
-    "comments": 775,
+    "points": 1780,
+    "comments": 790,
     "publishedAt": "2026-12-16T23:28:40.000Z",
     "kind": "hn",
     "impact": {
@@ -36,7 +53,7 @@
     "source": "Hacker News",
     "site": "math.mit.edu",
     "points": 173,
-    "comments": 125,
+    "comments": 127,
     "publishedAt": "2026-12-16T19:15:05.000Z",
     "kind": "hn",
     "impact": {
@@ -53,8 +70,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921547",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 732,
-    "comments": 331,
+    "points": 735,
+    "comments": 334,
     "publishedAt": "2026-12-16T16:03:28.000Z",
     "kind": "hn",
     "impact": {
@@ -62,6 +79,69 @@
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/allenai/molmo3-vllm",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-17T19:24:18.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-17T17:52:43.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-50938868",
+    "title": "Claude Conjectures",
+    "url": "https://www.anthropic.com/conjectures",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50938868",
+    "source": "Hacker News",
+    "site": "anthropic.com",
+    "points": 351,
+    "comments": 197,
+    "publishedAt": "2026-12-17T17:05:34.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://openai.com/index/global-post-election-report",
+    "title": "Global post-election report",
+    "url": "https://openai.com/index/global-post-election-report",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-17T17:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: policy, law or government (\"election\")",
+     "category": "policy"
     }
    },
    {
@@ -80,15 +160,48 @@
     }
    },
    {
-    "id": "hn-50937919",
-    "title": "Mistral 5 Flash and Nano",
-    "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50937919",
+    "id": "lab-https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-17T17:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-50938539",
+    "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+    "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50938539",
     "source": "Hacker News",
-    "site": "huggingnews.com",
-    "points": 140,
-    "comments": 41,
-    "publishedAt": "2026-12-17T16:05:10.000Z",
+    "site": "canarics.com",
+    "points": 362,
+    "comments": 173,
+    "publishedAt": "2026-12-17T16:45:43.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-50937281",
+    "title": "New Mistral Model",
+    "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50937281",
+    "source": "Hacker News",
+    "site": "twitter.com",
+    "points": 124,
+    "comments": 25,
+    "publishedAt": "2026-12-17T15:30:01.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
@@ -119,8 +232,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50930674",
     "source": "Hacker News",
     "site": "proofsandprompts.com",
-    "points": 286,
-    "comments": 288,
+    "points": 299,
+    "comments": 320,
     "publishedAt": "2026-12-17T04:20:49.000Z",
     "kind": "hn",
     "impact": {
@@ -182,8 +295,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50927560",
     "source": "Hacker News",
     "site": "wisdomtable.ai",
-    "points": 442,
-    "comments": 124,
+    "points": 470,
+    "comments": 137,
     "publishedAt": "2026-12-16T23:02:25.000Z",
     "kind": "hn",
     "impact": {
@@ -215,8 +328,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50925298",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 352,
-    "comments": 137,
+    "points": 356,
+    "comments": 140,
     "publishedAt": "2026-12-16T20:07:25.000Z",
     "kind": "hn",
     "impact": {
@@ -248,7 +361,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922761",
     "source": "Hacker News",
     "site": "mrinank.substack.com",
-    "points": 135,
+    "points": 136,
     "comments": 61,
     "publishedAt": "2026-12-16T17:29:10.000Z",
     "kind": "hn",
@@ -266,8 +379,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922488",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 161,
-    "comments": 260,
+    "points": 164,
+    "comments": 268,
     "publishedAt": "2026-12-16T17:10:35.000Z",
     "kind": "hn",
     "impact": {
@@ -278,28 +391,13 @@
     }
    },
    {
-    "id": "lab-https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "title": "Introducing EmbeddingGemma for Biomedicine",
-    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-12-16T17:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
     "id": "hn-50922254",
     "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
     "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
     "discussionUrl": "https://news.ycombinator.com/item?id=50922254",
     "source": "Hacker News",
     "site": "requesty.ai",
-    "points": 232,
+    "points": 233,
     "comments": 96,
     "publishedAt": "2026-12-16T16:53:55.000Z",
     "kind": "hn",
@@ -318,7 +416,7 @@
     "source": "Hacker News",
     "site": "techspot.com",
     "points": 218,
-    "comments": 220,
+    "comments": 225,
     "publishedAt": "2026-12-16T16:24:50.000Z",
     "kind": "hn",
     "impact": {
@@ -335,8 +433,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921804",
     "source": "Hacker News",
     "site": "fast.ai",
-    "points": 594,
-    "comments": 251,
+    "points": 605,
+    "comments": 258,
     "publishedAt": "2026-12-16T16:23:17.000Z",
     "kind": "hn",
     "impact": {
@@ -353,8 +451,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921788",
     "source": "Hacker News",
     "site": "allstate.com",
-    "points": 542,
-    "comments": 393,
+    "points": 548,
+    "comments": 396,
     "publishedAt": "2026-12-16T16:22:03.000Z",
     "kind": "hn",
     "impact": {
@@ -386,8 +484,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921426",
     "source": "Hacker News",
     "site": "reuters.com",
-    "points": 615,
-    "comments": 250,
+    "points": 617,
+    "comments": 254,
     "publishedAt": "2026-12-16T15:54:59.000Z",
     "kind": "hn",
     "impact": {
@@ -404,8 +502,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50920909",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 581,
-    "comments": 151,
+    "points": 588,
+    "comments": 154,
     "publishedAt": "2026-12-16T15:19:06.000Z",
     "kind": "hn",
     "impact": {
@@ -413,108 +511,6 @@
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-    "title": "Hugging Face Memo Series",
-    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-16T12:20:44.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50917761",
-    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50917761",
-    "source": "Hacker News",
-    "site": "radaibench.org",
-    "points": 575,
-    "comments": 347,
-    "publishedAt": "2026-12-16T11:02:32.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50916885",
-    "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-    "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50916885",
-    "source": "Hacker News",
-    "site": "twitter.com",
-    "points": 115,
-    "comments": 65,
-    "publishedAt": "2026-12-16T09:15:56.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50914441",
-    "title": "AI attack tools are making margin calls on tech debt",
-    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50914441",
-    "source": "Hacker News",
-    "site": "krebsonsecurity.com",
-    "points": 514,
-    "comments": 296,
-    "publishedAt": "2026-12-16T03:26:39.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: opinion or personal story (\"debt\")",
-     "category": "opinion"
-    }
-   },
-   {
-    "id": "hn-50913660",
-    "title": "Way faster lossless compression with LLMs",
-    "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50913660",
-    "source": "Hacker News",
-    "site": "blog.voyageai.com",
-    "points": 198,
-    "comments": 104,
-    "publishedAt": "2026-12-16T01:42:12.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-    "title": "How Brex is testing Daybreak to speed up security reviews",
-    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-16T00:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: marketing (a link under \"/customer-stories/\")",
-     "category": "marketing"
     }
    }
   ]

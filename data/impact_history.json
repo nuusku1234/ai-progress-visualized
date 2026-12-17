@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-17T17:14:45.672Z",
+ "fetchedAt": "2026-12-17T21:20:39.727Z",
  "dataAsOf": "2026-12-17",
  "status": "ok",
  "note": "",
@@ -10460,7 +10460,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50911359",
     "source": "Hacker News",
     "date": "2026-12-15T21:57:34.000Z",
-    "points": 399
+    "points": 402
    },
    {
     "id": "hn-50911482",
@@ -10504,7 +10504,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50913660",
     "source": "Hacker News",
     "date": "2026-12-16T01:42:12.000Z",
-    "points": 198
+    "points": 200
    },
    {
     "id": "hn-50914441",
@@ -10514,7 +10514,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50914441",
     "source": "Hacker News",
     "date": "2026-12-16T03:26:39.000Z",
-    "points": 514
+    "points": 517
    },
    {
     "id": "hn-50916885",
@@ -10529,12 +10529,12 @@
    {
     "id": "hn-50917761",
     "kind": "hn",
-    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+    "title": "Are radiologists out of a job? I tested 8 AI models to find out",
     "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
     "discussionUrl": "https://news.ycombinator.com/item?id=50917761",
     "source": "Hacker News",
     "date": "2026-12-16T11:02:32.000Z",
-    "points": 575
+    "points": 576
    },
    {
     "id": "lab-https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
@@ -10552,7 +10552,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50920909",
     "source": "Hacker News",
     "date": "2026-12-16T15:19:06.000Z",
-    "points": 581
+    "points": 588
    },
    {
     "id": "hn-50921426",
@@ -10562,7 +10562,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921426",
     "source": "Hacker News",
     "date": "2026-12-16T15:54:59.000Z",
-    "points": 615
+    "points": 617
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -10588,7 +10588,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921547",
     "source": "Hacker News",
     "date": "2026-12-16T16:03:28.000Z",
-    "points": 732
+    "points": 735
    },
    {
     "id": "hn-50921788",
@@ -10598,7 +10598,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921788",
     "source": "Hacker News",
     "date": "2026-12-16T16:22:03.000Z",
-    "points": 542
+    "points": 548
    },
    {
     "id": "hn-50921804",
@@ -10608,7 +10608,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921804",
     "source": "Hacker News",
     "date": "2026-12-16T16:23:17.000Z",
-    "points": 594
+    "points": 605
    },
    {
     "id": "hn-50921838",
@@ -10628,15 +10628,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922254",
     "source": "Hacker News",
     "date": "2026-12-16T16:53:55.000Z",
-    "points": 232
-   },
-   {
-    "id": "lab-https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "kind": "lab",
-    "title": "Introducing EmbeddingGemma for Biomedicine",
-    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "source": "Google AI blog",
-    "date": "2026-12-16T17:00:00.000Z"
+    "points": 233
    },
    {
     "id": "hn-50922488",
@@ -10646,7 +10638,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922488",
     "source": "Hacker News",
     "date": "2026-12-16T17:10:35.000Z",
-    "points": 161
+    "points": 164
    },
    {
     "id": "hn-50922761",
@@ -10656,7 +10648,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922761",
     "source": "Hacker News",
     "date": "2026-12-16T17:29:10.000Z",
-    "points": 135
+    "points": 136
    },
    {
     "id": "hn-50924467",
@@ -10684,7 +10676,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50925298",
     "source": "Hacker News",
     "date": "2026-12-16T20:07:25.000Z",
-    "points": 352
+    "points": 356
    },
    {
     "id": "lab-https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
@@ -10702,17 +10694,17 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50927560",
     "source": "Hacker News",
     "date": "2026-12-16T23:02:25.000Z",
-    "points": 442
+    "points": 470
    },
    {
     "id": "hn-50927814",
     "kind": "hn",
-    "title": "I don't want your goddamn Claude output",
+    "title": "I don't want your Claude output",
     "url": "https://news.ycombinator.com/item?id=50927814",
     "discussionUrl": "https://news.ycombinator.com/item?id=50927814",
     "source": "Hacker News",
     "date": "2026-12-16T23:28:40.000Z",
-    "points": 1725
+    "points": 1780
    },
    {
     "id": "lab-https://openai.com/business/customer-stories/perfectted",
@@ -10746,7 +10738,15 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50930674",
     "source": "Hacker News",
     "date": "2026-12-17T04:20:49.000Z",
-    "points": 286
+    "points": 299
+   },
+   {
+    "id": "lab-https://mistral.ai/news/mistral-5/",
+    "kind": "lab",
+    "title": "Mistral 5. Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "source": "Mistral AI",
+    "date": "2026-12-17T12:00:06.000Z"
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
@@ -10757,6 +10757,16 @@
     "date": "2026-12-17T14:00:00.000Z"
    },
    {
+    "id": "hn-50937281",
+    "kind": "hn",
+    "title": "New Mistral Model",
+    "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50937281",
+    "source": "Hacker News",
+    "date": "2026-12-17T15:30:01.000Z",
+    "points": 124
+   },
+   {
     "id": "hn-50937919",
     "kind": "hn",
     "title": "Mistral 5 Flash and Nano",
@@ -10764,7 +10774,25 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50937919",
     "source": "Hacker News",
     "date": "2026-12-17T16:05:10.000Z",
-    "points": 140
+    "points": 304
+   },
+   {
+    "id": "hn-50938539",
+    "kind": "hn",
+    "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+    "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50938539",
+    "source": "Hacker News",
+    "date": "2026-12-17T16:45:43.000Z",
+    "points": 362
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "kind": "lab",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "source": "Google AI blog",
+    "date": "2026-12-17T17:00:00.000Z"
    },
    {
     "id": "lab-https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
@@ -10773,6 +10801,50 @@
     "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
     "source": "Google AI blog",
     "date": "2026-12-17T17:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/index/global-post-election-report",
+    "kind": "lab",
+    "title": "Global post-election report",
+    "url": "https://openai.com/index/global-post-election-report",
+    "source": "OpenAI",
+    "date": "2026-12-17T17:00:00.000Z"
+   },
+   {
+    "id": "hn-50938868",
+    "kind": "hn",
+    "title": "Claude Conjectures",
+    "url": "https://www.anthropic.com/conjectures",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50938868",
+    "source": "Hacker News",
+    "date": "2026-12-17T17:05:34.000Z",
+    "points": 351
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "kind": "lab",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "source": "Hugging Face",
+    "date": "2026-12-17T17:52:43.000Z"
+   },
+   {
+    "id": "hn-50940325",
+    "kind": "hn",
+    "title": "Mistral 5 Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50940325",
+    "source": "Hacker News",
+    "date": "2026-12-17T18:33:57.000Z",
+    "points": 499
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/allenai/molmo3-vllm",
+    "kind": "lab",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "source": "Hugging Face",
+    "date": "2026-12-17T19:24:18.000Z"
    }
   ],
   "finals": [
@@ -29215,6 +29287,10 @@
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
+   "lab-https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": {
+    "firstSeen": "2026-12-17",
+    "firstScore": 1
+   },
    "hn-50922488": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
@@ -29251,7 +29327,19 @@
     "firstSeen": "2026-12-17",
     "firstScore": 1
    },
+   "lab-https://huggingface.co/blog/mapping-evaluation-ecosystem": {
+    "firstSeen": "2026-12-17",
+    "firstScore": 1
+   },
+   "lab-https://huggingface.co/blog/smolswarm": {
+    "firstSeen": "2026-12-17",
+    "firstScore": 1
+   },
    "hn-50930674": {
+    "firstSeen": "2026-12-17",
+    "firstScore": 1
+   },
+   "lab-https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/": {
     "firstSeen": "2026-12-17",
     "firstScore": 1
    },
@@ -29263,19 +29351,31 @@
     "firstSeen": "2026-12-17",
     "firstScore": 1
    },
-   "lab-https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/": {
+   "lab-https://mistral.ai/news/mistral-5/": {
+    "firstSeen": "2026-12-17",
+    "firstScore": 2
+   },
+   "hn-50938539": {
     "firstSeen": "2026-12-17",
     "firstScore": 1
    },
-   "lab-https://huggingface.co/blog/mapping-evaluation-ecosystem": {
+   "hn-50938868": {
     "firstSeen": "2026-12-17",
     "firstScore": 1
    },
-   "lab-https://huggingface.co/blog/smolswarm": {
+   "hn-50937281": {
     "firstSeen": "2026-12-17",
     "firstScore": 1
    },
-   "lab-https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": {
+   "lab-https://huggingface.co/blog/allenai/molmo3-vllm": {
+    "firstSeen": "2026-12-17",
+    "firstScore": 1
+   },
+   "lab-https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2": {
+    "firstSeen": "2026-12-17",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/index/global-post-election-report": {
     "firstSeen": "2026-12-17",
     "firstScore": 1
    }

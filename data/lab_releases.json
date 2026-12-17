@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0 (Epoch AI)",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-17T11:00:56.172Z",
+ "fetchedAt": "2026-12-17T21:20:39.727Z",
  "dataAsOf": "2026-12-11",
  "status": "ok",
  "note": "",
@@ -21,9 +21,9 @@
      "daysAgo": 6
     },
     "latestPost": {
-     "title": "PerfectTed is making AI everyone’s advantage",
-     "url": "https://openai.com/business/customer-stories/perfectted",
-     "publishedAt": "2026-12-17T00:00:00.000Z"
+     "title": "Global post-election report",
+     "url": "https://openai.com/index/global-post-election-report",
+     "publishedAt": "2026-12-17T17:00:00.000Z"
     }
    },
    {
@@ -113,9 +113,9 @@
      "daysAgo": 49
     },
     "latestPost": {
-     "title": "Introducing Mistral Crash Dynamics.",
-     "url": "https://mistral.ai/news/mistral-crash-dynamics/",
-     "publishedAt": "2026-12-03T12:00:09.000Z"
+     "title": "Mistral 5. Nano and Flash",
+     "url": "https://mistral.ai/news/mistral-5/",
+     "publishedAt": "2026-12-17T12:00:06.000Z"
     }
    }
   ]

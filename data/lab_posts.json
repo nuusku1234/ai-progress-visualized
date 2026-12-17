@@ -4,8 +4,8 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-17T17:14:36.626Z",
- "dataAsOf": "2026-12-17T17:00:00.000Z",
+ "fetchedAt": "2026-12-17T21:20:30.883Z",
+ "dataAsOf": "2026-12-17T19:24:18.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -14,7 +14,7 @@
     "name": "OpenAI",
     "feed": "https://openai.com/news/rss.xml",
     "ok": true,
-    "newest": "2026-12-17T00:00:00.000Z"
+    "newest": "2026-12-17T17:00:00.000Z"
    },
    {
     "name": "Google DeepMind",
@@ -26,7 +26,7 @@
     "name": "Mistral AI",
     "feed": "https://mistral.ai/news/rss",
     "ok": true,
-    "newest": "2026-12-03T12:00:09.000Z"
+    "newest": "2026-12-17T12:00:06.000Z"
    },
    {
     "name": "Google AI blog",
@@ -44,10 +44,34 @@
     "name": "Hugging Face",
     "feed": "https://huggingface.co/blog/feed.xml",
     "ok": true,
-    "newest": "2026-12-17T00:00:00.000Z"
+    "newest": "2026-12-17T19:24:18.000Z"
    }
   ],
   "items": [
+   {
+    "id": "lab-https://huggingface.co/blog/allenai/molmo3-vllm",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-17T19:24:18.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-17T17:52:43.000Z"
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-17T17:00:00.000Z"
+   },
    {
     "id": "lab-https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
     "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
@@ -57,12 +81,28 @@
     "publishedAt": "2026-12-17T17:00:00.000Z"
    },
    {
+    "id": "lab-https://openai.com/index/global-post-election-report",
+    "title": "Global post-election report",
+    "url": "https://openai.com/index/global-post-election-report",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-17T17:00:00.000Z"
+   },
+   {
     "id": "lab-https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
     "title": "What artists taught us about creative tools in 2026",
     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
     "source": "Google AI blog",
     "site": "https://blog.google/technology/ai/",
     "publishedAt": "2026-12-17T14:00:00.000Z"
+   },
+   {
+    "id": "lab-https://mistral.ai/news/mistral-5/",
+    "title": "Mistral 5. Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "source": "Mistral AI",
+    "site": "https://mistral.ai/news",
+    "publishedAt": "2026-12-17T12:00:06.000Z"
    },
    {
     "id": "lab-https://huggingface.co/blog/mapping-evaluation-ecosystem",
@@ -103,14 +143,6 @@
     "source": "Google DeepMind",
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-12-16T20:03:38.000Z"
-   },
-   {
-    "id": "lab-https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "title": "Introducing EmbeddingGemma for Biomedicine",
-    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-12-16T17:00:00.000Z"
    },
    {
     "id": "lab-https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
@@ -329,17 +361,17 @@
     "publishedAt": "2026-12-14T12:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "id": "lab-https://openai.com/business/customer-stories/mixi-codex",
+    "title": "How teams across MIXI build software with Codex",
+    "url": "https://openai.com/business/customer-stories/mixi-codex",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-14T00:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/business/customer-stories/mixi-codex",
-    "title": "How teams across MIXI build software with Codex",
-    "url": "https://openai.com/business/customer-stories/mixi-codex",
+    "id": "lab-https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-14T00:00:00.000Z"
@@ -441,14 +473,6 @@
     "publishedAt": "2026-12-10T16:00:00.000Z"
    },
    {
-    "id": "lab-https://huggingface.co/blog/allenai/google-cloud-neurips",
-    "title": "Training the next Olmo with Google Cloud TPUs",
-    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-10T15:05:52.000Z"
-   },
-   {
     "id": "lab-https://openai.com/index/investing-in-san-francisco-housing",
     "title": "Investing in San Francisco",
     "url": "https://openai.com/index/investing-in-san-francisco-housing",
@@ -487,14 +511,6 @@
     "source": "Hugging Face",
     "site": "https://huggingface.co/blog",
     "publishedAt": "2026-12-10T09:18:08.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/index/reconstructing-molecular-structures-with-ai",
-    "title": "Reconstructing molecular structures with AI",
-    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-10T08:00:00.000Z"
    },
    {
     "id": "lab-https://huggingface.co/blog/phonon-15-languages",
@@ -599,14 +615,6 @@
     "source": "Google AI blog",
     "site": "https://blog.google/technology/ai/",
     "publishedAt": "2026-12-07T18:00:00.000Z"
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/harness-adapters-for-all",
-    "title": "Harness Adapters for All, Now!",
-    "url": "https://huggingface.co/blog/harness-adapters-for-all",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-07T00:00:00.000Z"
    },
    {
     "id": "lab-https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
