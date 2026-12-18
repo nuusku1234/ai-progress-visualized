@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-18T11:26:09.541Z",
+ "fetchedAt": "2026-12-18T15:49:09.493Z",
  "dataAsOf": "2026-12-18",
  "status": "ok",
  "note": "",
@@ -10522,7 +10522,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921426",
     "source": "Hacker News",
     "date": "2026-12-16T15:54:59.000Z",
-    "points": 621
+    "points": 623
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -10548,7 +10548,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921547",
     "source": "Hacker News",
     "date": "2026-12-16T16:03:28.000Z",
-    "points": 740
+    "points": 741
    },
    {
     "id": "hn-50921788",
@@ -10558,7 +10558,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921788",
     "source": "Hacker News",
     "date": "2026-12-16T16:22:03.000Z",
-    "points": 550
+    "points": 553
    },
    {
     "id": "hn-50921804",
@@ -10568,7 +10568,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921804",
     "source": "Hacker News",
     "date": "2026-12-16T16:23:17.000Z",
-    "points": 620
+    "points": 624
    },
    {
     "id": "hn-50921838",
@@ -10578,7 +10578,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921838",
     "source": "Hacker News",
     "date": "2026-12-16T16:24:50.000Z",
-    "points": 219
+    "points": 221
    },
    {
     "id": "hn-50922254",
@@ -10588,7 +10588,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922254",
     "source": "Hacker News",
     "date": "2026-12-16T16:53:55.000Z",
-    "points": 234
+    "points": 238
    },
    {
     "id": "hn-50922488",
@@ -10598,7 +10598,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922488",
     "source": "Hacker News",
     "date": "2026-12-16T17:10:35.000Z",
-    "points": 168
+    "points": 169
    },
    {
     "id": "hn-50922761",
@@ -10608,7 +10608,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922761",
     "source": "Hacker News",
     "date": "2026-12-16T17:29:10.000Z",
-    "points": 136
+    "points": 138
    },
    {
     "id": "hn-50924467",
@@ -10618,7 +10618,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50924467",
     "source": "Hacker News",
     "date": "2026-12-16T19:15:05.000Z",
-    "points": 175
+    "points": 176
    },
    {
     "id": "lab-https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -10636,7 +10636,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50925298",
     "source": "Hacker News",
     "date": "2026-12-16T20:07:25.000Z",
-    "points": 359
+    "points": 360
    },
    {
     "id": "lab-https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
@@ -10654,7 +10654,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50927560",
     "source": "Hacker News",
     "date": "2026-12-16T23:02:25.000Z",
-    "points": 488
+    "points": 495
    },
    {
     "id": "hn-50927814",
@@ -10664,7 +10664,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50927814",
     "source": "Hacker News",
     "date": "2026-12-16T23:28:40.000Z",
-    "points": 1831
+    "points": 1860
    },
    {
     "id": "lab-https://openai.com/business/customer-stories/perfectted",
@@ -10698,7 +10698,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50930674",
     "source": "Hacker News",
     "date": "2026-12-17T04:20:49.000Z",
-    "points": 320
+    "points": 325
    },
    {
     "id": "lab-https://mistral.ai/news/mistral-5/",
@@ -10716,7 +10716,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50935626",
     "source": "Hacker News",
     "date": "2026-12-17T13:40:46.000Z",
-    "points": 133
+    "points": 156
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
@@ -10734,7 +10734,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50937281",
     "source": "Hacker News",
     "date": "2026-12-17T15:30:01.000Z",
-    "points": 132
+    "points": 135
    },
    {
     "id": "hn-50937919",
@@ -10744,7 +10744,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50937919",
     "source": "Hacker News",
     "date": "2026-12-17T16:05:10.000Z",
-    "points": 307
+    "points": 309
    },
    {
     "id": "hn-50938539",
@@ -10754,7 +10754,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50938539",
     "source": "Hacker News",
     "date": "2026-12-17T16:45:43.000Z",
-    "points": 435
+    "points": 448
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
@@ -10788,7 +10788,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50938868",
     "source": "Hacker News",
     "date": "2026-12-17T17:05:34.000Z",
-    "points": 570
+    "points": 642
    },
    {
     "id": "lab-https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
@@ -10806,7 +10806,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50940325",
     "source": "Hacker News",
     "date": "2026-12-17T18:33:57.000Z",
-    "points": 1297
+    "points": 1535
    },
    {
     "id": "lab-https://huggingface.co/blog/allenai/molmo3-vllm",
@@ -10824,7 +10824,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50943084",
     "source": "Hacker News",
     "date": "2026-12-17T21:33:07.000Z",
-    "points": 133
+    "points": 139
    },
    {
     "id": "lab-https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -10835,12 +10835,40 @@
     "date": "2026-12-17T22:51:03.000Z"
    },
    {
+    "id": "lab-https://huggingface.co/blog/qwen4-harness-adapters",
+    "kind": "lab",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "source": "Hugging Face",
+    "date": "2026-12-18T00:00:00.000Z"
+   },
+   {
     "id": "lab-https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
     "kind": "lab",
     "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
     "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
     "source": "Hugging Face",
     "date": "2026-12-18T05:00:13.000Z"
+   },
+   {
+    "id": "hn-50947359",
+    "kind": "hn",
+    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+    "url": "https://github.com/web-casa/divemakeup",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50947359",
+    "source": "Hacker News",
+    "date": "2026-12-18T05:30:04.000Z",
+    "points": 207
+   },
+   {
+    "id": "hn-50948647",
+    "kind": "hn",
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "url": "https://hamel.dev/blog/posts/benchmarks/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50948647",
+    "source": "Hacker News",
+    "date": "2026-12-18T08:44:07.000Z",
+    "points": 278
    }
   ],
   "finals": [
@@ -29440,6 +29468,18 @@
     "firstScore": 1
    },
    "lab-https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": {
+    "firstSeen": "2026-12-18",
+    "firstScore": 1
+   },
+   "hn-50948647": {
+    "firstSeen": "2026-12-18",
+    "firstScore": 1
+   },
+   "hn-50947359": {
+    "firstSeen": "2026-12-18",
+    "firstScore": 1
+   },
+   "lab-https://huggingface.co/blog/qwen4-harness-adapters": {
     "firstSeen": "2026-12-18",
     "firstScore": 1
    }

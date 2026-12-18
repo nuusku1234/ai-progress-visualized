@@ -4,7 +4,7 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-18T08:24:46.512Z",
+ "fetchedAt": "2026-12-18T15:49:01.078Z",
  "dataAsOf": "2026-12-18T05:00:13.000Z",
  "status": "ok",
  "note": "",
@@ -55,6 +55,14 @@
     "source": "Hugging Face",
     "site": "https://huggingface.co/blog",
     "publishedAt": "2026-12-18T05:00:13.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/qwen4-harness-adapters",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-18T00:00:00.000Z"
    },
    {
     "id": "lab-https://huggingface.co/blog/allenai/molmo3-vllm",
@@ -599,14 +607,6 @@
     "source": "Google DeepMind",
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-12-08T14:20:38.000Z"
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/ssh-post-quantum",
-    "title": "Post-quantum SSH on the Hub",
-    "url": "https://huggingface.co/blog/ssh-post-quantum",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-08T00:00:00.000Z"
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
