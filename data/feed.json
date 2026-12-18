@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-17T21:20:39.727Z",
- "dataAsOf": "2026-12-17T19:24:18.000Z",
+ "fetchedAt": "2026-12-18T01:30:40.128Z",
+ "dataAsOf": "2026-12-17T22:51:03.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -18,7 +18,7 @@
     "site": "https://mistral.ai/news",
     "publishedAt": "2026-12-17T12:00:06.000Z",
     "kind": "lab",
-    "points": 499,
+    "points": 942,
     "discussionUrl": "https://news.ycombinator.com/item?id=50940325",
     "impact": {
      "score": 2,
@@ -34,8 +34,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50927814",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1780,
-    "comments": 790,
+    "points": 1802,
+    "comments": 799,
     "publishedAt": "2026-12-16T23:28:40.000Z",
     "kind": "hn",
     "impact": {
@@ -70,12 +70,45 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921547",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 735,
-    "comments": 334,
+    "points": 737,
+    "comments": 337,
     "publishedAt": "2026-12-16T16:03:28.000Z",
     "kind": "hn",
     "impact": {
      "score": 2,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-17T22:51:03.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-50943084",
+    "title": "AI companies said the quiet part out loud",
+    "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50943084",
+    "source": "Hacker News",
+    "site": "coryalthoff.com",
+    "points": 124,
+    "comments": 159,
+    "publishedAt": "2026-12-17T21:33:07.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
@@ -118,8 +151,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50938868",
     "source": "Hacker News",
     "site": "anthropic.com",
-    "points": 351,
-    "comments": 197,
+    "points": 482,
+    "comments": 282,
     "publishedAt": "2026-12-17T17:05:34.000Z",
     "kind": "hn",
     "impact": {
@@ -181,8 +214,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50938539",
     "source": "Hacker News",
     "site": "canarics.com",
-    "points": 362,
-    "comments": 173,
+    "points": 394,
+    "comments": 184,
     "publishedAt": "2026-12-17T16:45:43.000Z",
     "kind": "hn",
     "impact": {
@@ -199,8 +232,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50937281",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 124,
-    "comments": 25,
+    "points": 129,
+    "comments": 26,
     "publishedAt": "2026-12-17T15:30:01.000Z",
     "kind": "hn",
     "impact": {
@@ -226,14 +259,32 @@
     }
    },
    {
+    "id": "hn-50935626",
+    "title": "If AI takes all the jobs, what will people do all day?",
+    "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50935626",
+    "source": "Hacker News",
+    "site": "economist.com",
+    "points": 109,
+    "comments": 292,
+    "publishedAt": "2026-12-17T13:40:46.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: business (\"jobs\")",
+     "category": "business"
+    }
+   },
+   {
     "id": "hn-50930674",
     "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
     "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
     "discussionUrl": "https://news.ycombinator.com/item?id=50930674",
     "source": "Hacker News",
     "site": "proofsandprompts.com",
-    "points": 299,
-    "comments": 320,
+    "points": 313,
+    "comments": 335,
     "publishedAt": "2026-12-17T04:20:49.000Z",
     "kind": "hn",
     "impact": {
@@ -259,21 +310,6 @@
     }
    },
    {
-    "id": "lab-https://huggingface.co/blog/smolswarm",
-    "title": "SmolSwarm: learning to collaborate through self-distillation",
-    "url": "https://huggingface.co/blog/smolswarm",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-17T00:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
     "id": "lab-https://huggingface.co/blog/mapping-evaluation-ecosystem",
     "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
     "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
@@ -295,8 +331,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50927560",
     "source": "Hacker News",
     "site": "wisdomtable.ai",
-    "points": 470,
-    "comments": 137,
+    "points": 476,
+    "comments": 141,
     "publishedAt": "2026-12-16T23:02:25.000Z",
     "kind": "hn",
     "impact": {
@@ -328,8 +364,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50925298",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 356,
-    "comments": 140,
+    "points": 358,
+    "comments": 141,
     "publishedAt": "2026-12-16T20:07:25.000Z",
     "kind": "hn",
     "impact": {
@@ -379,8 +415,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922488",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 164,
-    "comments": 268,
+    "points": 166,
+    "comments": 272,
     "publishedAt": "2026-12-16T17:10:35.000Z",
     "kind": "hn",
     "impact": {
@@ -398,7 +434,7 @@
     "source": "Hacker News",
     "site": "requesty.ai",
     "points": 233,
-    "comments": 96,
+    "comments": 99,
     "publishedAt": "2026-12-16T16:53:55.000Z",
     "kind": "hn",
     "impact": {
@@ -415,8 +451,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921838",
     "source": "Hacker News",
     "site": "techspot.com",
-    "points": 218,
-    "comments": 225,
+    "points": 219,
+    "comments": 226,
     "publishedAt": "2026-12-16T16:24:50.000Z",
     "kind": "hn",
     "impact": {
@@ -433,8 +469,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921804",
     "source": "Hacker News",
     "site": "fast.ai",
-    "points": 605,
-    "comments": 258,
+    "points": 612,
+    "comments": 260,
     "publishedAt": "2026-12-16T16:23:17.000Z",
     "kind": "hn",
     "impact": {
@@ -451,8 +487,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921788",
     "source": "Hacker News",
     "site": "allstate.com",
-    "points": 548,
-    "comments": 396,
+    "points": 549,
+    "comments": 403,
     "publishedAt": "2026-12-16T16:22:03.000Z",
     "kind": "hn",
     "impact": {
@@ -470,42 +506,6 @@
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-12-16T16:00:35.000Z",
     "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50921426",
-    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50921426",
-    "source": "Hacker News",
-    "site": "reuters.com",
-    "points": 617,
-    "comments": 254,
-    "publishedAt": "2026-12-16T15:54:59.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: finance (\"$\")",
-     "category": "finance"
-    }
-   },
-   {
-    "id": "hn-50920909",
-    "title": "Opensky – Open-source alternative to OpenAI Skydive",
-    "url": "https://github.com/saadkamal/opensky",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50920909",
-    "source": "Hacker News",
-    "site": "github.com",
-    "points": 588,
-    "comments": 154,
-    "publishedAt": "2026-12-16T15:19:06.000Z",
-    "kind": "hn",
     "impact": {
      "score": 1,
      "real": false,

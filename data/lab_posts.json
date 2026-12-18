@@ -4,8 +4,8 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-17T21:20:30.883Z",
- "dataAsOf": "2026-12-17T19:24:18.000Z",
+ "fetchedAt": "2026-12-18T01:30:31.138Z",
+ "dataAsOf": "2026-12-17T22:51:03.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -44,10 +44,18 @@
     "name": "Hugging Face",
     "feed": "https://huggingface.co/blog/feed.xml",
     "ok": true,
-    "newest": "2026-12-17T19:24:18.000Z"
+    "newest": "2026-12-17T22:51:03.000Z"
    }
   ],
   "items": [
+   {
+    "id": "lab-https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-17T22:51:03.000Z"
+   },
    {
     "id": "lab-https://huggingface.co/blog/allenai/molmo3-vllm",
     "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -209,14 +217,6 @@
     "publishedAt": "2026-12-15T18:01:30.000Z"
    },
    {
-    "id": "lab-https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-15T18:00:53.000Z"
-   },
-   {
     "id": "lab-https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
     "title": "A more helpful creative agent in Google Flow",
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
@@ -225,17 +225,17 @@
     "publishedAt": "2026-12-15T18:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/index/the-judgement-bubble",
-    "title": "The judgement bubble",
-    "url": "https://openai.com/index/the-judgement-bubble",
+    "id": "lab-https://openai.com/index/dynamic-weird-machine-programming",
+    "title": "Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-15T18:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/index/dynamic-weird-machine-programming",
-    "title": "Dynamic Weird Machine Programming",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "id": "lab-https://openai.com/index/the-judgement-bubble",
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-15T18:00:00.000Z"
@@ -361,9 +361,9 @@
     "publishedAt": "2026-12-14T12:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/business/customer-stories/mixi-codex",
-    "title": "How teams across MIXI build software with Codex",
-    "url": "https://openai.com/business/customer-stories/mixi-codex",
+    "id": "lab-https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-14T00:00:00.000Z"
@@ -377,9 +377,9 @@
     "publishedAt": "2026-12-14T00:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "id": "lab-https://openai.com/business/customer-stories/mixi-codex",
+    "title": "How teams across MIXI build software with Codex",
+    "url": "https://openai.com/business/customer-stories/mixi-codex",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-14T00:00:00.000Z"

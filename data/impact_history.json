@@ -4,52 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-17T21:20:39.727Z",
- "dataAsOf": "2026-12-17",
+ "fetchedAt": "2026-12-18T01:30:40.128Z",
+ "dataAsOf": "2026-12-18",
  "status": "ok",
  "note": "",
  "data": {
   "news": [
-   {
-    "id": "hn-49764791",
-    "kind": "hn",
-    "title": "AI-generated posters don’t have to be horrible",
-    "url": "https://john.hartnup.uk/2026/06/07/ai-event-posters.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49764791",
-    "source": "Hacker News",
-    "date": "2026-09-19T09:20:58.000Z",
-    "points": 1902
-   },
-   {
-    "id": "hn-49767937",
-    "kind": "hn",
-    "title": "I think you should almost never use AI to write",
-    "url": "https://erichgrunewald.substack.com/p/why-you-should-almost-never-use-ai",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49767937",
-    "source": "Hacker News",
-    "date": "2026-09-19T16:35:24.000Z",
-    "points": 363
-   },
-   {
-    "id": "hn-49768921",
-    "kind": "hn",
-    "title": "Microsoft director: AI scraping 'the largest theft of labor in human history'",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-director-called-ai-scraping-the-largest-theft-of-labor-in-human-history-while-openai-head-brands-chatgpt-an-existential-threat-to-publishers-revelations-come-from-legal-briefs-filed-in-nyt-lawsuit",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49768921",
-    "source": "Hacker News",
-    "date": "2026-09-19T18:21:30.000Z",
-    "points": 190
-   },
-   {
-    "id": "hn-49770847",
-    "kind": "hn",
-    "title": "Can you tell which images are AI-generated?",
-    "url": "https://slop-sense.labtoagi.com/games/is-this-image-ai/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49770847",
-    "source": "Hacker News",
-    "date": "2026-09-19T23:02:34.000Z",
-    "points": 112
-   },
    {
     "id": "hn-49774329",
     "kind": "hn",
@@ -10514,7 +10474,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50914441",
     "source": "Hacker News",
     "date": "2026-12-16T03:26:39.000Z",
-    "points": 517
+    "points": 518
    },
    {
     "id": "hn-50916885",
@@ -10552,7 +10512,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50920909",
     "source": "Hacker News",
     "date": "2026-12-16T15:19:06.000Z",
-    "points": 588
+    "points": 591
    },
    {
     "id": "hn-50921426",
@@ -10588,7 +10548,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921547",
     "source": "Hacker News",
     "date": "2026-12-16T16:03:28.000Z",
-    "points": 735
+    "points": 737
    },
    {
     "id": "hn-50921788",
@@ -10598,7 +10558,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921788",
     "source": "Hacker News",
     "date": "2026-12-16T16:22:03.000Z",
-    "points": 548
+    "points": 549
    },
    {
     "id": "hn-50921804",
@@ -10608,7 +10568,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921804",
     "source": "Hacker News",
     "date": "2026-12-16T16:23:17.000Z",
-    "points": 605
+    "points": 612
    },
    {
     "id": "hn-50921838",
@@ -10618,7 +10578,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921838",
     "source": "Hacker News",
     "date": "2026-12-16T16:24:50.000Z",
-    "points": 218
+    "points": 219
    },
    {
     "id": "hn-50922254",
@@ -10638,7 +10598,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922488",
     "source": "Hacker News",
     "date": "2026-12-16T17:10:35.000Z",
-    "points": 164
+    "points": 166
    },
    {
     "id": "hn-50922761",
@@ -10676,7 +10636,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50925298",
     "source": "Hacker News",
     "date": "2026-12-16T20:07:25.000Z",
-    "points": 356
+    "points": 358
    },
    {
     "id": "lab-https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
@@ -10694,7 +10654,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50927560",
     "source": "Hacker News",
     "date": "2026-12-16T23:02:25.000Z",
-    "points": 470
+    "points": 476
    },
    {
     "id": "hn-50927814",
@@ -10704,7 +10664,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50927814",
     "source": "Hacker News",
     "date": "2026-12-16T23:28:40.000Z",
-    "points": 1780
+    "points": 1802
    },
    {
     "id": "lab-https://openai.com/business/customer-stories/perfectted",
@@ -10738,7 +10698,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50930674",
     "source": "Hacker News",
     "date": "2026-12-17T04:20:49.000Z",
-    "points": 299
+    "points": 313
    },
    {
     "id": "lab-https://mistral.ai/news/mistral-5/",
@@ -10747,6 +10707,16 @@
     "url": "https://mistral.ai/news/mistral-5/",
     "source": "Mistral AI",
     "date": "2026-12-17T12:00:06.000Z"
+   },
+   {
+    "id": "hn-50935626",
+    "kind": "hn",
+    "title": "If AI takes all the jobs, what will people do all day?",
+    "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50935626",
+    "source": "Hacker News",
+    "date": "2026-12-17T13:40:46.000Z",
+    "points": 109
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
@@ -10764,7 +10734,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50937281",
     "source": "Hacker News",
     "date": "2026-12-17T15:30:01.000Z",
-    "points": 124
+    "points": 129
    },
    {
     "id": "hn-50937919",
@@ -10774,7 +10744,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50937919",
     "source": "Hacker News",
     "date": "2026-12-17T16:05:10.000Z",
-    "points": 304
+    "points": 307
    },
    {
     "id": "hn-50938539",
@@ -10784,7 +10754,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50938539",
     "source": "Hacker News",
     "date": "2026-12-17T16:45:43.000Z",
-    "points": 362
+    "points": 394
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
@@ -10818,7 +10788,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50938868",
     "source": "Hacker News",
     "date": "2026-12-17T17:05:34.000Z",
-    "points": 351
+    "points": 482
    },
    {
     "id": "lab-https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
@@ -10836,7 +10806,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50940325",
     "source": "Hacker News",
     "date": "2026-12-17T18:33:57.000Z",
-    "points": 499
+    "points": 942
    },
    {
     "id": "lab-https://huggingface.co/blog/allenai/molmo3-vllm",
@@ -10845,19 +10815,39 @@
     "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
     "source": "Hugging Face",
     "date": "2026-12-17T19:24:18.000Z"
+   },
+   {
+    "id": "hn-50943084",
+    "kind": "hn",
+    "title": "AI companies said the quiet part out loud",
+    "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50943084",
+    "source": "Hacker News",
+    "date": "2026-12-17T21:33:07.000Z",
+    "points": 124
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "kind": "lab",
+    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "source": "Hugging Face",
+    "date": "2026-12-17T22:51:03.000Z"
    }
   ],
   "finals": [
    {
     "id": "model:gpt 5.1",
     "kind": "model",
-    "date": "2025-11-12",
+    "date": "2025-11-13",
     "title": "GPT-5.1 (OpenAI)",
     "url": "https://epoch.ai/data/ai-models",
     "model": "GPT-5.1",
     "org": "OpenAI",
     "discussionUrl": null,
     "newsIds": [],
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
     "score": 2,
     "raw": 1.75,
     "parts": [
@@ -10867,12 +10857,10 @@
      }
     ],
     "final": true,
-    "finalizedAt": "2026-12-05",
+    "finalizedAt": "2026-12-18",
     "firstScore": 2,
     "day30Score": 2,
-    "scoredLate": true,
-    "category": "model",
-    "rule": "A new AI model in Epoch AI's or METR's records"
+    "scoredLate": true
    },
    {
     "id": "model:0.6",
@@ -21194,6 +21182,34 @@
     "firstScore": 2,
     "day30Score": 2,
     "scoredLate": false
+   },
+   {
+    "id": "hn-49764791",
+    "kind": "news",
+    "date": "2026-09-19",
+    "title": "AI-generated posters don’t have to be horrible",
+    "url": "https://john.hartnup.uk/2026/06/07/ai-event-posters.html",
+    "model": null,
+    "org": "",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49764791",
+    "newsIds": [
+     "hn-49764791"
+    ],
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result",
+    "score": 2,
+    "raw": 1.75,
+    "parts": [
+     {
+      "label": "1902 points on Hacker News",
+      "points": 0.75
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-18",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": false
    }
   ],
   "finalScore1": {
@@ -24152,6 +24168,11 @@
     "slLw8wC-Mp",
     "y0UQ79kbN8",
     "yYNz_1PP1Q"
+   ],
+   "2026-09-19": [
+    "B8y6gxzlCs",
+    "J31wjMyQSD",
+    "jGZzIawpYv"
    ]
   },
   "provisional": {
@@ -24253,26 +24274,6 @@
     "firstSeen": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3
-   },
-   "hn-49764791": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
-   },
-   "hn-49767937": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49768921": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49770847": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
    },
    "hn-49774329": {
     "firstSeen": "2026-12-05",
@@ -27721,107 +27722,133 @@
    },
    "lab-https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/advancing-chip-design-with-our-models": {
     "firstSeen": "2026-12-05",
-    "firstScore": 2
+    "firstScore": 2,
+    "day30Score": 2
    },
    "lab-https://huggingface.co/blog/moe-expert-streaming": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://huggingface.co/blog/rumble-2-flash": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50540178": {
     "firstSeen": "2026-12-05",
-    "firstScore": 2
+    "firstScore": 2,
+    "day30Score": 2
    },
    "hn-50540472": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50541619": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/managing-frontier-ai-risk": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50542705": {
     "firstSeen": "2026-12-05",
-    "firstScore": 2
+    "firstScore": 2,
+    "day30Score": 2
    },
    "lab-https://openai.com/index/research-acceleration-jagged-frontier": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/business/customer-stories/sumitomo-life": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/inside-the-codex-sandbox": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50543989": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/the-silent-consensus": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50546587": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50547777": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50548485": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://deepmind.google/blog/genie-4-is-now-available/": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50552424": {
     "firstSeen": "2026-12-05",
-    "firstScore": 2
+    "firstScore": 2,
+    "day30Score": 2
    },
    "lab-https://deepmind.google/blog/introducing-gemini-4-neon/": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50553225": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50553843": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/business/learn/codex-security-plugin-demo": {
     "firstSeen": "2026-12-05",
@@ -29287,10 +29314,6 @@
     "firstSeen": "2026-12-16",
     "firstScore": 1
    },
-   "lab-https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": {
-    "firstSeen": "2026-12-17",
-    "firstScore": 1
-   },
    "hn-50922488": {
     "firstSeen": "2026-12-16",
     "firstScore": 1
@@ -29339,27 +29362,11 @@
     "firstSeen": "2026-12-17",
     "firstScore": 1
    },
-   "lab-https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/": {
-    "firstSeen": "2026-12-17",
-    "firstScore": 1
-   },
-   "hn-50937919": {
-    "firstSeen": "2026-12-17",
-    "firstScore": 1
-   },
-   "lab-https://blog.google/products-and-platforms/products/search/google-finance-ios-app/": {
-    "firstSeen": "2026-12-17",
-    "firstScore": 1
-   },
    "lab-https://mistral.ai/news/mistral-5/": {
     "firstSeen": "2026-12-17",
     "firstScore": 2
    },
-   "hn-50938539": {
-    "firstSeen": "2026-12-17",
-    "firstScore": 1
-   },
-   "hn-50938868": {
+   "lab-https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/": {
     "firstSeen": "2026-12-17",
     "firstScore": 1
    },
@@ -29367,7 +29374,27 @@
     "firstSeen": "2026-12-17",
     "firstScore": 1
    },
-   "lab-https://huggingface.co/blog/allenai/molmo3-vllm": {
+   "hn-50937919": {
+    "firstSeen": "2026-12-17",
+    "firstScore": 1
+   },
+   "hn-50938539": {
+    "firstSeen": "2026-12-17",
+    "firstScore": 1
+   },
+   "lab-https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": {
+    "firstSeen": "2026-12-17",
+    "firstScore": 1
+   },
+   "lab-https://blog.google/products-and-platforms/products/search/google-finance-ios-app/": {
+    "firstSeen": "2026-12-17",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/index/global-post-election-report": {
+    "firstSeen": "2026-12-17",
+    "firstScore": 1
+   },
+   "hn-50938868": {
     "firstSeen": "2026-12-17",
     "firstScore": 1
    },
@@ -29375,8 +29402,20 @@
     "firstSeen": "2026-12-17",
     "firstScore": 1
    },
-   "lab-https://openai.com/index/global-post-election-report": {
+   "lab-https://huggingface.co/blog/allenai/molmo3-vllm": {
     "firstSeen": "2026-12-17",
+    "firstScore": 1
+   },
+   "hn-50943084": {
+    "firstSeen": "2026-12-18",
+    "firstScore": 1
+   },
+   "hn-50935626": {
+    "firstSeen": "2026-12-18",
+    "firstScore": 1
+   },
+   "lab-https://huggingface.co/blog/nvidia/nemotron-decide-handoff": {
+    "firstSeen": "2026-12-18",
     "firstScore": 1
    }
   },

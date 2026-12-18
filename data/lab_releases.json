@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0 (Epoch AI)",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-17T21:20:39.727Z",
+ "fetchedAt": "2026-12-18T01:30:40.128Z",
  "dataAsOf": "2026-12-11",
  "status": "ok",
  "note": "",
@@ -18,7 +18,7 @@
      "date": "2026-12-11",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 6
+     "daysAgo": 7
     },
     "latestPost": {
      "title": "Global post-election report",
@@ -34,7 +34,7 @@
      "date": "2026-11-09",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 38
+     "daysAgo": 39
     },
     "latestPost": null
    },
@@ -46,7 +46,7 @@
      "date": "2026-11-18",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 29
+     "daysAgo": 30
     },
     "latestPost": {
      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -62,7 +62,7 @@
      "date": "2026-12-08",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 9
+     "daysAgo": 10
     },
     "latestPost": null
    },
@@ -74,7 +74,7 @@
      "date": "2026-10-14",
      "datedBy": "Epoch AI notable models",
      "datedByUrl": "https://epoch.ai/data/ai-models",
-     "daysAgo": 64
+     "daysAgo": 65
     },
     "latestPost": null
    },
@@ -86,7 +86,7 @@
      "date": "2026-10-17",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 61
+     "daysAgo": 62
     },
     "latestPost": null
    },
@@ -98,7 +98,7 @@
      "date": "2026-12-04",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 13
+     "daysAgo": 14
     },
     "latestPost": null
    },
@@ -110,7 +110,7 @@
      "date": "2026-10-29",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 49
+     "daysAgo": 50
     },
     "latestPost": {
      "title": "Mistral 5. Nano and Flash",
