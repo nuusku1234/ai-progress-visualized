@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-18T01:30:40.128Z",
+ "fetchedAt": "2026-12-18T08:24:54.987Z",
  "dataAsOf": "2026-12-16",
  "status": "ok",
  "note": "",
@@ -3762,7 +3762,7 @@
       "points": 1.25
      },
      {
-      "label": "173 points on Hacker News",
+      "label": "175 points on Hacker News",
       "points": 0.14
      }
     ],
@@ -3780,7 +3780,7 @@
   "excluded": {
    "other": 871,
    "finance": 63,
-   "opinion": 130,
+   "opinion": 131,
    "product": 94,
    "policy": 47,
    "drama": 8,

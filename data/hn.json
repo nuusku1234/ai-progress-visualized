@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-18T01:30:29.117Z",
+ "fetchedAt": "2026-12-18T08:24:45.840Z",
  "dataAsOf": "2026-12-17T21:33:07.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 90,
+  "checked": 92,
   "items": [
    {
     "id": "hn-50927814",
@@ -18,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50927814",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1802,
-    "comments": 799,
+    "points": 1831,
+    "comments": 805,
     "publishedAt": "2026-12-16T23:28:40.000Z"
    },
    {
@@ -29,8 +29,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50940325",
     "source": "Hacker News",
     "site": "mistral.ai",
-    "points": 942,
-    "comments": 255,
+    "points": 1297,
+    "comments": 330,
     "publishedAt": "2026-12-17T18:33:57.000Z"
    },
    {
@@ -40,8 +40,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921547",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 737,
-    "comments": 337,
+    "points": 740,
+    "comments": 340,
     "publishedAt": "2026-12-16T16:03:28.000Z"
    },
    {
@@ -51,8 +51,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921426",
     "source": "Hacker News",
     "site": "reuters.com",
-    "points": 617,
-    "comments": 260,
+    "points": 621,
+    "comments": 262,
     "publishedAt": "2026-12-16T15:54:59.000Z"
    },
    {
@@ -62,8 +62,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921804",
     "source": "Hacker News",
     "site": "fast.ai",
-    "points": 612,
-    "comments": 260,
+    "points": 620,
+    "comments": 262,
     "publishedAt": "2026-12-16T16:23:17.000Z"
    },
    {
@@ -73,8 +73,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50920909",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 591,
-    "comments": 154,
+    "points": 599,
+    "comments": 155,
     "publishedAt": "2026-12-16T15:19:06.000Z"
    },
    {
@@ -85,30 +85,8 @@
     "source": "Hacker News",
     "site": "radaibench.org",
     "points": 576,
-    "comments": 347,
+    "comments": 348,
     "publishedAt": "2026-12-16T11:02:32.000Z"
-   },
-   {
-    "id": "hn-50921788",
-    "title": "Allstate has been attacked almost continuously by AI tools",
-    "url": "https://www.allstate.com/serviceupdate",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50921788",
-    "source": "Hacker News",
-    "site": "allstate.com",
-    "points": 549,
-    "comments": 403,
-    "publishedAt": "2026-12-16T16:22:03.000Z"
-   },
-   {
-    "id": "hn-50914441",
-    "title": "AI attack tools are making margin calls on tech debt",
-    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50914441",
-    "source": "Hacker News",
-    "site": "krebsonsecurity.com",
-    "points": 518,
-    "comments": 296,
-    "publishedAt": "2026-12-16T03:26:39.000Z"
    },
    {
     "id": "hn-50938868",
@@ -117,9 +95,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50938868",
     "source": "Hacker News",
     "site": "anthropic.com",
-    "points": 482,
-    "comments": 282,
+    "points": 570,
+    "comments": 340,
     "publishedAt": "2026-12-17T17:05:34.000Z"
+   },
+   {
+    "id": "hn-50921788",
+    "title": "Allstate has been attacked almost continuously by AI tools",
+    "url": "https://www.allstate.com/serviceupdate",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50921788",
+    "source": "Hacker News",
+    "site": "allstate.com",
+    "points": 550,
+    "comments": 406,
+    "publishedAt": "2026-12-16T16:22:03.000Z"
    },
    {
     "id": "hn-50927560",
@@ -128,8 +117,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50927560",
     "source": "Hacker News",
     "site": "wisdomtable.ai",
-    "points": 476,
-    "comments": 141,
+    "points": 488,
+    "comments": 146,
     "publishedAt": "2026-12-16T23:02:25.000Z"
    },
    {
@@ -139,8 +128,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50938539",
     "source": "Hacker News",
     "site": "canarics.com",
-    "points": 394,
-    "comments": 184,
+    "points": 435,
+    "comments": 190,
     "publishedAt": "2026-12-17T16:45:43.000Z"
    },
    {
@@ -150,8 +139,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50925298",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 358,
-    "comments": 141,
+    "points": 359,
+    "comments": 142,
     "publishedAt": "2026-12-16T20:07:25.000Z"
    },
    {
@@ -161,8 +150,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50930674",
     "source": "Hacker News",
     "site": "proofsandprompts.com",
-    "points": 313,
-    "comments": 335,
+    "points": 320,
+    "comments": 345,
     "publishedAt": "2026-12-17T04:20:49.000Z"
    },
    {
@@ -183,7 +172,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922254",
     "source": "Hacker News",
     "site": "requesty.ai",
-    "points": 233,
+    "points": 234,
     "comments": 99,
     "publishedAt": "2026-12-16T16:53:55.000Z"
    },
@@ -195,19 +184,8 @@
     "source": "Hacker News",
     "site": "techspot.com",
     "points": 219,
-    "comments": 226,
+    "comments": 227,
     "publishedAt": "2026-12-16T16:24:50.000Z"
-   },
-   {
-    "id": "hn-50913660",
-    "title": "Way faster lossless compression with LLMs",
-    "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50913660",
-    "source": "Hacker News",
-    "site": "blog.voyageai.com",
-    "points": 200,
-    "comments": 104,
-    "publishedAt": "2026-12-16T01:42:12.000Z"
    },
    {
     "id": "hn-50924467",
@@ -216,8 +194,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50924467",
     "source": "Hacker News",
     "site": "math.mit.edu",
-    "points": 173,
-    "comments": 127,
+    "points": 175,
+    "comments": 128,
     "publishedAt": "2026-12-16T19:15:05.000Z"
    },
    {
@@ -227,8 +205,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922488",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 166,
-    "comments": 272,
+    "points": 168,
+    "comments": 278,
     "publishedAt": "2026-12-16T17:10:35.000Z"
    },
    {
@@ -243,15 +221,15 @@
     "publishedAt": "2026-12-16T17:29:10.000Z"
    },
    {
-    "id": "hn-50937281",
-    "title": "New Mistral Model",
-    "url": "https://twitter.com/MistralAI/status/2133584867233268201",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50937281",
+    "id": "hn-50935626",
+    "title": "If AI takes all the jobs, what will people do all day?",
+    "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50935626",
     "source": "Hacker News",
-    "site": "twitter.com",
-    "points": 129,
-    "comments": 26,
-    "publishedAt": "2026-12-17T15:30:01.000Z"
+    "site": "economist.com",
+    "points": 133,
+    "comments": 353,
+    "publishedAt": "2026-12-17T13:40:46.000Z"
    },
    {
     "id": "hn-50943084",
@@ -260,9 +238,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50943084",
     "source": "Hacker News",
     "site": "coryalthoff.com",
-    "points": 124,
-    "comments": 159,
+    "points": 133,
+    "comments": 181,
     "publishedAt": "2026-12-17T21:33:07.000Z"
+   },
+   {
+    "id": "hn-50937281",
+    "title": "New Mistral Model",
+    "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50937281",
+    "source": "Hacker News",
+    "site": "twitter.com",
+    "points": 132,
+    "comments": 26,
+    "publishedAt": "2026-12-17T15:30:01.000Z"
    },
    {
     "id": "hn-50916885",
@@ -272,19 +261,8 @@
     "source": "Hacker News",
     "site": "twitter.com",
     "points": 115,
-    "comments": 65,
+    "comments": 66,
     "publishedAt": "2026-12-16T09:15:56.000Z"
-   },
-   {
-    "id": "hn-50935626",
-    "title": "If AI takes all the jobs, what will people do all day?",
-    "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50935626",
-    "source": "Hacker News",
-    "site": "economist.com",
-    "points": 109,
-    "comments": 292,
-    "publishedAt": "2026-12-17T13:40:46.000Z"
    }
   ]
  }

@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-18T01:30:40.128Z",
+ "fetchedAt": "2026-12-18T08:24:54.987Z",
  "dataAsOf": "2026-12-18",
  "status": "ok",
  "note": "",
@@ -10512,7 +10512,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50920909",
     "source": "Hacker News",
     "date": "2026-12-16T15:19:06.000Z",
-    "points": 591
+    "points": 599
    },
    {
     "id": "hn-50921426",
@@ -10522,7 +10522,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921426",
     "source": "Hacker News",
     "date": "2026-12-16T15:54:59.000Z",
-    "points": 617
+    "points": 621
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -10548,7 +10548,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921547",
     "source": "Hacker News",
     "date": "2026-12-16T16:03:28.000Z",
-    "points": 737
+    "points": 740
    },
    {
     "id": "hn-50921788",
@@ -10558,7 +10558,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921788",
     "source": "Hacker News",
     "date": "2026-12-16T16:22:03.000Z",
-    "points": 549
+    "points": 550
    },
    {
     "id": "hn-50921804",
@@ -10568,7 +10568,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50921804",
     "source": "Hacker News",
     "date": "2026-12-16T16:23:17.000Z",
-    "points": 612
+    "points": 620
    },
    {
     "id": "hn-50921838",
@@ -10588,7 +10588,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922254",
     "source": "Hacker News",
     "date": "2026-12-16T16:53:55.000Z",
-    "points": 233
+    "points": 234
    },
    {
     "id": "hn-50922488",
@@ -10598,7 +10598,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50922488",
     "source": "Hacker News",
     "date": "2026-12-16T17:10:35.000Z",
-    "points": 166
+    "points": 168
    },
    {
     "id": "hn-50922761",
@@ -10618,7 +10618,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50924467",
     "source": "Hacker News",
     "date": "2026-12-16T19:15:05.000Z",
-    "points": 173
+    "points": 175
    },
    {
     "id": "lab-https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -10636,7 +10636,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50925298",
     "source": "Hacker News",
     "date": "2026-12-16T20:07:25.000Z",
-    "points": 358
+    "points": 359
    },
    {
     "id": "lab-https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
@@ -10654,7 +10654,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50927560",
     "source": "Hacker News",
     "date": "2026-12-16T23:02:25.000Z",
-    "points": 476
+    "points": 488
    },
    {
     "id": "hn-50927814",
@@ -10664,7 +10664,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50927814",
     "source": "Hacker News",
     "date": "2026-12-16T23:28:40.000Z",
-    "points": 1802
+    "points": 1831
    },
    {
     "id": "lab-https://openai.com/business/customer-stories/perfectted",
@@ -10698,7 +10698,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50930674",
     "source": "Hacker News",
     "date": "2026-12-17T04:20:49.000Z",
-    "points": 313
+    "points": 320
    },
    {
     "id": "lab-https://mistral.ai/news/mistral-5/",
@@ -10716,7 +10716,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50935626",
     "source": "Hacker News",
     "date": "2026-12-17T13:40:46.000Z",
-    "points": 109
+    "points": 133
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
@@ -10734,7 +10734,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50937281",
     "source": "Hacker News",
     "date": "2026-12-17T15:30:01.000Z",
-    "points": 129
+    "points": 132
    },
    {
     "id": "hn-50937919",
@@ -10754,7 +10754,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50938539",
     "source": "Hacker News",
     "date": "2026-12-17T16:45:43.000Z",
-    "points": 394
+    "points": 435
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
@@ -10788,7 +10788,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50938868",
     "source": "Hacker News",
     "date": "2026-12-17T17:05:34.000Z",
-    "points": 482
+    "points": 570
    },
    {
     "id": "lab-https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
@@ -10806,7 +10806,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50940325",
     "source": "Hacker News",
     "date": "2026-12-17T18:33:57.000Z",
-    "points": 942
+    "points": 1297
    },
    {
     "id": "lab-https://huggingface.co/blog/allenai/molmo3-vllm",
@@ -10824,7 +10824,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50943084",
     "source": "Hacker News",
     "date": "2026-12-17T21:33:07.000Z",
-    "points": 124
+    "points": 133
    },
    {
     "id": "lab-https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -10833,6 +10833,14 @@
     "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
     "source": "Hugging Face",
     "date": "2026-12-17T22:51:03.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "kind": "lab",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "source": "Hugging Face",
+    "date": "2026-12-18T05:00:13.000Z"
    }
   ],
   "finals": [
@@ -29366,6 +29374,10 @@
     "firstSeen": "2026-12-17",
     "firstScore": 2
    },
+   "hn-50935626": {
+    "firstSeen": "2026-12-18",
+    "firstScore": 1
+   },
    "lab-https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/": {
     "firstSeen": "2026-12-17",
     "firstScore": 1
@@ -29410,11 +29422,11 @@
     "firstSeen": "2026-12-18",
     "firstScore": 1
    },
-   "hn-50935626": {
+   "lab-https://huggingface.co/blog/nvidia/nemotron-decide-handoff": {
     "firstSeen": "2026-12-18",
     "firstScore": 1
    },
-   "lab-https://huggingface.co/blog/nvidia/nemotron-decide-handoff": {
+   "lab-https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": {
     "firstSeen": "2026-12-18",
     "firstScore": 1
    }
