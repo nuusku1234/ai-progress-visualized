@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0 (Epoch AI)",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-18T11:26:09.541Z",
+ "fetchedAt": "2026-12-18T20:35:34.990Z",
  "dataAsOf": "2026-12-17",
  "status": "ok",
  "note": "",
@@ -21,9 +21,9 @@
      "daysAgo": 7
     },
     "latestPost": {
-     "title": "Global post-election report",
-     "url": "https://openai.com/index/global-post-election-report",
-     "publishedAt": "2026-12-17T17:00:00.000Z"
+     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+     "url": "https://openai.com/index/human-oversight-of-ai-research",
+     "publishedAt": "2026-12-18T11:30:00.000Z"
     }
    },
    {

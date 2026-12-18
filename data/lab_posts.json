@@ -4,8 +4,8 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-18T15:49:01.078Z",
- "dataAsOf": "2026-12-18T05:00:13.000Z",
+ "fetchedAt": "2026-12-18T20:35:24.082Z",
+ "dataAsOf": "2026-12-18T19:40:00.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -14,7 +14,7 @@
     "name": "OpenAI",
     "feed": "https://openai.com/news/rss.xml",
     "ok": true,
-    "newest": "2026-12-17T17:00:00.000Z"
+    "newest": "2026-12-18T11:30:00.000Z"
    },
    {
     "name": "Google DeepMind",
@@ -32,13 +32,13 @@
     "name": "Google AI blog",
     "feed": "https://blog.google/technology/ai/rss/",
     "ok": true,
-    "newest": "2026-12-17T17:00:00.000Z"
+    "newest": "2026-12-18T16:00:00.000Z"
    },
    {
     "name": "Google Research",
     "feed": "https://research.google/blog/rss/",
     "ok": true,
-    "newest": "2026-12-16T21:50:44.000Z"
+    "newest": "2026-12-18T19:40:00.000Z"
    },
    {
     "name": "Hugging Face",
@@ -48,6 +48,54 @@
    }
   ],
   "items": [
+   {
+    "id": "lab-https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+    "title": "Mathematical proof discovery with Gemini",
+    "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+    "source": "Google Research",
+    "site": "https://research.google/blog/",
+    "publishedAt": "2026-12-18T19:40:00.000Z"
+   },
+   {
+    "id": "lab-https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+    "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+    "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+    "source": "Google Research",
+    "site": "https://research.google/blog/",
+    "publishedAt": "2026-12-18T16:53:57.000Z"
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-18T16:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/index/human-oversight-of-ai-research",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-18T11:30:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/index/how-we-built-intelligent-ui",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-18T08:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/index/introducing-gpt-live-1-2",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-18T08:00:00.000Z"
+   },
    {
     "id": "lab-https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
     "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -62,6 +110,14 @@
     "url": "https://huggingface.co/blog/qwen4-harness-adapters",
     "source": "Hugging Face",
     "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-18T00:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/index/market-beyond-your-means",
+    "title": "Market beyond your means",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
     "publishedAt": "2026-12-18T00:00:00.000Z"
    },
    {
@@ -233,17 +289,17 @@
     "publishedAt": "2026-12-15T18:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/index/the-judgement-bubble",
-    "title": "The judgement bubble",
-    "url": "https://openai.com/index/the-judgement-bubble",
+    "id": "lab-https://openai.com/index/dynamic-weird-machine-programming",
+    "title": "Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-15T18:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/index/dynamic-weird-machine-programming",
-    "title": "Dynamic Weird Machine Programming",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "id": "lab-https://openai.com/index/the-judgement-bubble",
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-15T18:00:00.000Z"
@@ -433,14 +489,6 @@
     "publishedAt": "2026-12-11T00:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-11T00:00:00.000Z"
-   },
-   {
     "id": "lab-https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
     "title": "Accurate, robust transcription for real-world audio",
     "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
@@ -481,36 +529,12 @@
     "publishedAt": "2026-12-10T16:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/index/investing-in-san-francisco-housing",
-    "title": "Investing in San Francisco",
-    "url": "https://openai.com/index/investing-in-san-francisco-housing",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-10T15:00:00.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/index/honoring-human-rights-defenders",
-    "title": "Honoring human rights defenders",
-    "url": "https://openai.com/index/honoring-human-rights-defenders",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-10T14:00:00.000Z"
-   },
-   {
     "id": "lab-https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
     "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
     "source": "Google DeepMind",
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-12-10T13:59:25.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/policies/au-privacy-information",
-    "title": "Additional privacy information for Australian users",
-    "url": "https://openai.com/policies/au-privacy-information",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-10T12:00:00.000Z"
    },
    {
     "id": "lab-https://huggingface.co/blog/qvac/transcribepsy2",
@@ -609,6 +633,14 @@
     "publishedAt": "2026-12-08T14:20:38.000Z"
    },
    {
+    "id": "lab-https://deepmind.google/blog/introducing-gemini-helium/",
+    "title": "Introducing Gemini Helium",
+    "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+    "source": "Google DeepMind",
+    "site": "https://deepmind.google/blog/",
+    "publishedAt": "2026-12-08T14:20:38.000Z"
+   },
+   {
     "id": "lab-https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
     "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
@@ -647,14 +679,6 @@
     "source": "Google AI blog",
     "site": "https://blog.google/technology/ai/",
     "publishedAt": "2026-12-03T17:00:00.000Z"
-   },
-   {
-    "id": "lab-https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-    "title": "3 Gemini holiday trends — and prompts to try",
-    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-12-03T14:00:00.000Z"
    },
    {
     "id": "lab-https://mistral.ai/news/mistral-crash-dynamics/",
@@ -791,14 +815,6 @@
     "source": "Google DeepMind",
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-11-18T21:35:43.000Z"
-   },
-   {
-    "id": "lab-https://deepmind.google/blog/genie-4-is-now-available/",
-    "title": "Genie 4 is now available",
-    "url": "https://deepmind.google/blog/genie-4-is-now-available/",
-    "source": "Google DeepMind",
-    "site": "https://deepmind.google/blog/",
-    "publishedAt": "2026-11-18T18:13:42.000Z"
    }
   ]
  }

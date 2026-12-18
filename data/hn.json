@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-18T15:49:00.592Z",
- "dataAsOf": "2026-12-18T08:44:07.000Z",
+ "fetchedAt": "2026-12-18T20:35:23.229Z",
+ "dataAsOf": "2026-12-18T16:33:12.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 90,
+  "checked": 75,
   "items": [
    {
     "id": "hn-50927814",
@@ -18,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50927814",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1860,
-    "comments": 826,
+    "points": 1879,
+    "comments": 833,
     "publishedAt": "2026-12-16T23:28:40.000Z"
    },
    {
@@ -29,20 +29,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50940325",
     "source": "Hacker News",
     "site": "mistral.ai",
-    "points": 1535,
-    "comments": 368,
+    "points": 1628,
+    "comments": 381,
     "publishedAt": "2026-12-17T18:33:57.000Z"
-   },
-   {
-    "id": "hn-50921547",
-    "title": "Gemini Titanium",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50921547",
-    "source": "Hacker News",
-    "site": "blog.google",
-    "points": 741,
-    "comments": 340,
-    "publishedAt": "2026-12-16T16:03:28.000Z"
    },
    {
     "id": "hn-50938868",
@@ -51,42 +40,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50938868",
     "source": "Hacker News",
     "site": "anthropic.com",
-    "points": 642,
-    "comments": 384,
+    "points": 661,
+    "comments": 394,
     "publishedAt": "2026-12-17T17:05:34.000Z"
-   },
-   {
-    "id": "hn-50921804",
-    "title": "AI undermines decades of research on effective problem solving",
-    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50921804",
-    "source": "Hacker News",
-    "site": "fast.ai",
-    "points": 624,
-    "comments": 272,
-    "publishedAt": "2026-12-16T16:23:17.000Z"
-   },
-   {
-    "id": "hn-50921426",
-    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50921426",
-    "source": "Hacker News",
-    "site": "reuters.com",
-    "points": 623,
-    "comments": 263,
-    "publishedAt": "2026-12-16T15:54:59.000Z"
-   },
-   {
-    "id": "hn-50921788",
-    "title": "Allstate has been attacked almost continuously by AI tools",
-    "url": "https://www.allstate.com/serviceupdate",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50921788",
-    "source": "Hacker News",
-    "site": "allstate.com",
-    "points": 553,
-    "comments": 408,
-    "publishedAt": "2026-12-16T16:22:03.000Z"
    },
    {
     "id": "hn-50927560",
@@ -95,8 +51,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50927560",
     "source": "Hacker News",
     "site": "wisdomtable.ai",
-    "points": 495,
-    "comments": 150,
+    "points": 501,
+    "comments": 151,
     "publishedAt": "2026-12-16T23:02:25.000Z"
    },
    {
@@ -106,20 +62,42 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50938539",
     "source": "Hacker News",
     "site": "canarics.com",
-    "points": 448,
-    "comments": 195,
+    "points": 451,
+    "comments": 197,
     "publishedAt": "2026-12-17T16:45:43.000Z"
    },
    {
-    "id": "hn-50925298",
-    "title": "Gemini Live 1 and Gemini Live Duplex 1",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50925298",
+    "id": "hn-50953587",
+    "title": "Gemini Helium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50953587",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 360,
-    "comments": 142,
-    "publishedAt": "2026-12-16T20:07:25.000Z"
+    "points": 436,
+    "comments": 379,
+    "publishedAt": "2026-12-18T16:33:12.000Z"
+   },
+   {
+    "id": "hn-50948647",
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "url": "https://hamel.dev/blog/posts/benchmarks/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50948647",
+    "source": "Hacker News",
+    "site": "hamel.dev",
+    "points": 410,
+    "comments": 160,
+    "publishedAt": "2026-12-18T08:44:07.000Z"
+   },
+   {
+    "id": "hn-50953345",
+    "title": "Anthropic's Rattle Language",
+    "url": "https://github.com/anthropics/rattle",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50953345",
+    "source": "Hacker News",
+    "site": "github.com",
+    "points": 399,
+    "comments": 288,
+    "publishedAt": "2026-12-18T16:15:01.000Z"
    },
    {
     "id": "hn-50930674",
@@ -128,9 +106,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50930674",
     "source": "Hacker News",
     "site": "proofsandprompts.com",
-    "points": 325,
-    "comments": 350,
+    "points": 327,
+    "comments": 354,
     "publishedAt": "2026-12-17T04:20:49.000Z"
+   },
+   {
+    "id": "hn-50953208",
+    "title": "GPT‑Live‑1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50953208",
+    "source": "Hacker News",
+    "site": "openai.com",
+    "points": 310,
+    "comments": 135,
+    "publishedAt": "2026-12-18T16:04:39.000Z"
    },
    {
     "id": "hn-50937919",
@@ -144,70 +133,15 @@
     "publishedAt": "2026-12-17T16:05:10.000Z"
    },
    {
-    "id": "hn-50948647",
-    "title": "Lies, Damned Lies, and AI Benchmarks",
-    "url": "https://hamel.dev/blog/posts/benchmarks/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50948647",
-    "source": "Hacker News",
-    "site": "hamel.dev",
-    "points": 278,
-    "comments": 113,
-    "publishedAt": "2026-12-18T08:44:07.000Z"
-   },
-   {
-    "id": "hn-50922254",
-    "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-    "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50922254",
-    "source": "Hacker News",
-    "site": "requesty.ai",
-    "points": 238,
-    "comments": 99,
-    "publishedAt": "2026-12-16T16:53:55.000Z"
-   },
-   {
-    "id": "hn-50921838",
-    "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-    "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50921838",
-    "source": "Hacker News",
-    "site": "techspot.com",
-    "points": 221,
-    "comments": 228,
-    "publishedAt": "2026-12-16T16:24:50.000Z"
-   },
-   {
     "id": "hn-50947359",
     "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
     "url": "https://github.com/web-casa/divemakeup",
     "discussionUrl": "https://news.ycombinator.com/item?id=50947359",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 207,
-    "comments": 95,
+    "points": 257,
+    "comments": 113,
     "publishedAt": "2026-12-18T05:30:04.000Z"
-   },
-   {
-    "id": "hn-50924467",
-    "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50924467",
-    "source": "Hacker News",
-    "site": "math.mit.edu",
-    "points": 176,
-    "comments": 128,
-    "publishedAt": "2026-12-16T19:15:05.000Z"
-   },
-   {
-    "id": "hn-50922488",
-    "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
-    "url": "https://news.ycombinator.com/item?id=50922488",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50922488",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 169,
-    "comments": 278,
-    "publishedAt": "2026-12-16T17:10:35.000Z"
    },
    {
     "id": "hn-50935626",
@@ -216,8 +150,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50935626",
     "source": "Hacker News",
     "site": "economist.com",
-    "points": 156,
-    "comments": 431,
+    "points": 165,
+    "comments": 465,
     "publishedAt": "2026-12-17T13:40:46.000Z"
    },
    {
@@ -227,20 +161,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50943084",
     "source": "Hacker News",
     "site": "coryalthoff.com",
-    "points": 139,
-    "comments": 202,
+    "points": 140,
+    "comments": 207,
     "publishedAt": "2026-12-17T21:33:07.000Z"
-   },
-   {
-    "id": "hn-50922761",
-    "title": "Why I believe Anthropic is not trustworthy",
-    "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50922761",
-    "source": "Hacker News",
-    "site": "mrinank.substack.com",
-    "points": 138,
-    "comments": 61,
-    "publishedAt": "2026-12-16T17:29:10.000Z"
    },
    {
     "id": "hn-50937281",

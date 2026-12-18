@@ -4,12 +4,44 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-18T15:49:09.493Z",
- "dataAsOf": "2026-12-18T08:44:07.000Z",
+ "fetchedAt": "2026-12-18T20:35:34.990Z",
+ "dataAsOf": "2026-12-18T19:40:00.000Z",
  "status": "ok",
  "note": "",
  "data": {
   "items": [
+   {
+    "id": "lab-https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+    "title": "Mathematical proof discovery with Gemini",
+    "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+    "source": "Google Research",
+    "site": "https://research.google/blog/",
+    "publishedAt": "2026-12-18T19:40:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 3,
+     "real": true,
+     "rule": "Research result: a science or math topic (\"mathematical\") from a lab",
+     "category": "research"
+    }
+   },
+   {
+    "id": "lab-https://openai.com/index/introducing-gpt-live-1-2",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-18T08:00:00.000Z",
+    "kind": "lab",
+    "points": 310,
+    "discussionUrl": "https://news.ycombinator.com/item?id=50953208",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
    {
     "id": "lab-https://mistral.ai/news/mistral-5/",
     "title": "Mistral 5. Nano and Flash",
@@ -18,7 +50,7 @@
     "site": "https://mistral.ai/news",
     "publishedAt": "2026-12-17T12:00:06.000Z",
     "kind": "lab",
-    "points": 1535,
+    "points": 1628,
     "discussionUrl": "https://news.ycombinator.com/item?id=50940325",
     "impact": {
      "score": 2,
@@ -34,8 +66,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50927814",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1860,
-    "comments": 826,
+    "points": 1879,
+    "comments": 833,
     "publishedAt": "2026-12-16T23:28:40.000Z",
     "kind": "hn",
     "impact": {
@@ -46,36 +78,81 @@
     }
    },
    {
-    "id": "hn-50924467",
-    "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50924467",
-    "source": "Hacker News",
-    "site": "math.mit.edu",
-    "points": 176,
-    "comments": 128,
-    "publishedAt": "2026-12-16T19:15:05.000Z",
-    "kind": "hn",
+    "id": "lab-https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+    "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+    "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+    "source": "Google Research",
+    "site": "https://research.google/blog/",
+    "publishedAt": "2026-12-18T16:53:57.000Z",
+    "kind": "lab",
     "impact": {
-     "score": 2,
-     "real": true,
-     "rule": "Research result: the title states one (\"theorems\")",
-     "category": "research"
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
     }
    },
    {
-    "id": "hn-50921547",
-    "title": "Gemini Titanium",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50921547",
+    "id": "hn-50953587",
+    "title": "Gemini Helium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50953587",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 741,
-    "comments": 340,
-    "publishedAt": "2026-12-16T16:03:28.000Z",
+    "points": 436,
+    "comments": 379,
+    "publishedAt": "2026-12-18T16:33:12.000Z",
     "kind": "hn",
     "impact": {
-     "score": 2,
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-50953345",
+    "title": "Anthropic's Rattle Language",
+    "url": "https://github.com/anthropics/rattle",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50953345",
+    "source": "Hacker News",
+    "site": "github.com",
+    "points": 399,
+    "comments": 288,
+    "publishedAt": "2026-12-18T16:15:01.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://openai.com/index/human-oversight-of-ai-research",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-18T11:30:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
@@ -88,8 +165,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50948647",
     "source": "Hacker News",
     "site": "hamel.dev",
-    "points": 278,
-    "comments": 113,
+    "points": 410,
+    "comments": 160,
     "publishedAt": "2026-12-18T08:44:07.000Z",
     "kind": "hn",
     "impact": {
@@ -100,14 +177,29 @@
     }
    },
    {
+    "id": "lab-https://openai.com/index/how-we-built-intelligent-ui",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-18T08:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: product or how-to (\"in chatgpt\")",
+     "category": "product"
+    }
+   },
+   {
     "id": "hn-50947359",
     "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
     "url": "https://github.com/web-casa/divemakeup",
     "discussionUrl": "https://news.ycombinator.com/item?id=50947359",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 207,
-    "comments": 95,
+    "points": 257,
+    "comments": 113,
     "publishedAt": "2026-12-18T05:30:04.000Z",
     "kind": "hn",
     "impact": {
@@ -133,6 +225,21 @@
     }
    },
    {
+    "id": "lab-https://openai.com/index/market-beyond-your-means",
+    "title": "Market beyond your means",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "lab-https://huggingface.co/blog/qwen4-harness-adapters",
     "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
     "url": "https://huggingface.co/blog/qwen4-harness-adapters",
@@ -154,8 +261,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50943084",
     "source": "Hacker News",
     "site": "coryalthoff.com",
-    "points": 139,
-    "comments": 202,
+    "points": 140,
+    "comments": 207,
     "publishedAt": "2026-12-17T21:33:07.000Z",
     "kind": "hn",
     "impact": {
@@ -202,8 +309,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50938868",
     "source": "Hacker News",
     "site": "anthropic.com",
-    "points": 642,
-    "comments": 384,
+    "points": 661,
+    "comments": 394,
     "publishedAt": "2026-12-17T17:05:34.000Z",
     "kind": "hn",
     "impact": {
@@ -211,21 +318,6 @@
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://openai.com/index/global-post-election-report",
-    "title": "Global post-election report",
-    "url": "https://openai.com/index/global-post-election-report",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-17T17:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: policy, law or government (\"election\")",
-     "category": "policy"
     }
    },
    {
@@ -265,8 +357,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50938539",
     "source": "Hacker News",
     "site": "canarics.com",
-    "points": 448,
-    "comments": 195,
+    "points": 451,
+    "comments": 197,
     "publishedAt": "2026-12-17T16:45:43.000Z",
     "kind": "hn",
     "impact": {
@@ -316,8 +408,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50935626",
     "source": "Hacker News",
     "site": "economist.com",
-    "points": 156,
-    "comments": 431,
+    "points": 165,
+    "comments": 465,
     "publishedAt": "2026-12-17T13:40:46.000Z",
     "kind": "hn",
     "impact": {
@@ -334,8 +426,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50930674",
     "source": "Hacker News",
     "site": "proofsandprompts.com",
-    "points": 325,
-    "comments": 350,
+    "points": 327,
+    "comments": 354,
     "publishedAt": "2026-12-17T04:20:49.000Z",
     "kind": "hn",
     "impact": {
@@ -346,29 +438,14 @@
     }
    },
    {
-    "id": "lab-https://openai.com/business/customer-stories/perfectted",
-    "title": "PerfectTed is making AI everyone’s advantage",
-    "url": "https://openai.com/business/customer-stories/perfectted",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-17T00:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: marketing (a link under \"/customer-stories/\")",
-     "category": "marketing"
-    }
-   },
-   {
     "id": "hn-50927560",
     "title": "Show HN: I'm 80 and built a wisdom playground with AI",
     "url": "https://wisdomtable.ai/",
     "discussionUrl": "https://news.ycombinator.com/item?id=50927560",
     "source": "Hacker News",
     "site": "wisdomtable.ai",
-    "points": 495,
-    "comments": 150,
+    "points": 501,
+    "comments": 151,
     "publishedAt": "2026-12-16T23:02:25.000Z",
     "kind": "hn",
     "impact": {
@@ -394,24 +471,6 @@
     }
    },
    {
-    "id": "hn-50925298",
-    "title": "Gemini Live 1 and Gemini Live Duplex 1",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50925298",
-    "source": "Hacker News",
-    "site": "blog.google",
-    "points": 360,
-    "comments": 142,
-    "publishedAt": "2026-12-16T20:07:25.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
     "id": "lab-https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
     "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
     "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -427,88 +486,13 @@
     }
    },
    {
-    "id": "hn-50922761",
-    "title": "Why I believe Anthropic is not trustworthy",
-    "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50922761",
-    "source": "Hacker News",
-    "site": "mrinank.substack.com",
-    "points": 138,
-    "comments": 61,
-    "publishedAt": "2026-12-16T17:29:10.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: opinion or personal story (\"i\")",
-     "category": "opinion"
-    }
-   },
-   {
-    "id": "hn-50922488",
-    "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
-    "url": "https://news.ycombinator.com/item?id=50922488",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50922488",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 169,
-    "comments": 278,
-    "publishedAt": "2026-12-16T17:10:35.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: opinion or personal story (\"why\")",
-     "category": "opinion"
-    }
-   },
-   {
-    "id": "hn-50922254",
-    "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-    "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50922254",
-    "source": "Hacker News",
-    "site": "requesty.ai",
-    "points": 238,
-    "comments": 99,
-    "publishedAt": "2026-12-16T16:53:55.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50921838",
-    "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-    "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50921838",
-    "source": "Hacker News",
-    "site": "techspot.com",
-    "points": 221,
-    "comments": 228,
-    "publishedAt": "2026-12-16T16:24:50.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: finance (\"$\")",
-     "category": "finance"
-    }
-   },
-   {
-    "id": "hn-50921804",
-    "title": "AI undermines decades of research on effective problem solving",
-    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50921804",
-    "source": "Hacker News",
-    "site": "fast.ai",
-    "points": 624,
-    "comments": 272,
-    "publishedAt": "2026-12-16T16:23:17.000Z",
-    "kind": "hn",
+    "id": "lab-https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "source": "Google DeepMind",
+    "site": "https://deepmind.google/blog/",
+    "publishedAt": "2026-12-16T16:00:35.000Z",
+    "kind": "lab",
     "impact": {
      "score": 1,
      "real": false,
