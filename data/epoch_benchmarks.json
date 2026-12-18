@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/benchmarks",
  "license": "CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-17T11:44:42.537Z",
+ "fetchedAt": "2026-12-18T11:26:08.449Z",
  "dataAsOf": "2026-12-11",
  "status": "ok",
  "note": "",
@@ -457,7 +457,7 @@
      "date": "2026-11-09",
      "value": 0.41250000000000003
     },
-    "lastDate": "2026-11-10",
+    "lastDate": "2026-11-18",
     "points": [
      {
       "model": "Gemini 2.5 Pro Preview (Jun 2025)",
@@ -523,12 +523,6 @@
       "model": "Claude Fable 5",
       "org": "Anthropic",
       "date": "2026-06-09",
-      "value": 0.161
-     },
-     {
-      "model": "Claude Fable 5",
-      "org": "Anthropic",
-      "date": "2026-06-09",
       "value": 0.1583
      },
      {
@@ -584,6 +578,18 @@
       "org": "Google DeepMind",
       "date": "2026-11-10",
       "value": 0.2
+     },
+     {
+      "model": "Gemini 4 Hydrogen",
+      "org": "Google DeepMind",
+      "date": "2026-11-12",
+      "value": 0.15
+     },
+     {
+      "model": "Gemini 4 Neon",
+      "org": "Google DeepMind",
+      "date": "2026-11-18",
+      "value": 0.23329999999999998
      }
     ],
     "records": [
@@ -633,7 +639,7 @@
       "model": "Claude Fable 5",
       "org": "Anthropic",
       "date": "2026-06-09",
-      "value": 0.161
+      "value": 0.1583
      },
      {
       "model": "Claude Fable 5.1",
@@ -923,12 +929,6 @@
       "value": 0
      },
      {
-      "model": "GPT-5 mini",
-      "org": "OpenAI",
-      "date": "2025-08-07",
-      "value": 0
-     },
-     {
       "model": "GPT-5 mini (high)",
       "org": "OpenAI",
       "date": "2025-08-07",
@@ -1007,7 +1007,7 @@
       "value": 0
      },
      {
-      "model": "GPT-5.1",
+      "model": "GPT-5.1 (high)",
       "org": "OpenAI",
       "date": "2025-11-13",
       "value": 0.0485714285714286

@@ -4,8 +4,8 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-18T08:24:54.987Z",
- "dataAsOf": "2026-12-16",
+ "fetchedAt": "2026-12-18T11:26:09.541Z",
+ "dataAsOf": "2026-12-17",
  "status": "ok",
  "note": "",
  "data": {
@@ -3186,6 +3186,28 @@
     "day30Score": 1
    },
    {
+    "id": "model:tencent hy4",
+    "date": "2026-11-04",
+    "title": "Tencent Hy4 (Tencent)",
+    "url": "https://epoch.ai/data/ai-models",
+    "discussionUrl": null,
+    "org": "Tencent",
+    "model": "Tencent Hy4",
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 2,
+    "raw": 1.75,
+    "final": false,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     }
+    ],
+    "firstScore": 2,
+    "day30Score": 2
+   },
+   {
     "id": "model:ripple 65b preview",
     "date": "2026-11-04",
     "title": "Ripple-65B Preview (Ricursive Intelligence)",
@@ -3768,10 +3790,54 @@
     ],
     "firstScore": 2,
     "day30Score": null
+   },
+   {
+    "id": "model:mistral 5 nano preview",
+    "date": "2026-12-17",
+    "title": "Mistral 5 Nano Preview (Mistral AI,Nvidia)",
+    "url": "https://epoch.ai/data/ai-models",
+    "discussionUrl": null,
+    "org": "Mistral AI,Nvidia",
+    "model": "Mistral 5 Nano Preview",
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 2,
+    "raw": 1.75,
+    "final": false,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     }
+    ],
+    "firstScore": 2,
+    "day30Score": null
+   },
+   {
+    "id": "model:mistral 5 flash preview",
+    "date": "2026-12-17",
+    "title": "Mistral 5 Flash Preview (Mistral AI,Nvidia)",
+    "url": "https://epoch.ai/data/ai-models",
+    "discussionUrl": null,
+    "org": "Mistral AI,Nvidia",
+    "model": "Mistral 5 Flash Preview",
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 2,
+    "raw": 1.75,
+    "final": false,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     }
+    ],
+    "firstScore": 2,
+    "day30Score": null
    }
   ],
   "counts": {
-   "2": 70,
+   "2": 73,
    "3": 49,
    "4": 16,
    "5": 7,

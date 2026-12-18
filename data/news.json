@@ -4,7 +4,7 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-18T08:24:54.987Z",
+ "fetchedAt": "2026-12-18T11:26:09.541Z",
  "dataAsOf": "2026-12-18T05:00:13.000Z",
  "status": "ok",
  "note": "",
@@ -205,6 +205,26 @@
     "score": 1,
     "category": "marketing",
     "event": "cRzN8irw"
+   },
+   {
+    "title": "Mistral 5 Nano Preview (Mistral AI,Nvidia)",
+    "url": "https://epoch.ai/data/ai-models",
+    "source": "Epoch AI records",
+    "kind": "records",
+    "at": "2026-12-17",
+    "score": 2,
+    "category": "model",
+    "event": "eTtS_82T"
+   },
+   {
+    "title": "Mistral 5 Flash Preview (Mistral AI,Nvidia)",
+    "url": "https://epoch.ai/data/ai-models",
+    "source": "Epoch AI records",
+    "kind": "records",
+    "at": "2026-12-17",
+    "score": 2,
+    "category": "model",
+    "event": "TNY3Oooh"
    },
    {
     "title": "I don't want your Claude output",
@@ -6897,6 +6917,16 @@
     "score": 1,
     "category": "other",
     "event": "nVZHzs69"
+   },
+   {
+    "title": "Tencent Hy4 (Tencent)",
+    "url": "https://epoch.ai/data/ai-models",
+    "source": "Epoch AI records",
+    "kind": "records",
+    "at": "2026-11-04",
+    "score": 2,
+    "category": "model",
+    "event": "LtQyiVcj"
    },
    {
     "title": "The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer",

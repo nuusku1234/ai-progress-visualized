@@ -4,8 +4,8 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0 (Epoch AI)",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-18T01:30:40.128Z",
- "dataAsOf": "2026-12-11",
+ "fetchedAt": "2026-12-18T11:26:09.541Z",
+ "dataAsOf": "2026-12-17",
  "status": "ok",
  "note": "",
  "data": {
@@ -106,11 +106,11 @@
     "lab": "Mistral AI",
     "site": "https://mistral.ai/news",
     "latestModel": {
-     "model": "Mistral Large 4",
-     "date": "2026-10-29",
-     "datedBy": "Epoch AI Capabilities Index",
-     "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 50
+     "model": "Mistral 5 Flash Preview",
+     "date": "2026-12-17",
+     "datedBy": "Epoch AI notable models",
+     "datedByUrl": "https://epoch.ai/data/ai-models",
+     "daysAgo": 1
     },
     "latestPost": {
      "title": "Mistral 5. Nano and Flash",
