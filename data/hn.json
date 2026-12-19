@@ -4,24 +4,13 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-18T20:35:23.229Z",
- "dataAsOf": "2026-12-18T16:33:12.000Z",
+ "fetchedAt": "2026-12-19T00:37:08.474Z",
+ "dataAsOf": "2026-12-18T23:17:24.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 75,
+  "checked": 79,
   "items": [
-   {
-    "id": "hn-50927814",
-    "title": "I don't want your Claude output",
-    "url": "https://news.ycombinator.com/item?id=50927814",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50927814",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 1879,
-    "comments": 833,
-    "publishedAt": "2026-12-16T23:28:40.000Z"
-   },
    {
     "id": "hn-50940325",
     "title": "Mistral 5 Nano and Flash",
@@ -29,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50940325",
     "source": "Hacker News",
     "site": "mistral.ai",
-    "points": 1628,
-    "comments": 381,
+    "points": 1643,
+    "comments": 389,
     "publishedAt": "2026-12-17T18:33:57.000Z"
    },
    {
@@ -40,31 +29,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50938868",
     "source": "Hacker News",
     "site": "anthropic.com",
-    "points": 661,
-    "comments": 394,
+    "points": 663,
+    "comments": 402,
     "publishedAt": "2026-12-17T17:05:34.000Z"
-   },
-   {
-    "id": "hn-50927560",
-    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-    "url": "https://wisdomtable.ai/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50927560",
-    "source": "Hacker News",
-    "site": "wisdomtable.ai",
-    "points": 501,
-    "comments": 151,
-    "publishedAt": "2026-12-16T23:02:25.000Z"
-   },
-   {
-    "id": "hn-50938539",
-    "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-    "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50938539",
-    "source": "Hacker News",
-    "site": "canarics.com",
-    "points": 451,
-    "comments": 197,
-    "publishedAt": "2026-12-17T16:45:43.000Z"
    },
    {
     "id": "hn-50953587",
@@ -73,20 +40,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50953587",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 436,
-    "comments": 379,
+    "points": 591,
+    "comments": 476,
     "publishedAt": "2026-12-18T16:33:12.000Z"
-   },
-   {
-    "id": "hn-50948647",
-    "title": "Lies, Damned Lies, and AI Benchmarks",
-    "url": "https://hamel.dev/blog/posts/benchmarks/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50948647",
-    "source": "Hacker News",
-    "site": "hamel.dev",
-    "points": 410,
-    "comments": 160,
-    "publishedAt": "2026-12-18T08:44:07.000Z"
    },
    {
     "id": "hn-50953345",
@@ -95,9 +51,42 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50953345",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 399,
-    "comments": 288,
+    "points": 555,
+    "comments": 350,
     "publishedAt": "2026-12-18T16:15:01.000Z"
+   },
+   {
+    "id": "hn-50948647",
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "url": "https://hamel.dev/blog/posts/benchmarks/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50948647",
+    "source": "Hacker News",
+    "site": "hamel.dev",
+    "points": 468,
+    "comments": 172,
+    "publishedAt": "2026-12-18T08:44:07.000Z"
+   },
+   {
+    "id": "hn-50938539",
+    "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+    "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50938539",
+    "source": "Hacker News",
+    "site": "canarics.com",
+    "points": 456,
+    "comments": 198,
+    "publishedAt": "2026-12-17T16:45:43.000Z"
+   },
+   {
+    "id": "hn-50953208",
+    "title": "GPT‑Live‑1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50953208",
+    "source": "Hacker News",
+    "site": "openai.com",
+    "points": 387,
+    "comments": 168,
+    "publishedAt": "2026-12-18T16:04:39.000Z"
    },
    {
     "id": "hn-50930674",
@@ -107,19 +96,8 @@
     "source": "Hacker News",
     "site": "proofsandprompts.com",
     "points": 327,
-    "comments": 354,
+    "comments": 355,
     "publishedAt": "2026-12-17T04:20:49.000Z"
-   },
-   {
-    "id": "hn-50953208",
-    "title": "GPT‑Live‑1.2 with full-duplex video",
-    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50953208",
-    "source": "Hacker News",
-    "site": "openai.com",
-    "points": 310,
-    "comments": 135,
-    "publishedAt": "2026-12-18T16:04:39.000Z"
    },
    {
     "id": "hn-50937919",
@@ -139,9 +117,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50947359",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 257,
-    "comments": 113,
+    "points": 271,
+    "comments": 118,
     "publishedAt": "2026-12-18T05:30:04.000Z"
+   },
+   {
+    "id": "hn-50956530",
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50956530",
+    "source": "Hacker News",
+    "site": "github.com",
+    "points": 183,
+    "comments": 68,
+    "publishedAt": "2026-12-18T19:57:18.000Z"
    },
    {
     "id": "hn-50935626",
@@ -150,8 +139,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50935626",
     "source": "Hacker News",
     "site": "economist.com",
-    "points": 165,
-    "comments": 465,
+    "points": 171,
+    "comments": 474,
     "publishedAt": "2026-12-17T13:40:46.000Z"
    },
    {
@@ -161,8 +150,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50943084",
     "source": "Hacker News",
     "site": "coryalthoff.com",
-    "points": 140,
-    "comments": 207,
+    "points": 141,
+    "comments": 210,
     "publishedAt": "2026-12-17T21:33:07.000Z"
    },
    {
@@ -175,6 +164,50 @@
     "points": 135,
     "comments": 26,
     "publishedAt": "2026-12-17T15:30:01.000Z"
+   },
+   {
+    "id": "hn-50954030",
+    "title": "Ask HN: What is the point of LICENCE in the AI age?",
+    "url": "https://news.ycombinator.com/item?id=50954030",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50954030",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 132,
+    "comments": 198,
+    "publishedAt": "2026-12-18T16:59:32.000Z"
+   },
+   {
+    "id": "hn-50956920",
+    "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+    "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50956920",
+    "source": "Hacker News",
+    "site": "twitter.com",
+    "points": 130,
+    "comments": 211,
+    "publishedAt": "2026-12-18T20:30:37.000Z"
+   },
+   {
+    "id": "hn-50958822",
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50958822",
+    "source": "Hacker News",
+    "site": "modulovalue.com",
+    "points": 130,
+    "comments": 19,
+    "publishedAt": "2026-12-18T23:17:24.000Z"
+   },
+   {
+    "id": "hn-50955160",
+    "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+    "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50955160",
+    "source": "Hacker News",
+    "site": "apnews.com",
+    "points": 102,
+    "comments": 56,
+    "publishedAt": "2026-12-18T18:16:57.000Z"
    }
   ]
  }

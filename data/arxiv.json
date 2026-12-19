@@ -4,7 +4,7 @@
  "sourceUrl": "https://arxiv.org/list/cs.AI/new",
  "license": "Metadata is free to use (CC0); thank you to arXiv for use of its open access interoperability",
  "staleAfterHours": 6,
- "fetchedAt": "2026-12-18T20:35:28.413Z",
+ "fetchedAt": "2026-12-19T00:37:13.369Z",
  "dataAsOf": "2026-12-18",
  "status": "ok",
  "note": "",
@@ -25,9 +25,9 @@
    }
   },
   "weekSubmitted": {
-   "from": "2026-12-11",
-   "to": "2026-12-18",
-   "count": 2606
+   "from": "2026-12-12",
+   "to": "2026-12-19",
+   "count": 2187
   },
   "history": {
    "2026-12-04": 512,

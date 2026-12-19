@@ -4,8 +4,8 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-18T20:35:24.082Z",
- "dataAsOf": "2026-12-18T19:40:00.000Z",
+ "fetchedAt": "2026-12-19T00:37:08.903Z",
+ "dataAsOf": "2026-12-18T22:05:00.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -38,7 +38,7 @@
     "name": "Google Research",
     "feed": "https://research.google/blog/rss/",
     "ok": true,
-    "newest": "2026-12-18T19:40:00.000Z"
+    "newest": "2026-12-18T22:05:00.000Z"
    },
    {
     "name": "Hugging Face",
@@ -48,6 +48,14 @@
    }
   ],
   "items": [
+   {
+    "id": "lab-https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+    "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+    "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+    "source": "Google Research",
+    "site": "https://research.google/blog/",
+    "publishedAt": "2026-12-18T22:05:00.000Z"
+   },
    {
     "id": "lab-https://research.google/blog/mathematical-proof-discovery-with-gemini/",
     "title": "Mathematical proof discovery with Gemini",
@@ -113,9 +121,33 @@
     "publishedAt": "2026-12-18T00:00:00.000Z"
    },
    {
+    "id": "lab-https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-18T00:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/business/customer-stories/qodo",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-18T00:00:00.000Z"
+   },
+   {
     "id": "lab-https://openai.com/index/market-beyond-your-means",
     "title": "Market beyond your means",
     "url": "https://openai.com/index/market-beyond-your-means",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-18T00:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/index/faster-inference-with-etched",
+    "title": "From better models to faster inference with Etched",
+    "url": "https://openai.com/index/faster-inference-with-etched",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-18T00:00:00.000Z"
@@ -425,36 +457,12 @@
     "publishedAt": "2026-12-14T12:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/business/customer-stories/mixi-codex",
-    "title": "How teams across MIXI build software with Codex",
-    "url": "https://openai.com/business/customer-stories/mixi-codex",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-14T00:00:00.000Z"
-   },
-   {
     "id": "lab-https://openai.com/business/customer-stories/coderabbit-design-production-codex",
     "title": "At CodeRabbit, a designer turns ideas into software with Codex",
     "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-14T00:00:00.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-14T00:00:00.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/index/introducing-gpt-6-3-astra",
-    "title": "Introducing GPT‑6.3 Astra",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-11T19:00:00.000Z"
    },
    {
     "id": "lab-https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
@@ -799,22 +807,6 @@
     "source": "Google Research",
     "site": "https://research.google/blog/",
     "publishedAt": "2026-11-19T20:03:00.000Z"
-   },
-   {
-    "id": "lab-https://deepmind.google/blog/introducing-gemini-4-neon/",
-    "title": "Introducing Gemini 4 Neon",
-    "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-    "source": "Google DeepMind",
-    "site": "https://deepmind.google/blog/",
-    "publishedAt": "2026-11-18T21:35:43.000Z"
-   },
-   {
-    "id": "lab-https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-    "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-    "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-    "source": "Google DeepMind",
-    "site": "https://deepmind.google/blog/",
-    "publishedAt": "2026-11-18T21:35:43.000Z"
    }
   ]
  }
