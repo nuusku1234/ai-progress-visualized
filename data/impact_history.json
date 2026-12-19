@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-19T06:22:43.150Z",
+ "fetchedAt": "2026-12-19T10:50:38.016Z",
  "dataAsOf": "2026-12-19",
  "status": "ok",
  "note": "",
@@ -24391,6 +24391,15 @@
    ]
   },
   "provisional": {
+   "model:glm 5.4": {
+    "firstSeen": "2026-12-19",
+    "firstScore": 3
+   },
+   "model:genie 4": {
+    "firstSeen": "2026-12-19",
+    "firstScore": 2,
+    "day30Score": 2
+   },
    "model:beam 1.0": {
     "firstSeen": "2026-12-09",
     "firstScore": 2,
@@ -24401,10 +24410,20 @@
     "firstScore": 3,
     "day30Score": 3
    },
+   "model:qwen4 max": {
+    "firstSeen": "2026-12-19",
+    "firstScore": 2,
+    "day30Score": 2
+   },
    "model:gpt 6 sol": {
     "firstSeen": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3
+   },
+   "model:muse ember": {
+    "firstSeen": "2026-12-19",
+    "firstScore": 2,
+    "day30Score": 2
    },
    "model:mai base 2": {
     "firstSeen": "2026-12-05",
@@ -24413,6 +24432,15 @@
    },
    "model:gpt 6 luna": {
     "firstSeen": "2026-12-05",
+    "firstScore": 2,
+    "day30Score": 2
+   },
+   "model:amazon ergo": {
+    "firstSeen": "2026-12-19",
+    "firstScore": 2
+   },
+   "model:gpt 6.2 sol": {
+    "firstSeen": "2026-12-19",
     "firstScore": 2,
     "day30Score": 2
    },
@@ -24431,14 +24459,32 @@
     "firstScore": 3,
     "day30Score": 3
    },
+   "model:gpt 6.3 astra": {
+    "firstSeen": "2026-12-16",
+    "firstScore": 4
+   },
+   "model:qwen4 35b a3b": {
+    "firstSeen": "2026-12-19",
+    "firstScore": 2
+   },
+   "model:gemini 4 neon": {
+    "firstSeen": "2026-12-19",
+    "firstScore": 3,
+    "day30Score": 3
+   },
+   "model:gpt 6.2 astra": {
+    "firstSeen": "2026-12-19",
+    "firstScore": 3,
+    "day30Score": 3
+   },
    "model:mimo v2.6 pro": {
     "firstSeen": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2
    },
-   "model:gpt 6.3 astra": {
-    "firstSeen": "2026-12-16",
-    "firstScore": 4
+   "model:inkling 2 mini": {
+    "firstSeen": "2026-12-19",
+    "firstScore": 2
    },
    "model:grok voice 3.0": {
     "firstSeen": "2026-12-05",
@@ -24474,6 +24520,11 @@
     "firstSeen": "2026-12-05",
     "firstScore": 5,
     "day30Score": 5
+   },
+   "model:gemini 4 hydrogen": {
+    "firstSeen": "2026-12-19",
+    "firstScore": 3,
+    "day30Score": 3
    },
    "model:claude mythos 5.2": {
     "firstSeen": "2026-12-05",
@@ -26423,11 +26474,6 @@
     "firstScore": 1,
     "day30Score": 1
    },
-   "lab-https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
    "hn-50261589": {
     "firstSeen": "2026-12-05",
     "firstScore": 1,
@@ -27568,26 +27614,6 @@
     "firstScore": 1,
     "day30Score": 1
    },
-   "lab-https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://deepmind.google/blog/introducing-gemini-4-hydrogen/": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-50471431": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-50472260": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
    "lab-https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite": {
     "firstSeen": "2026-12-05",
     "firstScore": 1,
@@ -27893,11 +27919,6 @@
     "firstScore": 1,
     "day30Score": 1
    },
-   "lab-https://openai.com/index/introducing-gpt-6-2-astra-sol": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
-   },
    "hn-50535740": {
     "firstSeen": "2026-12-05",
     "firstScore": 1,
@@ -28003,27 +28024,12 @@
     "firstScore": 1,
     "day30Score": 1
    },
-   "lab-https://deepmind.google/blog/genie-4-is-now-available/": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
    "lab-https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time": {
     "firstSeen": "2026-12-05",
     "firstScore": 1,
     "day30Score": 1
    },
    "lab-https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-50552424": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
-   },
-   "lab-https://deepmind.google/blog/introducing-gemini-4-neon/": {
     "firstSeen": "2026-12-05",
     "firstScore": 1,
     "day30Score": 1
@@ -28059,11 +28065,6 @@
     "day30Score": 1
    },
    "lab-https://openai.com/business/learn/deploying-daybreak-red": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-50554374": {
     "firstSeen": "2026-12-05",
     "firstScore": 1,
     "day30Score": 1
@@ -28144,11 +28145,6 @@
     "day30Score": 1
    },
    "lab-https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer/": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-50568130": {
     "firstSeen": "2026-12-05",
     "firstScore": 1,
     "day30Score": 1
@@ -28245,10 +28241,6 @@
     "firstSeen": "2026-12-05",
     "firstScore": 1
    },
-   "hn-50601280": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1
-   },
    "hn-50603845": {
     "firstSeen": "2026-12-05",
     "firstScore": 2
@@ -28264,10 +28256,6 @@
    "lab-https://openai.com/business/customer-stories/richpanel-ai-customer-support": {
     "firstSeen": "2026-12-05",
     "firstScore": 1
-   },
-   "hn-50609685": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2
    },
    "hn-50611576": {
     "firstSeen": "2026-12-05",
@@ -28394,10 +28382,6 @@
     "firstScore": 1
    },
    "hn-50638503": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1
-   },
-   "hn-50643158": {
     "firstSeen": "2026-12-05",
     "firstScore": 1
    },
@@ -28674,10 +28658,6 @@
     "firstScore": 1
    },
    "hn-50724017": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1
-   },
-   "lab-https://mistral.ai/news/glm-5-4/": {
     "firstSeen": "2026-12-05",
     "firstScore": 1
    },

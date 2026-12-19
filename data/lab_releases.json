@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0 (Epoch AI)",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-19T00:37:17.219Z",
+ "fetchedAt": "2026-12-19T10:50:38.016Z",
  "dataAsOf": "2026-12-17",
  "status": "ok",
  "note": "",
@@ -108,8 +108,8 @@
     "latestModel": {
      "model": "Mistral 5 Flash Preview",
      "date": "2026-12-17",
-     "datedBy": "Epoch AI notable models",
-     "datedByUrl": "https://epoch.ai/data/ai-models",
+     "datedBy": "Epoch AI Capabilities Index",
+     "datedByUrl": "https://epoch.ai/benchmarks/eci",
      "daysAgo": 2
     },
     "latestPost": {

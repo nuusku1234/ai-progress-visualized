@@ -4,8 +4,8 @@
  "sourceUrl": "https://epoch.ai/benchmarks",
  "license": "CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-18T11:26:08.449Z",
- "dataAsOf": "2026-12-11",
+ "fetchedAt": "2026-12-19T10:50:37.100Z",
+ "dataAsOf": "2026-12-17",
  "status": "ok",
  "note": "",
  "data": {
@@ -2373,7 +2373,7 @@
      "date": "2026-11-09",
      "value": 0.9508771929824561
     },
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-17",
     "points": [
      {
       "model": "GPT-3.5 Turbo (Jan 2024)",
@@ -3214,6 +3214,12 @@
       "org": "OpenAI",
       "date": "2026-12-11",
       "value": 0.9438596491228071
+     },
+     {
+      "model": "Mistral 5 Flash Preview (max)",
+      "org": "Mistral AI,Nvidia",
+      "date": "2026-12-17",
+      "value": 0.8210526315789474
      }
     ],
     "records": [

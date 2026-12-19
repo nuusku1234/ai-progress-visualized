@@ -4,7 +4,7 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-19T06:22:43.150Z",
+ "fetchedAt": "2026-12-19T10:50:38.016Z",
  "dataAsOf": "2026-12-19T01:45:19.000Z",
  "status": "ok",
  "note": "",
@@ -2597,6 +2597,16 @@
     "event": "oC7vh6I1"
    },
    {
+    "title": "Qwen4-35B-A3B (Alibaba)",
+    "url": "https://epoch.ai/data/ai-models",
+    "source": "Epoch AI records",
+    "kind": "records",
+    "at": "2026-12-04",
+    "score": 2,
+    "category": "model",
+    "event": "q6AbsSK9"
+   },
+   {
     "title": "Redmond WA Police secretly implemented AI mass surveillance",
     "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
     "source": "eastsidewatch.com",
@@ -2956,9 +2966,9 @@
     "source": "Mistral AI",
     "kind": "lab",
     "at": "2026-12-02T05:19:19.000Z",
-    "score": 1,
-    "category": "product",
-    "event": "_B3RfrEE"
+    "score": 3,
+    "category": "model",
+    "event": "xo8h8CHI"
    },
    {
     "title": "Code-driven AI illustrations are more useful than images from image models",
@@ -3119,6 +3129,16 @@
     "score": 1,
     "category": "product",
     "event": "W7fhcSIP"
+   },
+   {
+    "title": "Amazon Ergo (Amazon)",
+    "url": "https://epoch.ai/data/ai-models",
+    "source": "Epoch AI records",
+    "kind": "records",
+    "at": "2026-12-01",
+    "score": 2,
+    "category": "model",
+    "event": "ee-WjXMW"
    },
    {
     "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
@@ -3745,8 +3765,8 @@
     "points": 558,
     "hn": 50643158,
     "score": 3,
-    "category": "research",
-    "event": "XZ-mUOoq"
+    "category": "model",
+    "event": "2tgbSZMa"
    },
    {
     "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
@@ -3840,7 +3860,7 @@
     "at": "2026-11-25T00:00:00.000Z",
     "score": 2,
     "category": "model",
-    "event": "WK19YVSG"
+    "event": "AcvrzxFe"
    },
    {
     "title": "New York Ban AI Chatbot Toys for 5 Years",
@@ -4130,9 +4150,9 @@
     "at": "2026-11-23T10:06:43.000Z",
     "points": 1191,
     "hn": 50609685,
-    "score": 2,
-    "category": "other",
-    "event": "YbLW99o6"
+    "score": 3,
+    "category": "model",
+    "event": "xo8h8CHI"
    },
    {
     "title": "Richpanel helps companies automate 50% of support in 30 days",
@@ -4184,9 +4204,9 @@
     "at": "2026-11-22T16:44:48.000Z",
     "points": 471,
     "hn": 50601280,
-    "score": 1,
-    "category": "other",
-    "event": "cOJ-XfV2"
+    "score": 3,
+    "category": "model",
+    "event": "2tgbSZMa"
    },
    {
     "title": "Show HN: I built a game where you are an LLM's subagent",
@@ -4430,7 +4450,7 @@
     "at": "2026-11-20T00:00:00.000Z",
     "score": 2,
     "category": "model",
-    "event": "WK19YVSG"
+    "event": "AcvrzxFe"
    },
    {
     "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
@@ -4470,9 +4490,9 @@
     "at": "2026-11-19T23:35:35.000Z",
     "points": 378,
     "hn": 50568130,
-    "score": 1,
-    "category": "other",
-    "event": "B1JnSzRY"
+    "score": 3,
+    "category": "model",
+    "event": "mXpWvO6Y"
    },
    {
     "title": "A game you cannot win unless you have a quantum computer",
@@ -4666,9 +4686,9 @@
     "at": "2026-11-19T00:29:45.000Z",
     "points": 259,
     "hn": 50554374,
-    "score": 1,
-    "category": "other",
-    "event": "CXQ_lUaB"
+    "score": 3,
+    "category": "model",
+    "event": "mXpWvO6Y"
    },
    {
     "title": "Deploying Daybreak Red",
@@ -4735,6 +4755,16 @@
     "event": "113NPA87"
    },
    {
+    "title": "Introducing Gemini 4 Neon",
+    "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+    "source": "Google DeepMind",
+    "kind": "lab",
+    "at": "2026-11-18T21:35:43.000Z",
+    "score": 3,
+    "category": "model",
+    "event": "mXpWvO6Y"
+   },
+   {
     "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
     "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
     "source": "Google DeepMind",
@@ -4745,16 +4775,6 @@
     "event": "Q9xHyhiB"
    },
    {
-    "title": "Introducing Gemini 4 Neon",
-    "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-    "source": "Google DeepMind",
-    "kind": "lab",
-    "at": "2026-11-18T21:35:43.000Z",
-    "score": 1,
-    "category": "other",
-    "event": "qWqv0ifh"
-   },
-   {
     "title": "Gemini 4 Neon",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
     "source": "blog.google",
@@ -4762,9 +4782,9 @@
     "at": "2026-11-18T21:34:07.000Z",
     "points": 1072,
     "hn": 50552424,
-    "score": 2,
-    "category": "other",
-    "event": "eMcUk7GS"
+    "score": 3,
+    "category": "model",
+    "event": "mXpWvO6Y"
    },
    {
     "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
@@ -4792,9 +4812,9 @@
     "source": "Google DeepMind",
     "kind": "lab",
     "at": "2026-11-18T18:13:42.000Z",
-    "score": 1,
-    "category": "product",
-    "event": "bHuia4QS"
+    "score": 2,
+    "category": "model",
+    "event": "ryp2y4A0"
    },
    {
     "title": "The Gemini app is now available on lower-memory Android devices.",
@@ -5048,9 +5068,9 @@
     "source": "OpenAI",
     "kind": "lab",
     "at": "2026-11-17T17:45:00.000Z",
-    "score": 2,
-    "category": "other",
-    "event": "jMuM2IzR",
+    "score": 3,
+    "category": "model",
+    "event": "2tgbSZMa",
     "points": 1348,
     "hn": 50535230
    },
@@ -5151,6 +5171,16 @@
     "score": 1,
     "category": "other",
     "event": "pLIi3Xb0"
+   },
+   {
+    "title": "GPT-6.2 Sol (OpenAI)",
+    "url": "https://epoch.ai/data/ai-models",
+    "source": "Epoch AI records",
+    "kind": "records",
+    "at": "2026-11-17",
+    "score": 2,
+    "category": "model",
+    "event": "uiH21Ng4"
    },
    {
     "title": "Ask HN: If AI tools are so good, why isn't your bug backlog empty?",
@@ -5295,6 +5325,16 @@
     "score": 1,
     "category": "business",
     "event": "Cx8h7QM8"
+   },
+   {
+    "title": "Qwen4-Max (Alibaba)",
+    "url": "https://epoch.ai/data/ai-models",
+    "source": "Epoch AI records",
+    "kind": "records",
+    "at": "2026-11-16",
+    "score": 2,
+    "category": "model",
+    "event": "rgeRlGyS"
    },
    {
     "title": "What's Next for Nvidia?",
@@ -5746,9 +5786,9 @@
     "at": "2026-11-12T18:52:01.000Z",
     "points": 509,
     "hn": 50472260,
-    "score": 1,
-    "category": "other",
-    "event": "x_1U_6AW"
+    "score": 3,
+    "category": "model",
+    "event": "cYKZ-loB"
    },
    {
     "title": "Gemini 4 Hydrogen",
@@ -5758,9 +5798,9 @@
     "at": "2026-11-12T18:01:48.000Z",
     "points": 576,
     "hn": 50471431,
-    "score": 1,
-    "category": "other",
-    "event": "OH9HdstR"
+    "score": 3,
+    "category": "model",
+    "event": "cYKZ-loB"
    },
    {
     "title": "Introducing Gemini 4 Hydrogen",
@@ -5768,9 +5808,9 @@
     "source": "Google DeepMind",
     "kind": "lab",
     "at": "2026-11-12T18:00:50.000Z",
-    "score": 1,
-    "category": "other",
-    "event": "cPCr6U0B"
+    "score": 3,
+    "category": "model",
+    "event": "cYKZ-loB"
    },
    {
     "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
@@ -5778,9 +5818,9 @@
     "source": "Google AI blog",
     "kind": "lab",
     "at": "2026-11-12T18:00:00.000Z",
-    "score": 1,
-    "category": "other",
-    "event": "1S9NwngR"
+    "score": 3,
+    "category": "model",
+    "event": "cYKZ-loB"
    },
    {
     "title": "I'm making LLMs work on small and old devices",
@@ -6493,6 +6533,16 @@
     "event": "1nzAeX7O"
    },
    {
+    "title": "Muse Ember (Meta AI)",
+    "url": "https://epoch.ai/data/ai-models",
+    "source": "Epoch AI records",
+    "kind": "records",
+    "at": "2026-11-09",
+    "score": 2,
+    "category": "model",
+    "event": "MdKgqi1_"
+   },
+   {
     "title": "Claude Mythos 5.2 (Anthropic)",
     "url": "https://epoch.ai/data/ai-models",
     "source": "Epoch AI records",
@@ -6965,6 +7015,16 @@
     "score": 1,
     "category": "finance",
     "event": "iNiBjw3H"
+   },
+   {
+    "title": "Inkling 2 Small (Thinking Machines)",
+    "url": "https://epoch.ai/data/ai-models",
+    "source": "Epoch AI records",
+    "kind": "records",
+    "at": "2026-11-05",
+    "score": 2,
+    "category": "model",
+    "event": "WK19YVSG"
    },
    {
     "title": "Everything is an AI scam now",
@@ -8466,9 +8526,9 @@
     "source": "Google DeepMind",
     "kind": "lab",
     "at": "2026-10-27T16:01:38.000Z",
-    "score": 1,
-    "category": "other",
-    "event": "zPs-XQUl"
+    "score": 2,
+    "category": "model",
+    "event": "ryp2y4A0"
    },
    {
     "title": "Anthropic trained Claude on illegally obtained Stanford professors' books",

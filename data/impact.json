@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-19T06:22:43.150Z",
+ "fetchedAt": "2026-12-19T10:50:38.016Z",
  "dataAsOf": "2026-12-18",
  "status": "ok",
  "note": "",
@@ -3161,6 +3161,33 @@
     "day30Score": 2
    },
    {
+    "id": "model:genie 4",
+    "date": "2026-10-27",
+    "title": "Genie 4 (Google DeepMind)",
+    "postTitle": "Genie 4 is now available",
+    "url": "https://deepmind.google/blog/genie-4-is-now-available/",
+    "discussionUrl": null,
+    "org": "Google DeepMind",
+    "model": "Genie 4",
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 2,
+    "raw": 2.25,
+    "final": false,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     },
+     {
+      "label": "Covered by 2 independent source types (official lab blog, Epoch AI or METR records)",
+      "points": 0.5
+     }
+    ],
+    "firstScore": 2,
+    "day30Score": 2
+   },
+   {
     "id": "hn-50265609",
     "date": "2026-10-27",
     "title": "Early progress on accelerating drug development with Claude",
@@ -3241,24 +3268,41 @@
     "id": "model:inkling 2 small",
     "date": "2026-11-05",
     "title": "Inkling 2 Small (Thinking Machines)",
-    "postTitle": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-    "url": "https://huggingface.co/blog/inkling2mini",
+    "url": "https://epoch.ai/data/ai-models",
     "discussionUrl": null,
     "org": "Thinking Machines",
     "model": "Inkling 2 Small",
     "category": "model",
     "rule": "A new AI model in Epoch AI's or METR's records",
     "score": 2,
-    "raw": 2.25,
+    "raw": 1.75,
     "final": false,
     "parts": [
      {
       "label": "Listed in Epoch AI's notable models",
       "points": 0.75
-     },
+     }
+    ],
+    "firstScore": 2,
+    "day30Score": 2
+   },
+   {
+    "id": "model:muse ember",
+    "date": "2026-11-09",
+    "title": "Muse Ember (Meta AI)",
+    "url": "https://epoch.ai/data/ai-models",
+    "discussionUrl": null,
+    "org": "Meta AI",
+    "model": "Muse Ember",
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 2,
+    "raw": 1.75,
+    "final": false,
+    "parts": [
      {
-      "label": "Covered by 2 independent source types (official lab blog, Epoch AI or METR records)",
-      "points": 0.5
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
      }
     ],
     "firstScore": 2,
@@ -3423,6 +3467,37 @@
     "day30Score": 3
    },
    {
+    "id": "model:gemini 4 hydrogen",
+    "date": "2026-11-12",
+    "title": "Gemini 4 Hydrogen (Google DeepMind)",
+    "postTitle": "Introducing Gemini 4 Hydrogen",
+    "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50471431",
+    "org": "Google DeepMind",
+    "model": "Gemini 4 Hydrogen",
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 3,
+    "raw": 3.2,
+    "final": false,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     },
+     {
+      "label": "Covered by 3 independent source types (official lab blog, Hacker News, Epoch AI or METR records)",
+      "points": 1
+     },
+     {
+      "label": "576 points on Hacker News",
+      "points": 0.45
+     }
+    ],
+    "firstScore": 3,
+    "day30Score": 3
+   },
+   {
     "id": "hn-50486748",
     "date": "2026-11-13",
     "title": "AI unlocks Gödel's notebooks, said to contain hundreds of proved theorems",
@@ -3445,6 +3520,112 @@
      }
     ],
     "firstScore": 1,
+    "day30Score": 3
+   },
+   {
+    "id": "model:qwen4 max",
+    "date": "2026-11-16",
+    "title": "Qwen4-Max (Alibaba)",
+    "url": "https://epoch.ai/data/ai-models",
+    "discussionUrl": null,
+    "org": "Alibaba",
+    "model": "Qwen4-Max",
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 2,
+    "raw": 1.75,
+    "final": false,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     }
+    ],
+    "firstScore": 2,
+    "day30Score": 2
+   },
+   {
+    "id": "model:gpt 6.2 sol",
+    "date": "2026-11-17",
+    "title": "GPT-6.2 Sol (OpenAI)",
+    "url": "https://epoch.ai/data/ai-models",
+    "discussionUrl": null,
+    "org": "OpenAI",
+    "model": "GPT-6.2 Sol",
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 2,
+    "raw": 1.75,
+    "final": false,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     }
+    ],
+    "firstScore": 2,
+    "day30Score": 2
+   },
+   {
+    "id": "model:gpt 6.2 astra",
+    "date": "2026-11-17",
+    "title": "GPT-6.2 Astra (OpenAI)",
+    "postTitle": "Introducing GPT-6.2 Astra and Sol",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50535230",
+    "org": "OpenAI",
+    "model": "GPT-6.2 Astra",
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 3,
+    "raw": 3.41,
+    "final": false,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     },
+     {
+      "label": "Covered by 3 independent source types (official lab blog, Hacker News, Epoch AI or METR records)",
+      "points": 1
+     },
+     {
+      "label": "1348 points on Hacker News",
+      "points": 0.66
+     }
+    ],
+    "firstScore": 3,
+    "day30Score": 3
+   },
+   {
+    "id": "model:gemini 4 neon",
+    "date": "2026-11-18",
+    "title": "Gemini 4 Neon (Google DeepMind)",
+    "postTitle": "Introducing Gemini 4 Neon",
+    "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50552424",
+    "org": "Google DeepMind",
+    "model": "Gemini 4 Neon",
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 3,
+    "raw": 3.36,
+    "final": false,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     },
+     {
+      "label": "Covered by 3 independent source types (official lab blog, Hacker News, Epoch AI or METR records)",
+      "points": 1
+     },
+     {
+      "label": "1072 points on Hacker News",
+      "points": 0.61
+     }
+    ],
+    "firstScore": 3,
     "day30Score": 3
    },
    {
@@ -3473,6 +3654,33 @@
     "day30Score": 3
    },
    {
+    "id": "model:inkling 2 mini",
+    "date": "2026-11-20",
+    "title": "Inkling 2 Mini (Thinking Machines)",
+    "postTitle": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+    "url": "https://huggingface.co/blog/inkling2mini",
+    "discussionUrl": null,
+    "org": "Thinking Machines",
+    "model": "Inkling 2 Mini",
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 2,
+    "raw": 2.25,
+    "final": false,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     },
+     {
+      "label": "Covered by 2 independent source types (official lab blog, Epoch AI or METR records)",
+      "points": 0.5
+     }
+    ],
+    "firstScore": 2,
+    "day30Score": null
+   },
+   {
     "id": "hn-50572503",
     "date": "2026-11-20",
     "title": "Frostbite: A new CPU architecture discovered, designed and verified by AI",
@@ -3495,6 +3703,37 @@
      }
     ],
     "firstScore": 1,
+    "day30Score": null
+   },
+   {
+    "id": "model:glm 5.4",
+    "date": "2026-11-23",
+    "title": "GLM-5.4 (Z.ai (Zhipu AI))",
+    "postTitle": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+    "url": "https://mistral.ai/news/glm-5-4/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50609685",
+    "org": "Z.ai (Zhipu AI)",
+    "model": "GLM-5.4",
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 3,
+    "raw": 3.38,
+    "final": false,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     },
+     {
+      "label": "Covered by 3 independent source types (official lab blog, Hacker News, Epoch AI or METR records)",
+      "points": 1
+     },
+     {
+      "label": "1191 points on Hacker News",
+      "points": 0.63
+     }
+    ],
+    "firstScore": 3,
     "day30Score": null
    },
    {
@@ -3590,28 +3829,47 @@
     "day30Score": null
    },
    {
-    "id": "hn-50643158",
-    "date": "2026-11-25",
-    "title": "GPT 6.2 Astra Solves a Historical Mystery",
-    "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50643158",
-    "org": "",
-    "category": "research",
-    "rule": "Research result: the title states one (\"solves\")",
-    "score": 3,
-    "raw": 2.69,
+    "id": "model:amazon ergo",
+    "date": "2026-12-01",
+    "title": "Amazon Ergo (Amazon)",
+    "url": "https://epoch.ai/data/ai-models",
+    "discussionUrl": null,
+    "org": "Amazon",
+    "model": "Amazon Ergo",
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 2,
+    "raw": 1.75,
     "final": false,
     "parts": [
      {
-      "label": "Research result",
-      "points": 1.25
-     },
-     {
-      "label": "558 points on Hacker News",
-      "points": 0.44
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
      }
     ],
-    "firstScore": 1,
+    "firstScore": 2,
+    "day30Score": null
+   },
+   {
+    "id": "model:qwen4 35b a3b",
+    "date": "2026-12-04",
+    "title": "Qwen4-35B-A3B (Alibaba)",
+    "url": "https://epoch.ai/data/ai-models",
+    "discussionUrl": null,
+    "org": "Alibaba",
+    "model": "Qwen4-35B-A3B",
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 2,
+    "raw": 1.75,
+    "final": false,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     }
+    ],
+    "firstScore": 2,
     "day30Score": null
    },
    {
@@ -3697,12 +3955,16 @@
     "category": "model",
     "rule": "A new AI model in Epoch AI's or METR's records",
     "score": 4,
-    "raw": 3.73,
+    "raw": 4.48,
     "final": false,
     "parts": [
      {
       "label": "New record: Epoch's Capabilities Index",
       "points": 1
+     },
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
      },
      {
       "label": "Covered by 3 independent source types (official lab blog, Hacker News, Epoch AI or METR records)",
@@ -3858,17 +4120,17 @@
    }
   ],
   "counts": {
-   "2": 73,
-   "3": 50,
+   "2": 80,
+   "3": 53,
    "4": 16,
    "5": 7,
    "6": 1
   },
   "excluded": {
-   "other": 882,
+   "other": 870,
    "finance": 63,
    "opinion": 133,
-   "product": 95,
+   "product": 93,
    "policy": 47,
    "drama": 8,
    "business": 50,
