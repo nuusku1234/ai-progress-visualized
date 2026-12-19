@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-19T06:22:34.201Z",
+ "fetchedAt": "2026-12-19T13:19:18.637Z",
  "dataAsOf": "2026-12-19T01:45:19.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 77,
+  "checked": 72,
   "items": [
    {
     "id": "hn-50940325",
@@ -18,20 +18,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50940325",
     "source": "Hacker News",
     "site": "mistral.ai",
-    "points": 1649,
-    "comments": 391,
+    "points": 1661,
+    "comments": 392,
     "publishedAt": "2026-12-17T18:33:57.000Z"
-   },
-   {
-    "id": "hn-50938868",
-    "title": "Claude Conjectures",
-    "url": "https://www.anthropic.com/conjectures",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50938868",
-    "source": "Hacker News",
-    "site": "anthropic.com",
-    "points": 667,
-    "comments": 403,
-    "publishedAt": "2026-12-17T17:05:34.000Z"
    },
    {
     "id": "hn-50953587",
@@ -40,8 +29,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50953587",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 655,
-    "comments": 544,
+    "points": 738,
+    "comments": 608,
     "publishedAt": "2026-12-18T16:33:12.000Z"
    },
    {
@@ -51,9 +40,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50953345",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 625,
-    "comments": 372,
+    "points": 709,
+    "comments": 402,
     "publishedAt": "2026-12-18T16:15:01.000Z"
+   },
+   {
+    "id": "hn-50938868",
+    "title": "Claude Conjectures",
+    "url": "https://www.anthropic.com/conjectures",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50938868",
+    "source": "Hacker News",
+    "site": "anthropic.com",
+    "points": 670,
+    "comments": 405,
+    "publishedAt": "2026-12-17T17:05:34.000Z"
+   },
+   {
+    "id": "hn-50960304",
+    "title": "Expanding our safeguards on AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50960304",
+    "source": "Hacker News",
+    "site": "anthropic.com",
+    "points": 583,
+    "comments": 609,
+    "publishedAt": "2026-12-19T01:45:19.000Z"
    },
    {
     "id": "hn-50948647",
@@ -62,9 +73,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50948647",
     "source": "Hacker News",
     "site": "hamel.dev",
-    "points": 515,
-    "comments": 183,
+    "points": 532,
+    "comments": 188,
     "publishedAt": "2026-12-18T08:44:07.000Z"
+   },
+   {
+    "id": "hn-50958822",
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50958822",
+    "source": "Hacker News",
+    "site": "modulovalue.com",
+    "points": 504,
+    "comments": 129,
+    "publishedAt": "2026-12-18T23:17:24.000Z"
    },
    {
     "id": "hn-50938539",
@@ -73,7 +95,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50938539",
     "source": "Hacker News",
     "site": "canarics.com",
-    "points": 456,
+    "points": 459,
     "comments": 199,
     "publishedAt": "2026-12-17T16:45:43.000Z"
    },
@@ -84,31 +106,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50953208",
     "source": "Hacker News",
     "site": "openai.com",
-    "points": 424,
-    "comments": 194,
+    "points": 450,
+    "comments": 202,
     "publishedAt": "2026-12-18T16:04:39.000Z"
    },
    {
-    "id": "hn-50958822",
-    "title": "Three bugs in Anthropic's verified Rattle parser",
-    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50958822",
+    "id": "hn-50956530",
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50956530",
     "source": "Hacker News",
-    "site": "modulovalue.com",
-    "points": 401,
-    "comments": 94,
-    "publishedAt": "2026-12-18T23:17:24.000Z"
-   },
-   {
-    "id": "hn-50960304",
-    "title": "Expanding our safeguards on AI research",
-    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50960304",
-    "source": "Hacker News",
-    "site": "anthropic.com",
-    "points": 340,
-    "comments": 308,
-    "publishedAt": "2026-12-19T01:45:19.000Z"
+    "site": "github.com",
+    "points": 344,
+    "comments": 101,
+    "publishedAt": "2026-12-18T19:57:18.000Z"
    },
    {
     "id": "hn-50937919",
@@ -128,20 +139,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50947359",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 281,
-    "comments": 122,
+    "points": 291,
+    "comments": 123,
     "publishedAt": "2026-12-18T05:30:04.000Z"
    },
    {
-    "id": "hn-50956530",
-    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-    "url": "https://github.com/V3sr/chonk.cpp",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50956530",
+    "id": "hn-50954030",
+    "title": "Ask HN: What is the point of LICENCE in the AI age?",
+    "url": "https://news.ycombinator.com/item?id=50954030",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50954030",
     "source": "Hacker News",
-    "site": "github.com",
-    "points": 264,
-    "comments": 85,
-    "publishedAt": "2026-12-18T19:57:18.000Z"
+    "site": "news.ycombinator.com",
+    "points": 180,
+    "comments": 254,
+    "publishedAt": "2026-12-18T16:59:32.000Z"
    },
    {
     "id": "hn-50935626",
@@ -151,30 +162,8 @@
     "source": "Hacker News",
     "site": "economist.com",
     "points": 172,
-    "comments": 491,
+    "comments": 504,
     "publishedAt": "2026-12-17T13:40:46.000Z"
-   },
-   {
-    "id": "hn-50954030",
-    "title": "Ask HN: What is the point of LICENCE in the AI age?",
-    "url": "https://news.ycombinator.com/item?id=50954030",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50954030",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 163,
-    "comments": 234,
-    "publishedAt": "2026-12-18T16:59:32.000Z"
-   },
-   {
-    "id": "hn-50943084",
-    "title": "AI companies said the quiet part out loud",
-    "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50943084",
-    "source": "Hacker News",
-    "site": "coryalthoff.com",
-    "points": 141,
-    "comments": 212,
-    "publishedAt": "2026-12-17T21:33:07.000Z"
    },
    {
     "id": "hn-50956920",
@@ -183,9 +172,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50956920",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 140,
-    "comments": 229,
+    "points": 153,
+    "comments": 237,
     "publishedAt": "2026-12-18T20:30:37.000Z"
+   },
+   {
+    "id": "hn-50943084",
+    "title": "AI companies said the quiet part out loud",
+    "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50943084",
+    "source": "Hacker News",
+    "site": "coryalthoff.com",
+    "points": 142,
+    "comments": 213,
+    "publishedAt": "2026-12-17T21:33:07.000Z"
    },
    {
     "id": "hn-50937281",
@@ -205,8 +205,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50955160",
     "source": "Hacker News",
     "site": "apnews.com",
-    "points": 112,
-    "comments": 61,
+    "points": 115,
+    "comments": 63,
     "publishedAt": "2026-12-18T18:16:57.000Z"
    }
   ]
