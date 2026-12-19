@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-19T00:37:08.474Z",
- "dataAsOf": "2026-12-18T23:17:24.000Z",
+ "fetchedAt": "2026-12-19T06:22:34.201Z",
+ "dataAsOf": "2026-12-19T01:45:19.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 79,
+  "checked": 77,
   "items": [
    {
     "id": "hn-50940325",
@@ -18,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50940325",
     "source": "Hacker News",
     "site": "mistral.ai",
-    "points": 1643,
-    "comments": 389,
+    "points": 1649,
+    "comments": 391,
     "publishedAt": "2026-12-17T18:33:57.000Z"
    },
    {
@@ -29,8 +29,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50938868",
     "source": "Hacker News",
     "site": "anthropic.com",
-    "points": 663,
-    "comments": 402,
+    "points": 667,
+    "comments": 403,
     "publishedAt": "2026-12-17T17:05:34.000Z"
    },
    {
@@ -40,8 +40,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50953587",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 591,
-    "comments": 476,
+    "points": 655,
+    "comments": 544,
     "publishedAt": "2026-12-18T16:33:12.000Z"
    },
    {
@@ -51,19 +51,19 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50953345",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 555,
-    "comments": 350,
+    "points": 625,
+    "comments": 372,
     "publishedAt": "2026-12-18T16:15:01.000Z"
    },
    {
     "id": "hn-50948647",
-    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "title": "Lies, damned lies, and AI benchmarks",
     "url": "https://hamel.dev/blog/posts/benchmarks/",
     "discussionUrl": "https://news.ycombinator.com/item?id=50948647",
     "source": "Hacker News",
     "site": "hamel.dev",
-    "points": 468,
-    "comments": 172,
+    "points": 515,
+    "comments": 183,
     "publishedAt": "2026-12-18T08:44:07.000Z"
    },
    {
@@ -74,7 +74,7 @@
     "source": "Hacker News",
     "site": "canarics.com",
     "points": 456,
-    "comments": 198,
+    "comments": 199,
     "publishedAt": "2026-12-17T16:45:43.000Z"
    },
    {
@@ -84,20 +84,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50953208",
     "source": "Hacker News",
     "site": "openai.com",
-    "points": 387,
-    "comments": 168,
+    "points": 424,
+    "comments": 194,
     "publishedAt": "2026-12-18T16:04:39.000Z"
    },
    {
-    "id": "hn-50930674",
-    "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-    "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50930674",
+    "id": "hn-50958822",
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50958822",
     "source": "Hacker News",
-    "site": "proofsandprompts.com",
-    "points": 327,
-    "comments": 355,
-    "publishedAt": "2026-12-17T04:20:49.000Z"
+    "site": "modulovalue.com",
+    "points": 401,
+    "comments": 94,
+    "publishedAt": "2026-12-18T23:17:24.000Z"
+   },
+   {
+    "id": "hn-50960304",
+    "title": "Expanding our safeguards on AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50960304",
+    "source": "Hacker News",
+    "site": "anthropic.com",
+    "points": 340,
+    "comments": 308,
+    "publishedAt": "2026-12-19T01:45:19.000Z"
    },
    {
     "id": "hn-50937919",
@@ -117,8 +128,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50947359",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 271,
-    "comments": 118,
+    "points": 281,
+    "comments": 122,
     "publishedAt": "2026-12-18T05:30:04.000Z"
    },
    {
@@ -128,8 +139,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50956530",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 183,
-    "comments": 68,
+    "points": 264,
+    "comments": 85,
     "publishedAt": "2026-12-18T19:57:18.000Z"
    },
    {
@@ -139,9 +150,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50935626",
     "source": "Hacker News",
     "site": "economist.com",
-    "points": 171,
-    "comments": 474,
+    "points": 172,
+    "comments": 491,
     "publishedAt": "2026-12-17T13:40:46.000Z"
+   },
+   {
+    "id": "hn-50954030",
+    "title": "Ask HN: What is the point of LICENCE in the AI age?",
+    "url": "https://news.ycombinator.com/item?id=50954030",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50954030",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 163,
+    "comments": 234,
+    "publishedAt": "2026-12-18T16:59:32.000Z"
    },
    {
     "id": "hn-50943084",
@@ -151,8 +173,19 @@
     "source": "Hacker News",
     "site": "coryalthoff.com",
     "points": 141,
-    "comments": 210,
+    "comments": 212,
     "publishedAt": "2026-12-17T21:33:07.000Z"
+   },
+   {
+    "id": "hn-50956920",
+    "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+    "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50956920",
+    "source": "Hacker News",
+    "site": "twitter.com",
+    "points": 140,
+    "comments": 229,
+    "publishedAt": "2026-12-18T20:30:37.000Z"
    },
    {
     "id": "hn-50937281",
@@ -166,47 +199,14 @@
     "publishedAt": "2026-12-17T15:30:01.000Z"
    },
    {
-    "id": "hn-50954030",
-    "title": "Ask HN: What is the point of LICENCE in the AI age?",
-    "url": "https://news.ycombinator.com/item?id=50954030",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50954030",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 132,
-    "comments": 198,
-    "publishedAt": "2026-12-18T16:59:32.000Z"
-   },
-   {
-    "id": "hn-50956920",
-    "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-    "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50956920",
-    "source": "Hacker News",
-    "site": "twitter.com",
-    "points": 130,
-    "comments": 211,
-    "publishedAt": "2026-12-18T20:30:37.000Z"
-   },
-   {
-    "id": "hn-50958822",
-    "title": "Three bugs in Anthropic's verified Rattle parser",
-    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50958822",
-    "source": "Hacker News",
-    "site": "modulovalue.com",
-    "points": 130,
-    "comments": 19,
-    "publishedAt": "2026-12-18T23:17:24.000Z"
-   },
-   {
     "id": "hn-50955160",
     "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
     "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
     "discussionUrl": "https://news.ycombinator.com/item?id=50955160",
     "source": "Hacker News",
     "site": "apnews.com",
-    "points": 102,
-    "comments": 56,
+    "points": 112,
+    "comments": 61,
     "publishedAt": "2026-12-18T18:16:57.000Z"
    }
   ]
