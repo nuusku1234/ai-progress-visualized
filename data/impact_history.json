@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-19T13:19:26.825Z",
+ "fetchedAt": "2026-12-19T18:30:17.337Z",
  "dataAsOf": "2026-12-19",
  "status": "ok",
  "note": "",
@@ -10744,7 +10744,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50940325",
     "source": "Hacker News",
     "date": "2026-12-17T18:33:57.000Z",
-    "points": 1661
+    "points": 1669
    },
    {
     "id": "lab-https://huggingface.co/blog/allenai/molmo3-vllm",
@@ -10828,7 +10828,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50947359",
     "source": "Hacker News",
     "date": "2026-12-18T05:30:04.000Z",
-    "points": 291
+    "points": 292
    },
    {
     "id": "lab-https://openai.com/index/how-we-built-intelligent-ui",
@@ -10854,7 +10854,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50948647",
     "source": "Hacker News",
     "date": "2026-12-18T08:44:07.000Z",
-    "points": 532
+    "points": 539
    },
    {
     "id": "lab-https://openai.com/index/human-oversight-of-ai-research",
@@ -10880,7 +10880,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50953208",
     "source": "Hacker News",
     "date": "2026-12-18T16:04:39.000Z",
-    "points": 450
+    "points": 464
    },
    {
     "id": "hn-50953345",
@@ -10890,7 +10890,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50953345",
     "source": "Hacker News",
     "date": "2026-12-18T16:15:01.000Z",
-    "points": 709
+    "points": 767
    },
    {
     "id": "hn-50953587",
@@ -10900,7 +10900,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50953587",
     "source": "Hacker News",
     "date": "2026-12-18T16:33:12.000Z",
-    "points": 738
+    "points": 791
    },
    {
     "id": "lab-https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
@@ -10918,7 +10918,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50954030",
     "source": "Hacker News",
     "date": "2026-12-18T16:59:32.000Z",
-    "points": 180
+    "points": 186
    },
    {
     "id": "hn-50955160",
@@ -10928,7 +10928,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50955160",
     "source": "Hacker News",
     "date": "2026-12-18T18:16:57.000Z",
-    "points": 115
+    "points": 119
    },
    {
     "id": "lab-https://research.google/blog/mathematical-proof-discovery-with-gemini/",
@@ -10946,7 +10946,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50956530",
     "source": "Hacker News",
     "date": "2026-12-18T19:57:18.000Z",
-    "points": 344
+    "points": 395
    },
    {
     "id": "hn-50956920",
@@ -10956,7 +10956,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50956920",
     "source": "Hacker News",
     "date": "2026-12-18T20:30:37.000Z",
-    "points": 153
+    "points": 155
    },
    {
     "id": "lab-https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
@@ -10974,7 +10974,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50958822",
     "source": "Hacker News",
     "date": "2026-12-18T23:17:24.000Z",
-    "points": 504
+    "points": 543
    },
    {
     "id": "hn-50960304",
@@ -10984,7 +10984,37 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50960304",
     "source": "Hacker News",
     "date": "2026-12-19T01:45:19.000Z",
-    "points": 583
+    "points": 649
+   },
+   {
+    "id": "hn-50964854",
+    "kind": "hn",
+    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50964854",
+    "source": "Hacker News",
+    "date": "2026-12-19T13:39:22.000Z",
+    "points": 267
+   },
+   {
+    "id": "hn-50965083",
+    "kind": "hn",
+    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "url": "https://twitter.com/mark_k/status/2134189805395120497",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50965083",
+    "source": "Hacker News",
+    "date": "2026-12-19T14:06:24.000Z",
+    "points": 992
+   },
+   {
+    "id": "hn-50966598",
+    "kind": "hn",
+    "title": "Mitnc – MIT for everyone except Anthropic license",
+    "url": "https://github.com/the-shop/mitnc",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50966598",
+    "source": "Hacker News",
+    "date": "2026-12-19T16:14:51.000Z",
+    "points": 638
    }
   ],
   "finals": [
@@ -29706,6 +29736,18 @@
     "firstScore": 1
    },
    "hn-50960304": {
+    "firstSeen": "2026-12-19",
+    "firstScore": 1
+   },
+   "hn-50965083": {
+    "firstSeen": "2026-12-19",
+    "firstScore": 2
+   },
+   "hn-50966598": {
+    "firstSeen": "2026-12-19",
+    "firstScore": 1
+   },
+   "hn-50964854": {
     "firstSeen": "2026-12-19",
     "firstScore": 1
    }
