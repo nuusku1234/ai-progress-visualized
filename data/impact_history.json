@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-20T13:28:28.011Z",
+ "fetchedAt": "2026-12-20T18:32:01.091Z",
  "dataAsOf": "2026-12-20",
  "status": "ok",
  "note": "",
@@ -10816,7 +10816,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50956530",
     "source": "Hacker News",
     "date": "2026-12-18T19:57:18.000Z",
-    "points": 417
+    "points": 419
    },
    {
     "id": "hn-50956920",
@@ -10826,7 +10826,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50956920",
     "source": "Hacker News",
     "date": "2026-12-18T20:30:37.000Z",
-    "points": 160
+    "points": 161
    },
    {
     "id": "lab-https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
@@ -10844,7 +10844,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50958822",
     "source": "Hacker News",
     "date": "2026-12-18T23:17:24.000Z",
-    "points": 572
+    "points": 579
    },
    {
     "id": "hn-50960304",
@@ -10854,7 +10854,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50960304",
     "source": "Hacker News",
     "date": "2026-12-19T01:45:19.000Z",
-    "points": 786
+    "points": 801
    },
    {
     "id": "hn-50964854",
@@ -10864,7 +10864,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50964854",
     "source": "Hacker News",
     "date": "2026-12-19T13:39:22.000Z",
-    "points": 339
+    "points": 345
    },
    {
     "id": "hn-50965083",
@@ -10874,7 +10874,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50965083",
     "source": "Hacker News",
     "date": "2026-12-19T14:06:24.000Z",
-    "points": 2579
+    "points": 2791
    },
    {
     "id": "hn-50966598",
@@ -10884,7 +10884,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50966598",
     "source": "Hacker News",
     "date": "2026-12-19T16:14:51.000Z",
-    "points": 1980
+    "points": 2052
    },
    {
     "id": "hn-50970379",
@@ -10894,7 +10894,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50970379",
     "source": "Hacker News",
     "date": "2026-12-19T21:29:21.000Z",
-    "points": 265
+    "points": 273
    },
    {
     "id": "hn-50971112",
@@ -10904,7 +10904,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50971112",
     "source": "Hacker News",
     "date": "2026-12-19T22:47:07.000Z",
-    "points": 836
+    "points": 940
    },
    {
     "id": "hn-50972693",
@@ -10914,7 +10914,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50972693",
     "source": "Hacker News",
     "date": "2026-12-20T02:16:33.000Z",
-    "points": 352
+    "points": 373
    },
    {
     "id": "hn-50972876",
@@ -10924,7 +10924,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50972876",
     "source": "Hacker News",
     "date": "2026-12-20T02:44:21.000Z",
-    "points": 458
+    "points": 466
    },
    {
     "id": "hn-50976255",
@@ -10934,7 +10934,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50976255",
     "source": "Hacker News",
     "date": "2026-12-20T12:37:23.000Z",
-    "points": 165
+    "points": 1094
    }
   ],
   "finals": [

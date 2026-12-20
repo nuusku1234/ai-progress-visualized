@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-20T13:28:19.602Z",
+ "fetchedAt": "2026-12-20T18:31:50.817Z",
  "dataAsOf": "2026-12-20T12:37:23.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 65,
+  "checked": 55,
   "items": [
    {
     "id": "hn-50965083",
@@ -18,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50965083",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 2579,
-    "comments": 873,
+    "points": 2791,
+    "comments": 915,
     "publishedAt": "2026-12-19T14:06:24.000Z"
    },
    {
@@ -29,9 +29,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50966598",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 1980,
-    "comments": 466,
+    "points": 2052,
+    "comments": 488,
     "publishedAt": "2026-12-19T16:14:51.000Z"
+   },
+   {
+    "id": "hn-50976255",
+    "title": "Block Anthropic traffic from your websites",
+    "url": "https://github.com/LEXUGE/robotic",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50976255",
+    "source": "Hacker News",
+    "site": "github.com",
+    "points": 1094,
+    "comments": 451,
+    "publishedAt": "2026-12-20T12:37:23.000Z"
    },
    {
     "id": "hn-50971112",
@@ -40,31 +51,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50971112",
     "source": "Hacker News",
     "site": "lukasschwab.me",
-    "points": 836,
-    "comments": 388,
+    "points": 940,
+    "comments": 420,
     "publishedAt": "2026-12-19T22:47:07.000Z"
-   },
-   {
-    "id": "hn-50953587",
-    "title": "Gemini Helium",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50953587",
-    "source": "Hacker News",
-    "site": "blog.google",
-    "points": 818,
-    "comments": 670,
-    "publishedAt": "2026-12-18T16:33:12.000Z"
-   },
-   {
-    "id": "hn-50953345",
-    "title": "Anthropic's Rattle Language",
-    "url": "https://github.com/anthropics/rattle",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50953345",
-    "source": "Hacker News",
-    "site": "github.com",
-    "points": 805,
-    "comments": 449,
-    "publishedAt": "2026-12-18T16:15:01.000Z"
    },
    {
     "id": "hn-50960304",
@@ -73,8 +62,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50960304",
     "source": "Hacker News",
     "site": "anthropic.com",
-    "points": 786,
-    "comments": 800,
+    "points": 801,
+    "comments": 813,
     "publishedAt": "2026-12-19T01:45:19.000Z"
    },
    {
@@ -84,20 +73,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50958822",
     "source": "Hacker News",
     "site": "modulovalue.com",
-    "points": 572,
-    "comments": 152,
+    "points": 579,
+    "comments": 154,
     "publishedAt": "2026-12-18T23:17:24.000Z"
-   },
-   {
-    "id": "hn-50953208",
-    "title": "GPT‑Live‑1.2 with full-duplex video",
-    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50953208",
-    "source": "Hacker News",
-    "site": "openai.com",
-    "points": 477,
-    "comments": 213,
-    "publishedAt": "2026-12-18T16:04:39.000Z"
    },
    {
     "id": "hn-50972876",
@@ -106,8 +84,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50972876",
     "source": "Hacker News",
     "site": "compute.cheap",
-    "points": 458,
-    "comments": 212,
+    "points": 466,
+    "comments": 221,
     "publishedAt": "2026-12-20T02:44:21.000Z"
    },
    {
@@ -117,7 +95,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50956530",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 417,
+    "points": 419,
     "comments": 116,
     "publishedAt": "2026-12-18T19:57:18.000Z"
    },
@@ -128,8 +106,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50972693",
     "source": "Hacker News",
     "site": "daniellitt.com",
-    "points": 352,
-    "comments": 64,
+    "points": 373,
+    "comments": 68,
     "publishedAt": "2026-12-20T02:16:33.000Z"
    },
    {
@@ -139,7 +117,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50964854",
     "source": "Hacker News",
     "site": "npr.org",
-    "points": 339,
+    "points": 345,
     "comments": 216,
     "publishedAt": "2026-12-19T13:39:22.000Z"
    },
@@ -150,31 +128,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50970379",
     "source": "Hacker News",
     "site": "dumpclaude.com",
-    "points": 265,
+    "points": 273,
     "comments": 63,
     "publishedAt": "2026-12-19T21:29:21.000Z"
-   },
-   {
-    "id": "hn-50954030",
-    "title": "Ask HN: What is the point of LICENCE in the AI age?",
-    "url": "https://news.ycombinator.com/item?id=50954030",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50954030",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 197,
-    "comments": 271,
-    "publishedAt": "2026-12-18T16:59:32.000Z"
-   },
-   {
-    "id": "hn-50976255",
-    "title": "Block Anthropic traffic from your websites",
-    "url": "https://github.com/LEXUGE/robotic",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50976255",
-    "source": "Hacker News",
-    "site": "github.com",
-    "points": 165,
-    "comments": 73,
-    "publishedAt": "2026-12-20T12:37:23.000Z"
    },
    {
     "id": "hn-50956920",
@@ -183,20 +139,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50956920",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 160,
+    "points": 161,
     "comments": 251,
     "publishedAt": "2026-12-18T20:30:37.000Z"
-   },
-   {
-    "id": "hn-50955160",
-    "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-    "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50955160",
-    "source": "Hacker News",
-    "site": "apnews.com",
-    "points": 121,
-    "comments": 64,
-    "publishedAt": "2026-12-18T18:16:57.000Z"
    }
   ]
  }
