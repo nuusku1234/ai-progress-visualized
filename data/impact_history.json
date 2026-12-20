@@ -4,142 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-19T22:15:02.921Z",
- "dataAsOf": "2026-12-19",
+ "fetchedAt": "2026-12-20T01:07:49.644Z",
+ "dataAsOf": "2026-12-20",
  "status": "ok",
  "note": "",
  "data": {
   "news": [
-   {
-    "id": "lab-https://openai.com/index/v7",
-    "kind": "lab",
-    "title": "V7 cuts costs 78% while boosting accuracy with GPT-5.6 Luna",
-    "url": "https://openai.com/index/v7",
-    "source": "OpenAI",
-    "date": "2026-09-21T00:00:00.000Z"
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/tokenizers-v1",
-    "kind": "lab",
-    "title": "tokenizers v1: encode, decode and scaling, measured",
-    "url": "https://huggingface.co/blog/tokenizers-v1",
-    "source": "Hugging Face",
-    "date": "2026-09-21T00:00:00.000Z"
-   },
-   {
-    "id": "hn-49783062",
-    "kind": "hn",
-    "title": "AI chatbots give wrong answers to financial queries 'most of the time'",
-    "url": "https://www.ft.com/content/c0cd359d-df84-4208-a789-ffa864b43666",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49783062",
-    "source": "Hacker News",
-    "date": "2026-09-21T04:28:44.000Z",
-    "points": 157
-   },
-   {
-    "id": "hn-49783133",
-    "kind": "hn",
-    "title": "Show HN: Mini-AGI – Dynamic continual learning model trained on 8GB VRAM",
-    "url": "https://github.com/volotat/mini-AGI/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49783133",
-    "source": "Hacker News",
-    "date": "2026-09-21T04:42:37.000Z",
-    "points": 277
-   },
-   {
-    "id": "lab-https://openai.com/index/expanding-openai-academy-with-new-learning-paths",
-    "kind": "lab",
-    "title": "Expanding OpenAI Academy with new learning paths",
-    "url": "https://openai.com/index/expanding-openai-academy-with-new-learning-paths",
-    "source": "OpenAI",
-    "date": "2026-09-21T07:00:00.000Z"
-   },
-   {
-    "id": "hn-49784816",
-    "kind": "hn",
-    "title": "Don't Use AI to Write",
-    "url": "https://paulbakker.io/writing/no-ai-for-writing/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49784816",
-    "source": "Hacker News",
-    "date": "2026-09-21T08:54:44.000Z",
-    "points": 148
-   },
-   {
-    "id": "lab-https://openai.com/index/building-standards-next-phase-ai",
-    "kind": "lab",
-    "title": "Building standards for the next phase of AI",
-    "url": "https://openai.com/index/building-standards-next-phase-ai",
-    "source": "OpenAI",
-    "date": "2026-09-21T10:00:00.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/index/advisory-group-on-mathematics-and-ai",
-    "kind": "lab",
-    "title": "Advisory Group on Mathematics and Artificial Intelligence",
-    "url": "https://openai.com/index/advisory-group-on-mathematics-and-ai",
-    "source": "OpenAI",
-    "date": "2026-09-21T12:00:00.000Z"
-   },
-   {
-    "id": "hn-49787535",
-    "kind": "hn",
-    "title": "macOS 27: Workaround to avoid downloading AI models and save storage",
-    "url": "https://www.reddit.com/r/MacOSBeta/comments/1vlnf13/workaround_to_avoid_downloading_ai_models_and/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49787535",
-    "source": "Hacker News",
-    "date": "2026-09-21T14:10:49.000Z",
-    "points": 240
-   },
-   {
-    "id": "hn-49788838",
-    "kind": "hn",
-    "title": "Grok 4.7",
-    "url": "https://x.ai/news/grok-4-7",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49788838",
-    "source": "Hacker News",
-    "date": "2026-09-21T15:50:15.000Z",
-    "points": 609
-   },
-   {
-    "id": "hn-49789982",
-    "kind": "hn",
-    "title": "Amazon blocks Meta’s new Muse AI agent from shopping on amazon.com",
-    "url": "https://www.forbes.com/sites/jonmarkman/2026/09/21/amazon-blocks-metas-new-muse-ai-agent-from-shopping-on-amazoncom/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49789982",
-    "source": "Hacker News",
-    "date": "2026-09-21T17:00:23.000Z",
-    "points": 153
-   },
-   {
-    "id": "hn-49791647",
-    "kind": "hn",
-    "title": "Frontier AI on Your Own Hardware",
-    "url": "https://timdettmers.com/2026/09/21/dlab-open-source-week/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49791647",
-    "source": "Hacker News",
-    "date": "2026-09-21T18:53:01.000Z",
-    "points": 185
-   },
-   {
-    "id": "hn-49791997",
-    "kind": "hn",
-    "title": "The Advisory Group on Mathematics and Artificial Intelligence",
-    "url": "https://terrytao.wordpress.com/2026/09/21/advisory-group-on-mathematics-and-artificial-intelligence/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49791997",
-    "source": "Hacker News",
-    "date": "2026-09-21T19:17:42.000Z",
-    "points": 162
-   },
-   {
-    "id": "hn-49792067",
-    "kind": "hn",
-    "title": "AI coding has made CI a bottleneck, so we reworked ours to keep up",
-    "url": "https://linear.app/now/ci-bottleneck-reworked",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49792067",
-    "source": "Hacker News",
-    "date": "2026-09-21T19:23:33.000Z",
-    "points": 317
-   },
    {
     "id": "lab-https://openai.com/index/priorities-principles-third-party-assessments",
     "kind": "lab",
@@ -10854,7 +10724,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50948647",
     "source": "Hacker News",
     "date": "2026-12-18T08:44:07.000Z",
-    "points": 543
+    "points": 544
    },
    {
     "id": "lab-https://openai.com/index/human-oversight-of-ai-research",
@@ -10880,7 +10750,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50953208",
     "source": "Hacker News",
     "date": "2026-12-18T16:04:39.000Z",
-    "points": 468
+    "points": 471
    },
    {
     "id": "hn-50953345",
@@ -10890,7 +10760,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50953345",
     "source": "Hacker News",
     "date": "2026-12-18T16:15:01.000Z",
-    "points": 791
+    "points": 796
    },
    {
     "id": "hn-50953587",
@@ -10900,7 +10770,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50953587",
     "source": "Hacker News",
     "date": "2026-12-18T16:33:12.000Z",
-    "points": 805
+    "points": 810
    },
    {
     "id": "lab-https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
@@ -10918,7 +10788,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50954030",
     "source": "Hacker News",
     "date": "2026-12-18T16:59:32.000Z",
-    "points": 188
+    "points": 190
    },
    {
     "id": "hn-50955160",
@@ -10928,7 +10798,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50955160",
     "source": "Hacker News",
     "date": "2026-12-18T18:16:57.000Z",
-    "points": 120
+    "points": 121
    },
    {
     "id": "lab-https://research.google/blog/mathematical-proof-discovery-with-gemini/",
@@ -10946,7 +10816,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50956530",
     "source": "Hacker News",
     "date": "2026-12-18T19:57:18.000Z",
-    "points": 408
+    "points": 412
    },
    {
     "id": "hn-50956920",
@@ -10974,7 +10844,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50958822",
     "source": "Hacker News",
     "date": "2026-12-18T23:17:24.000Z",
-    "points": 555
+    "points": 562
    },
    {
     "id": "hn-50960304",
@@ -10984,7 +10854,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50960304",
     "source": "Hacker News",
     "date": "2026-12-19T01:45:19.000Z",
-    "points": 735
+    "points": 755
    },
    {
     "id": "hn-50964854",
@@ -10994,7 +10864,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50964854",
     "source": "Hacker News",
     "date": "2026-12-19T13:39:22.000Z",
-    "points": 317
+    "points": 322
    },
    {
     "id": "hn-50965083",
@@ -11004,7 +10874,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50965083",
     "source": "Hacker News",
     "date": "2026-12-19T14:06:24.000Z",
-    "points": 1695
+    "points": 1968
    },
    {
     "id": "hn-50966598",
@@ -11014,7 +10884,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50966598",
     "source": "Hacker News",
     "date": "2026-12-19T16:14:51.000Z",
-    "points": 1464
+    "points": 1654
    },
    {
     "id": "hn-50970379",
@@ -11024,7 +10894,17 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50970379",
     "source": "Hacker News",
     "date": "2026-12-19T21:29:21.000Z",
-    "points": 134
+    "points": 212
+   },
+   {
+    "id": "hn-50971112",
+    "kind": "hn",
+    "title": "Don't pay Claude API rates",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50971112",
+    "source": "Hacker News",
+    "date": "2026-12-19T22:47:07.000Z",
+    "points": 328
    }
   ],
   "finals": [
@@ -21458,6 +21338,68 @@
     "firstScore": 2,
     "day30Score": 2,
     "scoredLate": false
+   },
+   {
+    "id": "model:grok 4.7",
+    "kind": "model",
+    "date": "2026-09-21",
+    "title": "Grok 4.7 (xAI)",
+    "url": "https://epoch.ai/data/ai-models",
+    "model": "Grok 4.7",
+    "org": "xAI",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49788838",
+    "newsIds": [
+     "hn-49788838"
+    ],
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 3,
+    "raw": 2.71,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     },
+     {
+      "label": "Covered by 2 independent source types (Hacker News, Epoch AI or METR records)",
+      "points": 0.5
+     },
+     {
+      "label": "609 points on Hacker News",
+      "points": 0.46
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-20",
+    "firstScore": 3,
+    "day30Score": 3,
+    "scoredLate": false
+   },
+   {
+    "id": "model:mimo v2.6 pro",
+    "kind": "model",
+    "date": "2026-09-21",
+    "title": "MiMo-V2.6 Pro (Xiaomi Corp)",
+    "url": "https://epoch.ai/data/ai-models",
+    "model": "MiMo-V2.6 Pro",
+    "org": "Xiaomi Corp",
+    "discussionUrl": null,
+    "newsIds": [],
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 2,
+    "raw": 1.75,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-20",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": false
    }
   ],
   "finalScore1": {
@@ -24428,6 +24370,21 @@
     "KBEBuu3I6-",
     "dzPEc0FtHe",
     "nyRmLUm-y5"
+   ],
+   "2026-09-21": [
+    "3GgKgOBhpL",
+    "6jp139DtLc",
+    "9Y_SqxaH94",
+    "9YrNbYZVyY",
+    "CxLKOW2JEz",
+    "MghNbBs9gp",
+    "Mnd79_ua4i",
+    "QjVwT_ZoL4",
+    "Tm4Ab6_YZI",
+    "VXhG46bTy5",
+    "W1vyhZB9cV",
+    "gFULqTaOg1",
+    "wjAsG5e-35"
    ]
   },
   "provisional": {
@@ -24444,11 +24401,6 @@
     "firstSeen": "2026-12-09",
     "firstScore": 2,
     "day30Score": 2
-   },
-   "model:grok 4.7": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 3,
-    "day30Score": 3
    },
    "model:qwen4 max": {
     "firstSeen": "2026-12-19",
@@ -24517,14 +24469,10 @@
     "firstScore": 3,
     "day30Score": 3
    },
-   "model:mimo v2.6 pro": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
-   },
    "model:inkling 2 mini": {
     "firstSeen": "2026-12-19",
-    "firstScore": 2
+    "firstScore": 2,
+    "day30Score": 2
    },
    "model:grok voice 3.0": {
     "firstSeen": "2026-12-05",
@@ -24593,71 +24541,6 @@
     "firstSeen": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3
-   },
-   "lab-https://openai.com/index/v7": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://huggingface.co/blog/tokenizers-v1": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49783062": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49783133": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://openai.com/index/expanding-openai-academy-with-new-learning-paths": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49784816": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://openai.com/index/building-standards-next-phase-ai": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://openai.com/index/advisory-group-on-mathematics-and-ai": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49787535": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49789982": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49791647": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49791997": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49792067": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
    },
    "lab-https://openai.com/index/priorities-principles-third-party-assessments": {
     "firstSeen": "2026-12-05",
@@ -28191,59 +28074,73 @@
    },
    "lab-https://openai.com/business/customer-stories/hebbia": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/introducing-medchembench": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://huggingface.co/blog/harness-adapters-at-scale": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50568548": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50569519": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50572348": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/combatting-adversarial-distillation": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50572503": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 3
    },
    "hn-50574383": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50577872": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50577901": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50579297": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50581438": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50586292": {
     "firstSeen": "2026-12-05",
@@ -29763,6 +29660,10 @@
    },
    "hn-50970379": {
     "firstSeen": "2026-12-19",
+    "firstScore": 1
+   },
+   "hn-50971112": {
+    "firstSeen": "2026-12-20",
     "firstScore": 1
    }
   },

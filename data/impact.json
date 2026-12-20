@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-19T22:15:02.921Z",
+ "fetchedAt": "2026-12-20T01:07:49.644Z",
  "dataAsOf": "2026-12-18",
  "status": "ok",
  "note": "",
@@ -2567,11 +2567,12 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=49788838",
     "org": "xAI",
     "model": "Grok 4.7",
+    "finalizedAt": "2026-12-20",
     "category": "model",
     "rule": "A new AI model in Epoch AI's or METR's records",
     "score": 3,
     "raw": 2.71,
-    "final": false,
+    "final": true,
     "parts": [
      {
       "label": "Listed in Epoch AI's notable models",
@@ -2597,11 +2598,12 @@
     "discussionUrl": null,
     "org": "Xiaomi Corp",
     "model": "MiMo-V2.6 Pro",
+    "finalizedAt": "2026-12-20",
     "category": "model",
     "rule": "A new AI model in Epoch AI's or METR's records",
     "score": 2,
     "raw": 1.75,
-    "final": false,
+    "final": true,
     "parts": [
      {
       "label": "Listed in Epoch AI's notable models",
@@ -3678,7 +3680,7 @@
      }
     ],
     "firstScore": 2,
-    "day30Score": null
+    "day30Score": 2
    },
    {
     "id": "hn-50572503",
@@ -3703,7 +3705,7 @@
      }
     ],
     "firstScore": 1,
-    "day30Score": null
+    "day30Score": 3
    },
    {
     "id": "model:glm 5.4",
@@ -4127,18 +4129,18 @@
    "6": 1
   },
   "excluded": {
-   "other": 874,
+   "other": 864,
    "finance": 63,
    "opinion": 133,
    "product": 93,
-   "policy": 47,
+   "policy": 45,
    "drama": 8,
    "business": 50,
    "marketing": 41,
    "old": 4
   },
-  "minor": 2309,
-  "showFrom": "2025-12-19",
+  "minor": 2320,
+  "showFrom": "2025-12-20",
   "inputs": {
    "missing": [],
    "notFresh": [],
