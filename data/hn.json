@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-20T06:29:58.321Z",
- "dataAsOf": "2026-12-20T02:44:21.000Z",
+ "fetchedAt": "2026-12-20T13:28:19.602Z",
+ "dataAsOf": "2026-12-20T12:37:23.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 63,
+  "checked": 65,
   "items": [
    {
     "id": "hn-50965083",
@@ -18,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50965083",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 2261,
-    "comments": 769,
+    "points": 2579,
+    "comments": 873,
     "publishedAt": "2026-12-19T14:06:24.000Z"
    },
    {
@@ -29,9 +29,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50966598",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 1811,
-    "comments": 427,
+    "points": 1980,
+    "comments": 466,
     "publishedAt": "2026-12-19T16:14:51.000Z"
+   },
+   {
+    "id": "hn-50971112",
+    "title": "Don't pay Claude API rates",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50971112",
+    "source": "Hacker News",
+    "site": "lukasschwab.me",
+    "points": 836,
+    "comments": 388,
+    "publishedAt": "2026-12-19T22:47:07.000Z"
    },
    {
     "id": "hn-50953587",
@@ -40,8 +51,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50953587",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 814,
-    "comments": 666,
+    "points": 818,
+    "comments": 670,
     "publishedAt": "2026-12-18T16:33:12.000Z"
    },
    {
@@ -51,8 +62,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50953345",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 800,
-    "comments": 448,
+    "points": 805,
+    "comments": 449,
     "publishedAt": "2026-12-18T16:15:01.000Z"
    },
    {
@@ -62,20 +73,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50960304",
     "source": "Hacker News",
     "site": "anthropic.com",
-    "points": 770,
-    "comments": 792,
+    "points": 786,
+    "comments": 800,
     "publishedAt": "2026-12-19T01:45:19.000Z"
-   },
-   {
-    "id": "hn-50971112",
-    "title": "Don't pay Claude API rates",
-    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50971112",
-    "source": "Hacker News",
-    "site": "lukasschwab.me",
-    "points": 642,
-    "comments": 290,
-    "publishedAt": "2026-12-19T22:47:07.000Z"
    },
    {
     "id": "hn-50958822",
@@ -84,20 +84,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50958822",
     "source": "Hacker News",
     "site": "modulovalue.com",
-    "points": 569,
-    "comments": 148,
+    "points": 572,
+    "comments": 152,
     "publishedAt": "2026-12-18T23:17:24.000Z"
-   },
-   {
-    "id": "hn-50948647",
-    "title": "Lies, damned lies, and AI benchmarks",
-    "url": "https://hamel.dev/blog/posts/benchmarks/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50948647",
-    "source": "Hacker News",
-    "site": "hamel.dev",
-    "points": 545,
-    "comments": 191,
-    "publishedAt": "2026-12-18T08:44:07.000Z"
    },
    {
     "id": "hn-50953208",
@@ -106,9 +95,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50953208",
     "source": "Hacker News",
     "site": "openai.com",
-    "points": 475,
-    "comments": 209,
+    "points": 477,
+    "comments": 213,
     "publishedAt": "2026-12-18T16:04:39.000Z"
+   },
+   {
+    "id": "hn-50972876",
+    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+    "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50972876",
+    "source": "Hacker News",
+    "site": "compute.cheap",
+    "points": 458,
+    "comments": 212,
+    "publishedAt": "2026-12-20T02:44:21.000Z"
    },
    {
     "id": "hn-50956530",
@@ -117,9 +117,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50956530",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 414,
+    "points": 417,
     "comments": 116,
     "publishedAt": "2026-12-18T19:57:18.000Z"
+   },
+   {
+    "id": "hn-50972693",
+    "title": "Claudnt: A chatbot that refuses every request",
+    "url": "https://www.daniellitt.com/research-preview/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50972693",
+    "source": "Hacker News",
+    "site": "daniellitt.com",
+    "points": 352,
+    "comments": 64,
+    "publishedAt": "2026-12-20T02:16:33.000Z"
    },
    {
     "id": "hn-50964854",
@@ -128,8 +139,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50964854",
     "source": "Hacker News",
     "site": "npr.org",
-    "points": 329,
-    "comments": 209,
+    "points": 339,
+    "comments": 216,
     "publishedAt": "2026-12-19T13:39:22.000Z"
    },
    {
@@ -139,31 +150,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50970379",
     "source": "Hacker News",
     "site": "dumpclaude.com",
-    "points": 252,
-    "comments": 59,
+    "points": 265,
+    "comments": 63,
     "publishedAt": "2026-12-19T21:29:21.000Z"
-   },
-   {
-    "id": "hn-50972693",
-    "title": "Claudnt: A chatbot that refuses every request",
-    "url": "https://www.daniellitt.com/research-preview/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50972693",
-    "source": "Hacker News",
-    "site": "daniellitt.com",
-    "points": 228,
-    "comments": 42,
-    "publishedAt": "2026-12-20T02:16:33.000Z"
-   },
-   {
-    "id": "hn-50972876",
-    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-    "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50972876",
-    "source": "Hacker News",
-    "site": "compute.cheap",
-    "points": 207,
-    "comments": 92,
-    "publishedAt": "2026-12-20T02:44:21.000Z"
    },
    {
     "id": "hn-50954030",
@@ -172,9 +161,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50954030",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 195,
-    "comments": 269,
+    "points": 197,
+    "comments": 271,
     "publishedAt": "2026-12-18T16:59:32.000Z"
+   },
+   {
+    "id": "hn-50976255",
+    "title": "Block Anthropic traffic from your websites",
+    "url": "https://github.com/LEXUGE/robotic",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50976255",
+    "source": "Hacker News",
+    "site": "github.com",
+    "points": 165,
+    "comments": 73,
+    "publishedAt": "2026-12-20T12:37:23.000Z"
    },
    {
     "id": "hn-50956920",
@@ -183,8 +183,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50956920",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 159,
-    "comments": 250,
+    "points": 160,
+    "comments": 251,
     "publishedAt": "2026-12-18T20:30:37.000Z"
    },
    {
