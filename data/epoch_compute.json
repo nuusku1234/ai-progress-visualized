@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-19T10:50:37.443Z",
+ "fetchedAt": "2026-12-20T10:54:20.938Z",
  "dataAsOf": "2026-12-17",
  "status": "ok",
  "note": "",
@@ -5545,16 +5545,6 @@
     "model": "nekomata-14b",
     "org": "rinna",
     "date": "2023-12-21"
-   },
-   {
-    "model": "Gemini Nano-1",
-    "org": "Google DeepMind",
-    "date": "2023-12-19"
-   },
-   {
-    "model": "Gemini Nano-2",
-    "org": "Google DeepMind",
-    "date": "2023-12-19"
    }
   ]
  }
