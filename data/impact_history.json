@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-20T18:32:01.091Z",
+ "fetchedAt": "2026-12-20T22:29:35.093Z",
  "dataAsOf": "2026-12-20",
  "status": "ok",
  "note": "",
@@ -10844,7 +10844,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50958822",
     "source": "Hacker News",
     "date": "2026-12-18T23:17:24.000Z",
-    "points": 579
+    "points": 580
    },
    {
     "id": "hn-50960304",
@@ -10854,7 +10854,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50960304",
     "source": "Hacker News",
     "date": "2026-12-19T01:45:19.000Z",
-    "points": 801
+    "points": 808
    },
    {
     "id": "hn-50964854",
@@ -10864,7 +10864,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50964854",
     "source": "Hacker News",
     "date": "2026-12-19T13:39:22.000Z",
-    "points": 345
+    "points": 347
    },
    {
     "id": "hn-50965083",
@@ -10874,7 +10874,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50965083",
     "source": "Hacker News",
     "date": "2026-12-19T14:06:24.000Z",
-    "points": 2791
+    "points": 2838
    },
    {
     "id": "hn-50966598",
@@ -10884,7 +10884,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50966598",
     "source": "Hacker News",
     "date": "2026-12-19T16:14:51.000Z",
-    "points": 2052
+    "points": 2071
    },
    {
     "id": "hn-50970379",
@@ -10894,7 +10894,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50970379",
     "source": "Hacker News",
     "date": "2026-12-19T21:29:21.000Z",
-    "points": 273
+    "points": 275
    },
    {
     "id": "hn-50971112",
@@ -10904,7 +10904,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50971112",
     "source": "Hacker News",
     "date": "2026-12-19T22:47:07.000Z",
-    "points": 940
+    "points": 948
    },
    {
     "id": "hn-50972693",
@@ -10914,7 +10914,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50972693",
     "source": "Hacker News",
     "date": "2026-12-20T02:16:33.000Z",
-    "points": 373
+    "points": 382
    },
    {
     "id": "hn-50972876",
@@ -10924,7 +10924,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50972876",
     "source": "Hacker News",
     "date": "2026-12-20T02:44:21.000Z",
-    "points": 466
+    "points": 467
    },
    {
     "id": "hn-50976255",
@@ -10934,7 +10934,27 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50976255",
     "source": "Hacker News",
     "date": "2026-12-20T12:37:23.000Z",
-    "points": 1094
+    "points": 1306
+   },
+   {
+    "id": "hn-50977135",
+    "kind": "hn",
+    "title": "Ask HN: Future of AI?",
+    "url": "https://news.ycombinator.com/item?id=50977135",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50977135",
+    "source": "Hacker News",
+    "date": "2026-12-20T14:12:38.000Z",
+    "points": 145
+   },
+   {
+    "id": "hn-50980867",
+    "kind": "hn",
+    "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50980867",
+    "source": "Hacker News",
+    "date": "2026-12-20T19:52:05.000Z",
+    "points": 169
    }
   ],
   "finals": [
@@ -29705,6 +29725,14 @@
     "firstScore": 1
    },
    "hn-50976255": {
+    "firstSeen": "2026-12-20",
+    "firstScore": 1
+   },
+   "hn-50980867": {
+    "firstSeen": "2026-12-20",
+    "firstScore": 1
+   },
+   "hn-50977135": {
     "firstSeen": "2026-12-20",
     "firstScore": 1
    }

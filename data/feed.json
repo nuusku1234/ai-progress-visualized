@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-20T18:32:01.091Z",
- "dataAsOf": "2026-12-20T12:37:23.000Z",
+ "fetchedAt": "2026-12-20T22:29:35.093Z",
+ "dataAsOf": "2026-12-20T19:52:05.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -32,8 +32,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50976255",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 1094,
-    "comments": 451,
+    "points": 1306,
+    "comments": 560,
     "publishedAt": "2026-12-20T12:37:23.000Z",
     "kind": "hn",
     "impact": {
@@ -50,8 +50,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50971112",
     "source": "Hacker News",
     "site": "lukasschwab.me",
-    "points": 940,
-    "comments": 420,
+    "points": 948,
+    "comments": 429,
     "publishedAt": "2026-12-19T22:47:07.000Z",
     "kind": "hn",
     "impact": {
@@ -68,8 +68,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50966598",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 2052,
-    "comments": 488,
+    "points": 2071,
+    "comments": 497,
     "publishedAt": "2026-12-19T16:14:51.000Z",
     "kind": "hn",
     "impact": {
@@ -86,8 +86,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50965083",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 2791,
-    "comments": 915,
+    "points": 2838,
+    "comments": 934,
     "publishedAt": "2026-12-19T14:06:24.000Z",
     "kind": "hn",
     "impact": {
@@ -104,8 +104,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50960304",
     "source": "Hacker News",
     "site": "anthropic.com",
-    "points": 801,
-    "comments": 813,
+    "points": 808,
+    "comments": 818,
     "publishedAt": "2026-12-19T01:45:19.000Z",
     "kind": "hn",
     "impact": {
@@ -146,14 +146,50 @@
     }
    },
    {
+    "id": "hn-50980867",
+    "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50980867",
+    "source": "Hacker News",
+    "site": "paul.koeck.dev",
+    "points": 169,
+    "comments": 49,
+    "publishedAt": "2026-12-20T19:52:05.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: opinion or personal story (\"i\")",
+     "category": "opinion"
+    }
+   },
+   {
+    "id": "hn-50977135",
+    "title": "Ask HN: Future of AI?",
+    "url": "https://news.ycombinator.com/item?id=50977135",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50977135",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 145,
+    "comments": 288,
+    "publishedAt": "2026-12-20T14:12:38.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: a question, not a result",
+     "category": "opinion"
+    }
+   },
+   {
     "id": "hn-50972876",
     "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
     "url": "https://compute.cheap/models/deepseek-v4-1-flash",
     "discussionUrl": "https://news.ycombinator.com/item?id=50972876",
     "source": "Hacker News",
     "site": "compute.cheap",
-    "points": 466,
-    "comments": 221,
+    "points": 467,
+    "comments": 224,
     "publishedAt": "2026-12-20T02:44:21.000Z",
     "kind": "hn",
     "impact": {
@@ -170,8 +206,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50972693",
     "source": "Hacker News",
     "site": "daniellitt.com",
-    "points": 373,
-    "comments": 68,
+    "points": 382,
+    "comments": 72,
     "publishedAt": "2026-12-20T02:16:33.000Z",
     "kind": "hn",
     "impact": {
@@ -188,7 +224,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50970379",
     "source": "Hacker News",
     "site": "dumpclaude.com",
-    "points": 273,
+    "points": 275,
     "comments": 63,
     "publishedAt": "2026-12-19T21:29:21.000Z",
     "kind": "hn",
@@ -206,8 +242,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50964854",
     "source": "Hacker News",
     "site": "npr.org",
-    "points": 345,
-    "comments": 216,
+    "points": 347,
+    "comments": 219,
     "publishedAt": "2026-12-19T13:39:22.000Z",
     "kind": "hn",
     "impact": {
@@ -224,7 +260,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50958822",
     "source": "Hacker News",
     "site": "modulovalue.com",
-    "points": 579,
+    "points": 580,
     "comments": 154,
     "publishedAt": "2026-12-18T23:17:24.000Z",
     "kind": "hn",
@@ -248,42 +284,6 @@
      "real": false,
      "rule": "Excluded: opinion or personal story (\"why\")",
      "category": "opinion"
-    }
-   },
-   {
-    "id": "hn-50956920",
-    "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-    "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50956920",
-    "source": "Hacker News",
-    "site": "twitter.com",
-    "points": 161,
-    "comments": 251,
-    "publishedAt": "2026-12-18T20:30:37.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: opinion or personal story (\"i\")",
-     "category": "opinion"
-    }
-   },
-   {
-    "id": "hn-50956530",
-    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-    "url": "https://github.com/V3sr/chonk.cpp",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50956530",
-    "source": "Hacker News",
-    "site": "github.com",
-    "points": 419,
-    "comments": 116,
-    "publishedAt": "2026-12-18T19:57:18.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
     }
    },
    {
