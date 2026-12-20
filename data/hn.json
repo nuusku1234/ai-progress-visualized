@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-20T01:07:34.109Z",
- "dataAsOf": "2026-12-19T22:47:07.000Z",
+ "fetchedAt": "2026-12-20T06:29:58.321Z",
+ "dataAsOf": "2026-12-20T02:44:21.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 67,
+  "checked": 63,
   "items": [
    {
     "id": "hn-50965083",
@@ -18,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50965083",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 1968,
-    "comments": 696,
+    "points": 2261,
+    "comments": 769,
     "publishedAt": "2026-12-19T14:06:24.000Z"
    },
    {
@@ -29,8 +29,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50966598",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 1654,
-    "comments": 404,
+    "points": 1811,
+    "comments": 427,
     "publishedAt": "2026-12-19T16:14:51.000Z"
    },
    {
@@ -40,8 +40,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50953587",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 810,
-    "comments": 660,
+    "points": 814,
+    "comments": 666,
     "publishedAt": "2026-12-18T16:33:12.000Z"
    },
    {
@@ -51,8 +51,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50953345",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 796,
-    "comments": 442,
+    "points": 800,
+    "comments": 448,
     "publishedAt": "2026-12-18T16:15:01.000Z"
    },
    {
@@ -62,9 +62,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50960304",
     "source": "Hacker News",
     "site": "anthropic.com",
-    "points": 755,
-    "comments": 769,
+    "points": 770,
+    "comments": 792,
     "publishedAt": "2026-12-19T01:45:19.000Z"
+   },
+   {
+    "id": "hn-50971112",
+    "title": "Don't pay Claude API rates",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50971112",
+    "source": "Hacker News",
+    "site": "lukasschwab.me",
+    "points": 642,
+    "comments": 290,
+    "publishedAt": "2026-12-19T22:47:07.000Z"
    },
    {
     "id": "hn-50958822",
@@ -73,7 +84,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50958822",
     "source": "Hacker News",
     "site": "modulovalue.com",
-    "points": 562,
+    "points": 569,
     "comments": 148,
     "publishedAt": "2026-12-18T23:17:24.000Z"
    },
@@ -84,8 +95,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50948647",
     "source": "Hacker News",
     "site": "hamel.dev",
-    "points": 544,
-    "comments": 190,
+    "points": 545,
+    "comments": 191,
     "publishedAt": "2026-12-18T08:44:07.000Z"
    },
    {
@@ -95,8 +106,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50953208",
     "source": "Hacker News",
     "site": "openai.com",
-    "points": 471,
-    "comments": 208,
+    "points": 475,
+    "comments": 209,
     "publishedAt": "2026-12-18T16:04:39.000Z"
    },
    {
@@ -106,20 +117,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50956530",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 412,
+    "points": 414,
     "comments": 116,
     "publishedAt": "2026-12-18T19:57:18.000Z"
-   },
-   {
-    "id": "hn-50971112",
-    "title": "Don't pay Claude API rates",
-    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50971112",
-    "source": "Hacker News",
-    "site": "lukasschwab.me",
-    "points": 328,
-    "comments": 165,
-    "publishedAt": "2026-12-19T22:47:07.000Z"
    },
    {
     "id": "hn-50964854",
@@ -128,20 +128,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50964854",
     "source": "Hacker News",
     "site": "npr.org",
-    "points": 322,
-    "comments": 205,
+    "points": 329,
+    "comments": 209,
     "publishedAt": "2026-12-19T13:39:22.000Z"
-   },
-   {
-    "id": "hn-50947359",
-    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-    "url": "https://github.com/web-casa/divemakeup",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50947359",
-    "source": "Hacker News",
-    "site": "github.com",
-    "points": 293,
-    "comments": 124,
-    "publishedAt": "2026-12-18T05:30:04.000Z"
    },
    {
     "id": "hn-50970379",
@@ -150,9 +139,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50970379",
     "source": "Hacker News",
     "site": "dumpclaude.com",
-    "points": 212,
-    "comments": 46,
+    "points": 252,
+    "comments": 59,
     "publishedAt": "2026-12-19T21:29:21.000Z"
+   },
+   {
+    "id": "hn-50972693",
+    "title": "Claudnt: A chatbot that refuses every request",
+    "url": "https://www.daniellitt.com/research-preview/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50972693",
+    "source": "Hacker News",
+    "site": "daniellitt.com",
+    "points": 228,
+    "comments": 42,
+    "publishedAt": "2026-12-20T02:16:33.000Z"
+   },
+   {
+    "id": "hn-50972876",
+    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+    "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50972876",
+    "source": "Hacker News",
+    "site": "compute.cheap",
+    "points": 207,
+    "comments": 92,
+    "publishedAt": "2026-12-20T02:44:21.000Z"
    },
    {
     "id": "hn-50954030",
@@ -161,8 +172,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50954030",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 190,
-    "comments": 268,
+    "points": 195,
+    "comments": 269,
     "publishedAt": "2026-12-18T16:59:32.000Z"
    },
    {
@@ -172,8 +183,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50956920",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 156,
-    "comments": 249,
+    "points": 159,
+    "comments": 250,
     "publishedAt": "2026-12-18T20:30:37.000Z"
    },
    {

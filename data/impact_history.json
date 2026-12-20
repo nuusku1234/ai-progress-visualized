@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-20T01:07:49.644Z",
+ "fetchedAt": "2026-12-20T06:30:09.870Z",
  "dataAsOf": "2026-12-20",
  "status": "ok",
  "note": "",
@@ -10724,7 +10724,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50948647",
     "source": "Hacker News",
     "date": "2026-12-18T08:44:07.000Z",
-    "points": 544
+    "points": 545
    },
    {
     "id": "lab-https://openai.com/index/human-oversight-of-ai-research",
@@ -10750,7 +10750,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50953208",
     "source": "Hacker News",
     "date": "2026-12-18T16:04:39.000Z",
-    "points": 471
+    "points": 475
    },
    {
     "id": "hn-50953345",
@@ -10760,7 +10760,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50953345",
     "source": "Hacker News",
     "date": "2026-12-18T16:15:01.000Z",
-    "points": 796
+    "points": 800
    },
    {
     "id": "hn-50953587",
@@ -10770,7 +10770,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50953587",
     "source": "Hacker News",
     "date": "2026-12-18T16:33:12.000Z",
-    "points": 810
+    "points": 814
    },
    {
     "id": "lab-https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
@@ -10788,7 +10788,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50954030",
     "source": "Hacker News",
     "date": "2026-12-18T16:59:32.000Z",
-    "points": 190
+    "points": 195
    },
    {
     "id": "hn-50955160",
@@ -10816,7 +10816,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50956530",
     "source": "Hacker News",
     "date": "2026-12-18T19:57:18.000Z",
-    "points": 412
+    "points": 414
    },
    {
     "id": "hn-50956920",
@@ -10826,7 +10826,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50956920",
     "source": "Hacker News",
     "date": "2026-12-18T20:30:37.000Z",
-    "points": 156
+    "points": 159
    },
    {
     "id": "lab-https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
@@ -10844,7 +10844,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50958822",
     "source": "Hacker News",
     "date": "2026-12-18T23:17:24.000Z",
-    "points": 562
+    "points": 569
    },
    {
     "id": "hn-50960304",
@@ -10854,7 +10854,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50960304",
     "source": "Hacker News",
     "date": "2026-12-19T01:45:19.000Z",
-    "points": 755
+    "points": 770
    },
    {
     "id": "hn-50964854",
@@ -10864,7 +10864,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50964854",
     "source": "Hacker News",
     "date": "2026-12-19T13:39:22.000Z",
-    "points": 322
+    "points": 329
    },
    {
     "id": "hn-50965083",
@@ -10874,7 +10874,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50965083",
     "source": "Hacker News",
     "date": "2026-12-19T14:06:24.000Z",
-    "points": 1968
+    "points": 2261
    },
    {
     "id": "hn-50966598",
@@ -10884,7 +10884,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50966598",
     "source": "Hacker News",
     "date": "2026-12-19T16:14:51.000Z",
-    "points": 1654
+    "points": 1811
    },
    {
     "id": "hn-50970379",
@@ -10894,7 +10894,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50970379",
     "source": "Hacker News",
     "date": "2026-12-19T21:29:21.000Z",
-    "points": 212
+    "points": 252
    },
    {
     "id": "hn-50971112",
@@ -10904,7 +10904,27 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50971112",
     "source": "Hacker News",
     "date": "2026-12-19T22:47:07.000Z",
-    "points": 328
+    "points": 642
+   },
+   {
+    "id": "hn-50972693",
+    "kind": "hn",
+    "title": "Claudnt: A chatbot that refuses every request",
+    "url": "https://www.daniellitt.com/research-preview/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50972693",
+    "source": "Hacker News",
+    "date": "2026-12-20T02:16:33.000Z",
+    "points": 228
+   },
+   {
+    "id": "hn-50972876",
+    "kind": "hn",
+    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+    "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50972876",
+    "source": "Hacker News",
+    "date": "2026-12-20T02:44:21.000Z",
+    "points": 207
    }
   ],
   "finals": [
@@ -29663,6 +29683,14 @@
     "firstScore": 1
    },
    "hn-50971112": {
+    "firstSeen": "2026-12-20",
+    "firstScore": 1
+   },
+   "hn-50972693": {
+    "firstSeen": "2026-12-20",
+    "firstScore": 1
+   },
+   "hn-50972876": {
     "firstSeen": "2026-12-20",
     "firstScore": 1
    }
