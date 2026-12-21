@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-21T13:08:28.416Z",
+ "fetchedAt": "2026-12-21T19:07:14.691Z",
  "dataAsOf": "2026-12-21",
  "status": "ok",
  "note": "",
@@ -10726,7 +10726,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50970379",
     "source": "Hacker News",
     "date": "2026-12-19T21:29:21.000Z",
-    "points": 283
+    "points": 288
    },
    {
     "id": "hn-50971112",
@@ -10736,7 +10736,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50971112",
     "source": "Hacker News",
     "date": "2026-12-19T22:47:07.000Z",
-    "points": 972
+    "points": 981
    },
    {
     "id": "hn-50972693",
@@ -10746,7 +10746,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50972693",
     "source": "Hacker News",
     "date": "2026-12-20T02:16:33.000Z",
-    "points": 389
+    "points": 390
    },
    {
     "id": "hn-50972876",
@@ -10756,7 +10756,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50972876",
     "source": "Hacker News",
     "date": "2026-12-20T02:44:21.000Z",
-    "points": 470
+    "points": 472
    },
    {
     "id": "hn-50976255",
@@ -10766,7 +10766,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50976255",
     "source": "Hacker News",
     "date": "2026-12-20T12:37:23.000Z",
-    "points": 1545
+    "points": 1614
    },
    {
     "id": "hn-50977135",
@@ -10776,7 +10776,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50977135",
     "source": "Hacker News",
     "date": "2026-12-20T14:12:38.000Z",
-    "points": 174
+    "points": 181
    },
    {
     "id": "hn-50980867",
@@ -10786,7 +10786,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50980867",
     "source": "Hacker News",
     "date": "2026-12-20T19:52:05.000Z",
-    "points": 761
+    "points": 833
    },
    {
     "id": "hn-50982646",
@@ -10796,7 +10796,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50982646",
     "source": "Hacker News",
     "date": "2026-12-20T22:37:03.000Z",
-    "points": 107
+    "points": 164
    },
    {
     "id": "hn-50983207",
@@ -10806,7 +10806,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50983207",
     "source": "Hacker News",
     "date": "2026-12-20T23:50:36.000Z",
-    "points": 1295
+    "points": 1653
    },
    {
     "id": "hn-50983657",
@@ -10816,7 +10816,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50983657",
     "source": "Hacker News",
     "date": "2026-12-21T00:41:17.000Z",
-    "points": 556
+    "points": 588
    },
    {
     "id": "hn-50983734",
@@ -10826,7 +10826,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50983734",
     "source": "Hacker News",
     "date": "2026-12-21T00:50:08.000Z",
-    "points": 493
+    "points": 561
    },
    {
     "id": "hn-50984048",
@@ -10836,7 +10836,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50984048",
     "source": "Hacker News",
     "date": "2026-12-21T01:30:52.000Z",
-    "points": 544
+    "points": 557
    },
    {
     "id": "hn-50984133",
@@ -10846,7 +10846,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50984133",
     "source": "Hacker News",
     "date": "2026-12-21T01:45:19.000Z",
-    "points": 181
+    "points": 188
    },
    {
     "id": "hn-50984235",
@@ -10856,7 +10856,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50984235",
     "source": "Hacker News",
     "date": "2026-12-21T01:58:31.000Z",
-    "points": 254
+    "points": 308
    },
    {
     "id": "hn-50984921",
@@ -10866,7 +10866,77 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50984921",
     "source": "Hacker News",
     "date": "2026-12-21T03:09:08.000Z",
-    "points": 264
+    "points": 297
+   },
+   {
+    "id": "lab-https://openai.com/index/next-generation-game-development",
+    "kind": "lab",
+    "title": "The next generation of game development",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "source": "OpenAI",
+    "date": "2026-12-21T05:44:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/index/gpt-ada-physics",
+    "kind": "lab",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "source": "OpenAI",
+    "date": "2026-12-21T06:00:00.000Z"
+   },
+   {
+    "id": "hn-50990663",
+    "kind": "hn",
+    "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50990663",
+    "source": "Hacker News",
+    "date": "2026-12-21T13:56:21.000Z",
+    "points": 257
+   },
+   {
+    "id": "hn-50990681",
+    "kind": "hn",
+    "title": "OpenAI Voyager",
+    "url": "https://openai.com/index/voyager/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50990681",
+    "source": "Hacker News",
+    "date": "2026-12-21T13:58:01.000Z",
+    "points": 420
+   },
+   {
+    "id": "lab-https://openai.com/index/voyager",
+    "kind": "lab",
+    "title": "Introducing OpenAI Voyager",
+    "url": "https://openai.com/index/voyager",
+    "source": "OpenAI",
+    "date": "2026-12-21T14:00:00.000Z"
+   },
+   {
+    "id": "hn-50991352",
+    "kind": "hn",
+    "title": "I hope Anthropic don’t bring an end to our luck",
+    "url": "https://simmsreeve.com/blog/lucky/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50991352",
+    "source": "Hacker News",
+    "date": "2026-12-21T14:47:45.000Z",
+    "points": 785
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "kind": "lab",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "source": "Hugging Face",
+    "date": "2026-12-21T17:08:49.000Z"
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "kind": "lab",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "source": "Hugging Face",
+    "date": "2026-12-21T18:12:39.000Z"
    }
   ],
   "finals": [
@@ -29758,6 +29828,30 @@
    "hn-50984921": {
     "firstSeen": "2026-12-21",
     "firstScore": 3
+   },
+   "hn-50991352": {
+    "firstSeen": "2026-12-21",
+    "firstScore": 2
+   },
+   "lab-https://openai.com/index/voyager": {
+    "firstSeen": "2026-12-21",
+    "firstScore": 2
+   },
+   "lab-https://openai.com/index/gpt-ada-physics": {
+    "firstSeen": "2026-12-21",
+    "firstScore": 2
+   },
+   "lab-https://huggingface.co/blog/LiquidAI/lfm3-dflash2": {
+    "firstSeen": "2026-12-21",
+    "firstScore": 1
+   },
+   "lab-https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": {
+    "firstSeen": "2026-12-21",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/index/next-generation-game-development": {
+    "firstSeen": "2026-12-21",
+    "firstScore": 1
    }
   },
   "backfill": {

@@ -4,34 +4,23 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-21T09:11:09.305Z",
- "dataAsOf": "2026-12-21T03:09:08.000Z",
+ "fetchedAt": "2026-12-21T19:07:06.137Z",
+ "dataAsOf": "2026-12-21T14:47:45.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 57,
+  "checked": 62,
   "items": [
    {
-    "id": "hn-50965083",
-    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-    "url": "https://twitter.com/mark_k/status/2134189805395120497",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50965083",
+    "id": "hn-50983207",
+    "title": "Goodbye, Anthropic",
+    "url": "https://verne.sh/goodbye-anthropic/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50983207",
     "source": "Hacker News",
-    "site": "twitter.com",
-    "points": 2894,
-    "comments": 945,
-    "publishedAt": "2026-12-19T14:06:24.000Z"
-   },
-   {
-    "id": "hn-50966598",
-    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-    "url": "https://github.com/the-shop/mitnc",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50966598",
-    "source": "Hacker News",
-    "site": "github.com",
-    "points": 2115,
-    "comments": 512,
-    "publishedAt": "2026-12-19T16:14:51.000Z"
+    "site": "verne.sh",
+    "points": 1653,
+    "comments": 872,
+    "publishedAt": "2026-12-20T23:50:36.000Z"
    },
    {
     "id": "hn-50976255",
@@ -40,20 +29,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50976255",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 1545,
-    "comments": 622,
+    "points": 1614,
+    "comments": 650,
     "publishedAt": "2026-12-20T12:37:23.000Z"
-   },
-   {
-    "id": "hn-50983207",
-    "title": "Goodbye, Anthropic",
-    "url": "https://verne.sh/goodbye-anthropic/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50983207",
-    "source": "Hacker News",
-    "site": "verne.sh",
-    "points": 1295,
-    "comments": 628,
-    "publishedAt": "2026-12-20T23:50:36.000Z"
    },
    {
     "id": "hn-50971112",
@@ -62,8 +40,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50971112",
     "source": "Hacker News",
     "site": "lukasschwab.me",
-    "points": 972,
-    "comments": 439,
+    "points": 981,
+    "comments": 448,
     "publishedAt": "2026-12-19T22:47:07.000Z"
    },
    {
@@ -73,9 +51,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50980867",
     "source": "Hacker News",
     "site": "paul.koeck.dev",
-    "points": 761,
-    "comments": 188,
+    "points": 833,
+    "comments": 232,
     "publishedAt": "2026-12-20T19:52:05.000Z"
+   },
+   {
+    "id": "hn-50991352",
+    "title": "I hope Anthropic don’t bring an end to our luck",
+    "url": "https://simmsreeve.com/blog/lucky/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50991352",
+    "source": "Hacker News",
+    "site": "simmsreeve.com",
+    "points": 785,
+    "comments": 396,
+    "publishedAt": "2026-12-21T14:47:45.000Z"
    },
    {
     "id": "hn-50983657",
@@ -84,20 +73,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50983657",
     "source": "Hacker News",
     "site": "danclark.org",
-    "points": 556,
-    "comments": 205,
+    "points": 588,
+    "comments": 217,
     "publishedAt": "2026-12-21T00:41:17.000Z"
-   },
-   {
-    "id": "hn-50984048",
-    "title": "Anthropic to block Claude from being used to pretrain new AI models",
-    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50984048",
-    "source": "Hacker News",
-    "site": "cnbc.com",
-    "points": 544,
-    "comments": 119,
-    "publishedAt": "2026-12-21T01:30:52.000Z"
    },
    {
     "id": "hn-50983734",
@@ -106,9 +84,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50983734",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 493,
-    "comments": 219,
+    "points": 561,
+    "comments": 261,
     "publishedAt": "2026-12-21T00:50:08.000Z"
+   },
+   {
+    "id": "hn-50984048",
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50984048",
+    "source": "Hacker News",
+    "site": "cnbc.com",
+    "points": 557,
+    "comments": 127,
+    "publishedAt": "2026-12-21T01:30:52.000Z"
    },
    {
     "id": "hn-50972876",
@@ -117,9 +106,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50972876",
     "source": "Hacker News",
     "site": "compute.cheap",
-    "points": 470,
-    "comments": 231,
+    "points": 472,
+    "comments": 233,
     "publishedAt": "2026-12-20T02:44:21.000Z"
+   },
+   {
+    "id": "hn-50990681",
+    "title": "OpenAI Voyager",
+    "url": "https://openai.com/index/voyager/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50990681",
+    "source": "Hacker News",
+    "site": "openai.com",
+    "points": 420,
+    "comments": 314,
+    "publishedAt": "2026-12-21T13:58:01.000Z"
    },
    {
     "id": "hn-50972693",
@@ -128,42 +128,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50972693",
     "source": "Hacker News",
     "site": "daniellitt.com",
-    "points": 389,
+    "points": 390,
     "comments": 73,
     "publishedAt": "2026-12-20T02:16:33.000Z"
-   },
-   {
-    "id": "hn-50964854",
-    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-    "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50964854",
-    "source": "Hacker News",
-    "site": "npr.org",
-    "points": 349,
-    "comments": 222,
-    "publishedAt": "2026-12-19T13:39:22.000Z"
-   },
-   {
-    "id": "hn-50970379",
-    "title": "Cancel Claude and Keep AI Research Open",
-    "url": "https://dumpclaude.com/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50970379",
-    "source": "Hacker News",
-    "site": "dumpclaude.com",
-    "points": 283,
-    "comments": 63,
-    "publishedAt": "2026-12-19T21:29:21.000Z"
-   },
-   {
-    "id": "hn-50984921",
-    "title": "Anthropic designed Rattle to prevent ML research",
-    "url": "https://twitter.com/macintogdev/status/2134722652149358923",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50984921",
-    "source": "Hacker News",
-    "site": "twitter.com",
-    "points": 264,
-    "comments": 90,
-    "publishedAt": "2026-12-21T03:09:08.000Z"
    },
    {
     "id": "hn-50984235",
@@ -172,9 +139,42 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50984235",
     "source": "Hacker News",
     "site": "ey.com",
-    "points": 254,
-    "comments": 132,
+    "points": 308,
+    "comments": 210,
     "publishedAt": "2026-12-21T01:58:31.000Z"
+   },
+   {
+    "id": "hn-50984921",
+    "title": "Anthropic designed Rattle to prevent ML research",
+    "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50984921",
+    "source": "Hacker News",
+    "site": "twitter.com",
+    "points": 297,
+    "comments": 96,
+    "publishedAt": "2026-12-21T03:09:08.000Z"
+   },
+   {
+    "id": "hn-50970379",
+    "title": "Cancel Claude and Keep AI Research Open",
+    "url": "https://dumpclaude.com/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50970379",
+    "source": "Hacker News",
+    "site": "dumpclaude.com",
+    "points": 288,
+    "comments": 64,
+    "publishedAt": "2026-12-19T21:29:21.000Z"
+   },
+   {
+    "id": "hn-50990663",
+    "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50990663",
+    "source": "Hacker News",
+    "site": "openai.com",
+    "points": 257,
+    "comments": 83,
+    "publishedAt": "2026-12-21T13:56:21.000Z"
    },
    {
     "id": "hn-50984133",
@@ -183,8 +183,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50984133",
     "source": "Hacker News",
     "site": "reuters.com",
-    "points": 181,
-    "comments": 112,
+    "points": 188,
+    "comments": 134,
     "publishedAt": "2026-12-21T01:45:19.000Z"
    },
    {
@@ -194,8 +194,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50977135",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 174,
-    "comments": 379,
+    "points": 181,
+    "comments": 413,
     "publishedAt": "2026-12-20T14:12:38.000Z"
    },
    {
@@ -205,8 +205,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50982646",
     "source": "Hacker News",
     "site": "arxiv.org",
-    "points": 107,
-    "comments": 5,
+    "points": 164,
+    "comments": 10,
     "publishedAt": "2026-12-20T22:37:03.000Z"
    }
   ]
