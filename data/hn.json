@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-20T22:29:26.200Z",
- "dataAsOf": "2026-12-20T19:52:05.000Z",
+ "fetchedAt": "2026-12-21T02:15:39.468Z",
+ "dataAsOf": "2026-12-21T00:50:08.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
@@ -18,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50965083",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 2838,
-    "comments": 934,
+    "points": 2864,
+    "comments": 941,
     "publishedAt": "2026-12-19T14:06:24.000Z"
    },
    {
@@ -29,8 +29,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50966598",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 2071,
-    "comments": 497,
+    "points": 2083,
+    "comments": 504,
     "publishedAt": "2026-12-19T16:14:51.000Z"
    },
    {
@@ -40,8 +40,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50976255",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 1306,
-    "comments": 560,
+    "points": 1404,
+    "comments": 603,
     "publishedAt": "2026-12-20T12:37:23.000Z"
    },
    {
@@ -51,31 +51,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50971112",
     "source": "Hacker News",
     "site": "lukasschwab.me",
-    "points": 948,
-    "comments": 429,
+    "points": 961,
+    "comments": 433,
     "publishedAt": "2026-12-19T22:47:07.000Z"
    },
    {
-    "id": "hn-50960304",
-    "title": "Expanding our safeguards on AI research",
-    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50960304",
+    "id": "hn-50980867",
+    "title": "I got a live feed of everyone's Gemini chat titles",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50980867",
     "source": "Hacker News",
-    "site": "anthropic.com",
-    "points": 808,
-    "comments": 818,
-    "publishedAt": "2026-12-19T01:45:19.000Z"
-   },
-   {
-    "id": "hn-50958822",
-    "title": "Three bugs in Anthropic's verified Rattle parser",
-    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50958822",
-    "source": "Hacker News",
-    "site": "modulovalue.com",
-    "points": 580,
-    "comments": 154,
-    "publishedAt": "2026-12-18T23:17:24.000Z"
+    "site": "paul.koeck.dev",
+    "points": 497,
+    "comments": 155,
+    "publishedAt": "2026-12-20T19:52:05.000Z"
    },
    {
     "id": "hn-50972876",
@@ -84,8 +73,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50972876",
     "source": "Hacker News",
     "site": "compute.cheap",
-    "points": 467,
-    "comments": 224,
+    "points": 468,
+    "comments": 228,
     "publishedAt": "2026-12-20T02:44:21.000Z"
    },
    {
@@ -95,7 +84,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50972693",
     "source": "Hacker News",
     "site": "daniellitt.com",
-    "points": 382,
+    "points": 386,
     "comments": 72,
     "publishedAt": "2026-12-20T02:16:33.000Z"
    },
@@ -107,7 +96,7 @@
     "source": "Hacker News",
     "site": "npr.org",
     "points": 347,
-    "comments": 219,
+    "comments": 222,
     "publishedAt": "2026-12-19T13:39:22.000Z"
    },
    {
@@ -117,20 +106,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50970379",
     "source": "Hacker News",
     "site": "dumpclaude.com",
-    "points": 275,
+    "points": 277,
     "comments": 63,
     "publishedAt": "2026-12-19T21:29:21.000Z"
-   },
-   {
-    "id": "hn-50980867",
-    "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50980867",
-    "source": "Hacker News",
-    "site": "paul.koeck.dev",
-    "points": 169,
-    "comments": 49,
-    "publishedAt": "2026-12-20T19:52:05.000Z"
    },
    {
     "id": "hn-50977135",
@@ -139,9 +117,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50977135",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 145,
-    "comments": 288,
+    "points": 162,
+    "comments": 342,
     "publishedAt": "2026-12-20T14:12:38.000Z"
+   },
+   {
+    "id": "hn-50983734",
+    "title": "Anthropic's developer backlash has officially broken a GitHub record",
+    "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50983734",
+    "source": "Hacker News",
+    "site": "twitter.com",
+    "points": 106,
+    "comments": 61,
+    "publishedAt": "2026-12-21T00:50:08.000Z"
    }
   ]
  }

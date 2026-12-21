@@ -4,7 +4,7 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-20T22:29:26.586Z",
+ "fetchedAt": "2026-12-21T02:15:40.576Z",
  "dataAsOf": "2026-12-18T22:05:00.000Z",
  "status": "ok",
  "note": "",
@@ -791,14 +791,6 @@
     "source": "Google DeepMind",
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-11-23T16:59:40.000Z"
-   },
-   {
-    "id": "lab-https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
-    "title": "How Google Duplex evolved to also call businesses for you in Gemini",
-    "url": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
-    "source": "Google Research",
-    "site": "https://research.google/blog/",
-    "publishedAt": "2026-11-20T23:30:30.000Z"
    }
   ]
  }

@@ -4,160 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-20T22:29:35.093Z",
- "dataAsOf": "2026-12-20",
+ "fetchedAt": "2026-12-21T02:15:49.047Z",
+ "dataAsOf": "2026-12-21",
  "status": "ok",
  "note": "",
  "data": {
   "news": [
-   {
-    "id": "lab-https://openai.com/index/priorities-principles-third-party-assessments",
-    "kind": "lab",
-    "title": "Priorities and principles for effective third party assessments",
-    "url": "https://openai.com/index/priorities-principles-third-party-assessments",
-    "source": "OpenAI",
-    "date": "2026-09-22T00:00:00.000Z"
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/evaleval-aisi",
-    "kind": "lab",
-    "title": "How UK AISI and EvalEval Are Making Benchmark Results Reproducible",
-    "url": "https://huggingface.co/blog/evaleval-aisi",
-    "source": "Hugging Face",
-    "date": "2026-09-22T00:00:00.000Z"
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/transformers-llama-cpp-quants",
-    "kind": "lab",
-    "title": "Transformers now runs llama.cpp quants",
-    "url": "https://huggingface.co/blog/transformers-llama-cpp-quants",
-    "source": "Hugging Face",
-    "date": "2026-09-22T00:00:00.000Z"
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/omlx",
-    "kind": "lab",
-    "title": "Jun Kim, oMLX creator and maintainer, joins Hugging Face to support the MLX community",
-    "url": "https://huggingface.co/blog/omlx",
-    "source": "Hugging Face",
-    "date": "2026-09-22T00:00:00.000Z"
-   },
-   {
-    "id": "hn-49795260",
-    "kind": "hn",
-    "title": "Did OpenAI solve the wrong Navier-Stokes problem?",
-    "url": "https://www.scientificamerican.com/article/did-openai-solve-the-wrong-navier-stokes-problem/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49795260",
-    "source": "Hacker News",
-    "date": "2026-09-22T00:24:00.000Z",
-    "points": 122
-   },
-   {
-    "id": "hn-49797323",
-    "kind": "hn",
-    "title": "Can gzip be a language model?",
-    "url": "https://nathan.rs/posts/gzip-lm/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49797323",
-    "source": "Hacker News",
-    "date": "2026-09-22T06:08:39.000Z",
-    "points": 414
-   },
-   {
-    "id": "hn-49799965",
-    "kind": "hn",
-    "title": "AI Has No Wisdom and Neither Will You",
-    "url": "https://alexn.org/blog/2026/09/22/ai-has-no-wisdom-and-neither-will-you/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49799965",
-    "source": "Hacker News",
-    "date": "2026-09-22T12:11:09.000Z",
-    "points": 388
-   },
-   {
-    "id": "hn-49802161",
-    "kind": "hn",
-    "title": "OpenAI is well positioned to fast-follow Jev",
-    "url": "https://arcturus-labs.com/blog/2026/09/21/will-openai-eat-jevs-lunch/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49802161",
-    "source": "Hacker News",
-    "date": "2026-09-22T14:42:59.000Z",
-    "points": 328
-   },
-   {
-    "id": "hn-49803863",
-    "kind": "hn",
-    "title": "Claude Opus 5.5",
-    "url": "https://www.anthropic.com/claude-opus-5-5",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49803863",
-    "source": "Hacker News",
-    "date": "2026-09-22T16:27:30.000Z",
-    "points": 273
-   },
-   {
-    "id": "hn-49803892",
-    "kind": "hn",
-    "title": "Claude Opus 5.5",
-    "url": "https://www.anthropic.com/claude-opus-5-5",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49803892",
-    "source": "Hacker News",
-    "date": "2026-09-22T16:29:05.000Z",
-    "points": 1806
-   },
-   {
-    "id": "hn-49804316",
-    "kind": "hn",
-    "title": "Claude Opus 5.5 Intelligence, Performance and Price Analysis (Max)",
-    "url": "https://artificialanalysis.ai/models/claude-opus-5-5",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49804316",
-    "source": "Hacker News",
-    "date": "2026-09-22T16:51:31.000Z",
-    "points": 333
-   },
-   {
-    "id": "lab-https://openai.com/index/introducing-gpt-6-sol-and-luna",
-    "kind": "lab",
-    "title": "Introducing GPT-6 Sol and Luna",
-    "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
-    "source": "OpenAI",
-    "date": "2026-09-22T18:00:00.000Z"
-   },
-   {
-    "id": "hn-49805509",
-    "kind": "hn",
-    "title": "GPT-6 Sol and Luna",
-    "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49805509",
-    "source": "Hacker News",
-    "date": "2026-09-22T18:00:34.000Z",
-    "points": 1779
-   },
-   {
-    "id": "hn-49806430",
-    "kind": "hn",
-    "title": "Pentagon says overreliance on AI contributed to missile strike on Iran school",
-    "url": "https://www.bloomberg.com/graphics/2026-iran-school-attack/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49806430",
-    "source": "Hacker News",
-    "date": "2026-09-22T19:03:38.000Z",
-    "points": 974
-   },
-   {
-    "id": "hn-49807688",
-    "kind": "hn",
-    "title": "LLM Ass Bench",
-    "url": "https://www.assbench.com/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49807688",
-    "source": "Hacker News",
-    "date": "2026-09-22T20:34:19.000Z",
-    "points": 170
-   },
-   {
-    "id": "lab-https://openai.com/index/better-prompt-caching-for-gpt-6",
-    "kind": "lab",
-    "title": "Better prompt caching for GPT-6",
-    "url": "https://openai.com/index/better-prompt-caching-for-gpt-6",
-    "source": "OpenAI",
-    "date": "2026-09-22T21:00:00.000Z"
-   },
    {
     "id": "lab-https://openai.com/index/grab-openai-ai-skills-southeast-asia",
     "kind": "lab",
@@ -697,16 +549,6 @@
     "url": "https://openai.com/index/lenfest-ai-collaborative-expansion",
     "source": "OpenAI",
     "date": "2026-09-28T07:00:00.000Z"
-   },
-   {
-    "id": "hn-49874728",
-    "kind": "hn",
-    "title": "Prompting Claude Opus 5.5",
-    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-5",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49874728",
-    "source": "Hacker News",
-    "date": "2026-09-28T07:33:29.000Z",
-    "points": 207
    },
    {
     "id": "hn-49875148",
@@ -4543,16 +4385,6 @@
     "source": "Hacker News",
     "date": "2026-11-02T15:48:45.000Z",
     "points": 178
-   },
-   {
-    "id": "hn-50339224",
-    "kind": "hn",
-    "title": "Claude Opus 5.5 Can Draw Permit-Level Architectural Drawings",
-    "url": "https://stephenjgallagher.substack.com/p/ai-can-draw-blueprints-now",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50339224",
-    "source": "Hacker News",
-    "date": "2026-11-02T16:25:33.000Z",
-    "points": 106
    },
    {
     "id": "hn-50339494",
@@ -10874,7 +10706,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50965083",
     "source": "Hacker News",
     "date": "2026-12-19T14:06:24.000Z",
-    "points": 2838
+    "points": 2864
    },
    {
     "id": "hn-50966598",
@@ -10884,7 +10716,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50966598",
     "source": "Hacker News",
     "date": "2026-12-19T16:14:51.000Z",
-    "points": 2071
+    "points": 2083
    },
    {
     "id": "hn-50970379",
@@ -10894,7 +10726,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50970379",
     "source": "Hacker News",
     "date": "2026-12-19T21:29:21.000Z",
-    "points": 275
+    "points": 277
    },
    {
     "id": "hn-50971112",
@@ -10904,7 +10736,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50971112",
     "source": "Hacker News",
     "date": "2026-12-19T22:47:07.000Z",
-    "points": 948
+    "points": 961
    },
    {
     "id": "hn-50972693",
@@ -10914,7 +10746,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50972693",
     "source": "Hacker News",
     "date": "2026-12-20T02:16:33.000Z",
-    "points": 382
+    "points": 386
    },
    {
     "id": "hn-50972876",
@@ -10924,7 +10756,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50972876",
     "source": "Hacker News",
     "date": "2026-12-20T02:44:21.000Z",
-    "points": 467
+    "points": 468
    },
    {
     "id": "hn-50976255",
@@ -10934,7 +10766,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50976255",
     "source": "Hacker News",
     "date": "2026-12-20T12:37:23.000Z",
-    "points": 1306
+    "points": 1404
    },
    {
     "id": "hn-50977135",
@@ -10944,17 +10776,27 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50977135",
     "source": "Hacker News",
     "date": "2026-12-20T14:12:38.000Z",
-    "points": 145
+    "points": 162
    },
    {
     "id": "hn-50980867",
     "kind": "hn",
-    "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+    "title": "I got a live feed of everyone's Gemini chat titles",
     "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
     "discussionUrl": "https://news.ycombinator.com/item?id=50980867",
     "source": "Hacker News",
     "date": "2026-12-20T19:52:05.000Z",
-    "points": 169
+    "points": 497
+   },
+   {
+    "id": "hn-50983734",
+    "kind": "hn",
+    "title": "Anthropic's developer backlash has officially broken a GitHub record",
+    "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50983734",
+    "source": "Hacker News",
+    "date": "2026-12-21T00:50:08.000Z",
+    "points": 106
    }
   ],
   "finals": [
@@ -21450,6 +21292,141 @@
     "firstScore": 2,
     "day30Score": 2,
     "scoredLate": false
+   },
+   {
+    "id": "model:gpt 6 sol",
+    "kind": "model",
+    "date": "2026-09-22",
+    "title": "Introducing GPT-6 Sol and Luna",
+    "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
+    "model": "GPT-6 Sol",
+    "org": "OpenAI",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49805509",
+    "newsIds": [
+     "lab-https://openai.com/index/introducing-gpt-6-sol-and-luna",
+     "hn-49805509"
+    ],
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 3,
+    "raw": 3.49,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     },
+     {
+      "label": "Covered by 3 independent source types (official lab blog, Hacker News, Epoch AI or METR records)",
+      "points": 1
+     },
+     {
+      "label": "1779 points on Hacker News",
+      "points": 0.74
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-21",
+    "firstScore": 3,
+    "day30Score": 3,
+    "scoredLate": false
+   },
+   {
+    "id": "model:gpt 6 luna",
+    "kind": "model",
+    "date": "2026-09-22",
+    "title": "GPT-6 Luna (OpenAI)",
+    "url": "https://epoch.ai/data/ai-models",
+    "model": "GPT-6 Luna",
+    "org": "OpenAI",
+    "discussionUrl": null,
+    "newsIds": [],
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 2,
+    "raw": 1.75,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-21",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": false
+   },
+   {
+    "id": "model:claude opus 5.5",
+    "kind": "model",
+    "date": "2026-09-22",
+    "title": "Claude Opus 5.5 (Anthropic)",
+    "url": "https://epoch.ai/data/ai-models",
+    "model": "Claude Opus 5.5",
+    "org": "Anthropic",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49803892",
+    "newsIds": [
+     "hn-49803863",
+     "hn-49803892",
+     "hn-49804316",
+     "hn-49874728",
+     "hn-50339224"
+    ],
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 3,
+    "raw": 3.49,
+    "parts": [
+     {
+      "label": "New record: Remote Labor Index",
+      "points": 0.5
+     },
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     },
+     {
+      "label": "Covered by 2 independent source types (Hacker News, Epoch AI or METR records)",
+      "points": 0.5
+     },
+     {
+      "label": "1806 points on Hacker News",
+      "points": 0.74
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-21",
+    "firstScore": 3,
+    "day30Score": 3,
+    "scoredLate": false
+   },
+   {
+    "id": "hn-49806430",
+    "kind": "news",
+    "date": "2026-09-22",
+    "title": "Pentagon says overreliance on AI contributed to missile strike on Iran school",
+    "url": "https://www.bloomberg.com/graphics/2026-iran-school-attack/",
+    "model": null,
+    "org": "",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49806430",
+    "newsIds": [
+     "hn-49806430"
+    ],
+    "category": "policy",
+    "rule": "Excluded: policy, law or government (\"pentagon\")",
+    "score": 2,
+    "raw": 1.58,
+    "parts": [
+     {
+      "label": "974 points on Hacker News",
+      "points": 0.58
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-21",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": false
    }
   ],
   "finalScore1": {
@@ -24435,6 +24412,18 @@
     "W1vyhZB9cV",
     "gFULqTaOg1",
     "wjAsG5e-35"
+   ],
+   "2026-09-22": [
+    "7yIX3c4Vp3",
+    "9lN_v20ttA",
+    "9pLUHs_leZ",
+    "ByUlEeVtSb",
+    "Rnt1a3Z4tA",
+    "TknPtDgKfB",
+    "_UI2VK7QVA",
+    "_qiZINHENo",
+    "kpUqR0GaZZ",
+    "oNWrHuiqj9"
    ]
   },
   "provisional": {
@@ -24457,22 +24446,12 @@
     "firstScore": 2,
     "day30Score": 2
    },
-   "model:gpt 6 sol": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 3,
-    "day30Score": 3
-   },
    "model:muse ember": {
     "firstSeen": "2026-12-19",
     "firstScore": 2,
     "day30Score": 2
    },
    "model:mai base 2": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
-   },
-   "model:gpt 6 luna": {
     "firstSeen": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2
@@ -24549,11 +24528,6 @@
     "firstScore": 4,
     "day30Score": 4
    },
-   "model:claude opus 5.5": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 3,
-    "day30Score": 3
-   },
    "model:claude fable 5.2": {
     "firstSeen": "2026-12-05",
     "firstScore": 5,
@@ -24591,61 +24565,6 @@
     "firstSeen": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3
-   },
-   "lab-https://openai.com/index/priorities-principles-third-party-assessments": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://huggingface.co/blog/evaleval-aisi": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://huggingface.co/blog/transformers-llama-cpp-quants": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://huggingface.co/blog/omlx": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49795260": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49797323": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49799965": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49802161": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49806430": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
-   },
-   "hn-49807688": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://openai.com/index/better-prompt-caching-for-gpt-6": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
    },
    "lab-https://openai.com/index/grab-openai-ai-skills-southeast-asia": {
     "firstSeen": "2026-12-05",
@@ -28194,11 +28113,13 @@
    },
    "hn-50586292": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50593481": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/perplexity-and-intelligence": {
     "firstSeen": "2026-12-05",
@@ -29728,12 +29649,16 @@
     "firstSeen": "2026-12-20",
     "firstScore": 1
    },
+   "hn-50977135": {
+    "firstSeen": "2026-12-20",
+    "firstScore": 1
+   },
    "hn-50980867": {
     "firstSeen": "2026-12-20",
     "firstScore": 1
    },
-   "hn-50977135": {
-    "firstSeen": "2026-12-20",
+   "hn-50983734": {
+    "firstSeen": "2026-12-21",
     "firstScore": 1
    }
   },

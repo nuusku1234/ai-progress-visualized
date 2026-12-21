@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-20T22:29:35.093Z",
+ "fetchedAt": "2026-12-21T02:15:49.047Z",
  "dataAsOf": "2026-12-18",
  "status": "ok",
  "note": "",
@@ -2622,11 +2622,12 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=49805509",
     "org": "OpenAI",
     "model": "GPT-6 Sol",
+    "finalizedAt": "2026-12-21",
     "category": "model",
     "rule": "A new AI model in Epoch AI's or METR's records",
     "score": 3,
     "raw": 3.49,
-    "final": false,
+    "final": true,
     "parts": [
      {
       "label": "Listed in Epoch AI's notable models",
@@ -2652,11 +2653,12 @@
     "discussionUrl": null,
     "org": "OpenAI",
     "model": "GPT-6 Luna",
+    "finalizedAt": "2026-12-21",
     "category": "model",
     "rule": "A new AI model in Epoch AI's or METR's records",
     "score": 2,
     "raw": 1.75,
-    "final": false,
+    "final": true,
     "parts": [
      {
       "label": "Listed in Epoch AI's notable models",
@@ -2674,11 +2676,12 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=49803892",
     "org": "Anthropic",
     "model": "Claude Opus 5.5",
+    "finalizedAt": "2026-12-21",
     "category": "model",
     "rule": "A new AI model in Epoch AI's or METR's records",
     "score": 3,
     "raw": 3.49,
-    "final": false,
+    "final": true,
     "parts": [
      {
       "label": "New record: Remote Labor Index",
@@ -4129,9 +4132,9 @@
    "6": 1
   },
   "excluded": {
-   "other": 866,
+   "other": 859,
    "finance": 63,
-   "opinion": 135,
+   "opinion": 133,
    "product": 93,
    "policy": 45,
    "drama": 9,
@@ -4139,8 +4142,8 @@
    "marketing": 41,
    "old": 4
   },
-  "minor": 2320,
-  "showFrom": "2025-12-20",
+  "minor": 2325,
+  "showFrom": "2025-12-21",
   "inputs": {
    "missing": [],
    "notFresh": [],
