@@ -4,8 +4,8 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-21T02:15:49.047Z",
- "dataAsOf": "2026-12-18",
+ "fetchedAt": "2026-12-21T09:11:18.156Z",
+ "dataAsOf": "2026-12-21",
  "status": "ok",
  "note": "",
  "data": {
@@ -4122,21 +4122,46 @@
     ],
     "firstScore": 3,
     "day30Score": null
+   },
+   {
+    "id": "hn-50984921",
+    "date": "2026-12-21",
+    "title": "Anthropic designed Rattle to prevent ML research",
+    "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50984921",
+    "org": "",
+    "category": "research",
+    "rule": "Research result: the title states one (\"designed\")",
+    "score": 3,
+    "raw": 2.5,
+    "final": false,
+    "parts": [
+     {
+      "label": "Research result",
+      "points": 1.25
+     },
+     {
+      "label": "264 points on Hacker News",
+      "points": 0.25
+     }
+    ],
+    "firstScore": 3,
+    "day30Score": null
    }
   ],
   "counts": {
    "2": 80,
-   "3": 53,
+   "3": 54,
    "4": 16,
    "5": 7,
    "6": 1
   },
   "excluded": {
-   "other": 859,
+   "other": 864,
    "finance": 63,
    "opinion": 133,
    "product": 93,
-   "policy": 45,
+   "policy": 46,
    "drama": 9,
    "business": 50,
    "marketing": 41,

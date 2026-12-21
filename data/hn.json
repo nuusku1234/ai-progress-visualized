@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-21T02:15:39.468Z",
- "dataAsOf": "2026-12-21T00:50:08.000Z",
+ "fetchedAt": "2026-12-21T09:11:09.305Z",
+ "dataAsOf": "2026-12-21T03:09:08.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 52,
+  "checked": 57,
   "items": [
    {
     "id": "hn-50965083",
@@ -18,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50965083",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 2864,
-    "comments": 941,
+    "points": 2894,
+    "comments": 945,
     "publishedAt": "2026-12-19T14:06:24.000Z"
    },
    {
@@ -29,8 +29,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50966598",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 2083,
-    "comments": 504,
+    "points": 2115,
+    "comments": 512,
     "publishedAt": "2026-12-19T16:14:51.000Z"
    },
    {
@@ -40,9 +40,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50976255",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 1404,
-    "comments": 603,
+    "points": 1545,
+    "comments": 622,
     "publishedAt": "2026-12-20T12:37:23.000Z"
+   },
+   {
+    "id": "hn-50983207",
+    "title": "Goodbye, Anthropic",
+    "url": "https://verne.sh/goodbye-anthropic/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50983207",
+    "source": "Hacker News",
+    "site": "verne.sh",
+    "points": 1295,
+    "comments": 628,
+    "publishedAt": "2026-12-20T23:50:36.000Z"
    },
    {
     "id": "hn-50971112",
@@ -51,8 +62,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50971112",
     "source": "Hacker News",
     "site": "lukasschwab.me",
-    "points": 961,
-    "comments": 433,
+    "points": 972,
+    "comments": 439,
     "publishedAt": "2026-12-19T22:47:07.000Z"
    },
    {
@@ -62,9 +73,42 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50980867",
     "source": "Hacker News",
     "site": "paul.koeck.dev",
-    "points": 497,
-    "comments": 155,
+    "points": 761,
+    "comments": 188,
     "publishedAt": "2026-12-20T19:52:05.000Z"
+   },
+   {
+    "id": "hn-50983657",
+    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50983657",
+    "source": "Hacker News",
+    "site": "danclark.org",
+    "points": 556,
+    "comments": 205,
+    "publishedAt": "2026-12-21T00:41:17.000Z"
+   },
+   {
+    "id": "hn-50984048",
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50984048",
+    "source": "Hacker News",
+    "site": "cnbc.com",
+    "points": 544,
+    "comments": 119,
+    "publishedAt": "2026-12-21T01:30:52.000Z"
+   },
+   {
+    "id": "hn-50983734",
+    "title": "Anthropic's developer backlash has officially broken a GitHub record",
+    "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50983734",
+    "source": "Hacker News",
+    "site": "twitter.com",
+    "points": 493,
+    "comments": 219,
+    "publishedAt": "2026-12-21T00:50:08.000Z"
    },
    {
     "id": "hn-50972876",
@@ -73,8 +117,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50972876",
     "source": "Hacker News",
     "site": "compute.cheap",
-    "points": 468,
-    "comments": 228,
+    "points": 470,
+    "comments": 231,
     "publishedAt": "2026-12-20T02:44:21.000Z"
    },
    {
@@ -84,8 +128,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50972693",
     "source": "Hacker News",
     "site": "daniellitt.com",
-    "points": 386,
-    "comments": 72,
+    "points": 389,
+    "comments": 73,
     "publishedAt": "2026-12-20T02:16:33.000Z"
    },
    {
@@ -95,7 +139,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50964854",
     "source": "Hacker News",
     "site": "npr.org",
-    "points": 347,
+    "points": 349,
     "comments": 222,
     "publishedAt": "2026-12-19T13:39:22.000Z"
    },
@@ -106,9 +150,42 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50970379",
     "source": "Hacker News",
     "site": "dumpclaude.com",
-    "points": 277,
+    "points": 283,
     "comments": 63,
     "publishedAt": "2026-12-19T21:29:21.000Z"
+   },
+   {
+    "id": "hn-50984921",
+    "title": "Anthropic designed Rattle to prevent ML research",
+    "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50984921",
+    "source": "Hacker News",
+    "site": "twitter.com",
+    "points": 264,
+    "comments": 90,
+    "publishedAt": "2026-12-21T03:09:08.000Z"
+   },
+   {
+    "id": "hn-50984235",
+    "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+    "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50984235",
+    "source": "Hacker News",
+    "site": "ey.com",
+    "points": 254,
+    "comments": 132,
+    "publishedAt": "2026-12-21T01:58:31.000Z"
+   },
+   {
+    "id": "hn-50984133",
+    "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+    "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50984133",
+    "source": "Hacker News",
+    "site": "reuters.com",
+    "points": 181,
+    "comments": 112,
+    "publishedAt": "2026-12-21T01:45:19.000Z"
    },
    {
     "id": "hn-50977135",
@@ -117,20 +194,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50977135",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 162,
-    "comments": 342,
+    "points": 174,
+    "comments": 379,
     "publishedAt": "2026-12-20T14:12:38.000Z"
    },
    {
-    "id": "hn-50983734",
-    "title": "Anthropic's developer backlash has officially broken a GitHub record",
-    "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50983734",
+    "id": "hn-50982646",
+    "title": "Mixture-of-Loops Transformer",
+    "url": "https://arxiv.org/abs/2611.34923",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50982646",
     "source": "Hacker News",
-    "site": "twitter.com",
-    "points": 106,
-    "comments": 61,
-    "publishedAt": "2026-12-21T00:50:08.000Z"
+    "site": "arxiv.org",
+    "points": 107,
+    "comments": 5,
+    "publishedAt": "2026-12-20T22:37:03.000Z"
    }
   ]
  }
