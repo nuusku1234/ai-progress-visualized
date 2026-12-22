@@ -4,8 +4,8 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0 (Epoch AI)",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-22T01:31:23.039Z",
- "dataAsOf": "2026-12-17",
+ "fetchedAt": "2026-12-22T12:46:46.163Z",
+ "dataAsOf": "2026-12-21",
  "status": "ok",
  "note": "",
  "data": {
@@ -14,11 +14,11 @@
     "lab": "OpenAI",
     "site": "https://openai.com/news/",
     "latestModel": {
-     "model": "GPT-6.3 Astra",
-     "date": "2026-12-11",
+     "model": "GPT-Ada",
+     "date": "2026-12-21",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 11
+     "daysAgo": 1
     },
     "latestPost": {
      "title": "Introducing OpenAI Voyager",
@@ -58,11 +58,11 @@
     "lab": "Meta",
     "site": "https://ai.meta.com/blog/",
     "latestModel": {
-     "model": "Muse Ember 1.1",
-     "date": "2026-12-08",
+     "model": "Muse Glimmer 1.5",
+     "date": "2026-12-18",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 14
+     "daysAgo": 4
     },
     "latestPost": null
    },

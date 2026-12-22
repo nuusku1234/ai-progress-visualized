@@ -4,8 +4,8 @@
  "sourceUrl": "https://epoch.ai/benchmarks",
  "license": "CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-21T13:08:27.620Z",
- "dataAsOf": "2026-12-18",
+ "fetchedAt": "2026-12-22T12:46:45.005Z",
+ "dataAsOf": "2026-12-21",
  "status": "ok",
  "note": "",
  "data": {
@@ -2373,7 +2373,7 @@
      "date": "2026-11-09",
      "value": 0.9508771929824561
     },
-    "lastDate": "2026-12-18",
+    "lastDate": "2026-12-21",
     "points": [
      {
       "model": "GPT-3.5 Turbo (Jan 2024)",
@@ -3216,10 +3216,22 @@
       "value": 0.9438596491228071
      },
      {
+      "model": "Mistral 5 Nano Preview (max)",
+      "org": "Mistral AI,Nvidia",
+      "date": "2026-12-17",
+      "value": 0.775438596491228
+     },
+     {
       "model": "Mistral 5 Flash Preview (max)",
       "org": "Mistral AI,Nvidia",
       "date": "2026-12-17",
       "value": 0.8210526315789474
+     },
+     {
+      "model": "Gemini Helium (xhigh)",
+      "org": "Google DeepMind",
+      "date": "2026-12-18",
+      "value": 0.887719298245614
      },
      {
       "model": "Muse Glimmer 1.5 INT4 (xhigh)",
@@ -3232,6 +3244,12 @@
       "org": "Meta AI",
       "date": "2026-12-18",
       "value": 0.7473684210526316
+     },
+     {
+      "model": "GPT-Ada (max)",
+      "org": "OpenAI",
+      "date": "2026-12-21",
+      "value": 0.9438596491228071
      }
     ],
     "records": [

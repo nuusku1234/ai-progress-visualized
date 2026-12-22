@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-20T10:54:20.938Z",
+ "fetchedAt": "2026-12-22T12:46:45.381Z",
  "dataAsOf": "2026-12-17",
  "status": "ok",
  "note": "",
@@ -5540,11 +5540,6 @@
     "model": "GQA-8-XXL",
     "org": "Google Research",
     "date": "2023-12-23"
-   },
-   {
-    "model": "nekomata-14b",
-    "org": "rinna",
-    "date": "2023-12-21"
    }
   ]
  }

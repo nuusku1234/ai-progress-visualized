@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-22T09:02:39.386Z",
+ "fetchedAt": "2026-12-22T12:46:46.163Z",
  "dataAsOf": "2026-12-21",
  "status": "ok",
  "note": "",
@@ -4125,6 +4125,37 @@
     "day30Score": null
    },
    {
+    "id": "model:gpt ada",
+    "date": "2026-12-21",
+    "title": "GPT-Ada (OpenAI)",
+    "postTitle": "GPT-Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50990663",
+    "org": "OpenAI",
+    "model": "GPT-Ada",
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 3,
+    "raw": 3.32,
+    "final": false,
+    "parts": [
+     {
+      "label": "New record: Epoch's Capabilities Index",
+      "points": 1
+     },
+     {
+      "label": "Covered by 3 independent source types (official lab blog, Hacker News, Epoch AI or METR records)",
+      "points": 1
+     },
+     {
+      "label": "356 points on Hacker News",
+      "points": 0.32
+     }
+    ],
+    "firstScore": 3,
+    "day30Score": null
+   },
+   {
     "id": "hn-50984921",
     "date": "2026-12-21",
     "title": "Anthropic designed Rattle to prevent ML research",
@@ -4152,13 +4183,13 @@
   ],
   "counts": {
    "2": 80,
-   "3": 54,
+   "3": 55,
    "4": 16,
    "5": 7,
    "6": 1
   },
   "excluded": {
-   "other": 865,
+   "other": 864,
    "finance": 63,
    "opinion": 136,
    "product": 94,
