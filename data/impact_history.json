@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-22T01:31:23.039Z",
+ "fetchedAt": "2026-12-22T09:02:39.386Z",
  "dataAsOf": "2026-12-22",
  "status": "ok",
  "note": "",
@@ -10632,7 +10632,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50976255",
     "source": "Hacker News",
     "date": "2026-12-20T12:37:23.000Z",
-    "points": 1631
+    "points": 1640
    },
    {
     "id": "hn-50977135",
@@ -10652,7 +10652,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50980867",
     "source": "Hacker News",
     "date": "2026-12-20T19:52:05.000Z",
-    "points": 846
+    "points": 847
    },
    {
     "id": "hn-50982646",
@@ -10662,7 +10662,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50982646",
     "source": "Hacker News",
     "date": "2026-12-20T22:37:03.000Z",
-    "points": 167
+    "points": 168
    },
    {
     "id": "hn-50983207",
@@ -10672,7 +10672,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50983207",
     "source": "Hacker News",
     "date": "2026-12-20T23:50:36.000Z",
-    "points": 1711
+    "points": 1737
    },
    {
     "id": "lab-https://openai.com/index/introducing-gpt-6-2-cyber",
@@ -10698,7 +10698,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50983657",
     "source": "Hacker News",
     "date": "2026-12-21T00:41:17.000Z",
-    "points": 597
+    "points": 600
    },
    {
     "id": "hn-50983734",
@@ -10708,7 +10708,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50983734",
     "source": "Hacker News",
     "date": "2026-12-21T00:50:08.000Z",
-    "points": 572
+    "points": 578
    },
    {
     "id": "hn-50984048",
@@ -10718,7 +10718,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50984048",
     "source": "Hacker News",
     "date": "2026-12-21T01:30:52.000Z",
-    "points": 564
+    "points": 565
    },
    {
     "id": "hn-50984133",
@@ -10738,7 +10738,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50984235",
     "source": "Hacker News",
     "date": "2026-12-21T01:58:31.000Z",
-    "points": 317
+    "points": 326
    },
    {
     "id": "hn-50984921",
@@ -10748,7 +10748,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50984921",
     "source": "Hacker News",
     "date": "2026-12-21T03:09:08.000Z",
-    "points": 301
+    "points": 304
    },
    {
     "id": "lab-https://openai.com/index/next-generation-game-development",
@@ -10774,7 +10774,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50990663",
     "source": "Hacker News",
     "date": "2026-12-21T13:56:21.000Z",
-    "points": 333
+    "points": 356
    },
    {
     "id": "hn-50990681",
@@ -10784,7 +10784,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50990681",
     "source": "Hacker News",
     "date": "2026-12-21T13:58:01.000Z",
-    "points": 539
+    "points": 623
    },
    {
     "id": "lab-https://openai.com/index/voyager",
@@ -10802,7 +10802,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50991352",
     "source": "Hacker News",
     "date": "2026-12-21T14:47:45.000Z",
-    "points": 863
+    "points": 887
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
@@ -10836,7 +10836,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50994725",
     "source": "Hacker News",
     "date": "2026-12-21T18:40:23.000Z",
-    "points": 395
+    "points": 404
    },
    {
     "id": "hn-50995231",
@@ -10846,7 +10846,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50995231",
     "source": "Hacker News",
     "date": "2026-12-21T19:10:16.000Z",
-    "points": 110
+    "points": 170
    },
    {
     "id": "hn-50995436",
@@ -10856,7 +10856,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50995436",
     "source": "Hacker News",
     "date": "2026-12-21T19:20:53.000Z",
-    "points": 175
+    "points": 176
    },
    {
     "id": "hn-50996047",
@@ -10866,7 +10866,77 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50996047",
     "source": "Hacker News",
     "date": "2026-12-21T19:52:37.000Z",
-    "points": 415
+    "points": 705
+   },
+   {
+    "id": "hn-50999634",
+    "kind": "hn",
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50999634",
+    "source": "Hacker News",
+    "date": "2026-12-22T00:09:39.000Z",
+    "points": 410
+   },
+   {
+    "id": "hn-51000839",
+    "kind": "hn",
+    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51000839",
+    "source": "Hacker News",
+    "date": "2026-12-22T02:18:16.000Z",
+    "points": 603
+   },
+   {
+    "id": "hn-51000903",
+    "kind": "hn",
+    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+    "url": "https://news.ycombinator.com/item?id=51000903",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51000903",
+    "source": "Hacker News",
+    "date": "2026-12-22T02:25:42.000Z",
+    "points": 368
+   },
+   {
+    "id": "hn-51001448",
+    "kind": "hn",
+    "title": "Sitting Congress members have ties to Anthropic",
+    "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51001448",
+    "source": "Hacker News",
+    "date": "2026-12-22T03:33:41.000Z",
+    "points": 243
+   },
+   {
+    "id": "hn-51002442",
+    "kind": "hn",
+    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51002442",
+    "source": "Hacker News",
+    "date": "2026-12-22T06:05:14.000Z",
+    "points": 438
+   },
+   {
+    "id": "hn-51002896",
+    "kind": "hn",
+    "title": "Ask HN: Where did you move to from Claude Code",
+    "url": "https://news.ycombinator.com/item?id=51002896",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51002896",
+    "source": "Hacker News",
+    "date": "2026-12-22T07:21:28.000Z",
+    "points": 185
+   },
+   {
+    "id": "hn-51002983",
+    "kind": "hn",
+    "title": "I'm canceling my Anthropic Max subscription",
+    "url": "https://news.ycombinator.com/item?id=51002983",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51002983",
+    "source": "Hacker News",
+    "date": "2026-12-22T07:34:38.000Z",
+    "points": 126
    }
   ],
   "finals": [
@@ -29716,6 +29786,10 @@
     "firstSeen": "2026-12-21",
     "firstScore": 2
    },
+   "lab-https://openai.com/index/introducing-gpt-6-2-cyber": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 1
+   },
    "hn-50983657": {
     "firstSeen": "2026-12-21",
     "firstScore": 1
@@ -29756,6 +29830,10 @@
     "firstSeen": "2026-12-21",
     "firstScore": 2
    },
+   "lab-https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 1
+   },
    "lab-https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": {
     "firstSeen": "2026-12-21",
     "firstScore": 1
@@ -29764,15 +29842,7 @@
     "firstSeen": "2026-12-21",
     "firstScore": 1
    },
-   "hn-50996047": {
-    "firstSeen": "2026-12-22",
-    "firstScore": 1
-   },
    "hn-50994725": {
-    "firstSeen": "2026-12-22",
-    "firstScore": 1
-   },
-   "hn-50995436": {
     "firstSeen": "2026-12-22",
     "firstScore": 1
    },
@@ -29780,11 +29850,39 @@
     "firstSeen": "2026-12-22",
     "firstScore": 1
    },
-   "lab-https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/": {
+   "hn-50995436": {
     "firstSeen": "2026-12-22",
     "firstScore": 1
    },
-   "lab-https://openai.com/index/introducing-gpt-6-2-cyber": {
+   "hn-50996047": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 1
+   },
+   "hn-51000839": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 1
+   },
+   "hn-51002442": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 1
+   },
+   "hn-50999634": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 1
+   },
+   "hn-51000903": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 1
+   },
+   "hn-51001448": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 1
+   },
+   "hn-51002896": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 1
+   },
+   "hn-51002983": {
     "firstSeen": "2026-12-22",
     "firstScore": 1
    }

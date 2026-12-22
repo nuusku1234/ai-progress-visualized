@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-22T01:31:07.653Z",
- "dataAsOf": "2026-12-21T19:52:37.000Z",
+ "fetchedAt": "2026-12-22T09:02:30.172Z",
+ "dataAsOf": "2026-12-22T07:34:38.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 69,
+  "checked": 78,
   "items": [
    {
     "id": "hn-50983207",
@@ -18,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50983207",
     "source": "Hacker News",
     "site": "verne.sh",
-    "points": 1711,
-    "comments": 895,
+    "points": 1737,
+    "comments": 905,
     "publishedAt": "2026-12-20T23:50:36.000Z"
    },
    {
@@ -29,8 +29,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50976255",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 1631,
-    "comments": 652,
+    "points": 1640,
+    "comments": 653,
     "publishedAt": "2026-12-20T12:37:23.000Z"
    },
    {
@@ -40,8 +40,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50991352",
     "source": "Hacker News",
     "site": "simmsreeve.com",
-    "points": 863,
-    "comments": 452,
+    "points": 887,
+    "comments": 460,
     "publishedAt": "2026-12-21T14:47:45.000Z"
    },
    {
@@ -51,9 +51,42 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50980867",
     "source": "Hacker News",
     "site": "paul.koeck.dev",
-    "points": 846,
-    "comments": 239,
+    "points": 847,
+    "comments": 240,
     "publishedAt": "2026-12-20T19:52:05.000Z"
+   },
+   {
+    "id": "hn-50996047",
+    "title": "Upload your agent logs to accelerate open-source LLM research",
+    "url": "https://commontraces.org/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50996047",
+    "source": "Hacker News",
+    "site": "commontraces.org",
+    "points": 705,
+    "comments": 247,
+    "publishedAt": "2026-12-21T19:52:37.000Z"
+   },
+   {
+    "id": "hn-50990681",
+    "title": "OpenAI Voyager",
+    "url": "https://openai.com/index/voyager/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50990681",
+    "source": "Hacker News",
+    "site": "openai.com",
+    "points": 623,
+    "comments": 409,
+    "publishedAt": "2026-12-21T13:58:01.000Z"
+   },
+   {
+    "id": "hn-51000839",
+    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51000839",
+    "source": "Hacker News",
+    "site": "mutable.cc",
+    "points": 603,
+    "comments": 240,
+    "publishedAt": "2026-12-22T02:18:16.000Z"
    },
    {
     "id": "hn-50983657",
@@ -62,8 +95,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50983657",
     "source": "Hacker News",
     "site": "danclark.org",
-    "points": 597,
-    "comments": 217,
+    "points": 600,
+    "comments": 218,
     "publishedAt": "2026-12-21T00:41:17.000Z"
    },
    {
@@ -73,8 +106,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50983734",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 572,
-    "comments": 273,
+    "points": 578,
+    "comments": 276,
     "publishedAt": "2026-12-21T00:50:08.000Z"
    },
    {
@@ -84,42 +117,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50984048",
     "source": "Hacker News",
     "site": "cnbc.com",
-    "points": 564,
-    "comments": 128,
+    "points": 565,
+    "comments": 130,
     "publishedAt": "2026-12-21T01:30:52.000Z"
    },
    {
-    "id": "hn-50990681",
-    "title": "OpenAI Voyager",
-    "url": "https://openai.com/index/voyager/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50990681",
+    "id": "hn-51002442",
+    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51002442",
     "source": "Hacker News",
-    "site": "openai.com",
-    "points": 539,
-    "comments": 389,
-    "publishedAt": "2026-12-21T13:58:01.000Z"
+    "site": "comentr.com",
+    "points": 438,
+    "comments": 127,
+    "publishedAt": "2026-12-22T06:05:14.000Z"
    },
    {
-    "id": "hn-50972876",
-    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-    "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50972876",
+    "id": "hn-50999634",
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50999634",
     "source": "Hacker News",
-    "site": "compute.cheap",
-    "points": 473,
-    "comments": 234,
-    "publishedAt": "2026-12-20T02:44:21.000Z"
-   },
-   {
-    "id": "hn-50996047",
-    "title": "Upload your agent logs to accelerate open-source LLM research",
-    "url": "https://commontraces.org/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50996047",
-    "source": "Hacker News",
-    "site": "commontraces.org",
-    "points": 415,
-    "comments": 46,
-    "publishedAt": "2026-12-21T19:52:37.000Z"
+    "site": "simonwillison.net",
+    "points": 410,
+    "comments": 67,
+    "publishedAt": "2026-12-22T00:09:39.000Z"
    },
    {
     "id": "hn-50994725",
@@ -128,20 +150,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50994725",
     "source": "Hacker News",
     "site": "nitter.ip6arpa.uk",
-    "points": 395,
-    "comments": 87,
+    "points": 404,
+    "comments": 89,
     "publishedAt": "2026-12-21T18:40:23.000Z"
    },
    {
-    "id": "hn-50972693",
-    "title": "Claudnt: A chatbot that refuses every request",
-    "url": "https://www.daniellitt.com/research-preview/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50972693",
+    "id": "hn-51000903",
+    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+    "url": "https://news.ycombinator.com/item?id=51000903",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51000903",
     "source": "Hacker News",
-    "site": "daniellitt.com",
-    "points": 395,
-    "comments": 73,
-    "publishedAt": "2026-12-20T02:16:33.000Z"
+    "site": "news.ycombinator.com",
+    "points": 368,
+    "comments": 59,
+    "publishedAt": "2026-12-22T02:25:42.000Z"
    },
    {
     "id": "hn-50990663",
@@ -150,8 +172,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50990663",
     "source": "Hacker News",
     "site": "openai.com",
-    "points": 333,
-    "comments": 154,
+    "points": 356,
+    "comments": 167,
     "publishedAt": "2026-12-21T13:56:21.000Z"
    },
    {
@@ -161,8 +183,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50984235",
     "source": "Hacker News",
     "site": "ey.com",
-    "points": 317,
-    "comments": 219,
+    "points": 326,
+    "comments": 221,
     "publishedAt": "2026-12-21T01:58:31.000Z"
    },
    {
@@ -172,9 +194,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50984921",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 301,
+    "points": 304,
     "comments": 99,
     "publishedAt": "2026-12-21T03:09:08.000Z"
+   },
+   {
+    "id": "hn-51001448",
+    "title": "Sitting Congress members have ties to Anthropic",
+    "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51001448",
+    "source": "Hacker News",
+    "site": "kevinnbass.github.io",
+    "points": 243,
+    "comments": 70,
+    "publishedAt": "2026-12-22T03:33:41.000Z"
    },
    {
     "id": "hn-50984133",
@@ -184,8 +217,19 @@
     "source": "Hacker News",
     "site": "reuters.com",
     "points": 190,
-    "comments": 135,
+    "comments": 136,
     "publishedAt": "2026-12-21T01:45:19.000Z"
+   },
+   {
+    "id": "hn-51002896",
+    "title": "Ask HN: Where did you move to from Claude Code",
+    "url": "https://news.ycombinator.com/item?id=51002896",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51002896",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 185,
+    "comments": 88,
+    "publishedAt": "2026-12-22T07:21:28.000Z"
    },
    {
     "id": "hn-50977135",
@@ -195,7 +239,7 @@
     "source": "Hacker News",
     "site": "news.ycombinator.com",
     "points": 182,
-    "comments": 417,
+    "comments": 421,
     "publishedAt": "2026-12-20T14:12:38.000Z"
    },
    {
@@ -205,20 +249,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50995436",
     "source": "Hacker News",
     "site": "assets.claude.com",
-    "points": 175,
+    "points": 176,
     "comments": 1,
     "publishedAt": "2026-12-21T19:20:53.000Z"
-   },
-   {
-    "id": "hn-50982646",
-    "title": "Mixture-of-Loops Transformer",
-    "url": "https://arxiv.org/abs/2611.34923",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50982646",
-    "source": "Hacker News",
-    "site": "arxiv.org",
-    "points": 167,
-    "comments": 10,
-    "publishedAt": "2026-12-20T22:37:03.000Z"
    },
    {
     "id": "hn-50995231",
@@ -227,9 +260,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50995231",
     "source": "Hacker News",
     "site": "frontiermodelforum.org",
-    "points": 110,
-    "comments": 72,
+    "points": 170,
+    "comments": 101,
     "publishedAt": "2026-12-21T19:10:16.000Z"
+   },
+   {
+    "id": "hn-50982646",
+    "title": "Mixture-of-Loops Transformer",
+    "url": "https://arxiv.org/abs/2611.34923",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50982646",
+    "source": "Hacker News",
+    "site": "arxiv.org",
+    "points": 168,
+    "comments": 10,
+    "publishedAt": "2026-12-20T22:37:03.000Z"
+   },
+   {
+    "id": "hn-51002983",
+    "title": "I'm canceling my Anthropic Max subscription",
+    "url": "https://news.ycombinator.com/item?id=51002983",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51002983",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 126,
+    "comments": 18,
+    "publishedAt": "2026-12-22T07:34:38.000Z"
    }
   ]
  }
