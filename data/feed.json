@@ -4,27 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-22T12:46:46.163Z",
- "dataAsOf": "2026-12-22T07:34:38.000Z",
+ "fetchedAt": "2026-12-22T16:53:47.926Z",
+ "dataAsOf": "2026-12-22T15:57:40.000Z",
  "status": "ok",
  "note": "",
  "data": {
   "items": [
-   {
-    "id": "lab-https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-21T00:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 4,
-     "real": true,
-     "rule": "A new AI model in Epoch AI's or METR's records",
-     "category": "model"
-    }
-   },
    {
     "id": "lab-https://openai.com/index/gpt-ada-physics",
     "title": "GPT-Ada helps physicists make progress on decades-old problems",
@@ -33,7 +18,7 @@
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-21T06:00:00.000Z",
     "kind": "lab",
-    "points": 356,
+    "points": 359,
     "discussionUrl": "https://news.ycombinator.com/item?id=50990663",
     "impact": {
      "score": 3,
@@ -49,7 +34,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50984921",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 304,
+    "points": 308,
     "comments": 99,
     "publishedAt": "2026-12-21T03:09:08.000Z",
     "kind": "hn",
@@ -76,14 +61,139 @@
     }
    },
    {
+    "id": "lab-https://mistral.ai/news/mistral-discovery/",
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "source": "Mistral AI",
+    "site": "https://mistral.ai/news",
+    "publishedAt": "2026-12-22T12:00:42.000Z",
+    "kind": "lab",
+    "points": 137,
+    "discussionUrl": "https://news.ycombinator.com/item?id=51008586",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51004044",
+    "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+    "url": "https://news.ycombinator.com/item?id=51004044",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51004044",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 1018,
+    "comments": 445,
+    "publishedAt": "2026-12-22T09:36:14.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: a question, not a result",
+     "category": "opinion"
+    }
+   },
+   {
+    "id": "hn-51002983",
+    "title": "I'm canceling my Anthropic Max subscription",
+    "url": "https://news.ycombinator.com/item?id=51002983",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51002983",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 1090,
+    "comments": 292,
+    "publishedAt": "2026-12-22T07:34:38.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: product or how-to (\"subscription\")",
+     "category": "product"
+    }
+   },
+   {
+    "id": "hn-51002896",
+    "title": "Ask HN: Where did you move to from Claude Code",
+    "url": "https://news.ycombinator.com/item?id=51002896",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51002896",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 873,
+    "comments": 391,
+    "publishedAt": "2026-12-22T07:21:28.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51002442",
+    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51002442",
+    "source": "Hacker News",
+    "site": "comentr.com",
+    "points": 1382,
+    "comments": 414,
+    "publishedAt": "2026-12-22T06:05:14.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: opinion or personal story (\"my\")",
+     "category": "opinion"
+    }
+   },
+   {
+    "id": "hn-51000903",
+    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+    "url": "https://news.ycombinator.com/item?id=51000903",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51000903",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 740,
+    "comments": 114,
+    "publishedAt": "2026-12-22T02:25:42.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51000839",
+    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51000839",
+    "source": "Hacker News",
+    "site": "mutable.cc",
+    "points": 1047,
+    "comments": 525,
+    "publishedAt": "2026-12-22T02:18:16.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: policy, law or government (\"government\")",
+     "category": "policy"
+    }
+   },
+   {
     "id": "hn-50996047",
     "title": "Upload your agent logs to accelerate open-source LLM research",
     "url": "https://commontraces.org/",
     "discussionUrl": "https://news.ycombinator.com/item?id=50996047",
     "source": "Hacker News",
     "site": "commontraces.org",
-    "points": 705,
-    "comments": 247,
+    "points": 896,
+    "comments": 260,
     "publishedAt": "2026-12-21T19:52:37.000Z",
     "kind": "hn",
     "impact": {
@@ -100,8 +210,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50991352",
     "source": "Hacker News",
     "site": "simmsreeve.com",
-    "points": 887,
-    "comments": 460,
+    "points": 908,
+    "comments": 469,
     "publishedAt": "2026-12-21T14:47:45.000Z",
     "kind": "hn",
     "impact": {
@@ -119,7 +229,7 @@
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-21T14:00:00.000Z",
     "kind": "lab",
-    "points": 623,
+    "points": 634,
     "discussionUrl": "https://news.ycombinator.com/item?id=50990681",
     "impact": {
      "score": 2,
@@ -135,8 +245,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50983207",
     "source": "Hacker News",
     "site": "verne.sh",
-    "points": 1737,
-    "comments": 905,
+    "points": 1771,
+    "comments": 909,
     "publishedAt": "2026-12-20T23:50:36.000Z",
     "kind": "hn",
     "impact": {
@@ -153,8 +263,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50980867",
     "source": "Hacker News",
     "site": "paul.koeck.dev",
-    "points": 847,
-    "comments": 240,
+    "points": 848,
+    "comments": 241,
     "publishedAt": "2026-12-20T19:52:05.000Z",
     "kind": "hn",
     "impact": {
@@ -162,24 +272,6 @@
      "real": false,
      "rule": "Excluded: opinion or personal story (\"i\")",
      "category": "opinion"
-    }
-   },
-   {
-    "id": "hn-50976255",
-    "title": "Block Anthropic traffic from your websites",
-    "url": "https://github.com/LEXUGE/robotic",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50976255",
-    "source": "Hacker News",
-    "site": "github.com",
-    "points": 1640,
-    "comments": 653,
-    "publishedAt": "2026-12-20T12:37:23.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 2,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
     }
    },
    {
@@ -198,34 +290,28 @@
     }
    },
    {
-    "id": "hn-51002983",
-    "title": "I'm canceling my Anthropic Max subscription",
-    "url": "https://news.ycombinator.com/item?id=51002983",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51002983",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 126,
-    "comments": 18,
-    "publishedAt": "2026-12-22T07:34:38.000Z",
-    "kind": "hn",
+    "id": "lab-https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+    "title": "Embedding-free topic discovery in Google Shopping",
+    "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+    "source": "Google Research",
+    "site": "https://research.google/blog/",
+    "publishedAt": "2026-12-22T15:57:40.000Z",
+    "kind": "lab",
     "impact": {
      "score": 1,
      "real": false,
-     "rule": "Excluded: product or how-to (\"subscription\")",
+     "rule": "Excluded: product or how-to (\"shopping\")",
      "category": "product"
     }
    },
    {
-    "id": "hn-51002896",
-    "title": "Ask HN: Where did you move to from Claude Code",
-    "url": "https://news.ycombinator.com/item?id=51002896",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51002896",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 185,
-    "comments": 88,
-    "publishedAt": "2026-12-22T07:21:28.000Z",
-    "kind": "hn",
+    "id": "lab-https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "title": "Bringing real-time security oversight to AI agents",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "source": "Google DeepMind",
+    "site": "https://deepmind.google/blog/",
+    "publishedAt": "2026-12-22T14:02:46.000Z",
+    "kind": "lab",
     "impact": {
      "score": 1,
      "real": false,
@@ -234,21 +320,21 @@
     }
    },
    {
-    "id": "hn-51002442",
-    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51002442",
+    "id": "hn-51001491",
+    "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+    "url": "https://github.com/day50-dev/unrefuse",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51001491",
     "source": "Hacker News",
-    "site": "comentr.com",
-    "points": 438,
-    "comments": 127,
-    "publishedAt": "2026-12-22T06:05:14.000Z",
+    "site": "github.com",
+    "points": 122,
+    "comments": 21,
+    "publishedAt": "2026-12-22T03:39:25.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
      "real": false,
-     "rule": "Excluded: opinion or personal story (\"my\")",
-     "category": "opinion"
+     "rule": "Excluded: product or how-to (\"plugin\")",
+     "category": "product"
     }
    },
    {
@@ -258,8 +344,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51001448",
     "source": "Hacker News",
     "site": "kevinnbass.github.io",
-    "points": 243,
-    "comments": 70,
+    "points": 270,
+    "comments": 74,
     "publishedAt": "2026-12-22T03:33:41.000Z",
     "kind": "hn",
     "impact": {
@@ -270,15 +356,15 @@
     }
    },
    {
-    "id": "hn-51000903",
-    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-    "url": "https://news.ycombinator.com/item?id=51000903",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51000903",
+    "id": "hn-50999634",
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50999634",
     "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 368,
-    "comments": 59,
-    "publishedAt": "2026-12-22T02:25:42.000Z",
+    "site": "simonwillison.net",
+    "points": 645,
+    "comments": 97,
+    "publishedAt": "2026-12-22T00:09:39.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
@@ -288,33 +374,30 @@
     }
    },
    {
-    "id": "hn-51000839",
-    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51000839",
-    "source": "Hacker News",
-    "site": "mutable.cc",
-    "points": 603,
-    "comments": 240,
-    "publishedAt": "2026-12-22T02:18:16.000Z",
-    "kind": "hn",
+    "id": "lab-https://openai.com/index/opening-an-openai-office-in-canada",
+    "title": "Opening an OpenAI Office in Canada",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "kind": "lab",
     "impact": {
      "score": 1,
      "real": false,
-     "rule": "Excluded: policy, law or government (\"government\")",
-     "category": "policy"
+     "rule": "Excluded: business (\"office\")",
+     "category": "business"
     }
    },
    {
-    "id": "hn-50999634",
-    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50999634",
+    "id": "hn-50998800",
+    "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+    "url": "https://iacr.org/policy/ai_statement.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50998800",
     "source": "Hacker News",
-    "site": "simonwillison.net",
-    "points": 410,
-    "comments": 67,
-    "publishedAt": "2026-12-22T00:09:39.000Z",
+    "site": "iacr.org",
+    "points": 102,
+    "comments": 22,
+    "publishedAt": "2026-12-21T22:56:11.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
@@ -348,8 +431,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50995231",
     "source": "Hacker News",
     "site": "frontiermodelforum.org",
-    "points": 170,
-    "comments": 101,
+    "points": 181,
+    "comments": 119,
     "publishedAt": "2026-12-21T19:10:16.000Z",
     "kind": "hn",
     "impact": {
@@ -366,8 +449,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50994725",
     "source": "Hacker News",
     "site": "nitter.ip6arpa.uk",
-    "points": 404,
-    "comments": 89,
+    "points": 406,
+    "comments": 92,
     "publishedAt": "2026-12-21T18:40:23.000Z",
     "kind": "hn",
     "impact": {
@@ -435,96 +518,6 @@
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
-    }
-   },
-   {
-    "id": "hn-50984235",
-    "title": "EY study finds AI value is lost where work hasn’t been redesigned",
-    "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50984235",
-    "source": "Hacker News",
-    "site": "ey.com",
-    "points": 326,
-    "comments": 221,
-    "publishedAt": "2026-12-21T01:58:31.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50984133",
-    "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-    "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50984133",
-    "source": "Hacker News",
-    "site": "reuters.com",
-    "points": 190,
-    "comments": 136,
-    "publishedAt": "2026-12-21T01:45:19.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50984048",
-    "title": "Anthropic to block Claude from being used to pretrain new AI models",
-    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50984048",
-    "source": "Hacker News",
-    "site": "cnbc.com",
-    "points": 565,
-    "comments": 130,
-    "publishedAt": "2026-12-21T01:30:52.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50983734",
-    "title": "Anthropic's developer backlash has officially broken a GitHub record",
-    "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50983734",
-    "source": "Hacker News",
-    "site": "twitter.com",
-    "points": 578,
-    "comments": 276,
-    "publishedAt": "2026-12-21T00:50:08.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50983657",
-    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-    "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50983657",
-    "source": "Hacker News",
-    "site": "danclark.org",
-    "points": 600,
-    "comments": 218,
-    "publishedAt": "2026-12-21T00:41:17.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: policy, law or government (\"law\")",
-     "category": "policy"
     }
    }
   ]

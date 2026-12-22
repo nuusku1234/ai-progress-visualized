@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-22T12:46:46.163Z",
+ "fetchedAt": "2026-12-22T16:53:47.926Z",
  "dataAsOf": "2026-12-22",
  "status": "ok",
  "note": "",
@@ -10652,7 +10652,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50980867",
     "source": "Hacker News",
     "date": "2026-12-20T19:52:05.000Z",
-    "points": 847
+    "points": 848
    },
    {
     "id": "hn-50982646",
@@ -10662,7 +10662,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50982646",
     "source": "Hacker News",
     "date": "2026-12-20T22:37:03.000Z",
-    "points": 168
+    "points": 169
    },
    {
     "id": "hn-50983207",
@@ -10672,7 +10672,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50983207",
     "source": "Hacker News",
     "date": "2026-12-20T23:50:36.000Z",
-    "points": 1737
+    "points": 1771
    },
    {
     "id": "lab-https://openai.com/index/introducing-gpt-6-2-cyber",
@@ -10698,7 +10698,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50983657",
     "source": "Hacker News",
     "date": "2026-12-21T00:41:17.000Z",
-    "points": 600
+    "points": 603
    },
    {
     "id": "hn-50983734",
@@ -10708,7 +10708,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50983734",
     "source": "Hacker News",
     "date": "2026-12-21T00:50:08.000Z",
-    "points": 578
+    "points": 583
    },
    {
     "id": "hn-50984048",
@@ -10718,7 +10718,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50984048",
     "source": "Hacker News",
     "date": "2026-12-21T01:30:52.000Z",
-    "points": 565
+    "points": 566
    },
    {
     "id": "hn-50984133",
@@ -10728,7 +10728,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50984133",
     "source": "Hacker News",
     "date": "2026-12-21T01:45:19.000Z",
-    "points": 190
+    "points": 191
    },
    {
     "id": "hn-50984235",
@@ -10738,7 +10738,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50984235",
     "source": "Hacker News",
     "date": "2026-12-21T01:58:31.000Z",
-    "points": 326
+    "points": 338
    },
    {
     "id": "hn-50984921",
@@ -10748,7 +10748,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50984921",
     "source": "Hacker News",
     "date": "2026-12-21T03:09:08.000Z",
-    "points": 304
+    "points": 308
    },
    {
     "id": "lab-https://openai.com/index/next-generation-game-development",
@@ -10774,7 +10774,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50990663",
     "source": "Hacker News",
     "date": "2026-12-21T13:56:21.000Z",
-    "points": 356
+    "points": 359
    },
    {
     "id": "hn-50990681",
@@ -10784,7 +10784,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50990681",
     "source": "Hacker News",
     "date": "2026-12-21T13:58:01.000Z",
-    "points": 623
+    "points": 634
    },
    {
     "id": "lab-https://openai.com/index/voyager",
@@ -10802,7 +10802,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50991352",
     "source": "Hacker News",
     "date": "2026-12-21T14:47:45.000Z",
-    "points": 887
+    "points": 908
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
@@ -10836,7 +10836,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50994725",
     "source": "Hacker News",
     "date": "2026-12-21T18:40:23.000Z",
-    "points": 404
+    "points": 406
    },
    {
     "id": "hn-50995231",
@@ -10846,7 +10846,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50995231",
     "source": "Hacker News",
     "date": "2026-12-21T19:10:16.000Z",
-    "points": 170
+    "points": 181
    },
    {
     "id": "hn-50995436",
@@ -10866,7 +10866,25 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50996047",
     "source": "Hacker News",
     "date": "2026-12-21T19:52:37.000Z",
-    "points": 705
+    "points": 896
+   },
+   {
+    "id": "hn-50998800",
+    "kind": "hn",
+    "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+    "url": "https://iacr.org/policy/ai_statement.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50998800",
+    "source": "Hacker News",
+    "date": "2026-12-21T22:56:11.000Z",
+    "points": 102
+   },
+   {
+    "id": "lab-https://openai.com/index/opening-an-openai-office-in-canada",
+    "kind": "lab",
+    "title": "Opening an OpenAI Office in Canada",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "source": "OpenAI",
+    "date": "2026-12-22T00:00:00.000Z"
    },
    {
     "id": "hn-50999634",
@@ -10876,7 +10894,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50999634",
     "source": "Hacker News",
     "date": "2026-12-22T00:09:39.000Z",
-    "points": 410
+    "points": 645
    },
    {
     "id": "hn-51000839",
@@ -10886,7 +10904,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51000839",
     "source": "Hacker News",
     "date": "2026-12-22T02:18:16.000Z",
-    "points": 603
+    "points": 1047
    },
    {
     "id": "hn-51000903",
@@ -10896,7 +10914,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51000903",
     "source": "Hacker News",
     "date": "2026-12-22T02:25:42.000Z",
-    "points": 368
+    "points": 740
    },
    {
     "id": "hn-51001448",
@@ -10906,7 +10924,17 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51001448",
     "source": "Hacker News",
     "date": "2026-12-22T03:33:41.000Z",
-    "points": 243
+    "points": 270
+   },
+   {
+    "id": "hn-51001491",
+    "kind": "hn",
+    "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+    "url": "https://github.com/day50-dev/unrefuse",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51001491",
+    "source": "Hacker News",
+    "date": "2026-12-22T03:39:25.000Z",
+    "points": 122
    },
    {
     "id": "hn-51002442",
@@ -10916,7 +10944,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002442",
     "source": "Hacker News",
     "date": "2026-12-22T06:05:14.000Z",
-    "points": 438
+    "points": 1382
    },
    {
     "id": "hn-51002896",
@@ -10926,7 +10954,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002896",
     "source": "Hacker News",
     "date": "2026-12-22T07:21:28.000Z",
-    "points": 185
+    "points": 873
    },
    {
     "id": "hn-51002983",
@@ -10936,7 +10964,51 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002983",
     "source": "Hacker News",
     "date": "2026-12-22T07:34:38.000Z",
-    "points": 126
+    "points": 1090
+   },
+   {
+    "id": "hn-51004044",
+    "kind": "hn",
+    "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+    "url": "https://news.ycombinator.com/item?id=51004044",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51004044",
+    "source": "Hacker News",
+    "date": "2026-12-22T09:36:14.000Z",
+    "points": 1018
+   },
+   {
+    "id": "lab-https://mistral.ai/news/mistral-discovery/",
+    "kind": "lab",
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "source": "Mistral AI",
+    "date": "2026-12-22T12:00:42.000Z"
+   },
+   {
+    "id": "lab-https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "kind": "lab",
+    "title": "Bringing real-time security oversight to AI agents",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "source": "Google DeepMind",
+    "date": "2026-12-22T14:02:46.000Z"
+   },
+   {
+    "id": "lab-https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+    "kind": "lab",
+    "title": "Embedding-free topic discovery in Google Shopping",
+    "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+    "source": "Google Research",
+    "date": "2026-12-22T15:57:40.000Z"
+   },
+   {
+    "id": "hn-51008586",
+    "kind": "hn",
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51008586",
+    "source": "Hacker News",
+    "date": "2026-12-22T15:58:09.000Z",
+    "points": 137
    }
   ],
   "finals": [
@@ -29883,6 +29955,34 @@
     "firstScore": 1
    },
    "hn-51002983": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 1
+   },
+   "hn-51004044": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 2
+   },
+   "lab-https://mistral.ai/news/mistral-discovery/": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 2
+   },
+   "hn-51001491": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 1
+   },
+   "hn-50998800": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 1
+   },
+   "lab-https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 1
+   },
+   "lab-https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/index/opening-an-openai-office-in-canada": {
     "firstSeen": "2026-12-22",
     "firstScore": 1
    }

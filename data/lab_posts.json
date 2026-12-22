@@ -4,8 +4,8 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-22T09:02:31.032Z",
- "dataAsOf": "2026-12-21T18:12:39.000Z",
+ "fetchedAt": "2026-12-22T16:53:39.300Z",
+ "dataAsOf": "2026-12-22T15:57:40.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -14,19 +14,19 @@
     "name": "OpenAI",
     "feed": "https://openai.com/news/rss.xml",
     "ok": true,
-    "newest": "2026-12-21T14:00:00.000Z"
+    "newest": "2026-12-22T00:00:00.000Z"
    },
    {
     "name": "Google DeepMind",
     "feed": "https://deepmind.google/blog/rss.xml",
     "ok": true,
-    "newest": "2026-12-16T20:03:38.000Z"
+    "newest": "2026-12-22T14:02:46.000Z"
    },
    {
     "name": "Mistral AI",
     "feed": "https://mistral.ai/news/rss",
     "ok": true,
-    "newest": "2026-12-17T12:00:06.000Z"
+    "newest": "2026-12-22T12:00:42.000Z"
    },
    {
     "name": "Google AI blog",
@@ -38,7 +38,7 @@
     "name": "Google Research",
     "feed": "https://research.google/blog/rss/",
     "ok": true,
-    "newest": "2026-12-18T22:05:00.000Z"
+    "newest": "2026-12-22T15:57:40.000Z"
    },
    {
     "name": "Hugging Face",
@@ -48,6 +48,38 @@
    }
   ],
   "items": [
+   {
+    "id": "lab-https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+    "title": "Embedding-free topic discovery in Google Shopping",
+    "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+    "source": "Google Research",
+    "site": "https://research.google/blog/",
+    "publishedAt": "2026-12-22T15:57:40.000Z"
+   },
+   {
+    "id": "lab-https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "title": "Bringing real-time security oversight to AI agents",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "source": "Google DeepMind",
+    "site": "https://deepmind.google/blog/",
+    "publishedAt": "2026-12-22T14:02:46.000Z"
+   },
+   {
+    "id": "lab-https://mistral.ai/news/mistral-discovery/",
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "source": "Mistral AI",
+    "site": "https://mistral.ai/news",
+    "publishedAt": "2026-12-22T12:00:42.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/index/opening-an-openai-office-in-canada",
+    "title": "Opening an OpenAI Office in Canada",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-22T00:00:00.000Z"
+   },
    {
     "id": "lab-https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
     "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -177,22 +209,6 @@
     "publishedAt": "2026-12-18T00:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/index/faster-inference-with-etched",
-    "title": "From better models to faster inference with Etched",
-    "url": "https://openai.com/index/faster-inference-with-etched",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-18T00:00:00.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/business/customer-stories/qodo",
-    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-    "url": "https://openai.com/business/customer-stories/qodo",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-18T00:00:00.000Z"
-   },
-   {
     "id": "lab-https://openai.com/business/customer-stories/abundance-wealth-counselors",
     "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
     "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
@@ -204,6 +220,22 @@
     "id": "lab-https://openai.com/index/market-beyond-your-means",
     "title": "Market beyond your means",
     "url": "https://openai.com/index/market-beyond-your-means",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-18T00:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/index/faster-inference-with-etched",
+    "title": "From better models to faster inference with Etched",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-18T00:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/business/customer-stories/qodo",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "url": "https://openai.com/business/customer-stories/qodo",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-18T00:00:00.000Z"
@@ -455,14 +487,6 @@
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-15T08:00:00.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/index/enterprise-ai-in-2027",
-    "title": "AI use is accelerating. So is the gap between companies.",
-    "url": "https://openai.com/index/enterprise-ai-in-2027",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-15T06:00:00.000Z"
    },
    {
     "id": "lab-https://huggingface.co/blog/diffusersjs",
