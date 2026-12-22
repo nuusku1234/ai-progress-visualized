@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-22T16:53:47.926Z",
+ "fetchedAt": "2026-12-22T22:05:02.662Z",
  "dataAsOf": "2026-12-22",
  "status": "ok",
  "note": "",
@@ -10672,7 +10672,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50983207",
     "source": "Hacker News",
     "date": "2026-12-20T23:50:36.000Z",
-    "points": 1771
+    "points": 1780
    },
    {
     "id": "lab-https://openai.com/index/introducing-gpt-6-2-cyber",
@@ -10698,7 +10698,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50983657",
     "source": "Hacker News",
     "date": "2026-12-21T00:41:17.000Z",
-    "points": 603
+    "points": 605
    },
    {
     "id": "hn-50983734",
@@ -10708,7 +10708,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50983734",
     "source": "Hacker News",
     "date": "2026-12-21T00:50:08.000Z",
-    "points": 583
+    "points": 585
    },
    {
     "id": "hn-50984048",
@@ -10718,7 +10718,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50984048",
     "source": "Hacker News",
     "date": "2026-12-21T01:30:52.000Z",
-    "points": 566
+    "points": 568
    },
    {
     "id": "hn-50984133",
@@ -10738,7 +10738,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50984235",
     "source": "Hacker News",
     "date": "2026-12-21T01:58:31.000Z",
-    "points": 338
+    "points": 342
    },
    {
     "id": "hn-50984921",
@@ -10748,7 +10748,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50984921",
     "source": "Hacker News",
     "date": "2026-12-21T03:09:08.000Z",
-    "points": 308
+    "points": 311
    },
    {
     "id": "lab-https://openai.com/index/next-generation-game-development",
@@ -10774,7 +10774,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50990663",
     "source": "Hacker News",
     "date": "2026-12-21T13:56:21.000Z",
-    "points": 359
+    "points": 360
    },
    {
     "id": "hn-50990681",
@@ -10784,7 +10784,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50990681",
     "source": "Hacker News",
     "date": "2026-12-21T13:58:01.000Z",
-    "points": 634
+    "points": 637
    },
    {
     "id": "lab-https://openai.com/index/voyager",
@@ -10802,7 +10802,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50991352",
     "source": "Hacker News",
     "date": "2026-12-21T14:47:45.000Z",
-    "points": 908
+    "points": 913
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
@@ -10836,7 +10836,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50994725",
     "source": "Hacker News",
     "date": "2026-12-21T18:40:23.000Z",
-    "points": 406
+    "points": 409
    },
    {
     "id": "hn-50995231",
@@ -10846,7 +10846,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50995231",
     "source": "Hacker News",
     "date": "2026-12-21T19:10:16.000Z",
-    "points": 181
+    "points": 185
    },
    {
     "id": "hn-50995436",
@@ -10856,7 +10856,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50995436",
     "source": "Hacker News",
     "date": "2026-12-21T19:20:53.000Z",
-    "points": 176
+    "points": 177
    },
    {
     "id": "hn-50996047",
@@ -10866,7 +10866,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50996047",
     "source": "Hacker News",
     "date": "2026-12-21T19:52:37.000Z",
-    "points": 896
+    "points": 926
    },
    {
     "id": "hn-50998800",
@@ -10876,7 +10876,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50998800",
     "source": "Hacker News",
     "date": "2026-12-21T22:56:11.000Z",
-    "points": 102
+    "points": 106
    },
    {
     "id": "lab-https://openai.com/index/opening-an-openai-office-in-canada",
@@ -10894,7 +10894,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50999634",
     "source": "Hacker News",
     "date": "2026-12-22T00:09:39.000Z",
-    "points": 645
+    "points": 697
    },
    {
     "id": "hn-51000839",
@@ -10904,7 +10904,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51000839",
     "source": "Hacker News",
     "date": "2026-12-22T02:18:16.000Z",
-    "points": 1047
+    "points": 1172
    },
    {
     "id": "hn-51000903",
@@ -10914,7 +10914,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51000903",
     "source": "Hacker News",
     "date": "2026-12-22T02:25:42.000Z",
-    "points": 740
+    "points": 831
    },
    {
     "id": "hn-51001448",
@@ -10924,7 +10924,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51001448",
     "source": "Hacker News",
     "date": "2026-12-22T03:33:41.000Z",
-    "points": 270
+    "points": 274
    },
    {
     "id": "hn-51001491",
@@ -10934,7 +10934,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51001491",
     "source": "Hacker News",
     "date": "2026-12-22T03:39:25.000Z",
-    "points": 122
+    "points": 135
    },
    {
     "id": "hn-51002442",
@@ -10944,7 +10944,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002442",
     "source": "Hacker News",
     "date": "2026-12-22T06:05:14.000Z",
-    "points": 1382
+    "points": 1659
    },
    {
     "id": "hn-51002896",
@@ -10954,7 +10954,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002896",
     "source": "Hacker News",
     "date": "2026-12-22T07:21:28.000Z",
-    "points": 873
+    "points": 1199
    },
    {
     "id": "hn-51002983",
@@ -10964,7 +10964,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002983",
     "source": "Hacker News",
     "date": "2026-12-22T07:34:38.000Z",
-    "points": 1090
+    "points": 1239
    },
    {
     "id": "hn-51004044",
@@ -10974,7 +10974,15 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51004044",
     "source": "Hacker News",
     "date": "2026-12-22T09:36:14.000Z",
-    "points": 1018
+    "points": 1225
+   },
+   {
+    "id": "lab-https://openai.com/index/openai-safety-cases-update",
+    "kind": "lab",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "source": "OpenAI",
+    "date": "2026-12-22T12:00:00.000Z"
    },
    {
     "id": "lab-https://mistral.ai/news/mistral-discovery/",
@@ -11008,7 +11016,65 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51008586",
     "source": "Hacker News",
     "date": "2026-12-22T15:58:09.000Z",
-    "points": 137
+    "points": 1093
+   },
+   {
+    "id": "hn-51009951",
+    "kind": "hn",
+    "title": "Claude Opus 5.6 requires data retention by default",
+    "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51009951",
+    "source": "Hacker News",
+    "date": "2026-12-22T17:21:32.000Z",
+    "points": 572
+   },
+   {
+    "id": "hn-51010508",
+    "kind": "hn",
+    "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+    "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51010508",
+    "source": "Hacker News",
+    "date": "2026-12-22T17:56:45.000Z",
+    "points": 229
+   },
+   {
+    "id": "hn-51010557",
+    "kind": "hn",
+    "title": "Anthropic is speedrunning the \"trust\" problem",
+    "url": "https://news.ycombinator.com/item?id=51010557",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51010557",
+    "source": "Hacker News",
+    "date": "2026-12-22T18:00:00.000Z",
+    "points": 196
+   },
+   {
+    "id": "hn-51010756",
+    "kind": "hn",
+    "title": "Ask HN: Are you going to stop using Claude at work?",
+    "url": "https://news.ycombinator.com/item?id=51010756",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51010756",
+    "source": "Hacker News",
+    "date": "2026-12-22T18:13:58.000Z",
+    "points": 443
+   },
+   {
+    "id": "lab-https://openai.com/index/chatgpt-financial-services-updates",
+    "kind": "lab",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "source": "OpenAI",
+    "date": "2026-12-22T19:00:00.000Z"
+   },
+   {
+    "id": "hn-51013474",
+    "kind": "hn",
+    "title": "AI is worse for the climate than previously known",
+    "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51013474",
+    "source": "Hacker News",
+    "date": "2026-12-22T21:02:33.000Z",
+    "points": 100
    }
   ],
   "finals": [
@@ -29930,6 +29996,14 @@
     "firstSeen": "2026-12-22",
     "firstScore": 1
    },
+   "hn-50998800": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/index/opening-an-openai-office-in-canada": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 1
+   },
    "hn-50999634": {
     "firstSeen": "2026-12-22",
     "firstScore": 1
@@ -29943,6 +30017,10 @@
     "firstScore": 1
    },
    "hn-51001448": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 1
+   },
+   "hn-51001491": {
     "firstSeen": "2026-12-22",
     "firstScore": 1
    },
@@ -29966,11 +30044,7 @@
     "firstSeen": "2026-12-22",
     "firstScore": 2
    },
-   "hn-51001491": {
-    "firstSeen": "2026-12-22",
-    "firstScore": 1
-   },
-   "hn-50998800": {
+   "lab-https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/": {
     "firstSeen": "2026-12-22",
     "firstScore": 1
    },
@@ -29978,11 +30052,27 @@
     "firstSeen": "2026-12-22",
     "firstScore": 1
    },
-   "lab-https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/": {
+   "hn-51009951": {
     "firstSeen": "2026-12-22",
     "firstScore": 1
    },
-   "lab-https://openai.com/index/opening-an-openai-office-in-canada": {
+   "hn-51010756": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 1
+   },
+   "hn-51010508": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 1
+   },
+   "hn-51010557": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 1
+   },
+   "hn-51013474": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/index/openai-safety-cases-update": {
     "firstSeen": "2026-12-22",
     "firstScore": 1
    }

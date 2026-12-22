@@ -4,8 +4,8 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-22T16:53:39.300Z",
- "dataAsOf": "2026-12-22T15:57:40.000Z",
+ "fetchedAt": "2026-12-22T22:04:54.594Z",
+ "dataAsOf": "2026-12-22T19:00:00.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -14,7 +14,7 @@
     "name": "OpenAI",
     "feed": "https://openai.com/news/rss.xml",
     "ok": true,
-    "newest": "2026-12-22T00:00:00.000Z"
+    "newest": "2026-12-22T19:00:00.000Z"
    },
    {
     "name": "Google DeepMind",
@@ -49,6 +49,14 @@
   ],
   "items": [
    {
+    "id": "lab-https://openai.com/index/chatgpt-financial-services-updates",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-22T19:00:00.000Z"
+   },
+   {
     "id": "lab-https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
     "title": "Embedding-free topic discovery in Google Shopping",
     "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
@@ -71,6 +79,14 @@
     "source": "Mistral AI",
     "site": "https://mistral.ai/news",
     "publishedAt": "2026-12-22T12:00:42.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/index/openai-safety-cases-update",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-22T12:00:00.000Z"
    },
    {
     "id": "lab-https://openai.com/index/opening-an-openai-office-in-canada",
@@ -209,9 +225,9 @@
     "publishedAt": "2026-12-18T00:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/business/customer-stories/abundance-wealth-counselors",
-    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "id": "lab-https://openai.com/index/faster-inference-with-etched",
+    "title": "From better models to faster inference with Etched",
+    "url": "https://openai.com/index/faster-inference-with-etched",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-18T00:00:00.000Z"
@@ -225,9 +241,9 @@
     "publishedAt": "2026-12-18T00:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/index/faster-inference-with-etched",
-    "title": "From better models to faster inference with Etched",
-    "url": "https://openai.com/index/faster-inference-with-etched",
+    "id": "lab-https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-18T00:00:00.000Z"
@@ -417,14 +433,6 @@
     "publishedAt": "2026-12-15T18:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/index/dynamic-weird-machine-programming",
-    "title": "Dynamic Weird Machine Programming",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-15T18:00:00.000Z"
-   },
-   {
     "id": "lab-https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
     "title": "How Gemini 4 is helping scientists accelerate their research",
     "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
@@ -479,14 +487,6 @@
     "source": "Google DeepMind",
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-12-15T09:55:26.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/business/customer-stories/meesho-code-review-codex",
-    "title": "How Meesho lets AI clear low-risk pull requests",
-    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-15T08:00:00.000Z"
    },
    {
     "id": "lab-https://huggingface.co/blog/diffusersjs",

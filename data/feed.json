@@ -4,22 +4,38 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-22T16:53:47.926Z",
- "dataAsOf": "2026-12-22T15:57:40.000Z",
+ "fetchedAt": "2026-12-22T22:05:02.662Z",
+ "dataAsOf": "2026-12-22T21:02:33.000Z",
  "status": "ok",
  "note": "",
  "data": {
   "items": [
    {
-    "id": "lab-https://openai.com/index/gpt-ada-physics",
-    "title": "GPT-Ada helps physicists make progress on decades-old problems",
-    "url": "https://openai.com/index/gpt-ada-physics",
+    "id": "lab-https://openai.com/index/chatgpt-financial-services-updates",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-21T06:00:00.000Z",
+    "publishedAt": "2026-12-22T19:00:00.000Z",
     "kind": "lab",
-    "points": 359,
+    "impact": {
+     "score": 4,
+     "real": true,
+     "rule": "A new AI model in Epoch AI's or METR's records",
+     "category": "model"
+    }
+   },
+   {
+    "id": "hn-50990663",
+    "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics/",
     "discussionUrl": "https://news.ycombinator.com/item?id=50990663",
+    "source": "Hacker News",
+    "site": "openai.com",
+    "points": 360,
+    "comments": 170,
+    "publishedAt": "2026-12-21T13:56:21.000Z",
+    "kind": "hn",
     "impact": {
      "score": 3,
      "real": true,
@@ -34,7 +50,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50984921",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 308,
+    "points": 311,
     "comments": 99,
     "publishedAt": "2026-12-21T03:09:08.000Z",
     "kind": "hn",
@@ -68,7 +84,7 @@
     "site": "https://mistral.ai/news",
     "publishedAt": "2026-12-22T12:00:42.000Z",
     "kind": "lab",
-    "points": 137,
+    "points": 1093,
     "discussionUrl": "https://news.ycombinator.com/item?id=51008586",
     "impact": {
      "score": 2,
@@ -84,8 +100,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51004044",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1018,
-    "comments": 445,
+    "points": 1225,
+    "comments": 537,
     "publishedAt": "2026-12-22T09:36:14.000Z",
     "kind": "hn",
     "impact": {
@@ -102,8 +118,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002983",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1090,
-    "comments": 292,
+    "points": 1239,
+    "comments": 346,
     "publishedAt": "2026-12-22T07:34:38.000Z",
     "kind": "hn",
     "impact": {
@@ -120,8 +136,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002896",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 873,
-    "comments": 391,
+    "points": 1199,
+    "comments": 494,
     "publishedAt": "2026-12-22T07:21:28.000Z",
     "kind": "hn",
     "impact": {
@@ -138,8 +154,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002442",
     "source": "Hacker News",
     "site": "comentr.com",
-    "points": 1382,
-    "comments": 414,
+    "points": 1659,
+    "comments": 505,
     "publishedAt": "2026-12-22T06:05:14.000Z",
     "kind": "hn",
     "impact": {
@@ -156,8 +172,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51000903",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 740,
-    "comments": 114,
+    "points": 831,
+    "comments": 128,
     "publishedAt": "2026-12-22T02:25:42.000Z",
     "kind": "hn",
     "impact": {
@@ -174,8 +190,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51000839",
     "source": "Hacker News",
     "site": "mutable.cc",
-    "points": 1047,
-    "comments": 525,
+    "points": 1172,
+    "comments": 621,
     "publishedAt": "2026-12-22T02:18:16.000Z",
     "kind": "hn",
     "impact": {
@@ -186,14 +202,32 @@
     }
    },
    {
+    "id": "hn-50999634",
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=50999634",
+    "source": "Hacker News",
+    "site": "simonwillison.net",
+    "points": 697,
+    "comments": 111,
+    "publishedAt": "2026-12-22T00:09:39.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "hn-50996047",
     "title": "Upload your agent logs to accelerate open-source LLM research",
     "url": "https://commontraces.org/",
     "discussionUrl": "https://news.ycombinator.com/item?id=50996047",
     "source": "Hacker News",
     "site": "commontraces.org",
-    "points": 896,
-    "comments": 260,
+    "points": 926,
+    "comments": 266,
     "publishedAt": "2026-12-21T19:52:37.000Z",
     "kind": "hn",
     "impact": {
@@ -210,8 +244,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50991352",
     "source": "Hacker News",
     "site": "simmsreeve.com",
-    "points": 908,
-    "comments": 469,
+    "points": 913,
+    "comments": 473,
     "publishedAt": "2026-12-21T14:47:45.000Z",
     "kind": "hn",
     "impact": {
@@ -229,7 +263,7 @@
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-21T14:00:00.000Z",
     "kind": "lab",
-    "points": 634,
+    "points": 637,
     "discussionUrl": "https://news.ycombinator.com/item?id=50990681",
     "impact": {
      "score": 2,
@@ -245,8 +279,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50983207",
     "source": "Hacker News",
     "site": "verne.sh",
-    "points": 1771,
-    "comments": 909,
+    "points": 1780,
+    "comments": 914,
     "publishedAt": "2026-12-20T23:50:36.000Z",
     "kind": "hn",
     "impact": {
@@ -254,24 +288,6 @@
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
-    }
-   },
-   {
-    "id": "hn-50980867",
-    "title": "I got a live feed of everyone's Gemini chat titles",
-    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50980867",
-    "source": "Hacker News",
-    "site": "paul.koeck.dev",
-    "points": 848,
-    "comments": 241,
-    "publishedAt": "2026-12-20T19:52:05.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 2,
-     "real": false,
-     "rule": "Excluded: opinion or personal story (\"i\")",
-     "category": "opinion"
     }
    },
    {
@@ -284,6 +300,96 @@
     "kind": "lab",
     "impact": {
      "score": 2,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51013474",
+    "title": "AI is worse for the climate than previously known",
+    "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51013474",
+    "source": "Hacker News",
+    "site": "skepticalscience.com",
+    "points": 100,
+    "comments": 47,
+    "publishedAt": "2026-12-22T21:02:33.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51010756",
+    "title": "Ask HN: Are you going to stop using Claude at work?",
+    "url": "https://news.ycombinator.com/item?id=51010756",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51010756",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 443,
+    "comments": 451,
+    "publishedAt": "2026-12-22T18:13:58.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: a question, not a result",
+     "category": "opinion"
+    }
+   },
+   {
+    "id": "hn-51010557",
+    "title": "Anthropic is speedrunning the \"trust\" problem",
+    "url": "https://news.ycombinator.com/item?id=51010557",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51010557",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 196,
+    "comments": 101,
+    "publishedAt": "2026-12-22T18:00:00.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51010508",
+    "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+    "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51010508",
+    "source": "Hacker News",
+    "site": "garygitton.com",
+    "points": 229,
+    "comments": 92,
+    "publishedAt": "2026-12-22T17:56:45.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: a question, not a result",
+     "category": "opinion"
+    }
+   },
+   {
+    "id": "hn-51009951",
+    "title": "Claude Opus 5.6 requires data retention by default",
+    "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51009951",
+    "source": "Hacker News",
+    "site": "claude.com",
+    "points": 572,
+    "comments": 252,
+    "publishedAt": "2026-12-22T17:21:32.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
@@ -320,14 +426,29 @@
     }
    },
    {
+    "id": "lab-https://openai.com/index/openai-safety-cases-update",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-22T12:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "hn-51001491",
     "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
     "url": "https://github.com/day50-dev/unrefuse",
     "discussionUrl": "https://news.ycombinator.com/item?id=51001491",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 122,
-    "comments": 21,
+    "points": 135,
+    "comments": 24,
     "publishedAt": "2026-12-22T03:39:25.000Z",
     "kind": "hn",
     "impact": {
@@ -344,8 +465,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51001448",
     "source": "Hacker News",
     "site": "kevinnbass.github.io",
-    "points": 270,
-    "comments": 74,
+    "points": 274,
+    "comments": 76,
     "publishedAt": "2026-12-22T03:33:41.000Z",
     "kind": "hn",
     "impact": {
@@ -353,24 +474,6 @@
      "real": false,
      "rule": "Excluded: policy, law or government (\"congress\")",
      "category": "policy"
-    }
-   },
-   {
-    "id": "hn-50999634",
-    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50999634",
-    "source": "Hacker News",
-    "site": "simonwillison.net",
-    "points": 645,
-    "comments": 97,
-    "publishedAt": "2026-12-22T00:09:39.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
     }
    },
    {
@@ -395,7 +498,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50998800",
     "source": "Hacker News",
     "site": "iacr.org",
-    "points": 102,
+    "points": 106,
     "comments": 22,
     "publishedAt": "2026-12-21T22:56:11.000Z",
     "kind": "hn",
@@ -413,106 +516,10 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50995436",
     "source": "Hacker News",
     "site": "assets.claude.com",
-    "points": 176,
+    "points": 177,
     "comments": 1,
     "publishedAt": "2026-12-21T19:20:53.000Z",
     "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50995231",
-    "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-    "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50995231",
-    "source": "Hacker News",
-    "site": "frontiermodelforum.org",
-    "points": 181,
-    "comments": 119,
-    "publishedAt": "2026-12-21T19:10:16.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50994725",
-    "title": "Claude sabotaged latest Strata release?",
-    "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50994725",
-    "source": "Hacker News",
-    "site": "nitter.ip6arpa.uk",
-    "points": 406,
-    "comments": 92,
-    "publishedAt": "2026-12-21T18:40:23.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: a question, not a result",
-     "category": "opinion"
-    }
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-21T18:12:39.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-21T17:08:49.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-    "title": "70 of our most helpful tips and prompts of 2026",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-12-21T16:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: product or how-to (\"tips\")",
-     "category": "product"
-    }
-   },
-   {
-    "id": "lab-https://openai.com/index/next-generation-game-development",
-    "title": "The next generation of game development",
-    "url": "https://openai.com/index/next-generation-game-development",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-21T05:44:00.000Z",
-    "kind": "lab",
     "impact": {
      "score": 1,
      "real": false,
