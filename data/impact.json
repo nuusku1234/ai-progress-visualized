@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-21T19:07:14.691Z",
+ "fetchedAt": "2026-12-22T01:31:23.039Z",
  "dataAsOf": "2026-12-21",
  "status": "ok",
  "note": "",
@@ -2710,11 +2710,12 @@
     "url": "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system",
     "discussionUrl": "https://news.ycombinator.com/item?id=49820134",
     "org": "",
+    "finalizedAt": "2026-12-22",
     "category": "research",
     "rule": "Research result: the title states one (\"discovers\"), from a lab",
     "score": 4,
     "raw": 3.53,
-    "final": false,
+    "final": true,
     "parts": [
      {
       "label": "Research result, from a lab or a paper",
@@ -4141,7 +4142,7 @@
       "points": 1.25
      },
      {
-      "label": "297 points on Hacker News",
+      "label": "301 points on Hacker News",
       "points": 0.28
      }
     ],
@@ -4157,18 +4158,18 @@
    "6": 1
   },
   "excluded": {
-   "other": 869,
+   "other": 862,
    "finance": 63,
-   "opinion": 134,
+   "opinion": 135,
    "product": 93,
-   "policy": 46,
+   "policy": 45,
    "drama": 9,
    "business": 50,
-   "marketing": 41,
+   "marketing": 40,
    "old": 4
   },
-  "minor": 2325,
-  "showFrom": "2025-12-21",
+  "minor": 2334,
+  "showFrom": "2025-12-22",
   "inputs": {
    "missing": [],
    "notFresh": [],

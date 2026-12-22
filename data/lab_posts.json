@@ -4,7 +4,7 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-21T19:07:06.583Z",
+ "fetchedAt": "2026-12-22T01:31:09.011Z",
  "dataAsOf": "2026-12-21T18:12:39.000Z",
  "status": "ok",
  "note": "",
@@ -32,7 +32,7 @@
     "name": "Google AI blog",
     "feed": "https://blog.google/technology/ai/rss/",
     "ok": true,
-    "newest": "2026-12-18T16:00:00.000Z"
+    "newest": "2026-12-21T16:00:00.000Z"
    },
    {
     "name": "Google Research",
@@ -65,6 +65,14 @@
     "publishedAt": "2026-12-21T17:08:49.000Z"
    },
    {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-21T16:00:00.000Z"
+   },
+   {
     "id": "lab-https://openai.com/index/voyager",
     "title": "Introducing OpenAI Voyager",
     "url": "https://openai.com/index/voyager",
@@ -87,6 +95,22 @@
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-21T05:44:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/index/introducing-gpt-6-2-cyber",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-21T00:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-21T00:00:00.000Z"
    },
    {
     "id": "lab-https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
@@ -161,9 +185,9 @@
     "publishedAt": "2026-12-18T00:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/business/customer-stories/abundance-wealth-counselors",
-    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "id": "lab-https://openai.com/index/faster-inference-with-etched",
+    "title": "From better models to faster inference with Etched",
+    "url": "https://openai.com/index/faster-inference-with-etched",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-18T00:00:00.000Z"
@@ -177,9 +201,9 @@
     "publishedAt": "2026-12-18T00:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/index/faster-inference-with-etched",
-    "title": "From better models to faster inference with Etched",
-    "url": "https://openai.com/index/faster-inference-with-etched",
+    "id": "lab-https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-18T00:00:00.000Z"
@@ -353,17 +377,17 @@
     "publishedAt": "2026-12-15T18:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/index/dynamic-weird-machine-programming",
-    "title": "Dynamic Weird Machine Programming",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "id": "lab-https://openai.com/index/the-judgement-bubble",
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-15T18:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/index/the-judgement-bubble",
-    "title": "The judgement bubble",
-    "url": "https://openai.com/index/the-judgement-bubble",
+    "id": "lab-https://openai.com/index/dynamic-weird-machine-programming",
+    "title": "Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-15T18:00:00.000Z"
@@ -455,22 +479,6 @@
     "source": "Hugging Face",
     "site": "https://huggingface.co/blog",
     "publishedAt": "2026-12-15T00:00:00.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/index/norad-tracks-santa-2026",
-    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-    "url": "https://openai.com/index/norad-tracks-santa-2026",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-14T20:00:00.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/index/is-insurance-the-answer",
-    "title": "Is insurance the answer?",
-    "url": "https://openai.com/index/is-insurance-the-answer",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-14T18:00:00.000Z"
    },
    {
     "id": "lab-https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
@@ -617,17 +625,17 @@
     "publishedAt": "2026-12-08T22:34:04.000Z"
    },
    {
-    "id": "lab-https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "id": "lab-https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
     "source": "Google AI blog",
     "site": "https://blog.google/technology/ai/",
     "publishedAt": "2026-12-08T17:00:00.000Z"
    },
    {
-    "id": "lab-https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "id": "lab-https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
     "source": "Google AI blog",
     "site": "https://blog.google/technology/ai/",
     "publishedAt": "2026-12-08T17:00:00.000Z"
@@ -679,14 +687,6 @@
     "source": "Google Research",
     "site": "https://research.google/blog/",
     "publishedAt": "2026-12-03T17:11:00.000Z"
-   },
-   {
-    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-    "title": "The latest AI news we announced in November 2026",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-12-03T17:00:00.000Z"
    },
    {
     "id": "lab-https://mistral.ai/news/mistral-crash-dynamics/",
