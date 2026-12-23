@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-23T02:30:21.401Z",
+ "fetchedAt": "2026-12-23T10:16:49.110Z",
  "dataAsOf": "2026-12-23",
  "status": "ok",
  "note": "",
@@ -10646,7 +10646,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50990681",
     "source": "Hacker News",
     "date": "2026-12-21T13:58:01.000Z",
-    "points": 641
+    "points": 644
    },
    {
     "id": "lab-https://openai.com/index/voyager",
@@ -10664,7 +10664,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50991352",
     "source": "Hacker News",
     "date": "2026-12-21T14:47:45.000Z",
-    "points": 915
+    "points": 916
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
@@ -10728,7 +10728,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50996047",
     "source": "Hacker News",
     "date": "2026-12-21T19:52:37.000Z",
-    "points": 930
+    "points": 935
    },
    {
     "id": "hn-50998800",
@@ -10756,7 +10756,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50999634",
     "source": "Hacker News",
     "date": "2026-12-22T00:09:39.000Z",
-    "points": 702
+    "points": 706
    },
    {
     "id": "hn-51000839",
@@ -10766,7 +10766,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51000839",
     "source": "Hacker News",
     "date": "2026-12-22T02:18:16.000Z",
-    "points": 1185
+    "points": 1204
    },
    {
     "id": "hn-51000903",
@@ -10776,7 +10776,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51000903",
     "source": "Hacker News",
     "date": "2026-12-22T02:25:42.000Z",
-    "points": 838
+    "points": 844
    },
    {
     "id": "hn-51001448",
@@ -10786,7 +10786,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51001448",
     "source": "Hacker News",
     "date": "2026-12-22T03:33:41.000Z",
-    "points": 275
+    "points": 276
    },
    {
     "id": "hn-51001491",
@@ -10796,7 +10796,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51001491",
     "source": "Hacker News",
     "date": "2026-12-22T03:39:25.000Z",
-    "points": 136
+    "points": 138
    },
    {
     "id": "hn-51002442",
@@ -10806,7 +10806,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002442",
     "source": "Hacker News",
     "date": "2026-12-22T06:05:14.000Z",
-    "points": 1684
+    "points": 1710
    },
    {
     "id": "hn-51002896",
@@ -10816,7 +10816,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002896",
     "source": "Hacker News",
     "date": "2026-12-22T07:21:28.000Z",
-    "points": 1279
+    "points": 1324
    },
    {
     "id": "hn-51002983",
@@ -10826,7 +10826,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002983",
     "source": "Hacker News",
     "date": "2026-12-22T07:34:38.000Z",
-    "points": 1258
+    "points": 1279
    },
    {
     "id": "hn-51004044",
@@ -10836,7 +10836,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51004044",
     "source": "Hacker News",
     "date": "2026-12-22T09:36:14.000Z",
-    "points": 1258
+    "points": 1279
    },
    {
     "id": "lab-https://openai.com/index/openai-safety-cases-update",
@@ -10878,7 +10878,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51008586",
     "source": "Hacker News",
     "date": "2026-12-22T15:58:09.000Z",
-    "points": 1315
+    "points": 1502
    },
    {
     "id": "hn-51009951",
@@ -10888,7 +10888,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51009951",
     "source": "Hacker News",
     "date": "2026-12-22T17:21:32.000Z",
-    "points": 626
+    "points": 651
    },
    {
     "id": "hn-51010508",
@@ -10898,7 +10898,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51010508",
     "source": "Hacker News",
     "date": "2026-12-22T17:56:45.000Z",
-    "points": 232
+    "points": 235
    },
    {
     "id": "hn-51010557",
@@ -10908,7 +10908,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51010557",
     "source": "Hacker News",
     "date": "2026-12-22T18:00:00.000Z",
-    "points": 298
+    "points": 325
    },
    {
     "id": "hn-51010756",
@@ -10918,7 +10918,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51010756",
     "source": "Hacker News",
     "date": "2026-12-22T18:13:58.000Z",
-    "points": 484
+    "points": 507
    },
    {
     "id": "lab-https://openai.com/index/chatgpt-financial-services-updates",
@@ -10936,7 +10936,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51011848",
     "source": "Hacker News",
     "date": "2026-12-22T19:28:08.000Z",
-    "points": 403
+    "points": 450
    },
    {
     "id": "hn-51012173",
@@ -10946,7 +10946,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51012173",
     "source": "Hacker News",
     "date": "2026-12-22T19:47:35.000Z",
-    "points": 260
+    "points": 424
    },
    {
     "id": "hn-51012335",
@@ -10956,7 +10956,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51012335",
     "source": "Hacker News",
     "date": "2026-12-22T19:56:29.000Z",
-    "points": 163
+    "points": 203
    },
    {
     "id": "hn-51013474",
@@ -10966,7 +10966,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51013474",
     "source": "Hacker News",
     "date": "2026-12-22T21:02:33.000Z",
-    "points": 223
+    "points": 233
    },
    {
     "id": "hn-51014479",
@@ -10976,7 +10976,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51014479",
     "source": "Hacker News",
     "date": "2026-12-22T22:02:33.000Z",
-    "points": 161
+    "points": 331
    },
    {
     "id": "hn-51016411",
@@ -10986,7 +10986,17 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51016411",
     "source": "Hacker News",
     "date": "2026-12-23T00:28:03.000Z",
-    "points": 144
+    "points": 522
+   },
+   {
+    "id": "hn-51019266",
+    "kind": "hn",
+    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51019266",
+    "source": "Hacker News",
+    "date": "2026-12-23T06:40:37.000Z",
+    "points": 140
    }
   ],
   "finals": [
@@ -29888,10 +29898,6 @@
     "firstSeen": "2026-12-22",
     "firstScore": 1
    },
-   "hn-51013474": {
-    "firstSeen": "2026-12-22",
-    "firstScore": 1
-   },
    "hn-51011848": {
     "firstSeen": "2026-12-23",
     "firstScore": 1
@@ -29904,11 +29910,19 @@
     "firstSeen": "2026-12-23",
     "firstScore": 1
    },
+   "hn-51013474": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 1
+   },
    "hn-51014479": {
     "firstSeen": "2026-12-23",
     "firstScore": 1
    },
    "hn-51016411": {
+    "firstSeen": "2026-12-23",
+    "firstScore": 1
+   },
+   "hn-51019266": {
     "firstSeen": "2026-12-23",
     "firstScore": 1
    }
