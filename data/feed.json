@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-23T17:27:35.848Z",
- "dataAsOf": "2026-12-23T15:21:10.000Z",
+ "fetchedAt": "2026-12-23T23:07:24.791Z",
+ "dataAsOf": "2026-12-23T19:26:21.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -57,13 +57,13 @@
    },
    {
     "id": "hn-51019938",
-    "title": "Tell HN: Claude Is Stopping My Everything",
+    "title": "Tell HN: Claude is stopping my everything",
     "url": "https://news.ycombinator.com/item?id=51019938",
     "discussionUrl": "https://news.ycombinator.com/item?id=51019938",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1326,
-    "comments": 564,
+    "points": 1570,
+    "comments": 701,
     "publishedAt": "2026-12-23T08:07:08.000Z",
     "kind": "hn",
     "impact": {
@@ -80,8 +80,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51016411",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 751,
-    "comments": 94,
+    "points": 806,
+    "comments": 105,
     "publishedAt": "2026-12-23T00:28:03.000Z",
     "kind": "hn",
     "impact": {
@@ -99,7 +99,7 @@
     "site": "https://mistral.ai/news",
     "publishedAt": "2026-12-22T12:00:42.000Z",
     "kind": "lab",
-    "points": 1544,
+    "points": 1562,
     "discussionUrl": "https://news.ycombinator.com/item?id=51008586",
     "impact": {
      "score": 2,
@@ -115,7 +115,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51004044",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1298,
+    "points": 1310,
     "comments": 577,
     "publishedAt": "2026-12-22T09:36:14.000Z",
     "kind": "hn",
@@ -133,8 +133,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002983",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1289,
-    "comments": 356,
+    "points": 1300,
+    "comments": 358,
     "publishedAt": "2026-12-22T07:34:38.000Z",
     "kind": "hn",
     "impact": {
@@ -151,8 +151,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002896",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1350,
-    "comments": 540,
+    "points": 1364,
+    "comments": 544,
     "publishedAt": "2026-12-22T07:21:28.000Z",
     "kind": "hn",
     "impact": {
@@ -169,8 +169,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002442",
     "source": "Hacker News",
     "site": "comentr.com",
-    "points": 1726,
-    "comments": 517,
+    "points": 1740,
+    "comments": 520,
     "publishedAt": "2026-12-22T06:05:14.000Z",
     "kind": "hn",
     "impact": {
@@ -187,8 +187,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51000903",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 849,
-    "comments": 137,
+    "points": 853,
+    "comments": 140,
     "publishedAt": "2026-12-22T02:25:42.000Z",
     "kind": "hn",
     "impact": {
@@ -205,8 +205,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51000839",
     "source": "Hacker News",
     "site": "mutable.cc",
-    "points": 1211,
-    "comments": 644,
+    "points": 1223,
+    "comments": 651,
     "publishedAt": "2026-12-22T02:18:16.000Z",
     "kind": "hn",
     "impact": {
@@ -223,27 +223,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50999634",
     "source": "Hacker News",
     "site": "simonwillison.net",
-    "points": 711,
-    "comments": 115,
+    "points": 714,
+    "comments": 116,
     "publishedAt": "2026-12-22T00:09:39.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 2,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50996047",
-    "title": "Upload your agent logs to accelerate open-source LLM research",
-    "url": "https://commontraces.org/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50996047",
-    "source": "Hacker News",
-    "site": "commontraces.org",
-    "points": 939,
-    "comments": 267,
-    "publishedAt": "2026-12-21T19:52:37.000Z",
     "kind": "hn",
     "impact": {
      "score": 2,
@@ -268,14 +250,86 @@
     }
    },
    {
+    "id": "hn-51027707",
+    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "url": "https://news.ycombinator.com/item?id=51027707",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51027707",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 253,
+    "comments": 112,
+    "publishedAt": "2026-12-23T19:26:21.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51027369",
+    "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+    "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51027369",
+    "source": "Hacker News",
+    "site": "theatlantic.com",
+    "points": 127,
+    "comments": 125,
+    "publishedAt": "2026-12-23T19:02:35.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51026332",
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51026332",
+    "source": "Hacker News",
+    "site": "adriankrebs.ch",
+    "points": 291,
+    "comments": 144,
+    "publishedAt": "2026-12-23T17:46:50.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51025030",
+    "title": "Tell HN: Anthropic doesn't need you forever",
+    "url": "https://news.ycombinator.com/item?id=51025030",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51025030",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 232,
+    "comments": 314,
+    "publishedAt": "2026-12-23T16:13:27.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "hn-51022963",
     "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
     "url": "https://github.com/erfanzar/inferrex",
     "discussionUrl": "https://news.ycombinator.com/item?id=51022963",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 204,
-    "comments": 46,
+    "points": 290,
+    "comments": 81,
     "publishedAt": "2026-12-23T13:43:24.000Z",
     "kind": "hn",
     "impact": {
@@ -287,13 +341,13 @@
    },
    {
     "id": "hn-51022760",
-    "title": "The Great AI Freakout Is Coming",
+    "title": "The great AI freakout is coming",
     "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
     "discussionUrl": "https://news.ycombinator.com/item?id=51022760",
     "source": "Hacker News",
     "site": "fortressofdoors.com",
-    "points": 114,
-    "comments": 197,
+    "points": 166,
+    "comments": 295,
     "publishedAt": "2026-12-23T13:24:42.000Z",
     "kind": "hn",
     "impact": {
@@ -310,9 +364,27 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022703",
     "source": "Hacker News",
     "site": "notebookcheck.net",
-    "points": 353,
-    "comments": 114,
+    "points": 564,
+    "comments": 184,
     "publishedAt": "2026-12-23T13:19:20.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51022452",
+    "title": "Making sense of Anthropic's crypto dump",
+    "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51022452",
+    "source": "Hacker News",
+    "site": "symbolic.software",
+    "points": 108,
+    "comments": 25,
+    "publishedAt": "2026-12-23T12:58:14.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
@@ -328,8 +400,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51021542",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 125,
-    "comments": 99,
+    "points": 194,
+    "comments": 117,
     "publishedAt": "2026-12-23T11:29:39.000Z",
     "kind": "hn",
     "impact": {
@@ -346,8 +418,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51020354",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 419,
-    "comments": 318,
+    "points": 512,
+    "comments": 410,
     "publishedAt": "2026-12-23T08:57:45.000Z",
     "kind": "hn",
     "impact": {
@@ -364,8 +436,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51019266",
     "source": "Hacker News",
     "site": "metr.org",
-    "points": 174,
-    "comments": 140,
+    "points": 199,
+    "comments": 170,
     "publishedAt": "2026-12-23T06:40:37.000Z",
     "kind": "hn",
     "impact": {
@@ -397,8 +469,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51014479",
     "source": "Hacker News",
     "site": "mistral.ai",
-    "points": 392,
-    "comments": 113,
+    "points": 398,
+    "comments": 122,
     "publishedAt": "2026-12-22T22:02:33.000Z",
     "kind": "hn",
     "impact": {
@@ -415,8 +487,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51013474",
     "source": "Hacker News",
     "site": "skepticalscience.com",
-    "points": 240,
-    "comments": 161,
+    "points": 245,
+    "comments": 163,
     "publishedAt": "2026-12-22T21:02:33.000Z",
     "kind": "hn",
     "impact": {
@@ -433,7 +505,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51012335",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 217,
+    "points": 220,
     "comments": 84,
     "publishedAt": "2026-12-22T19:56:29.000Z",
     "kind": "hn",
@@ -451,8 +523,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51012173",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 465,
-    "comments": 238,
+    "points": 478,
+    "comments": 249,
     "publishedAt": "2026-12-22T19:47:35.000Z",
     "kind": "hn",
     "impact": {
@@ -460,78 +532,6 @@
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
-    }
-   },
-   {
-    "id": "hn-51011848",
-    "title": "I do not consent to be governed by AI corporations",
-    "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51011848",
-    "source": "Hacker News",
-    "site": "humanparadox.org",
-    "points": 476,
-    "comments": 240,
-    "publishedAt": "2026-12-22T19:28:08.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: opinion or personal story (\"i\")",
-     "category": "opinion"
-    }
-   },
-   {
-    "id": "hn-51010756",
-    "title": "Ask HN: Are you going to stop using Claude at work?",
-    "url": "https://news.ycombinator.com/item?id=51010756",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51010756",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 518,
-    "comments": 525,
-    "publishedAt": "2026-12-22T18:13:58.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: a question, not a result",
-     "category": "opinion"
-    }
-   },
-   {
-    "id": "hn-51010557",
-    "title": "Anthropic is speedrunning the \"trust\" problem",
-    "url": "https://news.ycombinator.com/item?id=51010557",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51010557",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 339,
-    "comments": 181,
-    "publishedAt": "2026-12-22T18:00:00.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-51010508",
-    "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-    "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51010508",
-    "source": "Hacker News",
-    "site": "garygitton.com",
-    "points": 235,
-    "comments": 95,
-    "publishedAt": "2026-12-22T17:56:45.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: a question, not a result",
-     "category": "opinion"
     }
    }
   ]
