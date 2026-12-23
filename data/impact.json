@@ -4,8 +4,8 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-23T10:16:49.110Z",
- "dataAsOf": "2026-12-21",
+ "fetchedAt": "2026-12-23T17:27:35.848Z",
+ "dataAsOf": "2026-12-23",
  "status": "ok",
  "note": "",
  "data": {
@@ -4156,19 +4156,40 @@
     ],
     "firstScore": 3,
     "day30Score": null
+   },
+   {
+    "id": "lab-https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+    "date": "2026-12-23",
+    "title": "Transforming raw NMR spectra into precise molecular structures",
+    "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+    "discussionUrl": null,
+    "org": "Google Research",
+    "category": "research",
+    "rule": "Research result: a science or math topic (\"molecular\") from a lab",
+    "score": 3,
+    "raw": 3,
+    "final": false,
+    "parts": [
+     {
+      "label": "Research result, from a lab or a paper",
+      "points": 2
+     }
+    ],
+    "firstScore": 3,
+    "day30Score": null
    }
   ],
   "counts": {
    "2": 79,
-   "3": 55,
+   "3": 56,
    "4": 16,
    "5": 7,
    "6": 1
   },
   "excluded": {
    "finance": 64,
-   "other": 864,
-   "opinion": 139,
+   "other": 868,
+   "opinion": 142,
    "product": 96,
    "policy": 45,
    "drama": 9,

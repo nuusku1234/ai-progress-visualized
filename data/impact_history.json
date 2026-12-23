@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-23T10:16:49.110Z",
+ "fetchedAt": "2026-12-23T17:27:35.848Z",
  "dataAsOf": "2026-12-23",
  "status": "ok",
  "note": "",
@@ -10728,7 +10728,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50996047",
     "source": "Hacker News",
     "date": "2026-12-21T19:52:37.000Z",
-    "points": 935
+    "points": 939
    },
    {
     "id": "hn-50998800",
@@ -10738,7 +10738,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50998800",
     "source": "Hacker News",
     "date": "2026-12-21T22:56:11.000Z",
-    "points": 108
+    "points": 109
    },
    {
     "id": "lab-https://openai.com/index/opening-an-openai-office-in-canada",
@@ -10756,7 +10756,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50999634",
     "source": "Hacker News",
     "date": "2026-12-22T00:09:39.000Z",
-    "points": 706
+    "points": 711
    },
    {
     "id": "hn-51000839",
@@ -10766,7 +10766,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51000839",
     "source": "Hacker News",
     "date": "2026-12-22T02:18:16.000Z",
-    "points": 1204
+    "points": 1211
    },
    {
     "id": "hn-51000903",
@@ -10776,7 +10776,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51000903",
     "source": "Hacker News",
     "date": "2026-12-22T02:25:42.000Z",
-    "points": 844
+    "points": 849
    },
    {
     "id": "hn-51001448",
@@ -10796,7 +10796,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51001491",
     "source": "Hacker News",
     "date": "2026-12-22T03:39:25.000Z",
-    "points": 138
+    "points": 140
    },
    {
     "id": "hn-51002442",
@@ -10806,7 +10806,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002442",
     "source": "Hacker News",
     "date": "2026-12-22T06:05:14.000Z",
-    "points": 1710
+    "points": 1726
    },
    {
     "id": "hn-51002896",
@@ -10816,7 +10816,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002896",
     "source": "Hacker News",
     "date": "2026-12-22T07:21:28.000Z",
-    "points": 1324
+    "points": 1350
    },
    {
     "id": "hn-51002983",
@@ -10826,7 +10826,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002983",
     "source": "Hacker News",
     "date": "2026-12-22T07:34:38.000Z",
-    "points": 1279
+    "points": 1289
    },
    {
     "id": "hn-51004044",
@@ -10836,7 +10836,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51004044",
     "source": "Hacker News",
     "date": "2026-12-22T09:36:14.000Z",
-    "points": 1279
+    "points": 1298
    },
    {
     "id": "lab-https://openai.com/index/openai-safety-cases-update",
@@ -10878,7 +10878,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51008586",
     "source": "Hacker News",
     "date": "2026-12-22T15:58:09.000Z",
-    "points": 1502
+    "points": 1544
    },
    {
     "id": "hn-51009951",
@@ -10888,7 +10888,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51009951",
     "source": "Hacker News",
     "date": "2026-12-22T17:21:32.000Z",
-    "points": 651
+    "points": 655
    },
    {
     "id": "hn-51010508",
@@ -10908,7 +10908,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51010557",
     "source": "Hacker News",
     "date": "2026-12-22T18:00:00.000Z",
-    "points": 325
+    "points": 339
    },
    {
     "id": "hn-51010756",
@@ -10918,7 +10918,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51010756",
     "source": "Hacker News",
     "date": "2026-12-22T18:13:58.000Z",
-    "points": 507
+    "points": 518
    },
    {
     "id": "lab-https://openai.com/index/chatgpt-financial-services-updates",
@@ -10936,7 +10936,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51011848",
     "source": "Hacker News",
     "date": "2026-12-22T19:28:08.000Z",
-    "points": 450
+    "points": 476
    },
    {
     "id": "hn-51012173",
@@ -10946,7 +10946,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51012173",
     "source": "Hacker News",
     "date": "2026-12-22T19:47:35.000Z",
-    "points": 424
+    "points": 465
    },
    {
     "id": "hn-51012335",
@@ -10956,7 +10956,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51012335",
     "source": "Hacker News",
     "date": "2026-12-22T19:56:29.000Z",
-    "points": 203
+    "points": 217
    },
    {
     "id": "hn-51013474",
@@ -10966,7 +10966,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51013474",
     "source": "Hacker News",
     "date": "2026-12-22T21:02:33.000Z",
-    "points": 233
+    "points": 240
    },
    {
     "id": "hn-51014479",
@@ -10976,7 +10976,15 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51014479",
     "source": "Hacker News",
     "date": "2026-12-22T22:02:33.000Z",
-    "points": 331
+    "points": 392
+   },
+   {
+    "id": "lab-https://openai.com/index/animating-worlds",
+    "kind": "lab",
+    "title": "Animating worlds",
+    "url": "https://openai.com/index/animating-worlds",
+    "source": "OpenAI",
+    "date": "2026-12-23T00:00:00.000Z"
    },
    {
     "id": "hn-51016411",
@@ -10986,7 +10994,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51016411",
     "source": "Hacker News",
     "date": "2026-12-23T00:28:03.000Z",
-    "points": 522
+    "points": 751
    },
    {
     "id": "hn-51019266",
@@ -10996,7 +11004,75 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51019266",
     "source": "Hacker News",
     "date": "2026-12-23T06:40:37.000Z",
-    "points": 140
+    "points": 174
+   },
+   {
+    "id": "hn-51019938",
+    "kind": "hn",
+    "title": "Tell HN: Claude Is Stopping My Everything",
+    "url": "https://news.ycombinator.com/item?id=51019938",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51019938",
+    "source": "Hacker News",
+    "date": "2026-12-23T08:07:08.000Z",
+    "points": 1326
+   },
+   {
+    "id": "hn-51020354",
+    "kind": "hn",
+    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "url": "https://news.ycombinator.com/item?id=51020354",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51020354",
+    "source": "Hacker News",
+    "date": "2026-12-23T08:57:45.000Z",
+    "points": 419
+   },
+   {
+    "id": "hn-51021542",
+    "kind": "hn",
+    "title": "Ask HN: What is your experience with DeepSeek harness?",
+    "url": "https://news.ycombinator.com/item?id=51021542",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51021542",
+    "source": "Hacker News",
+    "date": "2026-12-23T11:29:39.000Z",
+    "points": 125
+   },
+   {
+    "id": "hn-51022703",
+    "kind": "hn",
+    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51022703",
+    "source": "Hacker News",
+    "date": "2026-12-23T13:19:20.000Z",
+    "points": 353
+   },
+   {
+    "id": "hn-51022760",
+    "kind": "hn",
+    "title": "The Great AI Freakout Is Coming",
+    "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51022760",
+    "source": "Hacker News",
+    "date": "2026-12-23T13:24:42.000Z",
+    "points": 114
+   },
+   {
+    "id": "hn-51022963",
+    "kind": "hn",
+    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "url": "https://github.com/erfanzar/inferrex",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51022963",
+    "source": "Hacker News",
+    "date": "2026-12-23T13:43:24.000Z",
+    "points": 204
+   },
+   {
+    "id": "lab-https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+    "kind": "lab",
+    "title": "Transforming raw NMR spectra into precise molecular structures",
+    "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+    "source": "Google Research",
+    "date": "2026-12-23T15:21:10.000Z"
    }
   ],
   "finals": [
@@ -29923,6 +29999,38 @@
     "firstScore": 1
    },
    "hn-51019266": {
+    "firstSeen": "2026-12-23",
+    "firstScore": 1
+   },
+   "hn-51019938": {
+    "firstSeen": "2026-12-23",
+    "firstScore": 2
+   },
+   "hn-51020354": {
+    "firstSeen": "2026-12-23",
+    "firstScore": 1
+   },
+   "hn-51022703": {
+    "firstSeen": "2026-12-23",
+    "firstScore": 1
+   },
+   "hn-51022963": {
+    "firstSeen": "2026-12-23",
+    "firstScore": 1
+   },
+   "hn-51021542": {
+    "firstSeen": "2026-12-23",
+    "firstScore": 1
+   },
+   "hn-51022760": {
+    "firstSeen": "2026-12-23",
+    "firstScore": 1
+   },
+   "lab-https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/": {
+    "firstSeen": "2026-12-23",
+    "firstScore": 3
+   },
+   "lab-https://openai.com/index/animating-worlds": {
     "firstSeen": "2026-12-23",
     "firstScore": 1
    }

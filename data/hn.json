@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-23T10:16:39.903Z",
- "dataAsOf": "2026-12-23T06:40:37.000Z",
+ "fetchedAt": "2026-12-23T17:27:26.954Z",
+ "dataAsOf": "2026-12-23T13:43:24.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 87,
+  "checked": 88,
   "items": [
    {
     "id": "hn-51002442",
@@ -18,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002442",
     "source": "Hacker News",
     "site": "comentr.com",
-    "points": 1710,
-    "comments": 515,
+    "points": 1726,
+    "comments": 517,
     "publishedAt": "2026-12-22T06:05:14.000Z"
    },
    {
@@ -29,8 +29,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51008586",
     "source": "Hacker News",
     "site": "mistral.ai",
-    "points": 1502,
-    "comments": 308,
+    "points": 1544,
+    "comments": 324,
     "publishedAt": "2026-12-22T15:58:09.000Z"
    },
    {
@@ -40,9 +40,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002896",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1324,
-    "comments": 530,
+    "points": 1350,
+    "comments": 540,
     "publishedAt": "2026-12-22T07:21:28.000Z"
+   },
+   {
+    "id": "hn-51019938",
+    "title": "Tell HN: Claude Is Stopping My Everything",
+    "url": "https://news.ycombinator.com/item?id=51019938",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51019938",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 1326,
+    "comments": 564,
+    "publishedAt": "2026-12-23T08:07:08.000Z"
    },
    {
     "id": "hn-51004044",
@@ -51,8 +62,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51004044",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1279,
-    "comments": 569,
+    "points": 1298,
+    "comments": 577,
     "publishedAt": "2026-12-22T09:36:14.000Z"
    },
    {
@@ -62,8 +73,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002983",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1279,
-    "comments": 352,
+    "points": 1289,
+    "comments": 356,
     "publishedAt": "2026-12-22T07:34:38.000Z"
    },
    {
@@ -73,8 +84,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51000839",
     "source": "Hacker News",
     "site": "mutable.cc",
-    "points": 1204,
-    "comments": 638,
+    "points": 1211,
+    "comments": 644,
     "publishedAt": "2026-12-22T02:18:16.000Z"
    },
    {
@@ -84,20 +95,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50996047",
     "source": "Hacker News",
     "site": "commontraces.org",
-    "points": 935,
+    "points": 939,
     "comments": 267,
     "publishedAt": "2026-12-21T19:52:37.000Z"
-   },
-   {
-    "id": "hn-50991352",
-    "title": "I hope Anthropic don’t bring an end to our luck",
-    "url": "https://simmsreeve.com/blog/lucky/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50991352",
-    "source": "Hacker News",
-    "site": "simmsreeve.com",
-    "points": 916,
-    "comments": 479,
-    "publishedAt": "2026-12-21T14:47:45.000Z"
    },
    {
     "id": "hn-51000903",
@@ -106,9 +106,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51000903",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 844,
-    "comments": 134,
+    "points": 849,
+    "comments": 137,
     "publishedAt": "2026-12-22T02:25:42.000Z"
+   },
+   {
+    "id": "hn-51016411",
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "url": "https://news.ycombinator.com/item?id=51016411",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51016411",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 751,
+    "comments": 94,
+    "publishedAt": "2026-12-23T00:28:03.000Z"
    },
    {
     "id": "hn-50999634",
@@ -117,8 +128,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50999634",
     "source": "Hacker News",
     "site": "simonwillison.net",
-    "points": 706,
-    "comments": 112,
+    "points": 711,
+    "comments": 115,
     "publishedAt": "2026-12-22T00:09:39.000Z"
    },
    {
@@ -128,31 +139,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51009951",
     "source": "Hacker News",
     "site": "claude.com",
-    "points": 651,
-    "comments": 273,
+    "points": 655,
+    "comments": 276,
     "publishedAt": "2026-12-22T17:21:32.000Z"
-   },
-   {
-    "id": "hn-50990681",
-    "title": "OpenAI Voyager",
-    "url": "https://openai.com/index/voyager/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50990681",
-    "source": "Hacker News",
-    "site": "openai.com",
-    "points": 644,
-    "comments": 421,
-    "publishedAt": "2026-12-21T13:58:01.000Z"
-   },
-   {
-    "id": "hn-51016411",
-    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-    "url": "https://news.ycombinator.com/item?id=51016411",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51016411",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 522,
-    "comments": 57,
-    "publishedAt": "2026-12-23T00:28:03.000Z"
    },
    {
     "id": "hn-51010756",
@@ -161,8 +150,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51010756",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 507,
-    "comments": 508,
+    "points": 518,
+    "comments": 525,
     "publishedAt": "2026-12-22T18:13:58.000Z"
    },
    {
@@ -172,8 +161,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51011848",
     "source": "Hacker News",
     "site": "humanparadox.org",
-    "points": 450,
-    "comments": 220,
+    "points": 476,
+    "comments": 240,
     "publishedAt": "2026-12-22T19:28:08.000Z"
    },
    {
@@ -183,9 +172,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51012173",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 424,
-    "comments": 209,
+    "points": 465,
+    "comments": 238,
     "publishedAt": "2026-12-22T19:47:35.000Z"
+   },
+   {
+    "id": "hn-51020354",
+    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "url": "https://news.ycombinator.com/item?id=51020354",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51020354",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 419,
+    "comments": 318,
+    "publishedAt": "2026-12-23T08:57:45.000Z"
    },
    {
     "id": "hn-50994725",
@@ -199,26 +199,26 @@
     "publishedAt": "2026-12-21T18:40:23.000Z"
    },
    {
-    "id": "hn-50990663",
-    "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-    "url": "https://openai.com/index/gpt-ada-physics/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50990663",
-    "source": "Hacker News",
-    "site": "openai.com",
-    "points": 361,
-    "comments": 170,
-    "publishedAt": "2026-12-21T13:56:21.000Z"
-   },
-   {
     "id": "hn-51014479",
     "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
     "url": "https://mistral.ai/pricing/",
     "discussionUrl": "https://news.ycombinator.com/item?id=51014479",
     "source": "Hacker News",
     "site": "mistral.ai",
-    "points": 331,
-    "comments": 87,
+    "points": 392,
+    "comments": 113,
     "publishedAt": "2026-12-22T22:02:33.000Z"
+   },
+   {
+    "id": "hn-51022703",
+    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51022703",
+    "source": "Hacker News",
+    "site": "notebookcheck.net",
+    "points": 353,
+    "comments": 114,
+    "publishedAt": "2026-12-23T13:19:20.000Z"
    },
    {
     "id": "hn-51010557",
@@ -227,8 +227,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51010557",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 325,
-    "comments": 169,
+    "points": 339,
+    "comments": 181,
     "publishedAt": "2026-12-22T18:00:00.000Z"
    },
    {
@@ -243,6 +243,17 @@
     "publishedAt": "2026-12-22T03:33:41.000Z"
    },
    {
+    "id": "hn-51013474",
+    "title": "AI is worse for the climate than previously known",
+    "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51013474",
+    "source": "Hacker News",
+    "site": "skepticalscience.com",
+    "points": 240,
+    "comments": 161,
+    "publishedAt": "2026-12-22T21:02:33.000Z"
+   },
+   {
     "id": "hn-51010508",
     "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
     "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
@@ -250,19 +261,8 @@
     "source": "Hacker News",
     "site": "garygitton.com",
     "points": 235,
-    "comments": 93,
+    "comments": 95,
     "publishedAt": "2026-12-22T17:56:45.000Z"
-   },
-   {
-    "id": "hn-51013474",
-    "title": "AI is worse for the climate than previously known",
-    "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51013474",
-    "source": "Hacker News",
-    "site": "skepticalscience.com",
-    "points": 233,
-    "comments": 158,
-    "publishedAt": "2026-12-22T21:02:33.000Z"
    },
    {
     "id": "hn-51012335",
@@ -271,9 +271,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51012335",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 203,
-    "comments": 82,
+    "points": 217,
+    "comments": 84,
     "publishedAt": "2026-12-22T19:56:29.000Z"
+   },
+   {
+    "id": "hn-51022963",
+    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "url": "https://github.com/erfanzar/inferrex",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51022963",
+    "source": "Hacker News",
+    "site": "github.com",
+    "points": 204,
+    "comments": 46,
+    "publishedAt": "2026-12-23T13:43:24.000Z"
    },
    {
     "id": "hn-50995231",
@@ -304,8 +315,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51019266",
     "source": "Hacker News",
     "site": "metr.org",
-    "points": 140,
-    "comments": 99,
+    "points": 174,
+    "comments": 140,
     "publishedAt": "2026-12-23T06:40:37.000Z"
    },
    {
@@ -315,9 +326,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51001491",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 138,
-    "comments": 25,
+    "points": 140,
+    "comments": 26,
     "publishedAt": "2026-12-22T03:39:25.000Z"
+   },
+   {
+    "id": "hn-51021542",
+    "title": "Ask HN: What is your experience with DeepSeek harness?",
+    "url": "https://news.ycombinator.com/item?id=51021542",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51021542",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 125,
+    "comments": 99,
+    "publishedAt": "2026-12-23T11:29:39.000Z"
+   },
+   {
+    "id": "hn-51022760",
+    "title": "The Great AI Freakout Is Coming",
+    "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51022760",
+    "source": "Hacker News",
+    "site": "fortressofdoors.com",
+    "points": 114,
+    "comments": 197,
+    "publishedAt": "2026-12-23T13:24:42.000Z"
    },
    {
     "id": "hn-50998800",
@@ -326,7 +359,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50998800",
     "source": "Hacker News",
     "site": "iacr.org",
-    "points": 108,
+    "points": 109,
     "comments": 23,
     "publishedAt": "2026-12-21T22:56:11.000Z"
    }
