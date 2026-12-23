@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0 (Epoch AI)",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-23T02:30:21.401Z",
+ "fetchedAt": "2026-12-23T12:25:40.195Z",
  "dataAsOf": "2026-12-21",
  "status": "ok",
  "note": "",
@@ -30,11 +30,11 @@
     "lab": "Anthropic",
     "site": "https://www.anthropic.com/news",
     "latestModel": {
-     "model": "Claude Fable 5.2",
-     "date": "2026-11-09",
+     "model": "Claude Opus 5.6",
+     "date": "2026-12-21",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 44
+     "daysAgo": 2
     },
     "latestPost": null
    },
@@ -42,11 +42,11 @@
     "lab": "Google DeepMind",
     "site": "https://deepmind.google/blog/",
     "latestModel": {
-     "model": "Gemini 4 Neon",
-     "date": "2026-11-18",
+     "model": "Gemini Helium",
+     "date": "2026-12-18",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 35
+     "daysAgo": 5
     },
     "latestPost": {
      "title": "Bringing real-time security oversight to AI agents",
