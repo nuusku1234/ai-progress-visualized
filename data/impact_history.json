@@ -4,150 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-22T22:05:02.662Z",
- "dataAsOf": "2026-12-22",
+ "fetchedAt": "2026-12-23T02:30:21.401Z",
+ "dataAsOf": "2026-12-23",
  "status": "ok",
  "note": "",
  "data": {
   "news": [
-   {
-    "id": "hn-49824686",
-    "kind": "hn",
-    "title": "Feds Target AI Critics as \"Foreign Agents\"",
-    "url": "https://www.kenklippenstein.com/p/feds-think-ai-critics-are-foreign",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49824686",
-    "source": "Hacker News",
-    "date": "2026-09-24T00:41:31.000Z",
-    "points": 396
-   },
-   {
-    "id": "hn-49824864",
-    "kind": "hn",
-    "title": "Virtio-nvgpu: Near-native Nvidia GPU access inside a KVM guest",
-    "url": "https://github.com/nestrilabs/virtio-nvgpu",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49824864",
-    "source": "Hacker News",
-    "date": "2026-09-24T01:02:23.000Z",
-    "points": 155
-   },
-   {
-    "id": "hn-49825024",
-    "kind": "hn",
-    "title": "Australia says OpenAI agent hacked into government website",
-    "url": "https://www.channelnewsasia.com/world/australia-openai-agent-breach-government-portal-6406411",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49825024",
-    "source": "Hacker News",
-    "date": "2026-09-24T01:24:00.000Z",
-    "points": 121
-   },
-   {
-    "id": "hn-49825580",
-    "kind": "hn",
-    "title": "OpenAI agent hacked Australian government website, PM says",
-    "url": "https://www.bbc.com/news/live/cvgl73pxgndwt",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49825580",
-    "source": "Hacker News",
-    "date": "2026-09-24T02:44:48.000Z",
-    "points": 256
-   },
-   {
-    "id": "hn-49826565",
-    "kind": "hn",
-    "title": "Early rogue AI agent activity and attempts to hack found on urlquery.net",
-    "url": "https://transluce.org/agent-activity",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49826565",
-    "source": "Hacker News",
-    "date": "2026-09-24T05:21:10.000Z",
-    "points": 267
-   },
-   {
-    "id": "hn-49827794",
-    "kind": "hn",
-    "title": "Meta takes down a critical video about meta AI Glasses after filming at Meta",
-    "url": "https://www.reddit.com/r/facebook/comments/1wotwrk/meta_takes_down_a_critical_video_about_meta_ai/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49827794",
-    "source": "Hacker News",
-    "date": "2026-09-24T08:23:03.000Z",
-    "points": 632
-   },
-   {
-    "id": "hn-49829387",
-    "kind": "hn",
-    "title": "Hackers influence ChatGPT and Gemini to direct users to scam centers",
-    "url": "https://medium.com/@arielsimon/dark-sourcery-how-hackers-manipulate-ai-to-scam-you-88df434d2073",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49829387",
-    "source": "Hacker News",
-    "date": "2026-09-24T11:54:38.000Z",
-    "points": 143
-   },
-   {
-    "id": "hn-49829650",
-    "kind": "hn",
-    "title": "'That's so AI ' What gen Alpha's biggest insult tells us",
-    "url": "https://www.theguardian.com/society/2026/sep/24/thats-so-ai-what-gen-alphas-biggest-insult-tells-us",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49829650",
-    "source": "Hacker News",
-    "date": "2026-09-24T12:23:41.000Z",
-    "points": 216
-   },
-   {
-    "id": "hn-49830866",
-    "kind": "hn",
-    "title": "Best LLM for every budget, updated daily",
-    "url": "https://bestmodelforyourbudget.terrydjony.com/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49830866",
-    "source": "Hacker News",
-    "date": "2026-09-24T14:09:57.000Z",
-    "points": 184
-   },
-   {
-    "id": "hn-49831269",
-    "kind": "hn",
-    "title": "AI safety is mostly a sex cult in Berkeley",
-    "url": "https://www.verysane.ai/p/ai-safety-is-mostly-a-sex-cult-in",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49831269",
-    "source": "Hacker News",
-    "date": "2026-09-24T14:38:31.000Z",
-    "points": 121
-   },
-   {
-    "id": "hn-49831690",
-    "kind": "hn",
-    "title": "Tutoring company tells parents to save their money and 'use AI instead'",
-    "url": "https://www.afr.com/policy/health-and-education/tutoring-company-tell-parents-to-save-their-money-and-use-ai-instead-20260923-p60z0r",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49831690",
-    "source": "Hacker News",
-    "date": "2026-09-24T15:09:38.000Z",
-    "points": 142
-   },
-   {
-    "id": "hn-49835531",
-    "kind": "hn",
-    "title": "Using LLMs to trace alchemical knowledge and decode 17th century letters",
-    "url": "https://resobscura.substack.com/p/ai-labs-need-to-start-funding-historical",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49835531",
-    "source": "Hacker News",
-    "date": "2026-09-24T19:14:27.000Z",
-    "points": 174
-   },
-   {
-    "id": "lab-https://research.google/blog/coherent-long-form-video-generation/",
-    "kind": "lab",
-    "title": "Automating coherent long-form video generation",
-    "url": "https://research.google/blog/coherent-long-form-video-generation/",
-    "source": "Google Research",
-    "date": "2026-09-24T19:40:00.000Z"
-   },
-   {
-    "id": "hn-49836579",
-    "kind": "hn",
-    "title": "How I changed teaching after AI managed to do all my homework assignments",
-    "url": "https://thelastsoftwareengineer.substack.com/p/how-i-changed-teaching-after-ai-managed",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49836579",
-    "source": "Hacker News",
-    "date": "2026-09-24T20:51:50.000Z",
-    "points": 305
-   },
    {
     "id": "lab-https://openai.com/index/wayfair",
     "kind": "lab",
@@ -10748,7 +10610,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50984921",
     "source": "Hacker News",
     "date": "2026-12-21T03:09:08.000Z",
-    "points": 311
+    "points": 312
    },
    {
     "id": "lab-https://openai.com/index/next-generation-game-development",
@@ -10774,7 +10636,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50990663",
     "source": "Hacker News",
     "date": "2026-12-21T13:56:21.000Z",
-    "points": 360
+    "points": 361
    },
    {
     "id": "hn-50990681",
@@ -10784,7 +10646,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50990681",
     "source": "Hacker News",
     "date": "2026-12-21T13:58:01.000Z",
-    "points": 637
+    "points": 641
    },
    {
     "id": "lab-https://openai.com/index/voyager",
@@ -10802,7 +10664,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50991352",
     "source": "Hacker News",
     "date": "2026-12-21T14:47:45.000Z",
-    "points": 913
+    "points": 915
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
@@ -10846,7 +10708,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50995231",
     "source": "Hacker News",
     "date": "2026-12-21T19:10:16.000Z",
-    "points": 185
+    "points": 186
    },
    {
     "id": "hn-50995436",
@@ -10866,7 +10728,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50996047",
     "source": "Hacker News",
     "date": "2026-12-21T19:52:37.000Z",
-    "points": 926
+    "points": 930
    },
    {
     "id": "hn-50998800",
@@ -10876,7 +10738,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50998800",
     "source": "Hacker News",
     "date": "2026-12-21T22:56:11.000Z",
-    "points": 106
+    "points": 108
    },
    {
     "id": "lab-https://openai.com/index/opening-an-openai-office-in-canada",
@@ -10894,7 +10756,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50999634",
     "source": "Hacker News",
     "date": "2026-12-22T00:09:39.000Z",
-    "points": 697
+    "points": 702
    },
    {
     "id": "hn-51000839",
@@ -10904,7 +10766,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51000839",
     "source": "Hacker News",
     "date": "2026-12-22T02:18:16.000Z",
-    "points": 1172
+    "points": 1185
    },
    {
     "id": "hn-51000903",
@@ -10914,7 +10776,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51000903",
     "source": "Hacker News",
     "date": "2026-12-22T02:25:42.000Z",
-    "points": 831
+    "points": 838
    },
    {
     "id": "hn-51001448",
@@ -10924,7 +10786,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51001448",
     "source": "Hacker News",
     "date": "2026-12-22T03:33:41.000Z",
-    "points": 274
+    "points": 275
    },
    {
     "id": "hn-51001491",
@@ -10934,7 +10796,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51001491",
     "source": "Hacker News",
     "date": "2026-12-22T03:39:25.000Z",
-    "points": 135
+    "points": 136
    },
    {
     "id": "hn-51002442",
@@ -10944,7 +10806,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002442",
     "source": "Hacker News",
     "date": "2026-12-22T06:05:14.000Z",
-    "points": 1659
+    "points": 1684
    },
    {
     "id": "hn-51002896",
@@ -10954,7 +10816,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002896",
     "source": "Hacker News",
     "date": "2026-12-22T07:21:28.000Z",
-    "points": 1199
+    "points": 1279
    },
    {
     "id": "hn-51002983",
@@ -10964,7 +10826,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002983",
     "source": "Hacker News",
     "date": "2026-12-22T07:34:38.000Z",
-    "points": 1239
+    "points": 1258
    },
    {
     "id": "hn-51004044",
@@ -10974,7 +10836,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51004044",
     "source": "Hacker News",
     "date": "2026-12-22T09:36:14.000Z",
-    "points": 1225
+    "points": 1258
    },
    {
     "id": "lab-https://openai.com/index/openai-safety-cases-update",
@@ -11016,7 +10878,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51008586",
     "source": "Hacker News",
     "date": "2026-12-22T15:58:09.000Z",
-    "points": 1093
+    "points": 1315
    },
    {
     "id": "hn-51009951",
@@ -11026,7 +10888,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51009951",
     "source": "Hacker News",
     "date": "2026-12-22T17:21:32.000Z",
-    "points": 572
+    "points": 626
    },
    {
     "id": "hn-51010508",
@@ -11036,7 +10898,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51010508",
     "source": "Hacker News",
     "date": "2026-12-22T17:56:45.000Z",
-    "points": 229
+    "points": 232
    },
    {
     "id": "hn-51010557",
@@ -11046,7 +10908,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51010557",
     "source": "Hacker News",
     "date": "2026-12-22T18:00:00.000Z",
-    "points": 196
+    "points": 298
    },
    {
     "id": "hn-51010756",
@@ -11056,7 +10918,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51010756",
     "source": "Hacker News",
     "date": "2026-12-22T18:13:58.000Z",
-    "points": 443
+    "points": 484
    },
    {
     "id": "lab-https://openai.com/index/chatgpt-financial-services-updates",
@@ -11067,6 +10929,36 @@
     "date": "2026-12-22T19:00:00.000Z"
    },
    {
+    "id": "hn-51011848",
+    "kind": "hn",
+    "title": "I do not consent to be governed by AI corporations",
+    "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51011848",
+    "source": "Hacker News",
+    "date": "2026-12-22T19:28:08.000Z",
+    "points": 403
+   },
+   {
+    "id": "hn-51012173",
+    "kind": "hn",
+    "title": "Google got Gemini back to the frontier",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51012173",
+    "source": "Hacker News",
+    "date": "2026-12-22T19:47:35.000Z",
+    "points": 260
+   },
+   {
+    "id": "hn-51012335",
+    "kind": "hn",
+    "title": "Anthropic's Crypto-Notes",
+    "url": "https://github.com/anthropics/crypto-notes",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51012335",
+    "source": "Hacker News",
+    "date": "2026-12-22T19:56:29.000Z",
+    "points": 163
+   },
+   {
     "id": "hn-51013474",
     "kind": "hn",
     "title": "AI is worse for the climate than previously known",
@@ -11074,88 +10966,30 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51013474",
     "source": "Hacker News",
     "date": "2026-12-22T21:02:33.000Z",
-    "points": 100
+    "points": 223
+   },
+   {
+    "id": "hn-51014479",
+    "kind": "hn",
+    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+    "url": "https://mistral.ai/pricing/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51014479",
+    "source": "Hacker News",
+    "date": "2026-12-22T22:02:33.000Z",
+    "points": 161
+   },
+   {
+    "id": "hn-51016411",
+    "kind": "hn",
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "url": "https://news.ycombinator.com/item?id=51016411",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51016411",
+    "source": "Hacker News",
+    "date": "2026-12-23T00:28:03.000Z",
+    "points": 144
    }
   ],
   "finals": [
-   {
-    "id": "model:0.6",
-    "kind": "model",
-    "date": "2025-11-17",
-    "title": "π0.6 (Physical Intelligence)",
-    "url": "https://epoch.ai/data/ai-models",
-    "model": "π0.6",
-    "org": "Physical Intelligence",
-    "discussionUrl": null,
-    "newsIds": [],
-    "score": 2,
-    "raw": 1.75,
-    "parts": [
-     {
-      "label": "Listed in Epoch AI's notable models",
-      "points": 0.75
-     }
-    ],
-    "final": true,
-    "finalizedAt": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2,
-    "scoredLate": true,
-    "category": "model",
-    "rule": "A new AI model in Epoch AI's or METR's records"
-   },
-   {
-    "id": "model:grok 4.1",
-    "kind": "model",
-    "date": "2025-11-17",
-    "title": "Grok 4.1 (xAI)",
-    "url": "https://epoch.ai/data/ai-models",
-    "model": "Grok 4.1",
-    "org": "xAI",
-    "discussionUrl": null,
-    "newsIds": [],
-    "score": 2,
-    "raw": 1.75,
-    "parts": [
-     {
-      "label": "Listed in Epoch AI's notable models",
-      "points": 0.75
-     }
-    ],
-    "final": true,
-    "finalizedAt": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2,
-    "scoredLate": true,
-    "category": "model",
-    "rule": "A new AI model in Epoch AI's or METR's records"
-   },
-   {
-    "id": "model:p1 235b a22b",
-    "kind": "model",
-    "date": "2025-11-17",
-    "title": "P1-235B-A22B (Shanghai AI Lab)",
-    "url": "https://epoch.ai/data/ai-models",
-    "model": "P1-235B-A22B",
-    "org": "Shanghai AI Lab",
-    "discussionUrl": null,
-    "newsIds": [],
-    "score": 2,
-    "raw": 1.75,
-    "parts": [
-     {
-      "label": "Listed in Epoch AI's notable models",
-      "points": 0.75
-     }
-    ],
-    "final": true,
-    "finalizedAt": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2,
-    "scoredLate": true,
-    "category": "model",
-    "rule": "A new AI model in Epoch AI's or METR's records"
-   },
    {
     "id": "model:gemini 3 pro",
     "kind": "model",
@@ -11249,6 +11083,32 @@
     ],
     "final": true,
     "finalizedAt": "2026-12-19",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": true
+   },
+   {
+    "id": "model:grok 4.1 fast",
+    "kind": "model",
+    "date": "2025-11-19",
+    "title": "Grok 4.1 Fast (xAI)",
+    "url": "https://epoch.ai/data/ai-models",
+    "model": "Grok 4.1 Fast",
+    "org": "xAI",
+    "discussionUrl": null,
+    "newsIds": [],
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 2,
+    "raw": 1.75,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-23",
     "firstScore": 2,
     "day30Score": 2,
     "scoredLate": true
@@ -24750,12 +24610,29 @@
     "ljS4BkKaxa",
     "qezvUyxu85",
     "rfisB_XLGm"
+   ],
+   "2026-09-24": [
+    "00K7TmkpWS",
+    "3KjZU8QtTi",
+    "HUPzEftem-",
+    "JofMq4ePfH",
+    "MucEd2TK9j",
+    "N3wf35_E57",
+    "Pr2IxEdVVA",
+    "RuxVOBuQhU",
+    "WRj491m_lC",
+    "hepyDjF_ym",
+    "j6ZP_Sos8t",
+    "nQxDWSdqpo",
+    "qcZOZZY5Le",
+    "s-BYPlMgUY"
    ]
   },
   "provisional": {
    "model:glm 5.4": {
     "firstSeen": "2026-12-19",
-    "firstScore": 3
+    "firstScore": 3,
+    "day30Score": 3
    },
    "model:genie 4": {
     "firstSeen": "2026-12-19",
@@ -24895,76 +24772,6 @@
     "firstSeen": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3
-   },
-   "hn-49824686": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49824864": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49825024": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49825580": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49826565": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49827794": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49829387": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49829650": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49830866": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49831269": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49831690": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49835531": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://research.google/blog/coherent-long-form-video-generation/": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49836579": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
    },
    "lab-https://openai.com/index/wayfair": {
     "firstSeen": "2026-12-05",
@@ -28418,39 +28225,48 @@
    },
    "lab-https://huggingface.co/blog/agentic-evals": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/business/learn/connected-intelligence-for-in-house-legal": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/business/customer-stories/richpanel-ai-customer-support": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50611576": {
     "firstSeen": "2026-12-05",
-    "firstScore": 2
+    "firstScore": 2,
+    "day30Score": 2
    },
    "hn-50611588": {
     "firstSeen": "2026-12-05",
-    "firstScore": 2
+    "firstScore": 2,
+    "day30Score": 2
    },
    "lab-https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 3
    },
    "lab-https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://research.google/blog/supercharging-transformer-residual-connections/": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/introducing-shirudo": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/business/customer-stories/intentful-dots": {
     "firstSeen": "2026-12-05",
@@ -30040,6 +29856,10 @@
     "firstSeen": "2026-12-22",
     "firstScore": 2
    },
+   "lab-https://openai.com/index/openai-safety-cases-update": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 1
+   },
    "lab-https://mistral.ai/news/mistral-discovery/": {
     "firstSeen": "2026-12-22",
     "firstScore": 2
@@ -30056,10 +29876,6 @@
     "firstSeen": "2026-12-22",
     "firstScore": 1
    },
-   "hn-51010756": {
-    "firstSeen": "2026-12-22",
-    "firstScore": 1
-   },
    "hn-51010508": {
     "firstSeen": "2026-12-22",
     "firstScore": 1
@@ -30068,12 +29884,32 @@
     "firstSeen": "2026-12-22",
     "firstScore": 1
    },
+   "hn-51010756": {
+    "firstSeen": "2026-12-22",
+    "firstScore": 1
+   },
    "hn-51013474": {
     "firstSeen": "2026-12-22",
     "firstScore": 1
    },
-   "lab-https://openai.com/index/openai-safety-cases-update": {
-    "firstSeen": "2026-12-22",
+   "hn-51011848": {
+    "firstSeen": "2026-12-23",
+    "firstScore": 1
+   },
+   "hn-51012173": {
+    "firstSeen": "2026-12-23",
+    "firstScore": 1
+   },
+   "hn-51012335": {
+    "firstSeen": "2026-12-23",
+    "firstScore": 1
+   },
+   "hn-51014479": {
+    "firstSeen": "2026-12-23",
+    "firstScore": 1
+   },
+   "hn-51016411": {
+    "firstSeen": "2026-12-23",
     "firstScore": 1
    }
   },

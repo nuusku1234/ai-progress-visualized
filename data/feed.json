@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-22T22:05:02.662Z",
- "dataAsOf": "2026-12-22T21:02:33.000Z",
+ "fetchedAt": "2026-12-23T02:30:21.401Z",
+ "dataAsOf": "2026-12-23T00:28:03.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -32,7 +32,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50990663",
     "source": "Hacker News",
     "site": "openai.com",
-    "points": 360,
+    "points": 361,
     "comments": 170,
     "publishedAt": "2026-12-21T13:56:21.000Z",
     "kind": "hn",
@@ -50,7 +50,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50984921",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 311,
+    "points": 312,
     "comments": 99,
     "publishedAt": "2026-12-21T03:09:08.000Z",
     "kind": "hn",
@@ -84,7 +84,7 @@
     "site": "https://mistral.ai/news",
     "publishedAt": "2026-12-22T12:00:42.000Z",
     "kind": "lab",
-    "points": 1093,
+    "points": 1315,
     "discussionUrl": "https://news.ycombinator.com/item?id=51008586",
     "impact": {
      "score": 2,
@@ -100,8 +100,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51004044",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1225,
-    "comments": 537,
+    "points": 1258,
+    "comments": 556,
     "publishedAt": "2026-12-22T09:36:14.000Z",
     "kind": "hn",
     "impact": {
@@ -118,8 +118,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002983",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1239,
-    "comments": 346,
+    "points": 1258,
+    "comments": 349,
     "publishedAt": "2026-12-22T07:34:38.000Z",
     "kind": "hn",
     "impact": {
@@ -136,8 +136,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002896",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1199,
-    "comments": 494,
+    "points": 1279,
+    "comments": 525,
     "publishedAt": "2026-12-22T07:21:28.000Z",
     "kind": "hn",
     "impact": {
@@ -154,8 +154,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002442",
     "source": "Hacker News",
     "site": "comentr.com",
-    "points": 1659,
-    "comments": 505,
+    "points": 1684,
+    "comments": 512,
     "publishedAt": "2026-12-22T06:05:14.000Z",
     "kind": "hn",
     "impact": {
@@ -172,8 +172,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51000903",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 831,
-    "comments": 128,
+    "points": 838,
+    "comments": 132,
     "publishedAt": "2026-12-22T02:25:42.000Z",
     "kind": "hn",
     "impact": {
@@ -190,8 +190,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51000839",
     "source": "Hacker News",
     "site": "mutable.cc",
-    "points": 1172,
-    "comments": 621,
+    "points": 1185,
+    "comments": 629,
     "publishedAt": "2026-12-22T02:18:16.000Z",
     "kind": "hn",
     "impact": {
@@ -208,7 +208,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50999634",
     "source": "Hacker News",
     "site": "simonwillison.net",
-    "points": 697,
+    "points": 702,
     "comments": 111,
     "publishedAt": "2026-12-22T00:09:39.000Z",
     "kind": "hn",
@@ -226,8 +226,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50996047",
     "source": "Hacker News",
     "site": "commontraces.org",
-    "points": 926,
-    "comments": 266,
+    "points": 930,
+    "comments": 267,
     "publishedAt": "2026-12-21T19:52:37.000Z",
     "kind": "hn",
     "impact": {
@@ -244,8 +244,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=50991352",
     "source": "Hacker News",
     "site": "simmsreeve.com",
-    "points": 913,
-    "comments": 473,
+    "points": 915,
+    "comments": 475,
     "publishedAt": "2026-12-21T14:47:45.000Z",
     "kind": "hn",
     "impact": {
@@ -263,26 +263,8 @@
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-21T14:00:00.000Z",
     "kind": "lab",
-    "points": 637,
+    "points": 641,
     "discussionUrl": "https://news.ycombinator.com/item?id=50990681",
-    "impact": {
-     "score": 2,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50983207",
-    "title": "Goodbye, Anthropic",
-    "url": "https://verne.sh/goodbye-anthropic/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50983207",
-    "source": "Hacker News",
-    "site": "verne.sh",
-    "points": 1780,
-    "comments": 914,
-    "publishedAt": "2026-12-20T23:50:36.000Z",
-    "kind": "hn",
     "impact": {
      "score": 2,
      "real": false,
@@ -306,14 +288,50 @@
     }
    },
    {
+    "id": "hn-51016411",
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "url": "https://news.ycombinator.com/item?id=51016411",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51016411",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 144,
+    "comments": 15,
+    "publishedAt": "2026-12-23T00:28:03.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51014479",
+    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+    "url": "https://mistral.ai/pricing/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51014479",
+    "source": "Hacker News",
+    "site": "mistral.ai",
+    "points": 161,
+    "comments": 41,
+    "publishedAt": "2026-12-22T22:02:33.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: finance (\"$\")",
+     "category": "finance"
+    }
+   },
+   {
     "id": "hn-51013474",
     "title": "AI is worse for the climate than previously known",
     "url": "https://skepticalscience.com/ai-worse-for-climate.html",
     "discussionUrl": "https://news.ycombinator.com/item?id=51013474",
     "source": "Hacker News",
     "site": "skepticalscience.com",
-    "points": 100,
-    "comments": 47,
+    "points": 223,
+    "comments": 149,
     "publishedAt": "2026-12-22T21:02:33.000Z",
     "kind": "hn",
     "impact": {
@@ -324,14 +342,68 @@
     }
    },
    {
+    "id": "hn-51012335",
+    "title": "Anthropic's Crypto-Notes",
+    "url": "https://github.com/anthropics/crypto-notes",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51012335",
+    "source": "Hacker News",
+    "site": "github.com",
+    "points": 163,
+    "comments": 63,
+    "publishedAt": "2026-12-22T19:56:29.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51012173",
+    "title": "Google got Gemini back to the frontier",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51012173",
+    "source": "Hacker News",
+    "site": "blog.google",
+    "points": 260,
+    "comments": 108,
+    "publishedAt": "2026-12-22T19:47:35.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51011848",
+    "title": "I do not consent to be governed by AI corporations",
+    "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51011848",
+    "source": "Hacker News",
+    "site": "humanparadox.org",
+    "points": 403,
+    "comments": 191,
+    "publishedAt": "2026-12-22T19:28:08.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: opinion or personal story (\"i\")",
+     "category": "opinion"
+    }
+   },
+   {
     "id": "hn-51010756",
     "title": "Ask HN: Are you going to stop using Claude at work?",
     "url": "https://news.ycombinator.com/item?id=51010756",
     "discussionUrl": "https://news.ycombinator.com/item?id=51010756",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 443,
-    "comments": 451,
+    "points": 484,
+    "comments": 488,
     "publishedAt": "2026-12-22T18:13:58.000Z",
     "kind": "hn",
     "impact": {
@@ -348,8 +420,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51010557",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 196,
-    "comments": 101,
+    "points": 298,
+    "comments": 162,
     "publishedAt": "2026-12-22T18:00:00.000Z",
     "kind": "hn",
     "impact": {
@@ -366,8 +438,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51010508",
     "source": "Hacker News",
     "site": "garygitton.com",
-    "points": 229,
-    "comments": 92,
+    "points": 232,
+    "comments": 93,
     "publishedAt": "2026-12-22T17:56:45.000Z",
     "kind": "hn",
     "impact": {
@@ -384,8 +456,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51009951",
     "source": "Hacker News",
     "site": "claude.com",
-    "points": 572,
-    "comments": 252,
+    "points": 626,
+    "comments": 268,
     "publishedAt": "2026-12-22T17:21:32.000Z",
     "kind": "hn",
     "impact": {
@@ -447,7 +519,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51001491",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 135,
+    "points": 136,
     "comments": 24,
     "publishedAt": "2026-12-22T03:39:25.000Z",
     "kind": "hn",
@@ -456,75 +528,6 @@
      "real": false,
      "rule": "Excluded: product or how-to (\"plugin\")",
      "category": "product"
-    }
-   },
-   {
-    "id": "hn-51001448",
-    "title": "Sitting Congress members have ties to Anthropic",
-    "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51001448",
-    "source": "Hacker News",
-    "site": "kevinnbass.github.io",
-    "points": 274,
-    "comments": 76,
-    "publishedAt": "2026-12-22T03:33:41.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: policy, law or government (\"congress\")",
-     "category": "policy"
-    }
-   },
-   {
-    "id": "lab-https://openai.com/index/opening-an-openai-office-in-canada",
-    "title": "Opening an OpenAI Office in Canada",
-    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-22T00:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: business (\"office\")",
-     "category": "business"
-    }
-   },
-   {
-    "id": "hn-50998800",
-    "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-    "url": "https://iacr.org/policy/ai_statement.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50998800",
-    "source": "Hacker News",
-    "site": "iacr.org",
-    "points": 106,
-    "comments": 22,
-    "publishedAt": "2026-12-21T22:56:11.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-50995436",
-    "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
-    "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50995436",
-    "source": "Hacker News",
-    "site": "assets.claude.com",
-    "points": 177,
-    "comments": 1,
-    "publishedAt": "2026-12-21T19:20:53.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
     }
    }
   ]
