@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-24T18:51:21.959Z",
+ "fetchedAt": "2026-12-24T23:32:08.180Z",
  "dataAsOf": "2026-12-24",
  "status": "ok",
  "note": "",
@@ -10908,7 +10908,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51016411",
     "source": "Hacker News",
     "date": "2026-12-23T00:28:03.000Z",
-    "points": 831
+    "points": 836
    },
    {
     "id": "hn-51019266",
@@ -10918,7 +10918,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51019266",
     "source": "Hacker News",
     "date": "2026-12-23T06:40:37.000Z",
-    "points": 227
+    "points": 228
    },
    {
     "id": "hn-51019938",
@@ -10928,7 +10928,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51019938",
     "source": "Hacker News",
     "date": "2026-12-23T08:07:08.000Z",
-    "points": 1626
+    "points": 1630
    },
    {
     "id": "hn-51020354",
@@ -10938,7 +10938,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51020354",
     "source": "Hacker News",
     "date": "2026-12-23T08:57:45.000Z",
-    "points": 532
+    "points": 533
    },
    {
     "id": "hn-51021542",
@@ -10948,7 +10948,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51021542",
     "source": "Hacker News",
     "date": "2026-12-23T11:29:39.000Z",
-    "points": 223
+    "points": 226
    },
    {
     "id": "hn-51022204",
@@ -10958,7 +10958,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022204",
     "source": "Hacker News",
     "date": "2026-12-23T12:35:09.000Z",
-    "points": 172
+    "points": 181
    },
    {
     "id": "hn-51022452",
@@ -10978,7 +10978,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022703",
     "source": "Hacker News",
     "date": "2026-12-23T13:19:20.000Z",
-    "points": 591
+    "points": 593
    },
    {
     "id": "hn-51022760",
@@ -10988,7 +10988,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022760",
     "source": "Hacker News",
     "date": "2026-12-23T13:24:42.000Z",
-    "points": 207
+    "points": 209
    },
    {
     "id": "hn-51022963",
@@ -10998,7 +10998,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022963",
     "source": "Hacker News",
     "date": "2026-12-23T13:43:24.000Z",
-    "points": 329
+    "points": 332
    },
    {
     "id": "hn-51023360",
@@ -11008,7 +11008,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51023360",
     "source": "Hacker News",
     "date": "2026-12-23T14:17:17.000Z",
-    "points": 125
+    "points": 127
    },
    {
     "id": "lab-https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
@@ -11026,7 +11026,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51025030",
     "source": "Hacker News",
     "date": "2026-12-23T16:13:27.000Z",
-    "points": 259
+    "points": 260
    },
    {
     "id": "hn-51025904",
@@ -11036,7 +11036,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51025904",
     "source": "Hacker News",
     "date": "2026-12-23T17:15:15.000Z",
-    "points": 114
+    "points": 115
    },
    {
     "id": "hn-51026332",
@@ -11046,7 +11046,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51026332",
     "source": "Hacker News",
     "date": "2026-12-23T17:46:50.000Z",
-    "points": 481
+    "points": 486
    },
    {
     "id": "hn-51027369",
@@ -11059,6 +11059,16 @@
     "points": 139
    },
    {
+    "id": "hn-51027595",
+    "kind": "hn",
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51027595",
+    "source": "Hacker News",
+    "date": "2026-12-23T19:17:45.000Z",
+    "points": 806
+   },
+   {
     "id": "hn-51027707",
     "kind": "hn",
     "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
@@ -11066,7 +11076,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51027707",
     "source": "Hacker News",
     "date": "2026-12-23T19:26:21.000Z",
-    "points": 556
+    "points": 560
    },
    {
     "id": "hn-51028083",
@@ -11076,7 +11086,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51028083",
     "source": "Hacker News",
     "date": "2026-12-23T19:56:25.000Z",
-    "points": 205
+    "points": 208
    },
    {
     "id": "hn-51028795",
@@ -11096,7 +11106,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51033607",
     "source": "Hacker News",
     "date": "2026-12-24T05:23:39.000Z",
-    "points": 186
+    "points": 198
    },
    {
     "id": "hn-51036170",
@@ -11106,7 +11116,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
     "source": "Hacker News",
     "date": "2026-12-24T11:33:09.000Z",
-    "points": 877
+    "points": 1043
    },
    {
     "id": "hn-51036911",
@@ -11116,7 +11126,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51036911",
     "source": "Hacker News",
     "date": "2026-12-24T12:47:51.000Z",
-    "points": 328
+    "points": 338
    },
    {
     "id": "hn-51039208",
@@ -11126,7 +11136,17 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51039208",
     "source": "Hacker News",
     "date": "2026-12-24T15:58:39.000Z",
-    "points": 100
+    "points": 118
+   },
+   {
+    "id": "hn-51042083",
+    "kind": "hn",
+    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+    "url": "https://github.com/openai/codex/issues/70477",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51042083",
+    "source": "Hacker News",
+    "date": "2026-12-24T20:02:13.000Z",
+    "points": 420
    }
   ],
   "finals": [
@@ -30065,6 +30085,10 @@
     "firstSeen": "2026-12-23",
     "firstScore": 1
    },
+   "hn-51022204": {
+    "firstSeen": "2026-12-24",
+    "firstScore": 1
+   },
    "hn-51022452": {
     "firstSeen": "2026-12-23",
     "firstScore": 1
@@ -30109,6 +30133,10 @@
     "firstSeen": "2026-12-24",
     "firstScore": 1
    },
+   "hn-51028795": {
+    "firstSeen": "2026-12-24",
+    "firstScore": 1
+   },
    "hn-51033607": {
     "firstSeen": "2026-12-24",
     "firstScore": 1
@@ -30121,15 +30149,15 @@
     "firstSeen": "2026-12-24",
     "firstScore": 1
    },
-   "hn-51022204": {
-    "firstSeen": "2026-12-24",
-    "firstScore": 1
-   },
    "hn-51039208": {
     "firstSeen": "2026-12-24",
     "firstScore": 1
    },
-   "hn-51028795": {
+   "hn-51027595": {
+    "firstSeen": "2026-12-24",
+    "firstScore": 2
+   },
+   "hn-51042083": {
     "firstSeen": "2026-12-24",
     "firstScore": 1
    }

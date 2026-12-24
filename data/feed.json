@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-24T18:51:21.959Z",
- "dataAsOf": "2026-12-24T15:58:39.000Z",
+ "fetchedAt": "2026-12-24T23:32:08.180Z",
+ "dataAsOf": "2026-12-24T20:02:13.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -62,8 +62,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
     "source": "Hacker News",
     "site": "vectorwire.ai",
-    "points": 877,
-    "comments": 521,
+    "points": 1043,
+    "comments": 634,
     "publishedAt": "2026-12-24T11:33:09.000Z",
     "kind": "hn",
     "impact": {
@@ -74,14 +74,32 @@
     }
    },
    {
+    "id": "hn-51027595",
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51027595",
+    "source": "Hacker News",
+    "site": "semafor.com",
+    "points": 806,
+    "comments": 292,
+    "publishedAt": "2026-12-23T19:17:45.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "hn-51019938",
     "title": "Tell HN: Claude is stopping my everything",
     "url": "https://news.ycombinator.com/item?id=51019938",
     "discussionUrl": "https://news.ycombinator.com/item?id=51019938",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1626,
-    "comments": 732,
+    "points": 1630,
+    "comments": 736,
     "publishedAt": "2026-12-23T08:07:08.000Z",
     "kind": "hn",
     "impact": {
@@ -98,7 +116,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51016411",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 831,
+    "points": 836,
     "comments": 114,
     "publishedAt": "2026-12-23T00:28:03.000Z",
     "kind": "hn",
@@ -140,14 +158,32 @@
     }
    },
    {
+    "id": "hn-51042083",
+    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+    "url": "https://github.com/openai/codex/issues/70477",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51042083",
+    "source": "Hacker News",
+    "site": "github.com",
+    "points": 420,
+    "comments": 178,
+    "publishedAt": "2026-12-24T20:02:13.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: drama or controversy (\"refuses\")",
+     "category": "drama"
+    }
+   },
+   {
     "id": "hn-51039208",
     "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
     "url": "https://news.ycombinator.com/item?id=51039208",
     "discussionUrl": "https://news.ycombinator.com/item?id=51039208",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 100,
-    "comments": 107,
+    "points": 118,
+    "comments": 121,
     "publishedAt": "2026-12-24T15:58:39.000Z",
     "kind": "hn",
     "impact": {
@@ -164,8 +200,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51036911",
     "source": "Hacker News",
     "site": "reddit.com",
-    "points": 328,
-    "comments": 194,
+    "points": 338,
+    "comments": 211,
     "publishedAt": "2026-12-24T12:47:51.000Z",
     "kind": "hn",
     "impact": {
@@ -182,8 +218,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51033607",
     "source": "Hacker News",
     "site": "reddit.com",
-    "points": 186,
-    "comments": 70,
+    "points": 198,
+    "comments": 74,
     "publishedAt": "2026-12-24T05:23:39.000Z",
     "kind": "hn",
     "impact": {
@@ -218,8 +254,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51028083",
     "source": "Hacker News",
     "site": "e2b.dev",
-    "points": 205,
-    "comments": 95,
+    "points": 208,
+    "comments": 98,
     "publishedAt": "2026-12-23T19:56:25.000Z",
     "kind": "hn",
     "impact": {
@@ -236,8 +272,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51027707",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 556,
-    "comments": 221,
+    "points": 560,
+    "comments": 228,
     "publishedAt": "2026-12-23T19:26:21.000Z",
     "kind": "hn",
     "impact": {
@@ -272,8 +308,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51026332",
     "source": "Hacker News",
     "site": "adriankrebs.ch",
-    "points": 481,
-    "comments": 231,
+    "points": 486,
+    "comments": 238,
     "publishedAt": "2026-12-23T17:46:50.000Z",
     "kind": "hn",
     "impact": {
@@ -290,8 +326,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51025904",
     "source": "Hacker News",
     "site": "baseten.co",
-    "points": 114,
-    "comments": 15,
+    "points": 115,
+    "comments": 16,
     "publishedAt": "2026-12-23T17:15:15.000Z",
     "kind": "hn",
     "impact": {
@@ -308,8 +344,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51025030",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 259,
-    "comments": 359,
+    "points": 260,
+    "comments": 361,
     "publishedAt": "2026-12-23T16:13:27.000Z",
     "kind": "hn",
     "impact": {
@@ -326,8 +362,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51023360",
     "source": "Hacker News",
     "site": "assets.claude.com",
-    "points": 125,
-    "comments": 35,
+    "points": 127,
+    "comments": 36,
     "publishedAt": "2026-12-23T14:17:17.000Z",
     "kind": "hn",
     "impact": {
@@ -344,8 +380,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022963",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 329,
-    "comments": 98,
+    "points": 332,
+    "comments": 107,
     "publishedAt": "2026-12-23T13:43:24.000Z",
     "kind": "hn",
     "impact": {
@@ -362,8 +398,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022760",
     "source": "Hacker News",
     "site": "fortressofdoors.com",
-    "points": 207,
-    "comments": 339,
+    "points": 209,
+    "comments": 341,
     "publishedAt": "2026-12-23T13:24:42.000Z",
     "kind": "hn",
     "impact": {
@@ -380,8 +416,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022703",
     "source": "Hacker News",
     "site": "notebookcheck.net",
-    "points": 591,
-    "comments": 186,
+    "points": 593,
+    "comments": 187,
     "publishedAt": "2026-12-23T13:19:20.000Z",
     "kind": "hn",
     "impact": {
@@ -416,8 +452,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022204",
     "source": "Hacker News",
     "site": "wired.com",
-    "points": 172,
-    "comments": 120,
+    "points": 181,
+    "comments": 124,
     "publishedAt": "2026-12-23T12:35:09.000Z",
     "kind": "hn",
     "impact": {
@@ -434,7 +470,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51021542",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 223,
+    "points": 226,
     "comments": 130,
     "publishedAt": "2026-12-23T11:29:39.000Z",
     "kind": "hn",
@@ -452,8 +488,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51020354",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 532,
-    "comments": 436,
+    "points": 533,
+    "comments": 438,
     "publishedAt": "2026-12-23T08:57:45.000Z",
     "kind": "hn",
     "impact": {
@@ -470,8 +506,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51019266",
     "source": "Hacker News",
     "site": "metr.org",
-    "points": 227,
-    "comments": 200,
+    "points": 228,
+    "comments": 201,
     "publishedAt": "2026-12-23T06:40:37.000Z",
     "kind": "hn",
     "impact": {
@@ -494,39 +530,6 @@
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://openai.com/index/animating-worlds",
-    "title": "Animating worlds",
-    "url": "https://openai.com/index/animating-worlds",
-    "source": "OpenAI",
-    "site": "https://openai.com/news/",
-    "publishedAt": "2026-12-23T00:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-51014479",
-    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-    "url": "https://mistral.ai/pricing/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51014479",
-    "source": "Hacker News",
-    "site": "mistral.ai",
-    "points": 414,
-    "comments": 128,
-    "publishedAt": "2026-12-22T22:02:33.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: finance (\"$\")",
-     "category": "finance"
     }
    }
   ]
