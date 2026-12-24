@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-24T12:34:15.918Z",
+ "fetchedAt": "2026-12-24T18:51:21.959Z",
  "dataAsOf": "2026-12-24",
  "status": "ok",
  "note": "",
@@ -10832,7 +10832,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51011848",
     "source": "Hacker News",
     "date": "2026-12-22T19:28:08.000Z",
-    "points": 503
+    "points": 504
    },
    {
     "id": "hn-51012173",
@@ -10842,7 +10842,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51012173",
     "source": "Hacker News",
     "date": "2026-12-22T19:47:35.000Z",
-    "points": 486
+    "points": 488
    },
    {
     "id": "hn-51012335",
@@ -10862,7 +10862,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51012583",
     "source": "Hacker News",
     "date": "2026-12-22T20:11:22.000Z",
-    "points": 100
+    "points": 197
    },
    {
     "id": "hn-51013474",
@@ -10882,7 +10882,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51014479",
     "source": "Hacker News",
     "date": "2026-12-22T22:02:33.000Z",
-    "points": 408
+    "points": 414
    },
    {
     "id": "lab-https://openai.com/index/animating-worlds",
@@ -10908,7 +10908,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51016411",
     "source": "Hacker News",
     "date": "2026-12-23T00:28:03.000Z",
-    "points": 825
+    "points": 831
    },
    {
     "id": "hn-51019266",
@@ -10918,7 +10918,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51019266",
     "source": "Hacker News",
     "date": "2026-12-23T06:40:37.000Z",
-    "points": 223
+    "points": 227
    },
    {
     "id": "hn-51019938",
@@ -10928,7 +10928,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51019938",
     "source": "Hacker News",
     "date": "2026-12-23T08:07:08.000Z",
-    "points": 1608
+    "points": 1626
    },
    {
     "id": "hn-51020354",
@@ -10938,7 +10938,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51020354",
     "source": "Hacker News",
     "date": "2026-12-23T08:57:45.000Z",
-    "points": 526
+    "points": 532
    },
    {
     "id": "hn-51021542",
@@ -10948,7 +10948,17 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51021542",
     "source": "Hacker News",
     "date": "2026-12-23T11:29:39.000Z",
-    "points": 218
+    "points": 223
+   },
+   {
+    "id": "hn-51022204",
+    "kind": "hn",
+    "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51022204",
+    "source": "Hacker News",
+    "date": "2026-12-23T12:35:09.000Z",
+    "points": 172
    },
    {
     "id": "hn-51022452",
@@ -10958,7 +10968,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022452",
     "source": "Hacker News",
     "date": "2026-12-23T12:58:14.000Z",
-    "points": 118
+    "points": 120
    },
    {
     "id": "hn-51022703",
@@ -10968,7 +10978,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022703",
     "source": "Hacker News",
     "date": "2026-12-23T13:19:20.000Z",
-    "points": 586
+    "points": 591
    },
    {
     "id": "hn-51022760",
@@ -10978,7 +10988,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022760",
     "source": "Hacker News",
     "date": "2026-12-23T13:24:42.000Z",
-    "points": 199
+    "points": 207
    },
    {
     "id": "hn-51022963",
@@ -10988,7 +10998,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022963",
     "source": "Hacker News",
     "date": "2026-12-23T13:43:24.000Z",
-    "points": 322
+    "points": 329
    },
    {
     "id": "hn-51023360",
@@ -10998,7 +11008,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51023360",
     "source": "Hacker News",
     "date": "2026-12-23T14:17:17.000Z",
-    "points": 112
+    "points": 125
    },
    {
     "id": "lab-https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
@@ -11016,7 +11026,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51025030",
     "source": "Hacker News",
     "date": "2026-12-23T16:13:27.000Z",
-    "points": 254
+    "points": 259
    },
    {
     "id": "hn-51025904",
@@ -11026,7 +11036,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51025904",
     "source": "Hacker News",
     "date": "2026-12-23T17:15:15.000Z",
-    "points": 111
+    "points": 114
    },
    {
     "id": "hn-51026332",
@@ -11036,7 +11046,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51026332",
     "source": "Hacker News",
     "date": "2026-12-23T17:46:50.000Z",
-    "points": 450
+    "points": 481
    },
    {
     "id": "hn-51027369",
@@ -11046,7 +11056,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51027369",
     "source": "Hacker News",
     "date": "2026-12-23T19:02:35.000Z",
-    "points": 137
+    "points": 139
    },
    {
     "id": "hn-51027707",
@@ -11056,7 +11066,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51027707",
     "source": "Hacker News",
     "date": "2026-12-23T19:26:21.000Z",
-    "points": 542
+    "points": 556
    },
    {
     "id": "hn-51028083",
@@ -11066,7 +11076,17 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51028083",
     "source": "Hacker News",
     "date": "2026-12-23T19:56:25.000Z",
-    "points": 179
+    "points": 205
+   },
+   {
+    "id": "hn-51028795",
+    "kind": "hn",
+    "title": "Anthropic's \"shadow company\" of AI agents",
+    "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51028795",
+    "source": "Hacker News",
+    "date": "2026-12-23T20:58:30.000Z",
+    "points": 100
    },
    {
     "id": "hn-51033607",
@@ -11076,7 +11096,37 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51033607",
     "source": "Hacker News",
     "date": "2026-12-24T05:23:39.000Z",
-    "points": 120
+    "points": 186
+   },
+   {
+    "id": "hn-51036170",
+    "kind": "hn",
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
+    "source": "Hacker News",
+    "date": "2026-12-24T11:33:09.000Z",
+    "points": 877
+   },
+   {
+    "id": "hn-51036911",
+    "kind": "hn",
+    "title": "OpenAI has banned composing music in Codex",
+    "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51036911",
+    "source": "Hacker News",
+    "date": "2026-12-24T12:47:51.000Z",
+    "points": 328
+   },
+   {
+    "id": "hn-51039208",
+    "kind": "hn",
+    "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+    "url": "https://news.ycombinator.com/item?id=51039208",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51039208",
+    "source": "Hacker News",
+    "date": "2026-12-24T15:58:39.000Z",
+    "points": 100
    }
   ],
   "finals": [
@@ -30060,6 +30110,26 @@
     "firstScore": 1
    },
    "hn-51033607": {
+    "firstSeen": "2026-12-24",
+    "firstScore": 1
+   },
+   "hn-51036170": {
+    "firstSeen": "2026-12-24",
+    "firstScore": 2
+   },
+   "hn-51036911": {
+    "firstSeen": "2026-12-24",
+    "firstScore": 1
+   },
+   "hn-51022204": {
+    "firstSeen": "2026-12-24",
+    "firstScore": 1
+   },
+   "hn-51039208": {
+    "firstSeen": "2026-12-24",
+    "firstScore": 1
+   },
+   "hn-51028795": {
     "firstSeen": "2026-12-24",
     "firstScore": 1
    }

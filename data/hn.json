@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-24T11:36:52.823Z",
- "dataAsOf": "2026-12-24T05:23:39.000Z",
+ "fetchedAt": "2026-12-24T18:51:13.955Z",
+ "dataAsOf": "2026-12-24T15:58:39.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 80,
+  "checked": 85,
   "items": [
    {
     "id": "hn-51019938",
@@ -18,20 +18,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51019938",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1608,
-    "comments": 728,
+    "points": 1626,
+    "comments": 732,
     "publishedAt": "2026-12-23T08:07:08.000Z"
    },
    {
-    "id": "hn-51008586",
-    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-    "url": "https://mistral.ai/news/mistral-discovery/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51008586",
+    "id": "hn-51036170",
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
     "source": "Hacker News",
-    "site": "mistral.ai",
-    "points": 1576,
-    "comments": 330,
-    "publishedAt": "2026-12-22T15:58:09.000Z"
+    "site": "vectorwire.ai",
+    "points": 877,
+    "comments": 521,
+    "publishedAt": "2026-12-24T11:33:09.000Z"
    },
    {
     "id": "hn-51016411",
@@ -40,20 +40,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51016411",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 825,
-    "comments": 110,
+    "points": 831,
+    "comments": 114,
     "publishedAt": "2026-12-23T00:28:03.000Z"
-   },
-   {
-    "id": "hn-51009951",
-    "title": "Claude Opus 5.6 requires data retention by default",
-    "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51009951",
-    "source": "Hacker News",
-    "site": "claude.com",
-    "points": 667,
-    "comments": 281,
-    "publishedAt": "2026-12-22T17:21:32.000Z"
    },
    {
     "id": "hn-51022703",
@@ -62,7 +51,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022703",
     "source": "Hacker News",
     "site": "notebookcheck.net",
-    "points": 586,
+    "points": 591,
     "comments": 186,
     "publishedAt": "2026-12-23T13:19:20.000Z"
    },
@@ -73,20 +62,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51027707",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 542,
-    "comments": 213,
+    "points": 556,
+    "comments": 221,
     "publishedAt": "2026-12-23T19:26:21.000Z"
-   },
-   {
-    "id": "hn-51010756",
-    "title": "Ask HN: Are you going to stop using Claude at work?",
-    "url": "https://news.ycombinator.com/item?id=51010756",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51010756",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 532,
-    "comments": 534,
-    "publishedAt": "2026-12-22T18:13:58.000Z"
    },
    {
     "id": "hn-51020354",
@@ -95,8 +73,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51020354",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 526,
-    "comments": 430,
+    "points": 532,
+    "comments": 436,
     "publishedAt": "2026-12-23T08:57:45.000Z"
    },
    {
@@ -106,8 +84,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51011848",
     "source": "Hacker News",
     "site": "humanparadox.org",
-    "points": 503,
-    "comments": 260,
+    "points": 504,
+    "comments": 261,
     "publishedAt": "2026-12-22T19:28:08.000Z"
    },
    {
@@ -117,7 +95,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51012173",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 486,
+    "points": 488,
     "comments": 255,
     "publishedAt": "2026-12-22T19:47:35.000Z"
    },
@@ -128,8 +106,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51026332",
     "source": "Hacker News",
     "site": "adriankrebs.ch",
-    "points": 450,
-    "comments": 205,
+    "points": 481,
+    "comments": 231,
     "publishedAt": "2026-12-23T17:46:50.000Z"
    },
    {
@@ -139,20 +117,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51014479",
     "source": "Hacker News",
     "site": "mistral.ai",
-    "points": 408,
+    "points": 414,
     "comments": 128,
     "publishedAt": "2026-12-22T22:02:33.000Z"
-   },
-   {
-    "id": "hn-51010557",
-    "title": "Anthropic is speedrunning the \"trust\" problem",
-    "url": "https://news.ycombinator.com/item?id=51010557",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51010557",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 353,
-    "comments": 186,
-    "publishedAt": "2026-12-22T18:00:00.000Z"
    },
    {
     "id": "hn-51022963",
@@ -161,9 +128,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022963",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 322,
-    "comments": 97,
+    "points": 329,
+    "comments": 98,
     "publishedAt": "2026-12-23T13:43:24.000Z"
+   },
+   {
+    "id": "hn-51036911",
+    "title": "OpenAI has banned composing music in Codex",
+    "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51036911",
+    "source": "Hacker News",
+    "site": "reddit.com",
+    "points": 328,
+    "comments": 194,
+    "publishedAt": "2026-12-24T12:47:51.000Z"
    },
    {
     "id": "hn-51025030",
@@ -172,8 +150,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51025030",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 254,
-    "comments": 354,
+    "points": 259,
+    "comments": 359,
     "publishedAt": "2026-12-23T16:13:27.000Z"
    },
    {
@@ -184,19 +162,19 @@
     "source": "Hacker News",
     "site": "skepticalscience.com",
     "points": 247,
-    "comments": 163,
+    "comments": 165,
     "publishedAt": "2026-12-22T21:02:33.000Z"
    },
    {
-    "id": "hn-51010508",
-    "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-    "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51010508",
+    "id": "hn-51019266",
+    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51019266",
     "source": "Hacker News",
-    "site": "garygitton.com",
-    "points": 237,
-    "comments": 102,
-    "publishedAt": "2026-12-22T17:56:45.000Z"
+    "site": "metr.org",
+    "points": 227,
+    "comments": 200,
+    "publishedAt": "2026-12-23T06:40:37.000Z"
    },
    {
     "id": "hn-51012335",
@@ -210,25 +188,14 @@
     "publishedAt": "2026-12-22T19:56:29.000Z"
    },
    {
-    "id": "hn-51019266",
-    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51019266",
-    "source": "Hacker News",
-    "site": "metr.org",
-    "points": 223,
-    "comments": 197,
-    "publishedAt": "2026-12-23T06:40:37.000Z"
-   },
-   {
     "id": "hn-51021542",
     "title": "Ask HN: What is your experience with DeepSeek harness?",
     "url": "https://news.ycombinator.com/item?id=51021542",
     "discussionUrl": "https://news.ycombinator.com/item?id=51021542",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 218,
-    "comments": 128,
+    "points": 223,
+    "comments": 130,
     "publishedAt": "2026-12-23T11:29:39.000Z"
    },
    {
@@ -238,8 +205,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022760",
     "source": "Hacker News",
     "site": "fortressofdoors.com",
-    "points": 199,
-    "comments": 330,
+    "points": 207,
+    "comments": 339,
     "publishedAt": "2026-12-23T13:24:42.000Z"
    },
    {
@@ -249,64 +216,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51028083",
     "source": "Hacker News",
     "site": "e2b.dev",
-    "points": 179,
-    "comments": 87,
+    "points": 205,
+    "comments": 95,
     "publishedAt": "2026-12-23T19:56:25.000Z"
-   },
-   {
-    "id": "hn-51027369",
-    "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
-    "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51027369",
-    "source": "Hacker News",
-    "site": "theatlantic.com",
-    "points": 137,
-    "comments": 137,
-    "publishedAt": "2026-12-23T19:02:35.000Z"
-   },
-   {
-    "id": "hn-51033607",
-    "title": "Did OpenAI just ban Codex from composing music through code?",
-    "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51033607",
-    "source": "Hacker News",
-    "site": "reddit.com",
-    "points": 120,
-    "comments": 50,
-    "publishedAt": "2026-12-24T05:23:39.000Z"
-   },
-   {
-    "id": "hn-51022452",
-    "title": "Making sense of Anthropic's crypto dump",
-    "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51022452",
-    "source": "Hacker News",
-    "site": "symbolic.software",
-    "points": 118,
-    "comments": 25,
-    "publishedAt": "2026-12-23T12:58:14.000Z"
-   },
-   {
-    "id": "hn-51023360",
-    "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
-    "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51023360",
-    "source": "Hacker News",
-    "site": "assets.claude.com",
-    "points": 112,
-    "comments": 32,
-    "publishedAt": "2026-12-23T14:17:17.000Z"
-   },
-   {
-    "id": "hn-51025904",
-    "title": "Inference engineering for decision models",
-    "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51025904",
-    "source": "Hacker News",
-    "site": "baseten.co",
-    "points": 111,
-    "comments": 12,
-    "publishedAt": "2026-12-23T17:15:15.000Z"
    },
    {
     "id": "hn-51012583",
@@ -315,9 +227,97 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51012583",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 100,
-    "comments": 4,
+    "points": 197,
+    "comments": 7,
     "publishedAt": "2026-12-22T20:11:22.000Z"
+   },
+   {
+    "id": "hn-51033607",
+    "title": "Did OpenAI just ban Codex from composing music through code?",
+    "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51033607",
+    "source": "Hacker News",
+    "site": "reddit.com",
+    "points": 186,
+    "comments": 70,
+    "publishedAt": "2026-12-24T05:23:39.000Z"
+   },
+   {
+    "id": "hn-51022204",
+    "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51022204",
+    "source": "Hacker News",
+    "site": "wired.com",
+    "points": 172,
+    "comments": 120,
+    "publishedAt": "2026-12-23T12:35:09.000Z"
+   },
+   {
+    "id": "hn-51027369",
+    "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+    "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51027369",
+    "source": "Hacker News",
+    "site": "theatlantic.com",
+    "points": 139,
+    "comments": 140,
+    "publishedAt": "2026-12-23T19:02:35.000Z"
+   },
+   {
+    "id": "hn-51023360",
+    "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
+    "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51023360",
+    "source": "Hacker News",
+    "site": "assets.claude.com",
+    "points": 125,
+    "comments": 35,
+    "publishedAt": "2026-12-23T14:17:17.000Z"
+   },
+   {
+    "id": "hn-51022452",
+    "title": "Making sense of Anthropic's crypto dump",
+    "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51022452",
+    "source": "Hacker News",
+    "site": "symbolic.software",
+    "points": 120,
+    "comments": 26,
+    "publishedAt": "2026-12-23T12:58:14.000Z"
+   },
+   {
+    "id": "hn-51025904",
+    "title": "Inference engineering for decision models",
+    "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51025904",
+    "source": "Hacker News",
+    "site": "baseten.co",
+    "points": 114,
+    "comments": 15,
+    "publishedAt": "2026-12-23T17:15:15.000Z"
+   },
+   {
+    "id": "hn-51039208",
+    "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+    "url": "https://news.ycombinator.com/item?id=51039208",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51039208",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 100,
+    "comments": 107,
+    "publishedAt": "2026-12-24T15:58:39.000Z"
+   },
+   {
+    "id": "hn-51028795",
+    "title": "Anthropic's \"shadow company\" of AI agents",
+    "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51028795",
+    "source": "Hacker News",
+    "site": "the-decoder.com",
+    "points": 100,
+    "comments": 93,
+    "publishedAt": "2026-12-23T20:58:30.000Z"
    }
   ]
  }

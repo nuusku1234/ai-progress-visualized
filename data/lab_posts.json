@@ -4,7 +4,7 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-24T11:36:53.252Z",
+ "fetchedAt": "2026-12-24T18:51:14.404Z",
  "dataAsOf": "2026-12-23T15:21:10.000Z",
  "status": "ok",
  "note": "",
@@ -799,14 +799,6 @@
     "source": "Google Research",
     "site": "https://research.google/blog/",
     "publishedAt": "2026-11-25T17:10:27.000Z"
-   },
-   {
-    "id": "lab-https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-    "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-    "source": "Google DeepMind",
-    "site": "https://deepmind.google/blog/",
-    "publishedAt": "2026-11-24T13:07:53.000Z"
    }
   ]
  }

@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-24T11:37:01.344Z",
- "dataAsOf": "2026-12-24T05:23:39.000Z",
+ "fetchedAt": "2026-12-24T18:51:21.959Z",
+ "dataAsOf": "2026-12-24T15:58:39.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -56,14 +56,32 @@
     }
    },
    {
+    "id": "hn-51036170",
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
+    "source": "Hacker News",
+    "site": "vectorwire.ai",
+    "points": 877,
+    "comments": 521,
+    "publishedAt": "2026-12-24T11:33:09.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: business (\"company\")",
+     "category": "business"
+    }
+   },
+   {
     "id": "hn-51019938",
     "title": "Tell HN: Claude is stopping my everything",
     "url": "https://news.ycombinator.com/item?id=51019938",
     "discussionUrl": "https://news.ycombinator.com/item?id=51019938",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1608,
-    "comments": 728,
+    "points": 1626,
+    "comments": 732,
     "publishedAt": "2026-12-23T08:07:08.000Z",
     "kind": "hn",
     "impact": {
@@ -80,8 +98,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51016411",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 825,
-    "comments": 110,
+    "points": 831,
+    "comments": 114,
     "publishedAt": "2026-12-23T00:28:03.000Z",
     "kind": "hn",
     "impact": {
@@ -99,8 +117,6 @@
     "site": "https://mistral.ai/news",
     "publishedAt": "2026-12-22T12:00:42.000Z",
     "kind": "lab",
-    "points": 1576,
-    "discussionUrl": "https://news.ycombinator.com/item?id=51008586",
     "impact": {
      "score": 2,
      "real": false,
@@ -124,14 +140,50 @@
     }
    },
    {
+    "id": "hn-51039208",
+    "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+    "url": "https://news.ycombinator.com/item?id=51039208",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51039208",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 100,
+    "comments": 107,
+    "publishedAt": "2026-12-24T15:58:39.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: product or how-to (\"subscription\")",
+     "category": "product"
+    }
+   },
+   {
+    "id": "hn-51036911",
+    "title": "OpenAI has banned composing music in Codex",
+    "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51036911",
+    "source": "Hacker News",
+    "site": "reddit.com",
+    "points": 328,
+    "comments": 194,
+    "publishedAt": "2026-12-24T12:47:51.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: policy, law or government (\"banned\")",
+     "category": "policy"
+    }
+   },
+   {
     "id": "hn-51033607",
     "title": "Did OpenAI just ban Codex from composing music through code?",
     "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
     "discussionUrl": "https://news.ycombinator.com/item?id=51033607",
     "source": "Hacker News",
     "site": "reddit.com",
-    "points": 120,
-    "comments": 50,
+    "points": 186,
+    "comments": 70,
     "publishedAt": "2026-12-24T05:23:39.000Z",
     "kind": "hn",
     "impact": {
@@ -142,14 +194,32 @@
     }
    },
    {
+    "id": "hn-51028795",
+    "title": "Anthropic's \"shadow company\" of AI agents",
+    "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51028795",
+    "source": "Hacker News",
+    "site": "the-decoder.com",
+    "points": 100,
+    "comments": 93,
+    "publishedAt": "2026-12-23T20:58:30.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: business (\"company\")",
+     "category": "business"
+    }
+   },
+   {
     "id": "hn-51028083",
     "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
     "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
     "discussionUrl": "https://news.ycombinator.com/item?id=51028083",
     "source": "Hacker News",
     "site": "e2b.dev",
-    "points": 179,
-    "comments": 87,
+    "points": 205,
+    "comments": 95,
     "publishedAt": "2026-12-23T19:56:25.000Z",
     "kind": "hn",
     "impact": {
@@ -166,8 +236,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51027707",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 542,
-    "comments": 213,
+    "points": 556,
+    "comments": 221,
     "publishedAt": "2026-12-23T19:26:21.000Z",
     "kind": "hn",
     "impact": {
@@ -184,8 +254,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51027369",
     "source": "Hacker News",
     "site": "theatlantic.com",
-    "points": 137,
-    "comments": 137,
+    "points": 139,
+    "comments": 140,
     "publishedAt": "2026-12-23T19:02:35.000Z",
     "kind": "hn",
     "impact": {
@@ -202,8 +272,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51026332",
     "source": "Hacker News",
     "site": "adriankrebs.ch",
-    "points": 450,
-    "comments": 205,
+    "points": 481,
+    "comments": 231,
     "publishedAt": "2026-12-23T17:46:50.000Z",
     "kind": "hn",
     "impact": {
@@ -220,8 +290,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51025904",
     "source": "Hacker News",
     "site": "baseten.co",
-    "points": 111,
-    "comments": 12,
+    "points": 114,
+    "comments": 15,
     "publishedAt": "2026-12-23T17:15:15.000Z",
     "kind": "hn",
     "impact": {
@@ -238,8 +308,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51025030",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 254,
-    "comments": 354,
+    "points": 259,
+    "comments": 359,
     "publishedAt": "2026-12-23T16:13:27.000Z",
     "kind": "hn",
     "impact": {
@@ -256,8 +326,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51023360",
     "source": "Hacker News",
     "site": "assets.claude.com",
-    "points": 112,
-    "comments": 32,
+    "points": 125,
+    "comments": 35,
     "publishedAt": "2026-12-23T14:17:17.000Z",
     "kind": "hn",
     "impact": {
@@ -274,8 +344,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022963",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 322,
-    "comments": 97,
+    "points": 329,
+    "comments": 98,
     "publishedAt": "2026-12-23T13:43:24.000Z",
     "kind": "hn",
     "impact": {
@@ -292,8 +362,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022760",
     "source": "Hacker News",
     "site": "fortressofdoors.com",
-    "points": 199,
-    "comments": 330,
+    "points": 207,
+    "comments": 339,
     "publishedAt": "2026-12-23T13:24:42.000Z",
     "kind": "hn",
     "impact": {
@@ -310,7 +380,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022703",
     "source": "Hacker News",
     "site": "notebookcheck.net",
-    "points": 586,
+    "points": 591,
     "comments": 186,
     "publishedAt": "2026-12-23T13:19:20.000Z",
     "kind": "hn",
@@ -328,8 +398,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022452",
     "source": "Hacker News",
     "site": "symbolic.software",
-    "points": 118,
-    "comments": 25,
+    "points": 120,
+    "comments": 26,
     "publishedAt": "2026-12-23T12:58:14.000Z",
     "kind": "hn",
     "impact": {
@@ -340,14 +410,32 @@
     }
    },
    {
+    "id": "hn-51022204",
+    "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51022204",
+    "source": "Hacker News",
+    "site": "wired.com",
+    "points": 172,
+    "comments": 120,
+    "publishedAt": "2026-12-23T12:35:09.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: opinion or personal story (\"me\")",
+     "category": "opinion"
+    }
+   },
+   {
     "id": "hn-51021542",
     "title": "Ask HN: What is your experience with DeepSeek harness?",
     "url": "https://news.ycombinator.com/item?id=51021542",
     "discussionUrl": "https://news.ycombinator.com/item?id=51021542",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 218,
-    "comments": 128,
+    "points": 223,
+    "comments": 130,
     "publishedAt": "2026-12-23T11:29:39.000Z",
     "kind": "hn",
     "impact": {
@@ -364,8 +452,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51020354",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 526,
-    "comments": 430,
+    "points": 532,
+    "comments": 436,
     "publishedAt": "2026-12-23T08:57:45.000Z",
     "kind": "hn",
     "impact": {
@@ -382,8 +470,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51019266",
     "source": "Hacker News",
     "site": "metr.org",
-    "points": 223,
-    "comments": 197,
+    "points": 227,
+    "comments": 200,
     "publishedAt": "2026-12-23T06:40:37.000Z",
     "kind": "hn",
     "impact": {
@@ -430,7 +518,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51014479",
     "source": "Hacker News",
     "site": "mistral.ai",
-    "points": 408,
+    "points": 414,
     "comments": 128,
     "publishedAt": "2026-12-22T22:02:33.000Z",
     "kind": "hn",
@@ -439,96 +527,6 @@
      "real": false,
      "rule": "Excluded: finance (\"$\")",
      "category": "finance"
-    }
-   },
-   {
-    "id": "hn-51013474",
-    "title": "AI is worse for the climate than previously known",
-    "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51013474",
-    "source": "Hacker News",
-    "site": "skepticalscience.com",
-    "points": 247,
-    "comments": 163,
-    "publishedAt": "2026-12-22T21:02:33.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-51012583",
-    "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
-    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51012583",
-    "source": "Hacker News",
-    "site": "github.com",
-    "points": 100,
-    "comments": 4,
-    "publishedAt": "2026-12-22T20:11:22.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-51012335",
-    "title": "Anthropic's Crypto-Notes",
-    "url": "https://github.com/anthropics/crypto-notes",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51012335",
-    "source": "Hacker News",
-    "site": "github.com",
-    "points": 225,
-    "comments": 87,
-    "publishedAt": "2026-12-22T19:56:29.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-51012173",
-    "title": "Google got Gemini back to the frontier",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51012173",
-    "source": "Hacker News",
-    "site": "blog.google",
-    "points": 486,
-    "comments": 255,
-    "publishedAt": "2026-12-22T19:47:35.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-51011848",
-    "title": "I do not consent to be governed by AI corporations",
-    "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51011848",
-    "source": "Hacker News",
-    "site": "humanparadox.org",
-    "points": 503,
-    "comments": 260,
-    "publishedAt": "2026-12-22T19:28:08.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: opinion or personal story (\"i\")",
-     "category": "opinion"
     }
    }
   ]
