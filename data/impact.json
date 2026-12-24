@@ -4,35 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-23T23:07:24.791Z",
+ "fetchedAt": "2026-12-24T03:23:38.943Z",
  "dataAsOf": "2026-12-23",
  "status": "ok",
  "note": "",
  "data": {
   "items": [
-   {
-    "id": "model:minimax m2.1",
-    "date": "2025-12-23",
-    "title": "MiniMax-M2.1 (MiniMax)",
-    "url": "https://epoch.ai/data/ai-models",
-    "discussionUrl": null,
-    "org": "MiniMax",
-    "model": "MiniMax-M2.1",
-    "finalizedAt": "2026-12-05",
-    "category": "model",
-    "rule": "A new AI model in Epoch AI's or METR's records",
-    "score": 2,
-    "raw": 1.75,
-    "final": true,
-    "parts": [
-     {
-      "label": "Listed in Epoch AI's notable models",
-      "points": 0.75
-     }
-    ],
-    "firstScore": 2,
-    "day30Score": 2
-   },
    {
     "id": "model:hyperclova x seed 32b think",
     "date": "2025-12-29",
@@ -341,6 +318,29 @@
      {
       "label": "Listed in Epoch AI's notable models",
       "points": 0.75
+     }
+    ],
+    "firstScore": 2,
+    "day30Score": 2
+   },
+   {
+    "id": "model:gemini 3 deep think",
+    "date": "2026-02-12",
+    "title": "Gemini 3 Deep Think (Google DeepMind)",
+    "url": "https://epoch.ai/data/ai-models",
+    "discussionUrl": null,
+    "org": "Google DeepMind",
+    "model": "Gemini 3 Deep Think",
+    "finalizedAt": "2026-12-24",
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 2,
+    "raw": 1.5,
+    "final": true,
+    "parts": [
+     {
+      "label": "New record: CritPt (physics research)",
+      "points": 0.5
      }
     ],
     "firstScore": 2,
@@ -3767,7 +3767,7 @@
      }
     ],
     "firstScore": 2,
-    "day30Score": null
+    "day30Score": 4
    },
    {
     "id": "lab-https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
@@ -3788,7 +3788,7 @@
      }
     ],
     "firstScore": 1,
-    "day30Score": null
+    "day30Score": 3
    },
    {
     "id": "hn-50632756",
@@ -3809,7 +3809,7 @@
      }
     ],
     "firstScore": 1,
-    "day30Score": null
+    "day30Score": 3
    },
    {
     "id": "model:amazon ergo",
@@ -4188,17 +4188,17 @@
   },
   "excluded": {
    "finance": 64,
-   "other": 873,
+   "other": 868,
    "opinion": 142,
-   "product": 96,
-   "policy": 45,
+   "product": 95,
+   "policy": 44,
    "drama": 9,
    "business": 50,
    "marketing": 40,
    "old": 4
   },
-  "minor": 2341,
-  "showFrom": "2025-12-23",
+  "minor": 2347,
+  "showFrom": "2025-12-24",
   "inputs": {
    "missing": [],
    "notFresh": [],

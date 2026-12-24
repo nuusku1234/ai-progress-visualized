@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-23T23:07:24.791Z",
- "dataAsOf": "2026-12-23T19:26:21.000Z",
+ "fetchedAt": "2026-12-24T03:23:38.943Z",
+ "dataAsOf": "2026-12-23T19:56:25.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -62,8 +62,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51019938",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1570,
-    "comments": 701,
+    "points": 1590,
+    "comments": 711,
     "publishedAt": "2026-12-23T08:07:08.000Z",
     "kind": "hn",
     "impact": {
@@ -80,8 +80,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51016411",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 806,
-    "comments": 105,
+    "points": 816,
+    "comments": 106,
     "publishedAt": "2026-12-23T00:28:03.000Z",
     "kind": "hn",
     "impact": {
@@ -99,7 +99,7 @@
     "site": "https://mistral.ai/news",
     "publishedAt": "2026-12-22T12:00:42.000Z",
     "kind": "lab",
-    "points": 1562,
+    "points": 1565,
     "discussionUrl": "https://news.ycombinator.com/item?id=51008586",
     "impact": {
      "score": 2,
@@ -115,8 +115,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51004044",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1310,
-    "comments": 577,
+    "points": 1315,
+    "comments": 578,
     "publishedAt": "2026-12-22T09:36:14.000Z",
     "kind": "hn",
     "impact": {
@@ -133,7 +133,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002983",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1300,
+    "points": 1304,
     "comments": 358,
     "publishedAt": "2026-12-22T07:34:38.000Z",
     "kind": "hn",
@@ -151,8 +151,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002896",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1364,
-    "comments": 544,
+    "points": 1370,
+    "comments": 546,
     "publishedAt": "2026-12-22T07:21:28.000Z",
     "kind": "hn",
     "impact": {
@@ -169,8 +169,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002442",
     "source": "Hacker News",
     "site": "comentr.com",
-    "points": 1740,
-    "comments": 520,
+    "points": 1743,
+    "comments": 522,
     "publishedAt": "2026-12-22T06:05:14.000Z",
     "kind": "hn",
     "impact": {
@@ -178,60 +178,6 @@
      "real": false,
      "rule": "Excluded: opinion or personal story (\"my\")",
      "category": "opinion"
-    }
-   },
-   {
-    "id": "hn-51000903",
-    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-    "url": "https://news.ycombinator.com/item?id=51000903",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51000903",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 853,
-    "comments": 140,
-    "publishedAt": "2026-12-22T02:25:42.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 2,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-51000839",
-    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51000839",
-    "source": "Hacker News",
-    "site": "mutable.cc",
-    "points": 1223,
-    "comments": 651,
-    "publishedAt": "2026-12-22T02:18:16.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 2,
-     "real": false,
-     "rule": "Excluded: policy, law or government (\"government\")",
-     "category": "policy"
-    }
-   },
-   {
-    "id": "hn-50999634",
-    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50999634",
-    "source": "Hacker News",
-    "site": "simonwillison.net",
-    "points": 714,
-    "comments": 116,
-    "publishedAt": "2026-12-22T00:09:39.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 2,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
     }
    },
    {
@@ -250,14 +196,32 @@
     }
    },
    {
+    "id": "hn-51028083",
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51028083",
+    "source": "Hacker News",
+    "site": "e2b.dev",
+    "points": 127,
+    "comments": 67,
+    "publishedAt": "2026-12-23T19:56:25.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "hn-51027707",
     "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
     "url": "https://news.ycombinator.com/item?id=51027707",
     "discussionUrl": "https://news.ycombinator.com/item?id=51027707",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 253,
-    "comments": 112,
+    "points": 476,
+    "comments": 189,
     "publishedAt": "2026-12-23T19:26:21.000Z",
     "kind": "hn",
     "impact": {
@@ -274,8 +238,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51027369",
     "source": "Hacker News",
     "site": "theatlantic.com",
-    "points": 127,
-    "comments": 125,
+    "points": 131,
+    "comments": 132,
     "publishedAt": "2026-12-23T19:02:35.000Z",
     "kind": "hn",
     "impact": {
@@ -292,9 +256,27 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51026332",
     "source": "Hacker News",
     "site": "adriankrebs.ch",
-    "points": 291,
-    "comments": 144,
+    "points": 362,
+    "comments": 175,
     "publishedAt": "2026-12-23T17:46:50.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51025904",
+    "title": "Inference engineering for decision models",
+    "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51025904",
+    "source": "Hacker News",
+    "site": "baseten.co",
+    "points": 104,
+    "comments": 12,
+    "publishedAt": "2026-12-23T17:15:15.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
@@ -310,8 +292,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51025030",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 232,
-    "comments": 314,
+    "points": 247,
+    "comments": 328,
     "publishedAt": "2026-12-23T16:13:27.000Z",
     "kind": "hn",
     "impact": {
@@ -328,8 +310,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022963",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 290,
-    "comments": 81,
+    "points": 312,
+    "comments": 95,
     "publishedAt": "2026-12-23T13:43:24.000Z",
     "kind": "hn",
     "impact": {
@@ -346,8 +328,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022760",
     "source": "Hacker News",
     "site": "fortressofdoors.com",
-    "points": 166,
-    "comments": 295,
+    "points": 189,
+    "comments": 313,
     "publishedAt": "2026-12-23T13:24:42.000Z",
     "kind": "hn",
     "impact": {
@@ -364,8 +346,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022703",
     "source": "Hacker News",
     "site": "notebookcheck.net",
-    "points": 564,
-    "comments": 184,
+    "points": 569,
+    "comments": 185,
     "publishedAt": "2026-12-23T13:19:20.000Z",
     "kind": "hn",
     "impact": {
@@ -382,7 +364,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022452",
     "source": "Hacker News",
     "site": "symbolic.software",
-    "points": 108,
+    "points": 113,
     "comments": 25,
     "publishedAt": "2026-12-23T12:58:14.000Z",
     "kind": "hn",
@@ -400,8 +382,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51021542",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 194,
-    "comments": 117,
+    "points": 202,
+    "comments": 123,
     "publishedAt": "2026-12-23T11:29:39.000Z",
     "kind": "hn",
     "impact": {
@@ -418,8 +400,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51020354",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 512,
-    "comments": 410,
+    "points": 518,
+    "comments": 420,
     "publishedAt": "2026-12-23T08:57:45.000Z",
     "kind": "hn",
     "impact": {
@@ -436,10 +418,25 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51019266",
     "source": "Hacker News",
     "site": "metr.org",
-    "points": 199,
-    "comments": 170,
+    "points": 209,
+    "comments": 172,
     "publishedAt": "2026-12-23T06:40:37.000Z",
     "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "kind": "lab",
     "impact": {
      "score": 1,
      "real": false,
@@ -469,8 +466,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51014479",
     "source": "Hacker News",
     "site": "mistral.ai",
-    "points": 398,
-    "comments": 122,
+    "points": 403,
+    "comments": 127,
     "publishedAt": "2026-12-22T22:02:33.000Z",
     "kind": "hn",
     "impact": {
@@ -487,7 +484,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51013474",
     "source": "Hacker News",
     "site": "skepticalscience.com",
-    "points": 245,
+    "points": 246,
     "comments": 163,
     "publishedAt": "2026-12-22T21:02:33.000Z",
     "kind": "hn",
@@ -505,8 +502,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51012335",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 220,
-    "comments": 84,
+    "points": 224,
+    "comments": 85,
     "publishedAt": "2026-12-22T19:56:29.000Z",
     "kind": "hn",
     "impact": {
@@ -523,8 +520,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51012173",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 478,
-    "comments": 249,
+    "points": 480,
+    "comments": 251,
     "publishedAt": "2026-12-22T19:47:35.000Z",
     "kind": "hn",
     "impact": {

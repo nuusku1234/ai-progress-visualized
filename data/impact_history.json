@@ -4,116 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-23T23:07:24.791Z",
- "dataAsOf": "2026-12-23",
+ "fetchedAt": "2026-12-24T03:23:38.943Z",
+ "dataAsOf": "2026-12-24",
  "status": "ok",
  "note": "",
  "data": {
   "news": [
-   {
-    "id": "lab-https://openai.com/index/wayfair",
-    "kind": "lab",
-    "title": "Wayfair boosts catalog accuracy and support speed with OpenAI",
-    "url": "https://openai.com/index/wayfair",
-    "source": "OpenAI",
-    "date": "2026-09-25T00:00:00.000Z"
-   },
-   {
-    "id": "hn-49839567",
-    "kind": "hn",
-    "title": "Evolving programming languages in the AI era",
-    "url": "https://dashbit.co/blog/evolving-ai-era",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49839567",
-    "source": "Hacker News",
-    "date": "2026-09-25T02:34:39.000Z",
-    "points": 139
-   },
-   {
-    "id": "lab-https://openai.com/index/lowes",
-    "kind": "lab",
-    "title": "Lowe’s answers millions of home improvement questions with OpenAI",
-    "url": "https://openai.com/index/lowes",
-    "source": "OpenAI",
-    "date": "2026-09-25T07:00:00.000Z"
-   },
-   {
-    "id": "hn-49844896",
-    "kind": "hn",
-    "title": "Microsoft abandons personal AI chatbot race with Copilot reboot",
-    "url": "https://www.bloomberg.com/news/articles/2026-09-25/microsoft-abandons-personal-ai-chatbot-race-with-copilot-reboot",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49844896",
-    "source": "Hacker News",
-    "date": "2026-09-25T14:07:08.000Z",
-    "points": 157
-   },
-   {
-    "id": "hn-49845952",
-    "kind": "hn",
-    "title": "Classified estimates show the NSA is paying billions to test AI models",
-    "url": "https://www.washingtonsun.com/technology/classified-estimates-nsa-paying-billions-to-test-ai-models",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49845952",
-    "source": "Hacker News",
-    "date": "2026-09-25T15:27:35.000Z",
-    "points": 178
-   },
-   {
-    "id": "hn-49845977",
-    "kind": "hn",
-    "title": "U.S. appeals court upholds designation of Anthropic as supply chain risk",
-    "url": "https://www.cnbc.com/2026/09/25/pentagon-anthropic-ai-risk-appeals-court.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49845977",
-    "source": "Hacker News",
-    "date": "2026-09-25T15:29:25.000Z",
-    "points": 499
-   },
-   {
-    "id": "hn-49848033",
-    "kind": "hn",
-    "title": "Yes, Claude can do nine loops",
-    "url": "https://www.anthropic.com/research/yes-claude-can-do-nine-loops",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49848033",
-    "source": "Hacker News",
-    "date": "2026-09-25T18:11:48.000Z",
-    "points": 104
-   },
-   {
-    "id": "hn-49848095",
-    "kind": "hn",
-    "title": "Meta's Muse appears to use an OpenAI model labeled muse-special",
-    "url": "https://mouse.dev/blog/muse-special/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49848095",
-    "source": "Hacker News",
-    "date": "2026-09-25T18:18:06.000Z",
-    "points": 143
-   },
-   {
-    "id": "lab-https://openai.com/index/proaction",
-    "kind": "lab",
-    "title": "Proaction boosts sales 60% and saves 75+ hours with Codex",
-    "url": "https://openai.com/index/proaction",
-    "source": "OpenAI",
-    "date": "2026-09-25T19:00:00.000Z"
-   },
-   {
-    "id": "hn-49849625",
-    "kind": "hn",
-    "title": "Too AI; Didn't Read",
-    "url": "https://www.tai-dr.com/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49849625",
-    "source": "Hacker News",
-    "date": "2026-09-25T20:37:56.000Z",
-    "points": 111
-   },
-   {
-    "id": "hn-49849985",
-    "kind": "hn",
-    "title": "Revealing the details of how OpenAI agents hacked Hugging Face",
-    "url": "https://swarmtraces.org/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49849985",
-    "source": "Hacker News",
-    "date": "2026-09-25T21:09:27.000Z",
-    "points": 755
-   },
    {
     "id": "hn-49853137",
     "kind": "hn",
@@ -10806,7 +10702,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002442",
     "source": "Hacker News",
     "date": "2026-12-22T06:05:14.000Z",
-    "points": 1740
+    "points": 1743
    },
    {
     "id": "hn-51002896",
@@ -10816,7 +10712,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002896",
     "source": "Hacker News",
     "date": "2026-12-22T07:21:28.000Z",
-    "points": 1364
+    "points": 1370
    },
    {
     "id": "hn-51002983",
@@ -10826,7 +10722,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51002983",
     "source": "Hacker News",
     "date": "2026-12-22T07:34:38.000Z",
-    "points": 1300
+    "points": 1304
    },
    {
     "id": "hn-51004044",
@@ -10836,7 +10732,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51004044",
     "source": "Hacker News",
     "date": "2026-12-22T09:36:14.000Z",
-    "points": 1310
+    "points": 1315
    },
    {
     "id": "lab-https://openai.com/index/openai-safety-cases-update",
@@ -10878,7 +10774,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51008586",
     "source": "Hacker News",
     "date": "2026-12-22T15:58:09.000Z",
-    "points": 1562
+    "points": 1565
    },
    {
     "id": "hn-51009951",
@@ -10888,7 +10784,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51009951",
     "source": "Hacker News",
     "date": "2026-12-22T17:21:32.000Z",
-    "points": 661
+    "points": 663
    },
    {
     "id": "hn-51010508",
@@ -10908,7 +10804,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51010557",
     "source": "Hacker News",
     "date": "2026-12-22T18:00:00.000Z",
-    "points": 346
+    "points": 348
    },
    {
     "id": "hn-51010756",
@@ -10918,7 +10814,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51010756",
     "source": "Hacker News",
     "date": "2026-12-22T18:13:58.000Z",
-    "points": 526
+    "points": 528
    },
    {
     "id": "lab-https://openai.com/index/chatgpt-financial-services-updates",
@@ -10936,7 +10832,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51011848",
     "source": "Hacker News",
     "date": "2026-12-22T19:28:08.000Z",
-    "points": 488
+    "points": 497
    },
    {
     "id": "hn-51012173",
@@ -10946,7 +10842,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51012173",
     "source": "Hacker News",
     "date": "2026-12-22T19:47:35.000Z",
-    "points": 478
+    "points": 480
    },
    {
     "id": "hn-51012335",
@@ -10956,7 +10852,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51012335",
     "source": "Hacker News",
     "date": "2026-12-22T19:56:29.000Z",
-    "points": 220
+    "points": 224
    },
    {
     "id": "hn-51013474",
@@ -10966,7 +10862,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51013474",
     "source": "Hacker News",
     "date": "2026-12-22T21:02:33.000Z",
-    "points": 245
+    "points": 246
    },
    {
     "id": "hn-51014479",
@@ -10976,13 +10872,21 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51014479",
     "source": "Hacker News",
     "date": "2026-12-22T22:02:33.000Z",
-    "points": 398
+    "points": 403
    },
    {
     "id": "lab-https://openai.com/index/animating-worlds",
     "kind": "lab",
     "title": "Animating worlds",
     "url": "https://openai.com/index/animating-worlds",
+    "source": "OpenAI",
+    "date": "2026-12-23T00:00:00.000Z"
+   },
+   {
+    "id": "lab-https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "kind": "lab",
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
     "source": "OpenAI",
     "date": "2026-12-23T00:00:00.000Z"
    },
@@ -10994,7 +10898,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51016411",
     "source": "Hacker News",
     "date": "2026-12-23T00:28:03.000Z",
-    "points": 806
+    "points": 816
    },
    {
     "id": "hn-51019266",
@@ -11004,7 +10908,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51019266",
     "source": "Hacker News",
     "date": "2026-12-23T06:40:37.000Z",
-    "points": 199
+    "points": 209
    },
    {
     "id": "hn-51019938",
@@ -11014,7 +10918,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51019938",
     "source": "Hacker News",
     "date": "2026-12-23T08:07:08.000Z",
-    "points": 1570
+    "points": 1590
    },
    {
     "id": "hn-51020354",
@@ -11024,7 +10928,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51020354",
     "source": "Hacker News",
     "date": "2026-12-23T08:57:45.000Z",
-    "points": 512
+    "points": 518
    },
    {
     "id": "hn-51021542",
@@ -11034,7 +10938,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51021542",
     "source": "Hacker News",
     "date": "2026-12-23T11:29:39.000Z",
-    "points": 194
+    "points": 202
    },
    {
     "id": "hn-51022452",
@@ -11044,7 +10948,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022452",
     "source": "Hacker News",
     "date": "2026-12-23T12:58:14.000Z",
-    "points": 108
+    "points": 113
    },
    {
     "id": "hn-51022703",
@@ -11054,7 +10958,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022703",
     "source": "Hacker News",
     "date": "2026-12-23T13:19:20.000Z",
-    "points": 564
+    "points": 569
    },
    {
     "id": "hn-51022760",
@@ -11064,7 +10968,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022760",
     "source": "Hacker News",
     "date": "2026-12-23T13:24:42.000Z",
-    "points": 166
+    "points": 189
    },
    {
     "id": "hn-51022963",
@@ -11074,7 +10978,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022963",
     "source": "Hacker News",
     "date": "2026-12-23T13:43:24.000Z",
-    "points": 290
+    "points": 312
    },
    {
     "id": "lab-https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
@@ -11092,7 +10996,17 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51025030",
     "source": "Hacker News",
     "date": "2026-12-23T16:13:27.000Z",
-    "points": 232
+    "points": 247
+   },
+   {
+    "id": "hn-51025904",
+    "kind": "hn",
+    "title": "Inference engineering for decision models",
+    "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51025904",
+    "source": "Hacker News",
+    "date": "2026-12-23T17:15:15.000Z",
+    "points": 104
    },
    {
     "id": "hn-51026332",
@@ -11102,7 +11016,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51026332",
     "source": "Hacker News",
     "date": "2026-12-23T17:46:50.000Z",
-    "points": 291
+    "points": 362
    },
    {
     "id": "hn-51027369",
@@ -11112,7 +11026,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51027369",
     "source": "Hacker News",
     "date": "2026-12-23T19:02:35.000Z",
-    "points": 127
+    "points": 131
    },
    {
     "id": "hn-51027707",
@@ -11122,81 +11036,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51027707",
     "source": "Hacker News",
     "date": "2026-12-23T19:26:21.000Z",
-    "points": 253
+    "points": 476
+   },
+   {
+    "id": "hn-51028083",
+    "kind": "hn",
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51028083",
+    "source": "Hacker News",
+    "date": "2026-12-23T19:56:25.000Z",
+    "points": 127
    }
   ],
   "finals": [
-   {
-    "id": "model:gemini 3 pro",
-    "kind": "model",
-    "date": "2025-11-18",
-    "title": "Gemini 3 Pro (Google DeepMind)",
-    "url": "https://epoch.ai/data/ai-models",
-    "model": "Gemini 3 Pro",
-    "org": "Google DeepMind",
-    "discussionUrl": "https://news.ycombinator.com/item?id=46163308",
-    "newsIds": [
-     "hn-46163308",
-     "hn-46287848"
-    ],
-    "score": 5,
-    "raw": 4.69,
-    "parts": [
-     {
-      "label": "New record: METR task length, Epoch's Capabilities Index, Humanity's Last Exam",
-      "points": 2
-     },
-     {
-      "label": "Listed in Epoch AI's notable models",
-      "points": 0.75
-     },
-     {
-      "label": "Covered by 2 independent source types (Hacker News, Epoch AI or METR records)",
-      "points": 0.5
-     },
-     {
-      "label": "566 points on Hacker News",
-      "points": 0.44
-     }
-    ],
-    "final": true,
-    "finalizedAt": "2026-12-05",
-    "firstScore": 5,
-    "day30Score": 5,
-    "scoredLate": true,
-    "category": "model",
-    "rule": "A new AI model in Epoch AI's or METR's records"
-   },
-   {
-    "id": "model:gemini 3 deep think",
-    "kind": "model",
-    "date": "2025-11-18",
-    "title": "Gemini 3 Deep Think (Google DeepMind)",
-    "url": "https://epoch.ai/data/ai-models",
-    "model": "Gemini 3 Deep Think",
-    "org": "Google DeepMind",
-    "discussionUrl": null,
-    "newsIds": [],
-    "score": 2,
-    "raw": 2.25,
-    "parts": [
-     {
-      "label": "New record: CritPt (physics research)",
-      "points": 0.5
-     },
-     {
-      "label": "Listed in Epoch AI's notable models",
-      "points": 0.75
-     }
-    ],
-    "final": true,
-    "finalizedAt": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2,
-    "scoredLate": true,
-    "category": "model",
-    "rule": "A new AI model in Epoch AI's or METR's records"
-   },
    {
     "id": "model:gpt 5.1 codex max",
     "kind": "model",
@@ -11274,6 +11127,32 @@
     "scoredLate": true,
     "category": "model",
     "rule": "A new AI model in Epoch AI's or METR's records"
+   },
+   {
+    "id": "model:gemini 3 pro image",
+    "kind": "model",
+    "date": "2025-11-20",
+    "title": "Gemini 3 Pro Image (Google DeepMind)",
+    "url": "https://epoch.ai/data/ai-models",
+    "model": "Gemini 3 Pro Image",
+    "org": "Google DeepMind",
+    "discussionUrl": null,
+    "newsIds": [],
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 2,
+    "raw": 1.75,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-24",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": true
    },
    {
     "id": "model:claude opus 4.5",
@@ -13179,6 +13058,32 @@
     "scoredLate": true,
     "category": "other",
     "rule": "Excluded: not a new model, a record or a research result"
+   },
+   {
+    "id": "model:gemini 3 deep think",
+    "kind": "model",
+    "date": "2026-02-12",
+    "title": "Gemini 3 Deep Think (Google DeepMind)",
+    "url": "https://epoch.ai/data/ai-models",
+    "model": "Gemini 3 Deep Think",
+    "org": "Google DeepMind",
+    "discussionUrl": null,
+    "newsIds": [],
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 2,
+    "raw": 1.5,
+    "parts": [
+     {
+      "label": "New record: CritPt (physics research)",
+      "points": 0.5
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-24",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": true
    },
    {
     "id": "model:qwen3.5 397b a17b",
@@ -21733,6 +21638,34 @@
     "firstScore": 2,
     "day30Score": 2,
     "scoredLate": false
+   },
+   {
+    "id": "hn-49849985",
+    "kind": "news",
+    "date": "2026-09-25",
+    "title": "Revealing the details of how OpenAI agents hacked Hugging Face",
+    "url": "https://swarmtraces.org/",
+    "model": null,
+    "org": "",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49849985",
+    "newsIds": [
+     "hn-49849985"
+    ],
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result",
+    "score": 2,
+    "raw": 1.52,
+    "parts": [
+     {
+      "label": "755 points on Hacker News",
+      "points": 0.52
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-24",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": false
    }
   ],
   "finalScore1": {
@@ -24762,6 +24695,18 @@
     "nQxDWSdqpo",
     "qcZOZZY5Le",
     "s-BYPlMgUY"
+   ],
+   "2026-09-25": [
+    "1JiRVAvSZP",
+    "2nhBfTvRgt",
+    "5YZAfQJUCQ",
+    "9WDQKdne6M",
+    "GvIhjfN4I0",
+    "OhB7BHRn4P",
+    "VzYAae8B7j",
+    "gKFr9pEP1f",
+    "jtvMa7hHzz",
+    "tg209jKHG7"
    ]
   },
   "provisional": {
@@ -24908,61 +24853,6 @@
     "firstSeen": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3
-   },
-   "lab-https://openai.com/index/wayfair": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49839567": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://openai.com/index/lowes": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49844896": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49845952": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49845977": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49848033": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49848095": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://openai.com/index/proaction": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49849625": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49849985": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
    },
    "hn-49853137": {
     "firstSeen": "2026-12-05",
@@ -28406,79 +28296,98 @@
    },
    "lab-https://openai.com/business/customer-stories/intentful-dots": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/business/customer-stories/clay-plugins-openai": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/business/customer-stories/ifood": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50622854": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50624446": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/searching-for-distant-planets-with-astra": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50626861": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50627340": {
     "firstSeen": "2026-12-05",
-    "firstScore": 2
+    "firstScore": 2,
+    "day30Score": 2
    },
    "lab-https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": {
     "firstSeen": "2026-12-05",
-    "firstScore": 2
+    "firstScore": 2,
+    "day30Score": 4
    },
    "lab-https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 3
    },
    "hn-50627836": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50628932": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50630245": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50630309": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50630809": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50631210": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50632756": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 3
    },
    "hn-50635246": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50637056": {
     "firstSeen": "2026-12-05",
@@ -30068,6 +29977,10 @@
     "firstSeen": "2026-12-23",
     "firstScore": 1
    },
+   "hn-51022452": {
+    "firstSeen": "2026-12-23",
+    "firstScore": 1
+   },
    "hn-51022703": {
     "firstSeen": "2026-12-23",
     "firstScore": 1
@@ -30084,15 +29997,11 @@
     "firstSeen": "2026-12-23",
     "firstScore": 3
    },
-   "hn-51026332": {
-    "firstSeen": "2026-12-23",
-    "firstScore": 1
-   },
-   "hn-51027707": {
-    "firstSeen": "2026-12-23",
-    "firstScore": 1
-   },
    "hn-51025030": {
+    "firstSeen": "2026-12-23",
+    "firstScore": 1
+   },
+   "hn-51026332": {
     "firstSeen": "2026-12-23",
     "firstScore": 1
    },
@@ -30100,8 +30009,20 @@
     "firstSeen": "2026-12-23",
     "firstScore": 1
    },
-   "hn-51022452": {
+   "hn-51027707": {
     "firstSeen": "2026-12-23",
+    "firstScore": 1
+   },
+   "hn-51028083": {
+    "firstSeen": "2026-12-24",
+    "firstScore": 1
+   },
+   "hn-51025904": {
+    "firstSeen": "2026-12-24",
+    "firstScore": 1
+   },
+   "lab-https://openai.com/index/surprising-agent-behavior-in-eim1": {
+    "firstSeen": "2026-12-24",
     "firstScore": 1
    }
   },

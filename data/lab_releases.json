@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0 (Epoch AI)",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-23T17:27:35.848Z",
+ "fetchedAt": "2026-12-24T03:23:38.943Z",
  "dataAsOf": "2026-12-21",
  "status": "ok",
  "note": "",
@@ -18,7 +18,7 @@
      "date": "2026-12-21",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 2
+     "daysAgo": 3
     },
     "latestPost": {
      "title": "Animating worlds",
@@ -34,7 +34,7 @@
      "date": "2026-12-21",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 2
+     "daysAgo": 3
     },
     "latestPost": null
    },
@@ -46,7 +46,7 @@
      "date": "2026-12-18",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 5
+     "daysAgo": 6
     },
     "latestPost": {
      "title": "Bringing real-time security oversight to AI agents",
@@ -62,7 +62,7 @@
      "date": "2026-12-18",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 5
+     "daysAgo": 6
     },
     "latestPost": null
    },
@@ -74,7 +74,7 @@
      "date": "2026-10-14",
      "datedBy": "Epoch AI notable models",
      "datedByUrl": "https://epoch.ai/data/ai-models",
-     "daysAgo": 70
+     "daysAgo": 71
     },
     "latestPost": null
    },
@@ -86,7 +86,7 @@
      "date": "2026-10-17",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 67
+     "daysAgo": 68
     },
     "latestPost": null
    },
@@ -98,7 +98,7 @@
      "date": "2026-12-04",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 19
+     "daysAgo": 20
     },
     "latestPost": null
    },
@@ -110,7 +110,7 @@
      "date": "2026-12-17",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 6
+     "daysAgo": 7
     },
     "latestPost": {
      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
