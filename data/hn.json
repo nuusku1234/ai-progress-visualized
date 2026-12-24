@@ -4,24 +4,13 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-24T03:23:29.590Z",
- "dataAsOf": "2026-12-23T19:56:25.000Z",
+ "fetchedAt": "2026-12-24T11:36:52.823Z",
+ "dataAsOf": "2026-12-24T05:23:39.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 81,
+  "checked": 80,
   "items": [
-   {
-    "id": "hn-51002442",
-    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51002442",
-    "source": "Hacker News",
-    "site": "comentr.com",
-    "points": 1743,
-    "comments": 522,
-    "publishedAt": "2026-12-22T06:05:14.000Z"
-   },
    {
     "id": "hn-51019938",
     "title": "Tell HN: Claude is stopping my everything",
@@ -29,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51019938",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1590,
-    "comments": 711,
+    "points": 1608,
+    "comments": 728,
     "publishedAt": "2026-12-23T08:07:08.000Z"
    },
    {
@@ -40,42 +29,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51008586",
     "source": "Hacker News",
     "site": "mistral.ai",
-    "points": 1565,
-    "comments": 328,
+    "points": 1576,
+    "comments": 330,
     "publishedAt": "2026-12-22T15:58:09.000Z"
-   },
-   {
-    "id": "hn-51002896",
-    "title": "Ask HN: Where did you move to from Claude Code",
-    "url": "https://news.ycombinator.com/item?id=51002896",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51002896",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 1370,
-    "comments": 546,
-    "publishedAt": "2026-12-22T07:21:28.000Z"
-   },
-   {
-    "id": "hn-51004044",
-    "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-    "url": "https://news.ycombinator.com/item?id=51004044",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51004044",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 1315,
-    "comments": 578,
-    "publishedAt": "2026-12-22T09:36:14.000Z"
-   },
-   {
-    "id": "hn-51002983",
-    "title": "I'm canceling my Anthropic Max subscription",
-    "url": "https://news.ycombinator.com/item?id=51002983",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51002983",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 1304,
-    "comments": 358,
-    "publishedAt": "2026-12-22T07:34:38.000Z"
    },
    {
     "id": "hn-51016411",
@@ -84,8 +40,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51016411",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 816,
-    "comments": 106,
+    "points": 825,
+    "comments": 110,
     "publishedAt": "2026-12-23T00:28:03.000Z"
    },
    {
@@ -95,8 +51,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51009951",
     "source": "Hacker News",
     "site": "claude.com",
-    "points": 663,
-    "comments": 278,
+    "points": 667,
+    "comments": 281,
     "publishedAt": "2026-12-22T17:21:32.000Z"
    },
    {
@@ -106,9 +62,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022703",
     "source": "Hacker News",
     "site": "notebookcheck.net",
-    "points": 569,
-    "comments": 185,
+    "points": 586,
+    "comments": 186,
     "publishedAt": "2026-12-23T13:19:20.000Z"
+   },
+   {
+    "id": "hn-51027707",
+    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "url": "https://news.ycombinator.com/item?id=51027707",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51027707",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 542,
+    "comments": 213,
+    "publishedAt": "2026-12-23T19:26:21.000Z"
    },
    {
     "id": "hn-51010756",
@@ -117,8 +84,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51010756",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 528,
-    "comments": 532,
+    "points": 532,
+    "comments": 534,
     "publishedAt": "2026-12-22T18:13:58.000Z"
    },
    {
@@ -128,8 +95,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51020354",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 518,
-    "comments": 420,
+    "points": 526,
+    "comments": 430,
     "publishedAt": "2026-12-23T08:57:45.000Z"
    },
    {
@@ -139,8 +106,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51011848",
     "source": "Hacker News",
     "site": "humanparadox.org",
-    "points": 497,
-    "comments": 259,
+    "points": 503,
+    "comments": 260,
     "publishedAt": "2026-12-22T19:28:08.000Z"
    },
    {
@@ -150,31 +117,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51012173",
     "source": "Hacker News",
     "site": "blog.google",
-    "points": 480,
-    "comments": 251,
+    "points": 486,
+    "comments": 255,
     "publishedAt": "2026-12-22T19:47:35.000Z"
-   },
-   {
-    "id": "hn-51027707",
-    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-    "url": "https://news.ycombinator.com/item?id=51027707",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51027707",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 476,
-    "comments": 189,
-    "publishedAt": "2026-12-23T19:26:21.000Z"
-   },
-   {
-    "id": "hn-51014479",
-    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-    "url": "https://mistral.ai/pricing/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51014479",
-    "source": "Hacker News",
-    "site": "mistral.ai",
-    "points": 403,
-    "comments": 127,
-    "publishedAt": "2026-12-22T22:02:33.000Z"
    },
    {
     "id": "hn-51026332",
@@ -183,9 +128,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51026332",
     "source": "Hacker News",
     "site": "adriankrebs.ch",
-    "points": 362,
-    "comments": 175,
+    "points": 450,
+    "comments": 205,
     "publishedAt": "2026-12-23T17:46:50.000Z"
+   },
+   {
+    "id": "hn-51014479",
+    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+    "url": "https://mistral.ai/pricing/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51014479",
+    "source": "Hacker News",
+    "site": "mistral.ai",
+    "points": 408,
+    "comments": 128,
+    "publishedAt": "2026-12-22T22:02:33.000Z"
    },
    {
     "id": "hn-51010557",
@@ -194,8 +150,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51010557",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 348,
-    "comments": 185,
+    "points": 353,
+    "comments": 186,
     "publishedAt": "2026-12-22T18:00:00.000Z"
    },
    {
@@ -205,20 +161,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022963",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 312,
-    "comments": 95,
+    "points": 322,
+    "comments": 97,
     "publishedAt": "2026-12-23T13:43:24.000Z"
-   },
-   {
-    "id": "hn-51001448",
-    "title": "Sitting Congress members have ties to Anthropic",
-    "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51001448",
-    "source": "Hacker News",
-    "site": "kevinnbass.github.io",
-    "points": 277,
-    "comments": 77,
-    "publishedAt": "2026-12-22T03:33:41.000Z"
    },
    {
     "id": "hn-51025030",
@@ -227,8 +172,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51025030",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 247,
-    "comments": 328,
+    "points": 254,
+    "comments": 354,
     "publishedAt": "2026-12-23T16:13:27.000Z"
    },
    {
@@ -238,7 +183,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51013474",
     "source": "Hacker News",
     "site": "skepticalscience.com",
-    "points": 246,
+    "points": 247,
     "comments": 163,
     "publishedAt": "2026-12-22T21:02:33.000Z"
    },
@@ -250,7 +195,7 @@
     "source": "Hacker News",
     "site": "garygitton.com",
     "points": 237,
-    "comments": 100,
+    "comments": 102,
     "publishedAt": "2026-12-22T17:56:45.000Z"
    },
    {
@@ -260,8 +205,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51012335",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 224,
-    "comments": 85,
+    "points": 225,
+    "comments": 87,
     "publishedAt": "2026-12-22T19:56:29.000Z"
    },
    {
@@ -271,8 +216,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51019266",
     "source": "Hacker News",
     "site": "metr.org",
-    "points": 209,
-    "comments": 172,
+    "points": 223,
+    "comments": 197,
     "publishedAt": "2026-12-23T06:40:37.000Z"
    },
    {
@@ -282,8 +227,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51021542",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 202,
-    "comments": 123,
+    "points": 218,
+    "comments": 128,
     "publishedAt": "2026-12-23T11:29:39.000Z"
    },
    {
@@ -293,31 +238,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022760",
     "source": "Hacker News",
     "site": "fortressofdoors.com",
-    "points": 189,
-    "comments": 313,
+    "points": 199,
+    "comments": 330,
     "publishedAt": "2026-12-23T13:24:42.000Z"
-   },
-   {
-    "id": "hn-51001491",
-    "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-    "url": "https://github.com/day50-dev/unrefuse",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51001491",
-    "source": "Hacker News",
-    "site": "github.com",
-    "points": 141,
-    "comments": 27,
-    "publishedAt": "2026-12-22T03:39:25.000Z"
-   },
-   {
-    "id": "hn-51027369",
-    "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
-    "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51027369",
-    "source": "Hacker News",
-    "site": "theatlantic.com",
-    "points": 131,
-    "comments": 132,
-    "publishedAt": "2026-12-23T19:02:35.000Z"
    },
    {
     "id": "hn-51028083",
@@ -326,9 +249,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51028083",
     "source": "Hacker News",
     "site": "e2b.dev",
-    "points": 127,
-    "comments": 67,
+    "points": 179,
+    "comments": 87,
     "publishedAt": "2026-12-23T19:56:25.000Z"
+   },
+   {
+    "id": "hn-51027369",
+    "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+    "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51027369",
+    "source": "Hacker News",
+    "site": "theatlantic.com",
+    "points": 137,
+    "comments": 137,
+    "publishedAt": "2026-12-23T19:02:35.000Z"
+   },
+   {
+    "id": "hn-51033607",
+    "title": "Did OpenAI just ban Codex from composing music through code?",
+    "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51033607",
+    "source": "Hacker News",
+    "site": "reddit.com",
+    "points": 120,
+    "comments": 50,
+    "publishedAt": "2026-12-24T05:23:39.000Z"
    },
    {
     "id": "hn-51022452",
@@ -337,9 +282,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022452",
     "source": "Hacker News",
     "site": "symbolic.software",
-    "points": 113,
+    "points": 118,
     "comments": 25,
     "publishedAt": "2026-12-23T12:58:14.000Z"
+   },
+   {
+    "id": "hn-51023360",
+    "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
+    "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51023360",
+    "source": "Hacker News",
+    "site": "assets.claude.com",
+    "points": 112,
+    "comments": 32,
+    "publishedAt": "2026-12-23T14:17:17.000Z"
    },
    {
     "id": "hn-51025904",
@@ -348,9 +304,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51025904",
     "source": "Hacker News",
     "site": "baseten.co",
-    "points": 104,
+    "points": 111,
     "comments": 12,
     "publishedAt": "2026-12-23T17:15:15.000Z"
+   },
+   {
+    "id": "hn-51012583",
+    "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51012583",
+    "source": "Hacker News",
+    "site": "github.com",
+    "points": 100,
+    "comments": 4,
+    "publishedAt": "2026-12-22T20:11:22.000Z"
    }
   ]
  }

@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-24T03:23:38.943Z",
+ "fetchedAt": "2026-12-24T11:37:01.344Z",
  "dataAsOf": "2026-12-24",
  "status": "ok",
  "note": "",
@@ -10774,7 +10774,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51008586",
     "source": "Hacker News",
     "date": "2026-12-22T15:58:09.000Z",
-    "points": 1565
+    "points": 1576
    },
    {
     "id": "hn-51009951",
@@ -10784,7 +10784,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51009951",
     "source": "Hacker News",
     "date": "2026-12-22T17:21:32.000Z",
-    "points": 663
+    "points": 667
    },
    {
     "id": "hn-51010508",
@@ -10804,7 +10804,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51010557",
     "source": "Hacker News",
     "date": "2026-12-22T18:00:00.000Z",
-    "points": 348
+    "points": 353
    },
    {
     "id": "hn-51010756",
@@ -10814,7 +10814,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51010756",
     "source": "Hacker News",
     "date": "2026-12-22T18:13:58.000Z",
-    "points": 528
+    "points": 532
    },
    {
     "id": "lab-https://openai.com/index/chatgpt-financial-services-updates",
@@ -10832,7 +10832,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51011848",
     "source": "Hacker News",
     "date": "2026-12-22T19:28:08.000Z",
-    "points": 497
+    "points": 503
    },
    {
     "id": "hn-51012173",
@@ -10842,7 +10842,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51012173",
     "source": "Hacker News",
     "date": "2026-12-22T19:47:35.000Z",
-    "points": 480
+    "points": 486
    },
    {
     "id": "hn-51012335",
@@ -10852,7 +10852,17 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51012335",
     "source": "Hacker News",
     "date": "2026-12-22T19:56:29.000Z",
-    "points": 224
+    "points": 225
+   },
+   {
+    "id": "hn-51012583",
+    "kind": "hn",
+    "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51012583",
+    "source": "Hacker News",
+    "date": "2026-12-22T20:11:22.000Z",
+    "points": 100
    },
    {
     "id": "hn-51013474",
@@ -10862,7 +10872,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51013474",
     "source": "Hacker News",
     "date": "2026-12-22T21:02:33.000Z",
-    "points": 246
+    "points": 247
    },
    {
     "id": "hn-51014479",
@@ -10872,7 +10882,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51014479",
     "source": "Hacker News",
     "date": "2026-12-22T22:02:33.000Z",
-    "points": 403
+    "points": 408
    },
    {
     "id": "lab-https://openai.com/index/animating-worlds",
@@ -10898,7 +10908,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51016411",
     "source": "Hacker News",
     "date": "2026-12-23T00:28:03.000Z",
-    "points": 816
+    "points": 825
    },
    {
     "id": "hn-51019266",
@@ -10908,7 +10918,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51019266",
     "source": "Hacker News",
     "date": "2026-12-23T06:40:37.000Z",
-    "points": 209
+    "points": 223
    },
    {
     "id": "hn-51019938",
@@ -10918,7 +10928,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51019938",
     "source": "Hacker News",
     "date": "2026-12-23T08:07:08.000Z",
-    "points": 1590
+    "points": 1608
    },
    {
     "id": "hn-51020354",
@@ -10928,7 +10938,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51020354",
     "source": "Hacker News",
     "date": "2026-12-23T08:57:45.000Z",
-    "points": 518
+    "points": 526
    },
    {
     "id": "hn-51021542",
@@ -10938,7 +10948,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51021542",
     "source": "Hacker News",
     "date": "2026-12-23T11:29:39.000Z",
-    "points": 202
+    "points": 218
    },
    {
     "id": "hn-51022452",
@@ -10948,7 +10958,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022452",
     "source": "Hacker News",
     "date": "2026-12-23T12:58:14.000Z",
-    "points": 113
+    "points": 118
    },
    {
     "id": "hn-51022703",
@@ -10958,7 +10968,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022703",
     "source": "Hacker News",
     "date": "2026-12-23T13:19:20.000Z",
-    "points": 569
+    "points": 586
    },
    {
     "id": "hn-51022760",
@@ -10968,7 +10978,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022760",
     "source": "Hacker News",
     "date": "2026-12-23T13:24:42.000Z",
-    "points": 189
+    "points": 199
    },
    {
     "id": "hn-51022963",
@@ -10978,7 +10988,17 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022963",
     "source": "Hacker News",
     "date": "2026-12-23T13:43:24.000Z",
-    "points": 312
+    "points": 322
+   },
+   {
+    "id": "hn-51023360",
+    "kind": "hn",
+    "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
+    "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51023360",
+    "source": "Hacker News",
+    "date": "2026-12-23T14:17:17.000Z",
+    "points": 112
    },
    {
     "id": "lab-https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
@@ -10996,7 +11016,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51025030",
     "source": "Hacker News",
     "date": "2026-12-23T16:13:27.000Z",
-    "points": 247
+    "points": 254
    },
    {
     "id": "hn-51025904",
@@ -11006,7 +11026,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51025904",
     "source": "Hacker News",
     "date": "2026-12-23T17:15:15.000Z",
-    "points": 104
+    "points": 111
    },
    {
     "id": "hn-51026332",
@@ -11016,7 +11036,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51026332",
     "source": "Hacker News",
     "date": "2026-12-23T17:46:50.000Z",
-    "points": 362
+    "points": 450
    },
    {
     "id": "hn-51027369",
@@ -11026,7 +11046,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51027369",
     "source": "Hacker News",
     "date": "2026-12-23T19:02:35.000Z",
-    "points": 131
+    "points": 137
    },
    {
     "id": "hn-51027707",
@@ -11036,7 +11056,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51027707",
     "source": "Hacker News",
     "date": "2026-12-23T19:26:21.000Z",
-    "points": 476
+    "points": 542
    },
    {
     "id": "hn-51028083",
@@ -11046,7 +11066,17 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51028083",
     "source": "Hacker News",
     "date": "2026-12-23T19:56:25.000Z",
-    "points": 127
+    "points": 179
+   },
+   {
+    "id": "hn-51033607",
+    "kind": "hn",
+    "title": "Did OpenAI just ban Codex from composing music through code?",
+    "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51033607",
+    "source": "Hacker News",
+    "date": "2026-12-24T05:23:39.000Z",
+    "points": 120
    }
   ],
   "finals": [
@@ -29957,6 +29987,10 @@
     "firstSeen": "2026-12-23",
     "firstScore": 1
    },
+   "lab-https://openai.com/index/surprising-agent-behavior-in-eim1": {
+    "firstSeen": "2026-12-24",
+    "firstScore": 1
+   },
    "hn-51016411": {
     "firstSeen": "2026-12-23",
     "firstScore": 1
@@ -30001,6 +30035,10 @@
     "firstSeen": "2026-12-23",
     "firstScore": 1
    },
+   "hn-51025904": {
+    "firstSeen": "2026-12-24",
+    "firstScore": 1
+   },
    "hn-51026332": {
     "firstSeen": "2026-12-23",
     "firstScore": 1
@@ -30017,11 +30055,11 @@
     "firstSeen": "2026-12-24",
     "firstScore": 1
    },
-   "hn-51025904": {
+   "hn-51033607": {
     "firstSeen": "2026-12-24",
     "firstScore": 1
    },
-   "lab-https://openai.com/index/surprising-agent-behavior-in-eim1": {
+   "hn-51012583": {
     "firstSeen": "2026-12-24",
     "firstScore": 1
    }
