@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/benchmarks",
  "license": "CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-24T12:34:15.073Z",
+ "fetchedAt": "2026-12-25T12:20:18.188Z",
  "dataAsOf": "2026-12-21",
  "status": "ok",
  "note": "",
@@ -1257,12 +1257,6 @@
       "org": "xAI",
       "date": "2026-04-17",
       "value": 0.08
-     },
-     {
-      "model": "Grok 4.3 Beta",
-      "org": "xAI",
-      "date": "2026-04-17",
-      "value": 0
      },
      {
       "model": "Grok 4.3 (no thinking)",

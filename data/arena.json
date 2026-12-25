@@ -4,13 +4,13 @@
  "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
  "license": "CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-24T12:34:15.708Z",
- "dataAsOf": "2026-12-23",
+ "fetchedAt": "2026-12-25T12:20:19.362Z",
+ "dataAsOf": "2026-12-24",
  "status": "ok",
  "note": "",
  "data": {
   "board": "Text, overall, with style control (default view)",
-  "publishedOn": "2026-12-23",
+  "publishedOn": "2026-12-24",
   "top": [
    {
     "rank": 1,
@@ -19,17 +19,17 @@
     "rating": 1552,
     "ciLow": 1542,
     "ciHigh": 1562,
-    "votes": 5305,
+    "votes": 5330,
     "license": "Proprietary"
    },
    {
     "rank": 2,
     "model": "Gemini 4 Carbon (High)",
     "org": "google",
-    "rating": 1528,
+    "rating": 1529,
     "ciLow": 1522,
     "ciHigh": 1535,
-    "votes": 13775,
+    "votes": 14039,
     "license": "Proprietary"
    },
    {
@@ -39,27 +39,27 @@
     "rating": 1523,
     "ciLow": 1519,
     "ciHigh": 1528,
-    "votes": 44301,
+    "votes": 44244,
     "license": "Proprietary"
    },
    {
     "rank": 4,
     "model": "Gemini 4 Neon (xHigh)",
     "org": "google",
-    "rating": 1517,
-    "ciLow": 1510,
-    "ciHigh": 1523,
-    "votes": 15732,
+    "rating": 1518,
+    "ciLow": 1512,
+    "ciHigh": 1524,
+    "votes": 16030,
     "license": "Proprietary"
    },
    {
     "rank": 5,
     "model": "Muse Wonder (Max)",
     "org": "meta",
-    "rating": 1513,
-    "ciLow": 1508,
-    "ciHigh": 1518,
-    "votes": 26526,
+    "rating": 1515,
+    "ciLow": 1510,
+    "ciHigh": 1520,
+    "votes": 26825,
     "license": "Proprietary"
    },
    {
@@ -69,7 +69,7 @@
     "rating": 1505,
     "ciLow": 1498,
     "ciHigh": 1512,
-    "votes": 11005,
+    "votes": 11116,
     "license": "Proprietary"
    },
    {
@@ -79,7 +79,7 @@
     "rating": 1504,
     "ciLow": 1500,
     "ciHigh": 1508,
-    "votes": 44934,
+    "votes": 44919,
     "license": "Proprietary"
    },
    {
@@ -89,7 +89,7 @@
     "rating": 1503,
     "ciLow": 1500,
     "ciHigh": 1506,
-    "votes": 83645,
+    "votes": 83631,
     "license": "Proprietary"
    },
    {
@@ -97,19 +97,19 @@
     "model": "Claude Opus 5.5 (High)",
     "org": "anthropic",
     "rating": 1503,
-    "ciLow": 1497,
+    "ciLow": 1498,
     "ciHigh": 1508,
-    "votes": 24972,
+    "votes": 25067,
     "license": "Proprietary"
    },
    {
     "rank": 10,
-    "model": "Claude Opus 4.7 (High)",
+    "model": "Claude Fable 5.1 (Max)",
     "org": "anthropic",
     "rating": 1501,
-    "ciLow": 1497,
-    "ciHigh": 1505,
-    "votes": 63704,
+    "ciLow": 1496,
+    "ciHigh": 1506,
+    "votes": 27829,
     "license": "Proprietary"
    }
   ]
