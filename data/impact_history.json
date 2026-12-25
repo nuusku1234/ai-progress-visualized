@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-25T06:16:35.677Z",
+ "fetchedAt": "2026-12-25T14:05:37.990Z",
  "dataAsOf": "2026-12-25",
  "status": "ok",
  "note": "",
@@ -10938,7 +10938,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51023360",
     "source": "Hacker News",
     "date": "2026-12-23T14:17:17.000Z",
-    "points": 130
+    "points": 137
    },
    {
     "id": "lab-https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
@@ -10956,7 +10956,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51025030",
     "source": "Hacker News",
     "date": "2026-12-23T16:13:27.000Z",
-    "points": 260
+    "points": 261
    },
    {
     "id": "hn-51025904",
@@ -10976,7 +10976,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51026332",
     "source": "Hacker News",
     "date": "2026-12-23T17:46:50.000Z",
-    "points": 487
+    "points": 489
    },
    {
     "id": "hn-51027369",
@@ -10986,7 +10986,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51027369",
     "source": "Hacker News",
     "date": "2026-12-23T19:02:35.000Z",
-    "points": 139
+    "points": 141
    },
    {
     "id": "hn-51027595",
@@ -10996,7 +10996,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51027595",
     "source": "Hacker News",
     "date": "2026-12-23T19:17:45.000Z",
-    "points": 1339
+    "points": 1733
    },
    {
     "id": "hn-51027707",
@@ -11006,7 +11006,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51027707",
     "source": "Hacker News",
     "date": "2026-12-23T19:26:21.000Z",
-    "points": 565
+    "points": 569
    },
    {
     "id": "hn-51028083",
@@ -11016,7 +11016,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51028083",
     "source": "Hacker News",
     "date": "2026-12-23T19:56:25.000Z",
-    "points": 213
+    "points": 216
    },
    {
     "id": "hn-51028795",
@@ -11036,7 +11036,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51033607",
     "source": "Hacker News",
     "date": "2026-12-24T05:23:39.000Z",
-    "points": 198
+    "points": 200
    },
    {
     "id": "hn-51036170",
@@ -11046,7 +11046,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
     "source": "Hacker News",
     "date": "2026-12-24T11:33:09.000Z",
-    "points": 1158
+    "points": 1237
    },
    {
     "id": "hn-51036911",
@@ -11056,7 +11056,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51036911",
     "source": "Hacker News",
     "date": "2026-12-24T12:47:51.000Z",
-    "points": 345
+    "points": 350
    },
    {
     "id": "hn-51039208",
@@ -11066,7 +11066,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51039208",
     "source": "Hacker News",
     "date": "2026-12-24T15:58:39.000Z",
-    "points": 125
+    "points": 133
    },
    {
     "id": "hn-51042083",
@@ -11076,7 +11076,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51042083",
     "source": "Hacker News",
     "date": "2026-12-24T20:02:13.000Z",
-    "points": 474
+    "points": 497
    },
    {
     "id": "hn-51043481",
@@ -11086,7 +11086,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51043481",
     "source": "Hacker News",
     "date": "2026-12-24T22:16:21.000Z",
-    "points": 102
+    "points": 109
    }
   ],
   "finals": [

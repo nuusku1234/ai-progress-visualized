@@ -4,24 +4,13 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-25T06:16:26.810Z",
+ "fetchedAt": "2026-12-25T14:04:26.287Z",
  "dataAsOf": "2026-12-24T22:16:21.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 79,
+  "checked": 67,
   "items": [
-   {
-    "id": "hn-51019938",
-    "title": "Tell HN: Claude is stopping my everything",
-    "url": "https://news.ycombinator.com/item?id=51019938",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51019938",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 1634,
-    "comments": 737,
-    "publishedAt": "2026-12-23T08:07:08.000Z"
-   },
    {
     "id": "hn-51027595",
     "title": "Open-source AI backers are organizing for a Washington fight",
@@ -29,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51027595",
     "source": "Hacker News",
     "site": "semafor.com",
-    "points": 1339,
-    "comments": 458,
+    "points": 1733,
+    "comments": 616,
     "publishedAt": "2026-12-23T19:17:45.000Z"
    },
    {
@@ -40,20 +29,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
     "source": "Hacker News",
     "site": "vectorwire.ai",
-    "points": 1158,
-    "comments": 711,
+    "points": 1237,
+    "comments": 738,
     "publishedAt": "2026-12-24T11:33:09.000Z"
-   },
-   {
-    "id": "hn-51022703",
-    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51022703",
-    "source": "Hacker News",
-    "site": "notebookcheck.net",
-    "points": 595,
-    "comments": 188,
-    "publishedAt": "2026-12-23T13:19:20.000Z"
    },
    {
     "id": "hn-51027707",
@@ -62,31 +40,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51027707",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 565,
+    "points": 569,
     "comments": 231,
     "publishedAt": "2026-12-23T19:26:21.000Z"
-   },
-   {
-    "id": "hn-51020354",
-    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-    "url": "https://news.ycombinator.com/item?id=51020354",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51020354",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 534,
-    "comments": 439,
-    "publishedAt": "2026-12-23T08:57:45.000Z"
-   },
-   {
-    "id": "hn-51026332",
-    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51026332",
-    "source": "Hacker News",
-    "site": "adriankrebs.ch",
-    "points": 487,
-    "comments": 241,
-    "publishedAt": "2026-12-23T17:46:50.000Z"
    },
    {
     "id": "hn-51042083",
@@ -95,9 +51,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51042083",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 474,
-    "comments": 208,
+    "points": 497,
+    "comments": 222,
     "publishedAt": "2026-12-24T20:02:13.000Z"
+   },
+   {
+    "id": "hn-51026332",
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51026332",
+    "source": "Hacker News",
+    "site": "adriankrebs.ch",
+    "points": 489,
+    "comments": 241,
+    "publishedAt": "2026-12-23T17:46:50.000Z"
    },
    {
     "id": "hn-51036911",
@@ -106,20 +73,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51036911",
     "source": "Hacker News",
     "site": "reddit.com",
-    "points": 345,
-    "comments": 214,
+    "points": 350,
+    "comments": 218,
     "publishedAt": "2026-12-24T12:47:51.000Z"
-   },
-   {
-    "id": "hn-51022963",
-    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-    "url": "https://github.com/erfanzar/inferrex",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51022963",
-    "source": "Hacker News",
-    "site": "github.com",
-    "points": 334,
-    "comments": 108,
-    "publishedAt": "2026-12-23T13:43:24.000Z"
    },
    {
     "id": "hn-51025030",
@@ -128,31 +84,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51025030",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 260,
-    "comments": 362,
+    "points": 261,
+    "comments": 363,
     "publishedAt": "2026-12-23T16:13:27.000Z"
-   },
-   {
-    "id": "hn-51019266",
-    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51019266",
-    "source": "Hacker News",
-    "site": "metr.org",
-    "points": 228,
-    "comments": 201,
-    "publishedAt": "2026-12-23T06:40:37.000Z"
-   },
-   {
-    "id": "hn-51021542",
-    "title": "Ask HN: What is your experience with DeepSeek harness?",
-    "url": "https://news.ycombinator.com/item?id=51021542",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51021542",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 227,
-    "comments": 131,
-    "publishedAt": "2026-12-23T11:29:39.000Z"
    },
    {
     "id": "hn-51028083",
@@ -161,20 +95,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51028083",
     "source": "Hacker News",
     "site": "e2b.dev",
-    "points": 213,
+    "points": 216,
     "comments": 107,
     "publishedAt": "2026-12-23T19:56:25.000Z"
-   },
-   {
-    "id": "hn-51022760",
-    "title": "The great AI freakout is coming",
-    "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51022760",
-    "source": "Hacker News",
-    "site": "fortressofdoors.com",
-    "points": 209,
-    "comments": 341,
-    "publishedAt": "2026-12-23T13:24:42.000Z"
    },
    {
     "id": "hn-51033607",
@@ -183,20 +106,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51033607",
     "source": "Hacker News",
     "site": "reddit.com",
-    "points": 198,
-    "comments": 74,
+    "points": 200,
+    "comments": 76,
     "publishedAt": "2026-12-24T05:23:39.000Z"
-   },
-   {
-    "id": "hn-51022204",
-    "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51022204",
-    "source": "Hacker News",
-    "site": "wired.com",
-    "points": 187,
-    "comments": 132,
-    "publishedAt": "2026-12-23T12:35:09.000Z"
    },
    {
     "id": "hn-51027369",
@@ -205,7 +117,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51027369",
     "source": "Hacker News",
     "site": "theatlantic.com",
-    "points": 139,
+    "points": 141,
     "comments": 140,
     "publishedAt": "2026-12-23T19:02:35.000Z"
    },
@@ -216,7 +128,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51023360",
     "source": "Hacker News",
     "site": "assets.claude.com",
-    "points": 130,
+    "points": 137,
     "comments": 38,
     "publishedAt": "2026-12-23T14:17:17.000Z"
    },
@@ -227,20 +139,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51039208",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 125,
-    "comments": 124,
+    "points": 133,
+    "comments": 127,
     "publishedAt": "2026-12-24T15:58:39.000Z"
-   },
-   {
-    "id": "hn-51022452",
-    "title": "Making sense of Anthropic's crypto dump",
-    "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51022452",
-    "source": "Hacker News",
-    "site": "symbolic.software",
-    "points": 120,
-    "comments": 26,
-    "publishedAt": "2026-12-23T12:58:14.000Z"
    },
    {
     "id": "hn-51025904",
@@ -254,6 +155,17 @@
     "publishedAt": "2026-12-23T17:15:15.000Z"
    },
    {
+    "id": "hn-51043481",
+    "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+    "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51043481",
+    "source": "Hacker News",
+    "site": "rockdesk.io",
+    "points": 109,
+    "comments": 34,
+    "publishedAt": "2026-12-24T22:16:21.000Z"
+   },
+   {
     "id": "hn-51028795",
     "title": "Anthropic's \"shadow company\" of AI agents",
     "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
@@ -263,17 +175,6 @@
     "points": 102,
     "comments": 93,
     "publishedAt": "2026-12-23T20:58:30.000Z"
-   },
-   {
-    "id": "hn-51043481",
-    "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-    "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51043481",
-    "source": "Hacker News",
-    "site": "rockdesk.io",
-    "points": 102,
-    "comments": 34,
-    "publishedAt": "2026-12-24T22:16:21.000Z"
    }
   ]
  }

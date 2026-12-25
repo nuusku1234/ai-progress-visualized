@@ -3,86 +3,86 @@
  "source": "This site's hourly update job",
  "sourceUrl": "https://github.com/nuusku1234/ai-progress-visualized/actions",
  "license": "",
- "fetchedAt": "2026-12-25T06:16:36.302Z",
- "dataAsOf": "2026-12-25T06:16:36.302Z",
- "status": "ok",
- "note": "",
+ "fetchedAt": "2026-12-25T14:05:38.736Z",
+ "dataAsOf": "2026-12-25T14:05:38.736Z",
+ "status": "stale",
+ "note": "Failed in the last run: arxiv",
  "staleAfterHours": 3,
  "data": {
   "job": "hourly",
-  "ranAt": "2026-12-25T06:16:36.302Z",
+  "ranAt": "2026-12-25T14:05:38.736Z",
   "datasets": {
    "hn": {
-    "lastRunAt": "2026-12-25T06:16:36.302Z",
+    "lastRunAt": "2026-12-25T14:05:38.736Z",
     "lastRunOk": true,
     "status": "ok",
-    "lastOkAt": "2026-12-25T06:16:36.302Z"
+    "lastOkAt": "2026-12-25T14:05:38.736Z"
    },
    "lab_posts": {
-    "lastRunAt": "2026-12-25T06:16:36.302Z",
+    "lastRunAt": "2026-12-25T14:05:38.736Z",
     "lastRunOk": true,
     "status": "ok",
-    "lastOkAt": "2026-12-25T06:16:36.302Z"
+    "lastOkAt": "2026-12-25T14:05:38.736Z"
    },
    "arxiv": {
-    "lastRunAt": "2026-12-25T06:16:36.302Z",
-    "lastRunOk": true,
-    "status": "ok",
+    "lastRunAt": "2026-12-25T14:05:38.736Z",
+    "lastRunOk": false,
+    "status": "stale",
     "lastOkAt": "2026-12-25T06:16:36.302Z"
    },
    "feed": {
-    "lastRunAt": "2026-12-25T06:16:36.302Z",
+    "lastRunAt": "2026-12-25T14:05:38.736Z",
     "lastRunOk": true,
     "status": "ok",
-    "lastOkAt": "2026-12-25T06:16:36.302Z"
+    "lastOkAt": "2026-12-25T14:05:38.736Z"
    },
    "lab_releases": {
-    "lastRunAt": "2026-12-25T06:16:36.302Z",
+    "lastRunAt": "2026-12-25T14:05:38.736Z",
     "lastRunOk": true,
     "status": "ok",
-    "lastOkAt": "2026-12-25T06:16:36.302Z"
+    "lastOkAt": "2026-12-25T14:05:38.736Z"
    },
    "milestones": {
-    "lastRunAt": "2026-12-25T06:16:36.302Z",
+    "lastRunAt": "2026-12-25T14:05:38.736Z",
     "lastRunOk": true,
     "status": "ok",
-    "lastOkAt": "2026-12-25T06:16:36.302Z"
+    "lastOkAt": "2026-12-25T14:05:38.736Z"
    },
    "predictions": {
-    "lastRunAt": "2026-12-25T06:16:36.302Z",
+    "lastRunAt": "2026-12-25T14:05:38.736Z",
     "lastRunOk": true,
     "status": "ok",
-    "lastOkAt": "2026-12-25T06:16:36.302Z"
+    "lastOkAt": "2026-12-25T14:05:38.736Z"
    },
    "experts": {
-    "lastRunAt": "2026-12-25T06:16:36.302Z",
+    "lastRunAt": "2026-12-25T14:05:38.736Z",
     "lastRunOk": true,
     "status": "ok",
-    "lastOkAt": "2026-12-25T06:16:36.302Z"
+    "lastOkAt": "2026-12-25T14:05:38.736Z"
    },
    "meter": {
-    "lastRunAt": "2026-12-25T06:16:36.302Z",
+    "lastRunAt": "2026-12-25T14:05:38.736Z",
     "lastRunOk": true,
     "status": "ok",
-    "lastOkAt": "2026-12-25T06:16:36.302Z"
+    "lastOkAt": "2026-12-25T14:05:38.736Z"
    },
    "impact_history": {
-    "lastRunAt": "2026-12-25T06:16:36.302Z",
+    "lastRunAt": "2026-12-25T14:05:38.736Z",
     "lastRunOk": true,
     "status": "ok",
-    "lastOkAt": "2026-12-25T06:16:36.302Z"
+    "lastOkAt": "2026-12-25T14:05:38.736Z"
    },
    "impact": {
-    "lastRunAt": "2026-12-25T06:16:36.302Z",
+    "lastRunAt": "2026-12-25T14:05:38.736Z",
     "lastRunOk": true,
     "status": "ok",
-    "lastOkAt": "2026-12-25T06:16:36.302Z"
+    "lastOkAt": "2026-12-25T14:05:38.736Z"
    },
    "news": {
-    "lastRunAt": "2026-12-25T06:16:36.302Z",
+    "lastRunAt": "2026-12-25T14:05:38.736Z",
     "lastRunOk": true,
     "status": "ok",
-    "lastOkAt": "2026-12-25T06:16:36.302Z"
+    "lastOkAt": "2026-12-25T14:05:38.736Z"
    }
   }
  }

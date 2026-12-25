@@ -4,7 +4,7 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-25T12:20:20.020Z",
+ "fetchedAt": "2026-12-25T14:05:37.990Z",
  "dataAsOf": "2026-12-24T22:16:21.000Z",
  "status": "ok",
  "note": "",
@@ -62,8 +62,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
     "source": "Hacker News",
     "site": "vectorwire.ai",
-    "points": 1158,
-    "comments": 711,
+    "points": 1237,
+    "comments": 738,
     "publishedAt": "2026-12-24T11:33:09.000Z",
     "kind": "hn",
     "impact": {
@@ -80,8 +80,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51027595",
     "source": "Hacker News",
     "site": "semafor.com",
-    "points": 1339,
-    "comments": 458,
+    "points": 1733,
+    "comments": 616,
     "publishedAt": "2026-12-23T19:17:45.000Z",
     "kind": "hn",
     "impact": {
@@ -89,24 +89,6 @@
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
-    }
-   },
-   {
-    "id": "hn-51019938",
-    "title": "Tell HN: Claude is stopping my everything",
-    "url": "https://news.ycombinator.com/item?id=51019938",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51019938",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 1634,
-    "comments": 737,
-    "publishedAt": "2026-12-23T08:07:08.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 2,
-     "real": false,
-     "rule": "Excluded: opinion or personal story (\"my\")",
-     "category": "opinion"
     }
    },
    {
@@ -146,7 +128,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51043481",
     "source": "Hacker News",
     "site": "rockdesk.io",
-    "points": 102,
+    "points": 109,
     "comments": 34,
     "publishedAt": "2026-12-24T22:16:21.000Z",
     "kind": "hn",
@@ -164,8 +146,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51042083",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 474,
-    "comments": 208,
+    "points": 497,
+    "comments": 222,
     "publishedAt": "2026-12-24T20:02:13.000Z",
     "kind": "hn",
     "impact": {
@@ -182,8 +164,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51039208",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 125,
-    "comments": 124,
+    "points": 133,
+    "comments": 127,
     "publishedAt": "2026-12-24T15:58:39.000Z",
     "kind": "hn",
     "impact": {
@@ -200,8 +182,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51036911",
     "source": "Hacker News",
     "site": "reddit.com",
-    "points": 345,
-    "comments": 214,
+    "points": 350,
+    "comments": 218,
     "publishedAt": "2026-12-24T12:47:51.000Z",
     "kind": "hn",
     "impact": {
@@ -218,8 +200,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51033607",
     "source": "Hacker News",
     "site": "reddit.com",
-    "points": 198,
-    "comments": 74,
+    "points": 200,
+    "comments": 76,
     "publishedAt": "2026-12-24T05:23:39.000Z",
     "kind": "hn",
     "impact": {
@@ -254,7 +236,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51028083",
     "source": "Hacker News",
     "site": "e2b.dev",
-    "points": 213,
+    "points": 216,
     "comments": 107,
     "publishedAt": "2026-12-23T19:56:25.000Z",
     "kind": "hn",
@@ -272,7 +254,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51027707",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 565,
+    "points": 569,
     "comments": 231,
     "publishedAt": "2026-12-23T19:26:21.000Z",
     "kind": "hn",
@@ -290,7 +272,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51027369",
     "source": "Hacker News",
     "site": "theatlantic.com",
-    "points": 139,
+    "points": 141,
     "comments": 140,
     "publishedAt": "2026-12-23T19:02:35.000Z",
     "kind": "hn",
@@ -308,7 +290,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51026332",
     "source": "Hacker News",
     "site": "adriankrebs.ch",
-    "points": 487,
+    "points": 489,
     "comments": 241,
     "publishedAt": "2026-12-23T17:46:50.000Z",
     "kind": "hn",
@@ -344,8 +326,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51025030",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 260,
-    "comments": 362,
+    "points": 261,
+    "comments": 363,
     "publishedAt": "2026-12-23T16:13:27.000Z",
     "kind": "hn",
     "impact": {
@@ -362,153 +344,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51023360",
     "source": "Hacker News",
     "site": "assets.claude.com",
-    "points": 130,
+    "points": 137,
     "comments": 38,
     "publishedAt": "2026-12-23T14:17:17.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-51022963",
-    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-    "url": "https://github.com/erfanzar/inferrex",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51022963",
-    "source": "Hacker News",
-    "site": "github.com",
-    "points": 334,
-    "comments": 108,
-    "publishedAt": "2026-12-23T13:43:24.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-51022760",
-    "title": "The great AI freakout is coming",
-    "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51022760",
-    "source": "Hacker News",
-    "site": "fortressofdoors.com",
-    "points": 209,
-    "comments": 341,
-    "publishedAt": "2026-12-23T13:24:42.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-51022703",
-    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51022703",
-    "source": "Hacker News",
-    "site": "notebookcheck.net",
-    "points": 595,
-    "comments": 188,
-    "publishedAt": "2026-12-23T13:19:20.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-51022452",
-    "title": "Making sense of Anthropic's crypto dump",
-    "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51022452",
-    "source": "Hacker News",
-    "site": "symbolic.software",
-    "points": 120,
-    "comments": 26,
-    "publishedAt": "2026-12-23T12:58:14.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-51022204",
-    "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51022204",
-    "source": "Hacker News",
-    "site": "wired.com",
-    "points": 187,
-    "comments": 132,
-    "publishedAt": "2026-12-23T12:35:09.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: opinion or personal story (\"me\")",
-     "category": "opinion"
-    }
-   },
-   {
-    "id": "hn-51021542",
-    "title": "Ask HN: What is your experience with DeepSeek harness?",
-    "url": "https://news.ycombinator.com/item?id=51021542",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51021542",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 227,
-    "comments": 131,
-    "publishedAt": "2026-12-23T11:29:39.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: a question, not a result",
-     "category": "opinion"
-    }
-   },
-   {
-    "id": "hn-51020354",
-    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-    "url": "https://news.ycombinator.com/item?id=51020354",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51020354",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 534,
-    "comments": 439,
-    "publishedAt": "2026-12-23T08:57:45.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: a question, not a result",
-     "category": "opinion"
-    }
-   },
-   {
-    "id": "hn-51019266",
-    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51019266",
-    "source": "Hacker News",
-    "site": "metr.org",
-    "points": 228,
-    "comments": 201,
-    "publishedAt": "2026-12-23T06:40:37.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
@@ -524,6 +362,141 @@
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-23T00:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://openai.com/index/animating-worlds",
+    "title": "Animating worlds",
+    "url": "https://openai.com/index/animating-worlds",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+    "title": "Embedding-free topic discovery in Google Shopping",
+    "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+    "source": "Google Research",
+    "site": "https://research.google/blog/",
+    "publishedAt": "2026-12-22T15:57:40.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: product or how-to (\"shopping\")",
+     "category": "product"
+    }
+   },
+   {
+    "id": "lab-https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "title": "Bringing real-time security oversight to AI agents",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "source": "Google DeepMind",
+    "site": "https://deepmind.google/blog/",
+    "publishedAt": "2026-12-22T14:02:46.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://openai.com/index/openai-safety-cases-update",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-22T12:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-21T18:12:39.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-21T17:08:49.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-21T16:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: product or how-to (\"tips\")",
+     "category": "product"
+    }
+   },
+   {
+    "id": "lab-https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+    "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+    "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+    "source": "Google Research",
+    "site": "https://research.google/blog/",
+    "publishedAt": "2026-12-18T22:05:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: opinion or personal story (\"why\")",
+     "category": "opinion"
+    }
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
     "kind": "lab",
     "impact": {
      "score": 1,
