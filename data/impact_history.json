@@ -4,82 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-24T23:32:08.180Z",
- "dataAsOf": "2026-12-24",
+ "fetchedAt": "2026-12-25T06:16:35.677Z",
+ "dataAsOf": "2026-12-25",
  "status": "ok",
  "note": "",
  "data": {
   "news": [
-   {
-    "id": "hn-49853137",
-    "kind": "hn",
-    "title": "An agent used DNS to reach an external chatbot",
-    "url": "https://alignment.openai.com/misalignment-reports/an-agent-used-dns-to-reach-an-external-chatbot/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49853137",
-    "source": "Hacker News",
-    "date": "2026-09-26T04:14:11.000Z",
-    "points": 198
-   },
-   {
-    "id": "hn-49853175",
-    "kind": "hn",
-    "title": "A single function Jev-like wrapper for LLMs, including vision models",
-    "url": "http://allanrbo.blogspot.com/2026/09/a-jev-like-wrapper-for-llms-including.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49853175",
-    "source": "Hacker News",
-    "date": "2026-09-26T04:20:58.000Z",
-    "points": 157
-   },
-   {
-    "id": "hn-49854875",
-    "kind": "hn",
-    "title": "How to keep enjoying programming in a world of LLMs",
-    "url": "https://discourse.haskell.org/t/how-to-keep-enjoying-programming-in-a-world-of-llms/14705",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49854875",
-    "source": "Hacker News",
-    "date": "2026-09-26T09:41:58.000Z",
-    "points": 353
-   },
-   {
-    "id": "hn-49855018",
-    "kind": "hn",
-    "title": "One Month Without AI",
-    "url": "https://blog.bustikiller.com/2026/09/25/one-month-without-ai.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49855018",
-    "source": "Hacker News",
-    "date": "2026-09-26T10:08:21.000Z",
-    "points": 188
-   },
-   {
-    "id": "hn-49856665",
-    "kind": "hn",
-    "title": "OpenAI bots meddled with multiple US Government agency sites",
-    "url": "https://www.bbc.com/news/articles/cw62jje658dlo",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49856665",
-    "source": "Hacker News",
-    "date": "2026-09-26T14:03:54.000Z",
-    "points": 132
-   },
-   {
-    "id": "hn-49859112",
-    "kind": "hn",
-    "title": "DeepSeek Elastic Compute (DSec)",
-    "url": "https://arxiv.org/abs/2609.22978",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49859112",
-    "source": "Hacker News",
-    "date": "2026-09-26T18:22:41.000Z",
-    "points": 324
-   },
-   {
-    "id": "hn-49861755",
-    "kind": "hn",
-    "title": "What reversing, modernising old games tells us about the economic impact of AI",
-    "url": "https://this.os.isfine.org/blog/posts/what-reverse-engineering-and-modernising-an-old-war-game-tells-us-about-the-econ/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49861755",
-    "source": "Hacker News",
-    "date": "2026-09-26T23:49:01.000Z",
-    "points": 136
-   },
    {
     "id": "hn-49863864",
     "kind": "hn",
@@ -10928,7 +10858,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51019938",
     "source": "Hacker News",
     "date": "2026-12-23T08:07:08.000Z",
-    "points": 1630
+    "points": 1634
    },
    {
     "id": "hn-51020354",
@@ -10938,7 +10868,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51020354",
     "source": "Hacker News",
     "date": "2026-12-23T08:57:45.000Z",
-    "points": 533
+    "points": 534
    },
    {
     "id": "hn-51021542",
@@ -10948,7 +10878,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51021542",
     "source": "Hacker News",
     "date": "2026-12-23T11:29:39.000Z",
-    "points": 226
+    "points": 227
    },
    {
     "id": "hn-51022204",
@@ -10958,7 +10888,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022204",
     "source": "Hacker News",
     "date": "2026-12-23T12:35:09.000Z",
-    "points": 181
+    "points": 187
    },
    {
     "id": "hn-51022452",
@@ -10978,7 +10908,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022703",
     "source": "Hacker News",
     "date": "2026-12-23T13:19:20.000Z",
-    "points": 593
+    "points": 595
    },
    {
     "id": "hn-51022760",
@@ -10998,7 +10928,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022963",
     "source": "Hacker News",
     "date": "2026-12-23T13:43:24.000Z",
-    "points": 332
+    "points": 334
    },
    {
     "id": "hn-51023360",
@@ -11008,7 +10938,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51023360",
     "source": "Hacker News",
     "date": "2026-12-23T14:17:17.000Z",
-    "points": 127
+    "points": 130
    },
    {
     "id": "lab-https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
@@ -11036,7 +10966,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51025904",
     "source": "Hacker News",
     "date": "2026-12-23T17:15:15.000Z",
-    "points": 115
+    "points": 116
    },
    {
     "id": "hn-51026332",
@@ -11046,7 +10976,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51026332",
     "source": "Hacker News",
     "date": "2026-12-23T17:46:50.000Z",
-    "points": 486
+    "points": 487
    },
    {
     "id": "hn-51027369",
@@ -11066,7 +10996,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51027595",
     "source": "Hacker News",
     "date": "2026-12-23T19:17:45.000Z",
-    "points": 806
+    "points": 1339
    },
    {
     "id": "hn-51027707",
@@ -11076,7 +11006,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51027707",
     "source": "Hacker News",
     "date": "2026-12-23T19:26:21.000Z",
-    "points": 560
+    "points": 565
    },
    {
     "id": "hn-51028083",
@@ -11086,7 +11016,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51028083",
     "source": "Hacker News",
     "date": "2026-12-23T19:56:25.000Z",
-    "points": 208
+    "points": 213
    },
    {
     "id": "hn-51028795",
@@ -11096,7 +11026,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51028795",
     "source": "Hacker News",
     "date": "2026-12-23T20:58:30.000Z",
-    "points": 100
+    "points": 102
    },
    {
     "id": "hn-51033607",
@@ -11116,7 +11046,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
     "source": "Hacker News",
     "date": "2026-12-24T11:33:09.000Z",
-    "points": 1043
+    "points": 1158
    },
    {
     "id": "hn-51036911",
@@ -11126,7 +11056,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51036911",
     "source": "Hacker News",
     "date": "2026-12-24T12:47:51.000Z",
-    "points": 338
+    "points": 345
    },
    {
     "id": "hn-51039208",
@@ -11136,7 +11066,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51039208",
     "source": "Hacker News",
     "date": "2026-12-24T15:58:39.000Z",
-    "points": 118
+    "points": 125
    },
    {
     "id": "hn-51042083",
@@ -11146,62 +11076,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51042083",
     "source": "Hacker News",
     "date": "2026-12-24T20:02:13.000Z",
-    "points": 420
+    "points": 474
+   },
+   {
+    "id": "hn-51043481",
+    "kind": "hn",
+    "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+    "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51043481",
+    "source": "Hacker News",
+    "date": "2026-12-24T22:16:21.000Z",
+    "points": 102
    }
   ],
   "finals": [
-   {
-    "id": "model:gpt 5.1 codex max",
-    "kind": "model",
-    "date": "2025-11-19",
-    "title": "GPT-5.1-Codex-Max (OpenAI)",
-    "url": "https://epoch.ai/data/ai-models",
-    "model": "GPT-5.1-Codex-Max",
-    "org": "OpenAI",
-    "discussionUrl": null,
-    "newsIds": [],
-    "category": "model",
-    "rule": "A new AI model in Epoch AI's or METR's records",
-    "score": 2,
-    "raw": 1.75,
-    "parts": [
-     {
-      "label": "Listed in Epoch AI's notable models",
-      "points": 0.75
-     }
-    ],
-    "final": true,
-    "finalizedAt": "2026-12-19",
-    "firstScore": 2,
-    "day30Score": 2,
-    "scoredLate": true
-   },
-   {
-    "id": "model:grok 4.1 fast",
-    "kind": "model",
-    "date": "2025-11-19",
-    "title": "Grok 4.1 Fast (xAI)",
-    "url": "https://epoch.ai/data/ai-models",
-    "model": "Grok 4.1 Fast",
-    "org": "xAI",
-    "discussionUrl": null,
-    "newsIds": [],
-    "category": "model",
-    "rule": "A new AI model in Epoch AI's or METR's records",
-    "score": 2,
-    "raw": 1.75,
-    "parts": [
-     {
-      "label": "Listed in Epoch AI's notable models",
-      "points": 0.75
-     }
-    ],
-    "final": true,
-    "finalizedAt": "2026-12-23",
-    "firstScore": 2,
-    "day30Score": 2,
-    "scoredLate": true
-   },
    {
     "id": "model:olmo 3",
     "kind": "model",
@@ -21766,6 +21654,38 @@
     "firstScore": 2,
     "day30Score": 2,
     "scoredLate": false
+   },
+   {
+    "id": "hn-49859112",
+    "kind": "news",
+    "date": "2026-09-26",
+    "title": "DeepSeek Elastic Compute (DSec)",
+    "url": "https://arxiv.org/abs/2609.22978",
+    "model": null,
+    "org": "",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49859112",
+    "newsIds": [
+     "hn-49859112"
+    ],
+    "category": "research",
+    "rule": "Research result: a paper with 324 Hacker News points",
+    "score": 3,
+    "raw": 3.3,
+    "parts": [
+     {
+      "label": "Research result, from a lab or a paper",
+      "points": 2
+     },
+     {
+      "label": "324 points on Hacker News",
+      "points": 0.3
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-25",
+    "firstScore": 1,
+    "day30Score": 1,
+    "scoredLate": false
    }
   ],
   "finalScore1": {
@@ -24807,6 +24727,14 @@
     "gKFr9pEP1f",
     "jtvMa7hHzz",
     "tg209jKHG7"
+   ],
+   "2026-09-26": [
+    "6aNsWcKkjO",
+    "cHmIN4rOmv",
+    "gCBU3JBjX3",
+    "i7jVhmY8XG",
+    "v_mWjm5Ye8",
+    "xNrrZC7LcT"
    ]
   },
   "provisional": {
@@ -24953,41 +24881,6 @@
     "firstSeen": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3
-   },
-   "hn-49853137": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49853175": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49854875": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49855018": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49856665": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49859112": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49861755": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
    },
    "hn-49863864": {
     "firstSeen": "2026-12-05",
@@ -28491,47 +28384,58 @@
    },
    "hn-50637056": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50637686": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50637871": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50638070": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50638220": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50638320": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50638503": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50647673": {
     "firstSeen": "2026-12-05",
-    "firstScore": 2
+    "firstScore": 2,
+    "day30Score": 2
    },
    "hn-50648050": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50648365": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://huggingface.co/blog/training-swarms": {
     "firstSeen": "2026-12-05",
@@ -30125,6 +30029,10 @@
     "firstSeen": "2026-12-23",
     "firstScore": 1
    },
+   "hn-51027595": {
+    "firstSeen": "2026-12-24",
+    "firstScore": 2
+   },
    "hn-51027707": {
     "firstSeen": "2026-12-23",
     "firstScore": 1
@@ -30153,12 +30061,12 @@
     "firstSeen": "2026-12-24",
     "firstScore": 1
    },
-   "hn-51027595": {
-    "firstSeen": "2026-12-24",
-    "firstScore": 2
-   },
    "hn-51042083": {
     "firstSeen": "2026-12-24",
+    "firstScore": 1
+   },
+   "hn-51043481": {
+    "firstSeen": "2026-12-25",
     "firstScore": 1
    }
   },

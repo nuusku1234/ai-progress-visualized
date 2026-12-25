@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-24T23:32:08.180Z",
+ "fetchedAt": "2026-12-25T06:16:35.677Z",
  "dataAsOf": "2026-12-23",
  "status": "ok",
  "note": "",
@@ -2713,11 +2713,12 @@
     "url": "https://arxiv.org/abs/2609.22978",
     "discussionUrl": "https://news.ycombinator.com/item?id=49859112",
     "org": "",
+    "finalizedAt": "2026-12-25",
     "category": "research",
     "rule": "Research result: a paper with 324 Hacker News points",
     "score": 3,
     "raw": 3.3,
-    "final": false,
+    "final": true,
     "parts": [
      {
       "label": "Research result, from a lab or a paper",
@@ -4187,18 +4188,18 @@
    "6": 1
   },
   "excluded": {
-   "finance": 64,
-   "other": 870,
+   "other": 866,
    "opinion": 143,
-   "product": 96,
-   "policy": 46,
+   "product": 95,
+   "finance": 64,
+   "policy": 45,
    "drama": 10,
    "business": 52,
    "marketing": 40,
    "old": 4
   },
-  "minor": 2347,
-  "showFrom": "2025-12-24",
+  "minor": 2351,
+  "showFrom": "2025-12-25",
   "inputs": {
    "missing": [],
    "notFresh": [],

@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-24T23:31:52.689Z",
- "dataAsOf": "2026-12-24T20:02:13.000Z",
+ "fetchedAt": "2026-12-25T06:16:26.810Z",
+ "dataAsOf": "2026-12-24T22:16:21.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 80,
+  "checked": 79,
   "items": [
    {
     "id": "hn-51019938",
@@ -18,31 +18,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51019938",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 1630,
-    "comments": 736,
+    "points": 1634,
+    "comments": 737,
     "publishedAt": "2026-12-23T08:07:08.000Z"
-   },
-   {
-    "id": "hn-51036170",
-    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
-    "source": "Hacker News",
-    "site": "vectorwire.ai",
-    "points": 1043,
-    "comments": 634,
-    "publishedAt": "2026-12-24T11:33:09.000Z"
-   },
-   {
-    "id": "hn-51016411",
-    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-    "url": "https://news.ycombinator.com/item?id=51016411",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51016411",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 836,
-    "comments": 114,
-    "publishedAt": "2026-12-23T00:28:03.000Z"
    },
    {
     "id": "hn-51027595",
@@ -51,9 +29,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51027595",
     "source": "Hacker News",
     "site": "semafor.com",
-    "points": 806,
-    "comments": 292,
+    "points": 1339,
+    "comments": 458,
     "publishedAt": "2026-12-23T19:17:45.000Z"
+   },
+   {
+    "id": "hn-51036170",
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
+    "source": "Hacker News",
+    "site": "vectorwire.ai",
+    "points": 1158,
+    "comments": 711,
+    "publishedAt": "2026-12-24T11:33:09.000Z"
    },
    {
     "id": "hn-51022703",
@@ -62,8 +51,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022703",
     "source": "Hacker News",
     "site": "notebookcheck.net",
-    "points": 593,
-    "comments": 187,
+    "points": 595,
+    "comments": 188,
     "publishedAt": "2026-12-23T13:19:20.000Z"
    },
    {
@@ -73,8 +62,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51027707",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 560,
-    "comments": 228,
+    "points": 565,
+    "comments": 231,
     "publishedAt": "2026-12-23T19:26:21.000Z"
    },
    {
@@ -84,8 +73,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51020354",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 533,
-    "comments": 438,
+    "points": 534,
+    "comments": 439,
     "publishedAt": "2026-12-23T08:57:45.000Z"
    },
    {
@@ -95,8 +84,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51026332",
     "source": "Hacker News",
     "site": "adriankrebs.ch",
-    "points": 486,
-    "comments": 238,
+    "points": 487,
+    "comments": 241,
     "publishedAt": "2026-12-23T17:46:50.000Z"
    },
    {
@@ -106,8 +95,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51042083",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 420,
-    "comments": 178,
+    "points": 474,
+    "comments": 208,
     "publishedAt": "2026-12-24T20:02:13.000Z"
    },
    {
@@ -117,8 +106,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51036911",
     "source": "Hacker News",
     "site": "reddit.com",
-    "points": 338,
-    "comments": 211,
+    "points": 345,
+    "comments": 214,
     "publishedAt": "2026-12-24T12:47:51.000Z"
    },
    {
@@ -128,8 +117,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022963",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 332,
-    "comments": 107,
+    "points": 334,
+    "comments": 108,
     "publishedAt": "2026-12-23T13:43:24.000Z"
    },
    {
@@ -140,7 +129,7 @@
     "source": "Hacker News",
     "site": "news.ycombinator.com",
     "points": 260,
-    "comments": 361,
+    "comments": 362,
     "publishedAt": "2026-12-23T16:13:27.000Z"
    },
    {
@@ -161,9 +150,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51021542",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 226,
-    "comments": 130,
+    "points": 227,
+    "comments": 131,
     "publishedAt": "2026-12-23T11:29:39.000Z"
+   },
+   {
+    "id": "hn-51028083",
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51028083",
+    "source": "Hacker News",
+    "site": "e2b.dev",
+    "points": 213,
+    "comments": 107,
+    "publishedAt": "2026-12-23T19:56:25.000Z"
    },
    {
     "id": "hn-51022760",
@@ -175,17 +175,6 @@
     "points": 209,
     "comments": 341,
     "publishedAt": "2026-12-23T13:24:42.000Z"
-   },
-   {
-    "id": "hn-51028083",
-    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51028083",
-    "source": "Hacker News",
-    "site": "e2b.dev",
-    "points": 208,
-    "comments": 98,
-    "publishedAt": "2026-12-23T19:56:25.000Z"
    },
    {
     "id": "hn-51033607",
@@ -205,8 +194,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51022204",
     "source": "Hacker News",
     "site": "wired.com",
-    "points": 181,
-    "comments": 124,
+    "points": 187,
+    "comments": 132,
     "publishedAt": "2026-12-23T12:35:09.000Z"
    },
    {
@@ -227,9 +216,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51023360",
     "source": "Hacker News",
     "site": "assets.claude.com",
-    "points": 127,
-    "comments": 36,
+    "points": 130,
+    "comments": 38,
     "publishedAt": "2026-12-23T14:17:17.000Z"
+   },
+   {
+    "id": "hn-51039208",
+    "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+    "url": "https://news.ycombinator.com/item?id=51039208",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51039208",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 125,
+    "comments": 124,
+    "publishedAt": "2026-12-24T15:58:39.000Z"
    },
    {
     "id": "hn-51022452",
@@ -243,24 +243,13 @@
     "publishedAt": "2026-12-23T12:58:14.000Z"
    },
    {
-    "id": "hn-51039208",
-    "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-    "url": "https://news.ycombinator.com/item?id=51039208",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51039208",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 118,
-    "comments": 121,
-    "publishedAt": "2026-12-24T15:58:39.000Z"
-   },
-   {
     "id": "hn-51025904",
     "title": "Inference engineering for decision models",
     "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
     "discussionUrl": "https://news.ycombinator.com/item?id=51025904",
     "source": "Hacker News",
     "site": "baseten.co",
-    "points": 115,
+    "points": 116,
     "comments": 16,
     "publishedAt": "2026-12-23T17:15:15.000Z"
    },
@@ -271,9 +260,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51028795",
     "source": "Hacker News",
     "site": "the-decoder.com",
-    "points": 100,
+    "points": 102,
     "comments": 93,
     "publishedAt": "2026-12-23T20:58:30.000Z"
+   },
+   {
+    "id": "hn-51043481",
+    "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+    "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51043481",
+    "source": "Hacker News",
+    "site": "rockdesk.io",
+    "points": 102,
+    "comments": 34,
+    "publishedAt": "2026-12-24T22:16:21.000Z"
    }
   ]
  }
