@@ -4,24 +4,13 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-25T14:04:26.287Z",
- "dataAsOf": "2026-12-24T22:16:21.000Z",
+ "fetchedAt": "2026-12-25T19:55:37.201Z",
+ "dataAsOf": "2026-12-25T15:49:54.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 67,
+  "checked": 66,
   "items": [
-   {
-    "id": "hn-51027595",
-    "title": "Open-source AI backers are organizing for a Washington fight",
-    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51027595",
-    "source": "Hacker News",
-    "site": "semafor.com",
-    "points": 1733,
-    "comments": 616,
-    "publishedAt": "2026-12-23T19:17:45.000Z"
-   },
    {
     "id": "hn-51036170",
     "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
@@ -29,20 +18,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
     "source": "Hacker News",
     "site": "vectorwire.ai",
-    "points": 1237,
-    "comments": 738,
+    "points": 1262,
+    "comments": 748,
     "publishedAt": "2026-12-24T11:33:09.000Z"
-   },
-   {
-    "id": "hn-51027707",
-    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-    "url": "https://news.ycombinator.com/item?id=51027707",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51027707",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 569,
-    "comments": 231,
-    "publishedAt": "2026-12-23T19:26:21.000Z"
    },
    {
     "id": "hn-51042083",
@@ -51,20 +29,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51042083",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 497,
-    "comments": 222,
+    "points": 511,
+    "comments": 230,
     "publishedAt": "2026-12-24T20:02:13.000Z"
-   },
-   {
-    "id": "hn-51026332",
-    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51026332",
-    "source": "Hacker News",
-    "site": "adriankrebs.ch",
-    "points": 489,
-    "comments": 241,
-    "publishedAt": "2026-12-23T17:46:50.000Z"
    },
    {
     "id": "hn-51036911",
@@ -73,20 +40,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51036911",
     "source": "Hacker News",
     "site": "reddit.com",
-    "points": 350,
-    "comments": 218,
+    "points": 351,
+    "comments": 219,
     "publishedAt": "2026-12-24T12:47:51.000Z"
-   },
-   {
-    "id": "hn-51025030",
-    "title": "Tell HN: Anthropic doesn't need you forever",
-    "url": "https://news.ycombinator.com/item?id=51025030",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51025030",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 261,
-    "comments": 363,
-    "publishedAt": "2026-12-23T16:13:27.000Z"
    },
    {
     "id": "hn-51028083",
@@ -95,8 +51,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51028083",
     "source": "Hacker News",
     "site": "e2b.dev",
-    "points": 216,
-    "comments": 107,
+    "points": 217,
+    "comments": 108,
     "publishedAt": "2026-12-23T19:56:25.000Z"
    },
    {
@@ -111,26 +67,26 @@
     "publishedAt": "2026-12-24T05:23:39.000Z"
    },
    {
-    "id": "hn-51027369",
-    "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
-    "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51027369",
+    "id": "hn-51050528",
+    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "url": "https://news.ycombinator.com/item?id=51050528",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51050528",
     "source": "Hacker News",
-    "site": "theatlantic.com",
-    "points": 141,
-    "comments": 140,
-    "publishedAt": "2026-12-23T19:02:35.000Z"
+    "site": "news.ycombinator.com",
+    "points": 180,
+    "comments": 125,
+    "publishedAt": "2026-12-25T15:34:21.000Z"
    },
    {
-    "id": "hn-51023360",
-    "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
-    "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51023360",
+    "id": "hn-51050669",
+    "title": "Inference Cooperative is AI under users' control",
+    "url": "https://docs.inference.coop/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51050669",
     "source": "Hacker News",
-    "site": "assets.claude.com",
-    "points": 137,
-    "comments": 38,
-    "publishedAt": "2026-12-23T14:17:17.000Z"
+    "site": "docs.inference.coop",
+    "points": 180,
+    "comments": 69,
+    "publishedAt": "2026-12-25T15:49:54.000Z"
    },
    {
     "id": "hn-51039208",
@@ -140,19 +96,8 @@
     "source": "Hacker News",
     "site": "news.ycombinator.com",
     "points": 133,
-    "comments": 127,
+    "comments": 129,
     "publishedAt": "2026-12-24T15:58:39.000Z"
-   },
-   {
-    "id": "hn-51025904",
-    "title": "Inference engineering for decision models",
-    "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51025904",
-    "source": "Hacker News",
-    "site": "baseten.co",
-    "points": 116,
-    "comments": 16,
-    "publishedAt": "2026-12-23T17:15:15.000Z"
    },
    {
     "id": "hn-51043481",
@@ -161,8 +106,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51043481",
     "source": "Hacker News",
     "site": "rockdesk.io",
-    "points": 109,
-    "comments": 34,
+    "points": 113,
+    "comments": 36,
     "publishedAt": "2026-12-24T22:16:21.000Z"
    },
    {

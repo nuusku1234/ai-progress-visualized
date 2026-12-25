@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-25T14:05:37.990Z",
+ "fetchedAt": "2026-12-25T19:55:45.728Z",
  "dataAsOf": "2026-12-25",
  "status": "ok",
  "note": "",
@@ -11016,7 +11016,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51028083",
     "source": "Hacker News",
     "date": "2026-12-23T19:56:25.000Z",
-    "points": 216
+    "points": 217
    },
    {
     "id": "hn-51028795",
@@ -11046,7 +11046,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
     "source": "Hacker News",
     "date": "2026-12-24T11:33:09.000Z",
-    "points": 1237
+    "points": 1262
    },
    {
     "id": "hn-51036911",
@@ -11056,7 +11056,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51036911",
     "source": "Hacker News",
     "date": "2026-12-24T12:47:51.000Z",
-    "points": 350
+    "points": 351
    },
    {
     "id": "hn-51039208",
@@ -11076,7 +11076,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51042083",
     "source": "Hacker News",
     "date": "2026-12-24T20:02:13.000Z",
-    "points": 497
+    "points": 511
    },
    {
     "id": "hn-51043481",
@@ -11086,7 +11086,27 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51043481",
     "source": "Hacker News",
     "date": "2026-12-24T22:16:21.000Z",
-    "points": 109
+    "points": 113
+   },
+   {
+    "id": "hn-51050528",
+    "kind": "hn",
+    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "url": "https://news.ycombinator.com/item?id=51050528",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51050528",
+    "source": "Hacker News",
+    "date": "2026-12-25T15:34:21.000Z",
+    "points": 180
+   },
+   {
+    "id": "hn-51050669",
+    "kind": "hn",
+    "title": "Inference Cooperative is AI under users' control",
+    "url": "https://docs.inference.coop/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51050669",
+    "source": "Hacker News",
+    "date": "2026-12-25T15:49:54.000Z",
+    "points": 180
    }
   ],
   "finals": [
@@ -30066,6 +30086,14 @@
     "firstScore": 1
    },
    "hn-51043481": {
+    "firstSeen": "2026-12-25",
+    "firstScore": 1
+   },
+   "hn-51050528": {
+    "firstSeen": "2026-12-25",
+    "firstScore": 1
+   },
+   "hn-51050669": {
     "firstSeen": "2026-12-25",
     "firstScore": 1
    }

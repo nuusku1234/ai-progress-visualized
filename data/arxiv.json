@@ -4,10 +4,10 @@
  "sourceUrl": "https://arxiv.org/list/cs.AI/new",
  "license": "Metadata is free to use (CC0); thank you to arXiv for use of its open access interoperability",
  "staleAfterHours": 6,
- "fetchedAt": "2026-12-25T06:16:31.714Z",
+ "fetchedAt": "2026-12-25T19:55:41.763Z",
  "dataAsOf": "2026-12-25",
- "status": "stale",
- "note": "Last update failed: HTTP 429 from export.arxiv.org",
+ "status": "ok",
+ "note": "",
  "data": {
   "categories": [
    "cs.AI",
@@ -47,6 +47,5 @@
    "2026-12-24": 484,
    "2026-12-25": 421
   }
- },
- "lastFailedAt": "2026-12-25T14:04:30.897Z"
+ }
 }
