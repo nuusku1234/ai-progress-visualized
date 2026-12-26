@@ -4,62 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-25T19:55:45.728Z",
- "dataAsOf": "2026-12-25",
+ "fetchedAt": "2026-12-26T00:09:16.779Z",
+ "dataAsOf": "2026-12-26",
  "status": "ok",
  "note": "",
  "data": {
   "news": [
-   {
-    "id": "hn-49863864",
-    "kind": "hn",
-    "title": "Unsealed Briefs in Authors’ Case v. Microsoft/OpenAI",
-    "url": "https://authorsguild.org/news/ag-v-openai-top-execs-knew-mass-book-piracy-was-illegal/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49863864",
-    "source": "Hacker News",
-    "date": "2026-09-27T06:19:33.000Z",
-    "points": 632
-   },
-   {
-    "id": "hn-49865343",
-    "kind": "hn",
-    "title": "\"As a Language Model\": Chat Template Switches LLM Self-Referential Voice",
-    "url": "https://arxiv.org/abs/2609.25021",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49865343",
-    "source": "Hacker News",
-    "date": "2026-09-27T10:26:25.000Z",
-    "points": 103
-   },
-   {
-    "id": "hn-49867775",
-    "kind": "hn",
-    "title": "Show HN: TinyAIArena watch AI agents battle it out",
-    "url": "https://tinyaiarena.com/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49867775",
-    "source": "Hacker News",
-    "date": "2026-09-27T15:51:28.000Z",
-    "points": 120
-   },
-   {
-    "id": "hn-49868083",
-    "kind": "hn",
-    "title": "There are no \"rogue\" AI agents",
-    "url": "https://eoinhiggins.substack.com/p/there-are-no-rogue-ai-agents",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49868083",
-    "source": "Hacker News",
-    "date": "2026-09-27T16:19:46.000Z",
-    "points": 396
-   },
-   {
-    "id": "hn-49868831",
-    "kind": "hn",
-    "title": "SNL Weekend Update: Anthropic CEO Dario Amodei on A.I.'S Threat to Humanity [video]",
-    "url": "https://www.youtube.com/watch?v=-Nvne3LzBls",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49868831",
-    "source": "Hacker News",
-    "date": "2026-09-27T17:32:02.000Z",
-    "points": 197
-   },
    {
     "id": "lab-https://openai.com/form/codex-originals",
     "kind": "lab",
@@ -11046,7 +10996,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
     "source": "Hacker News",
     "date": "2026-12-24T11:33:09.000Z",
-    "points": 1262
+    "points": 1269
    },
    {
     "id": "hn-51036911",
@@ -11056,7 +11006,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51036911",
     "source": "Hacker News",
     "date": "2026-12-24T12:47:51.000Z",
-    "points": 351
+    "points": 353
    },
    {
     "id": "hn-51039208",
@@ -11076,7 +11026,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51042083",
     "source": "Hacker News",
     "date": "2026-12-24T20:02:13.000Z",
-    "points": 511
+    "points": 515
    },
    {
     "id": "hn-51043481",
@@ -11096,72 +11046,30 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51050528",
     "source": "Hacker News",
     "date": "2026-12-25T15:34:21.000Z",
-    "points": 180
+    "points": 240
    },
    {
     "id": "hn-51050669",
     "kind": "hn",
-    "title": "Inference Cooperative is AI under users' control",
+    "title": "Inference Cooperative",
     "url": "https://docs.inference.coop/",
     "discussionUrl": "https://news.ycombinator.com/item?id=51050669",
     "source": "Hacker News",
     "date": "2026-12-25T15:49:54.000Z",
-    "points": 180
+    "points": 267
+   },
+   {
+    "id": "hn-51053188",
+    "kind": "hn",
+    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51053188",
+    "source": "Hacker News",
+    "date": "2026-12-25T19:58:31.000Z",
+    "points": 154
    }
   ],
   "finals": [
-   {
-    "id": "model:olmo 3",
-    "kind": "model",
-    "date": "2025-11-20",
-    "title": "Olmo 3 (Allen Institute for AI)",
-    "url": "https://epoch.ai/data/ai-models",
-    "model": "Olmo 3",
-    "org": "Allen Institute for AI",
-    "discussionUrl": null,
-    "newsIds": [],
-    "score": 2,
-    "raw": 1.75,
-    "parts": [
-     {
-      "label": "Listed in Epoch AI's notable models",
-      "points": 0.75
-     }
-    ],
-    "final": true,
-    "finalizedAt": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2,
-    "scoredLate": true,
-    "category": "model",
-    "rule": "A new AI model in Epoch AI's or METR's records"
-   },
-   {
-    "id": "model:gemini 3 pro image",
-    "kind": "model",
-    "date": "2025-11-20",
-    "title": "Gemini 3 Pro Image (Google DeepMind)",
-    "url": "https://epoch.ai/data/ai-models",
-    "model": "Gemini 3 Pro Image",
-    "org": "Google DeepMind",
-    "discussionUrl": null,
-    "newsIds": [],
-    "category": "model",
-    "rule": "A new AI model in Epoch AI's or METR's records",
-    "score": 2,
-    "raw": 1.75,
-    "parts": [
-     {
-      "label": "Listed in Epoch AI's notable models",
-      "points": 0.75
-     }
-    ],
-    "final": true,
-    "finalizedAt": "2026-12-24",
-    "firstScore": 2,
-    "day30Score": 2,
-    "scoredLate": true
-   },
    {
     "id": "model:claude opus 4.5",
     "kind": "model",
@@ -24755,6 +24663,13 @@
     "i7jVhmY8XG",
     "v_mWjm5Ye8",
     "xNrrZC7LcT"
+   ],
+   "2026-09-27": [
+    "0Q6_jvMEg4",
+    "BlqPCCbvEK",
+    "EpjRywAlVh",
+    "g0USlT3kRZ",
+    "rA6QdjNpZ0"
    ]
   },
   "provisional": {
@@ -24901,31 +24816,6 @@
     "firstSeen": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3
-   },
-   "hn-49863864": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49865343": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49867775": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49868083": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49868831": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
    },
    "lab-https://openai.com/form/codex-originals": {
     "firstSeen": "2026-12-05",
@@ -28459,43 +28349,53 @@
    },
    "lab-https://huggingface.co/blog/training-swarms": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50651117": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50651552": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50652527": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50653477": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://huggingface.co/blog/ggml-org/llamacpp-amd-bench": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50657265": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50657307": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50658498": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50660180": {
     "firstSeen": "2026-12-05",
-    "firstScore": 2
+    "firstScore": 2,
+    "day30Score": 2
    },
    "lab-https://huggingface.co/blog/video-trainium3": {
     "firstSeen": "2026-12-05",
@@ -30095,6 +29995,10 @@
    },
    "hn-51050669": {
     "firstSeen": "2026-12-25",
+    "firstScore": 1
+   },
+   "hn-51053188": {
+    "firstSeen": "2026-12-26",
     "firstScore": 1
    }
   },

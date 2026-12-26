@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-25T19:55:37.201Z",
- "dataAsOf": "2026-12-25T15:49:54.000Z",
+ "fetchedAt": "2026-12-26T00:09:06.156Z",
+ "dataAsOf": "2026-12-25T19:58:31.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 66,
+  "checked": 58,
   "items": [
    {
     "id": "hn-51036170",
@@ -18,7 +18,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
     "source": "Hacker News",
     "site": "vectorwire.ai",
-    "points": 1262,
+    "points": 1269,
     "comments": 748,
     "publishedAt": "2026-12-24T11:33:09.000Z"
    },
@@ -29,8 +29,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51042083",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 511,
-    "comments": 230,
+    "points": 515,
+    "comments": 231,
     "publishedAt": "2026-12-24T20:02:13.000Z"
    },
    {
@@ -40,20 +40,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51036911",
     "source": "Hacker News",
     "site": "reddit.com",
-    "points": 351,
-    "comments": 219,
+    "points": 353,
+    "comments": 221,
     "publishedAt": "2026-12-24T12:47:51.000Z"
    },
    {
-    "id": "hn-51028083",
-    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51028083",
+    "id": "hn-51050669",
+    "title": "Inference Cooperative",
+    "url": "https://docs.inference.coop/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51050669",
     "source": "Hacker News",
-    "site": "e2b.dev",
-    "points": 217,
-    "comments": 108,
-    "publishedAt": "2026-12-23T19:56:25.000Z"
+    "site": "docs.inference.coop",
+    "points": 267,
+    "comments": 100,
+    "publishedAt": "2026-12-25T15:49:54.000Z"
+   },
+   {
+    "id": "hn-51050528",
+    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "url": "https://news.ycombinator.com/item?id=51050528",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51050528",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 240,
+    "comments": 162,
+    "publishedAt": "2026-12-25T15:34:21.000Z"
    },
    {
     "id": "hn-51033607",
@@ -67,26 +78,15 @@
     "publishedAt": "2026-12-24T05:23:39.000Z"
    },
    {
-    "id": "hn-51050528",
-    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-    "url": "https://news.ycombinator.com/item?id=51050528",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51050528",
+    "id": "hn-51053188",
+    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51053188",
     "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 180,
-    "comments": 125,
-    "publishedAt": "2026-12-25T15:34:21.000Z"
-   },
-   {
-    "id": "hn-51050669",
-    "title": "Inference Cooperative is AI under users' control",
-    "url": "https://docs.inference.coop/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51050669",
-    "source": "Hacker News",
-    "site": "docs.inference.coop",
-    "points": 180,
-    "comments": 69,
-    "publishedAt": "2026-12-25T15:49:54.000Z"
+    "site": "twitter.com",
+    "points": 154,
+    "comments": 98,
+    "publishedAt": "2026-12-25T19:58:31.000Z"
    },
    {
     "id": "hn-51039208",
@@ -109,17 +109,6 @@
     "points": 113,
     "comments": 36,
     "publishedAt": "2026-12-24T22:16:21.000Z"
-   },
-   {
-    "id": "hn-51028795",
-    "title": "Anthropic's \"shadow company\" of AI agents",
-    "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51028795",
-    "source": "Hacker News",
-    "site": "the-decoder.com",
-    "points": 102,
-    "comments": 93,
-    "publishedAt": "2026-12-23T20:58:30.000Z"
    }
   ]
  }
