@@ -4,23 +4,23 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-26T18:55:17.734Z",
- "dataAsOf": "2026-12-26T16:19:19.000Z",
+ "fetchedAt": "2026-12-26T22:49:58.085Z",
+ "dataAsOf": "2026-12-26T17:23:59.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 65,
+  "checked": 66,
   "items": [
    {
-    "id": "hn-51042083",
-    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-    "url": "https://github.com/openai/codex/issues/70477",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51042083",
+    "id": "hn-51062875",
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51062875",
     "source": "Hacker News",
-    "site": "github.com",
-    "points": 527,
-    "comments": 231,
-    "publishedAt": "2026-12-24T20:02:13.000Z"
+    "site": "epoch.ai",
+    "points": 638,
+    "comments": 259,
+    "publishedAt": "2026-12-26T16:19:19.000Z"
    },
    {
     "id": "hn-51053188",
@@ -29,8 +29,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51053188",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 445,
-    "comments": 283,
+    "points": 459,
+    "comments": 289,
     "publishedAt": "2026-12-25T19:58:31.000Z"
    },
    {
@@ -40,8 +40,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51050669",
     "source": "Hacker News",
     "site": "docs.inference.coop",
-    "points": 419,
-    "comments": 141,
+    "points": 422,
+    "comments": 143,
     "publishedAt": "2026-12-25T15:49:54.000Z"
    },
    {
@@ -51,20 +51,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51050528",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 340,
-    "comments": 231,
+    "points": 347,
+    "comments": 235,
     "publishedAt": "2026-12-25T15:34:21.000Z"
-   },
-   {
-    "id": "hn-51062875",
-    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51062875",
-    "source": "Hacker News",
-    "site": "epoch.ai",
-    "points": 322,
-    "comments": 124,
-    "publishedAt": "2026-12-26T16:19:19.000Z"
    },
    {
     "id": "hn-51054983",
@@ -73,8 +62,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51054983",
     "source": "Hacker News",
     "site": "lesswrong.com",
-    "points": 240,
-    "comments": 164,
+    "points": 245,
+    "comments": 168,
     "publishedAt": "2026-12-25T23:17:07.000Z"
    },
    {
@@ -84,8 +73,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062008",
     "source": "Hacker News",
     "site": "futurism.com",
-    "points": 216,
-    "comments": 108,
+    "points": 241,
+    "comments": 138,
     "publishedAt": "2026-12-26T15:20:23.000Z"
    },
    {
@@ -95,8 +84,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062125",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 160,
-    "comments": 103,
+    "points": 210,
+    "comments": 128,
     "publishedAt": "2026-12-26T15:29:30.000Z"
    },
    {
@@ -106,20 +95,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51058031",
     "source": "Hacker News",
     "site": "science.org",
-    "points": 136,
-    "comments": 158,
+    "points": 167,
+    "comments": 180,
     "publishedAt": "2026-12-26T06:21:09.000Z"
    },
    {
-    "id": "hn-51043481",
-    "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-    "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51043481",
+    "id": "hn-51063812",
+    "title": "Ask HN: How are you hoping to build a business in the AI era?",
+    "url": "https://news.ycombinator.com/item?id=51063812",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51063812",
     "source": "Hacker News",
-    "site": "rockdesk.io",
-    "points": 114,
-    "comments": 36,
-    "publishedAt": "2026-12-24T22:16:21.000Z"
+    "site": "news.ycombinator.com",
+    "points": 150,
+    "comments": 175,
+    "publishedAt": "2026-12-26T17:23:59.000Z"
    }
   ]
  }
