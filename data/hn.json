@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-26T00:09:06.156Z",
- "dataAsOf": "2026-12-25T19:58:31.000Z",
+ "fetchedAt": "2026-12-26T06:03:49.921Z",
+ "dataAsOf": "2026-12-25T23:17:07.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 58,
+  "checked": 63,
   "items": [
    {
     "id": "hn-51036170",
@@ -18,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
     "source": "Hacker News",
     "site": "vectorwire.ai",
-    "points": 1269,
-    "comments": 748,
+    "points": 1271,
+    "comments": 750,
     "publishedAt": "2026-12-24T11:33:09.000Z"
    },
    {
@@ -29,7 +29,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51042083",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 515,
+    "points": 519,
     "comments": 231,
     "publishedAt": "2026-12-24T20:02:13.000Z"
    },
@@ -40,8 +40,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51036911",
     "source": "Hacker News",
     "site": "reddit.com",
-    "points": 353,
-    "comments": 221,
+    "points": 355,
+    "comments": 222,
     "publishedAt": "2026-12-24T12:47:51.000Z"
    },
    {
@@ -51,31 +51,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51050669",
     "source": "Hacker News",
     "site": "docs.inference.coop",
-    "points": 267,
-    "comments": 100,
+    "points": 334,
+    "comments": 118,
     "publishedAt": "2026-12-25T15:49:54.000Z"
-   },
-   {
-    "id": "hn-51050528",
-    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-    "url": "https://news.ycombinator.com/item?id=51050528",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51050528",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 240,
-    "comments": 162,
-    "publishedAt": "2026-12-25T15:34:21.000Z"
-   },
-   {
-    "id": "hn-51033607",
-    "title": "Did OpenAI just ban Codex from composing music through code?",
-    "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51033607",
-    "source": "Hacker News",
-    "site": "reddit.com",
-    "points": 200,
-    "comments": 76,
-    "publishedAt": "2026-12-24T05:23:39.000Z"
    },
    {
     "id": "hn-51053188",
@@ -84,9 +62,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51053188",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 154,
-    "comments": 98,
+    "points": 299,
+    "comments": 180,
     "publishedAt": "2026-12-25T19:58:31.000Z"
+   },
+   {
+    "id": "hn-51050528",
+    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "url": "https://news.ycombinator.com/item?id=51050528",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51050528",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 283,
+    "comments": 191,
+    "publishedAt": "2026-12-25T15:34:21.000Z"
+   },
+   {
+    "id": "hn-51054983",
+    "title": "Evil Attractor States in LLMs",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51054983",
+    "source": "Hacker News",
+    "site": "lesswrong.com",
+    "points": 156,
+    "comments": 100,
+    "publishedAt": "2026-12-25T23:17:07.000Z"
    },
    {
     "id": "hn-51039208",
@@ -95,8 +95,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51039208",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 133,
-    "comments": 129,
+    "points": 134,
+    "comments": 130,
     "publishedAt": "2026-12-24T15:58:39.000Z"
    },
    {

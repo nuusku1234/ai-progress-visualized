@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-26T00:09:16.779Z",
- "dataAsOf": "2026-12-25T19:58:31.000Z",
+ "fetchedAt": "2026-12-26T06:03:59.289Z",
+ "dataAsOf": "2026-12-25T23:17:07.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -62,8 +62,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
     "source": "Hacker News",
     "site": "vectorwire.ai",
-    "points": 1269,
-    "comments": 748,
+    "points": 1271,
+    "comments": 750,
     "publishedAt": "2026-12-24T11:33:09.000Z",
     "kind": "hn",
     "impact": {
@@ -104,14 +104,32 @@
     }
    },
    {
+    "id": "hn-51054983",
+    "title": "Evil Attractor States in LLMs",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51054983",
+    "source": "Hacker News",
+    "site": "lesswrong.com",
+    "points": 156,
+    "comments": 100,
+    "publishedAt": "2026-12-25T23:17:07.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "hn-51053188",
     "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
     "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
     "discussionUrl": "https://news.ycombinator.com/item?id=51053188",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 154,
-    "comments": 98,
+    "points": 299,
+    "comments": 180,
     "publishedAt": "2026-12-25T19:58:31.000Z",
     "kind": "hn",
     "impact": {
@@ -128,8 +146,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51050669",
     "source": "Hacker News",
     "site": "docs.inference.coop",
-    "points": 267,
-    "comments": 100,
+    "points": 334,
+    "comments": 118,
     "publishedAt": "2026-12-25T15:49:54.000Z",
     "kind": "hn",
     "impact": {
@@ -146,8 +164,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51050528",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 240,
-    "comments": 162,
+    "points": 283,
+    "comments": 191,
     "publishedAt": "2026-12-25T15:34:21.000Z",
     "kind": "hn",
     "impact": {
@@ -182,7 +200,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51042083",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 515,
+    "points": 519,
     "comments": 231,
     "publishedAt": "2026-12-24T20:02:13.000Z",
     "kind": "hn",
@@ -200,8 +218,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51039208",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 133,
-    "comments": 129,
+    "points": 134,
+    "comments": 130,
     "publishedAt": "2026-12-24T15:58:39.000Z",
     "kind": "hn",
     "impact": {
@@ -218,32 +236,14 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51036911",
     "source": "Hacker News",
     "site": "reddit.com",
-    "points": 353,
-    "comments": 221,
+    "points": 355,
+    "comments": 222,
     "publishedAt": "2026-12-24T12:47:51.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
      "real": false,
      "rule": "Excluded: policy, law or government (\"banned\")",
-     "category": "policy"
-    }
-   },
-   {
-    "id": "hn-51033607",
-    "title": "Did OpenAI just ban Codex from composing music through code?",
-    "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51033607",
-    "source": "Hacker News",
-    "site": "reddit.com",
-    "points": 200,
-    "comments": 76,
-    "publishedAt": "2026-12-24T05:23:39.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: policy, law or government (\"ban\")",
      "category": "policy"
     }
    },
