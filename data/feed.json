@@ -4,7 +4,7 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-26T11:45:36.703Z",
+ "fetchedAt": "2026-12-26T13:19:03.508Z",
  "dataAsOf": "2026-12-25T23:17:07.000Z",
  "status": "ok",
  "note": "",
@@ -56,24 +56,6 @@
     }
    },
    {
-    "id": "hn-51036170",
-    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
-    "source": "Hacker News",
-    "site": "vectorwire.ai",
-    "points": 1271,
-    "comments": 750,
-    "publishedAt": "2026-12-24T11:33:09.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 2,
-     "real": false,
-     "rule": "Excluded: business (\"company\")",
-     "category": "business"
-    }
-   },
-   {
     "id": "lab-https://mistral.ai/news/mistral-discovery/",
     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
     "url": "https://mistral.ai/news/mistral-discovery/",
@@ -110,8 +92,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51054983",
     "source": "Hacker News",
     "site": "lesswrong.com",
-    "points": 156,
-    "comments": 100,
+    "points": 226,
+    "comments": 147,
     "publishedAt": "2026-12-25T23:17:07.000Z",
     "kind": "hn",
     "impact": {
@@ -128,8 +110,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51053188",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 299,
-    "comments": 180,
+    "points": 412,
+    "comments": 265,
     "publishedAt": "2026-12-25T19:58:31.000Z",
     "kind": "hn",
     "impact": {
@@ -146,8 +128,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51050669",
     "source": "Hacker News",
     "site": "docs.inference.coop",
-    "points": 334,
-    "comments": 118,
+    "points": 392,
+    "comments": 134,
     "publishedAt": "2026-12-25T15:49:54.000Z",
     "kind": "hn",
     "impact": {
@@ -164,8 +146,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51050528",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 283,
-    "comments": 191,
+    "points": 330,
+    "comments": 221,
     "publishedAt": "2026-12-25T15:34:21.000Z",
     "kind": "hn",
     "impact": {
@@ -200,7 +182,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51042083",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 519,
+    "points": 524,
     "comments": 231,
     "publishedAt": "2026-12-24T20:02:13.000Z",
     "kind": "hn",
@@ -218,7 +200,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51039208",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 134,
+    "points": 135,
     "comments": 130,
     "publishedAt": "2026-12-24T15:58:39.000Z",
     "kind": "hn",
@@ -227,24 +209,6 @@
      "real": false,
      "rule": "Excluded: product or how-to (\"subscription\")",
      "category": "product"
-    }
-   },
-   {
-    "id": "hn-51036911",
-    "title": "OpenAI has banned composing music in Codex",
-    "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51036911",
-    "source": "Hacker News",
-    "site": "reddit.com",
-    "points": 355,
-    "comments": 222,
-    "publishedAt": "2026-12-24T12:47:51.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: policy, law or government (\"banned\")",
-     "category": "policy"
     }
    },
    {

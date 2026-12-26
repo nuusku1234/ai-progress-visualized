@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-26T06:03:59.289Z",
+ "fetchedAt": "2026-12-26T13:19:03.508Z",
  "dataAsOf": "2026-12-26",
  "status": "ok",
  "note": "",
@@ -11016,7 +11016,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51039208",
     "source": "Hacker News",
     "date": "2026-12-24T15:58:39.000Z",
-    "points": 134
+    "points": 135
    },
    {
     "id": "hn-51042083",
@@ -11026,7 +11026,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51042083",
     "source": "Hacker News",
     "date": "2026-12-24T20:02:13.000Z",
-    "points": 519
+    "points": 524
    },
    {
     "id": "hn-51043481",
@@ -11046,7 +11046,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51050528",
     "source": "Hacker News",
     "date": "2026-12-25T15:34:21.000Z",
-    "points": 283
+    "points": 330
    },
    {
     "id": "hn-51050669",
@@ -11056,7 +11056,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51050669",
     "source": "Hacker News",
     "date": "2026-12-25T15:49:54.000Z",
-    "points": 334
+    "points": 392
    },
    {
     "id": "hn-51053188",
@@ -11066,7 +11066,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51053188",
     "source": "Hacker News",
     "date": "2026-12-25T19:58:31.000Z",
-    "points": 299
+    "points": 412
    },
    {
     "id": "hn-51054983",
@@ -11076,7 +11076,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51054983",
     "source": "Hacker News",
     "date": "2026-12-25T23:17:07.000Z",
-    "points": 156
+    "points": 226
    }
   ],
   "finals": [
