@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-26T13:19:03.508Z",
- "dataAsOf": "2026-12-25T23:17:07.000Z",
+ "fetchedAt": "2026-12-26T18:55:26.541Z",
+ "dataAsOf": "2026-12-26T16:19:19.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -86,14 +86,86 @@
     }
    },
    {
+    "id": "hn-51062875",
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51062875",
+    "source": "Hacker News",
+    "site": "epoch.ai",
+    "points": 322,
+    "comments": 124,
+    "publishedAt": "2026-12-26T16:19:19.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51062125",
+    "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+    "url": "https://github.com/CyberTofue/Superintelligence-1",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51062125",
+    "source": "Hacker News",
+    "site": "github.com",
+    "points": 160,
+    "comments": 103,
+    "publishedAt": "2026-12-26T15:29:30.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51062008",
+    "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+    "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51062008",
+    "source": "Hacker News",
+    "site": "futurism.com",
+    "points": 216,
+    "comments": 108,
+    "publishedAt": "2026-12-26T15:20:23.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51058031",
+    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51058031",
+    "source": "Hacker News",
+    "site": "science.org",
+    "points": 136,
+    "comments": 158,
+    "publishedAt": "2026-12-26T06:21:09.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "hn-51054983",
     "title": "Evil Attractor States in LLMs",
     "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
     "discussionUrl": "https://news.ycombinator.com/item?id=51054983",
     "source": "Hacker News",
     "site": "lesswrong.com",
-    "points": 226,
-    "comments": 147,
+    "points": 240,
+    "comments": 164,
     "publishedAt": "2026-12-25T23:17:07.000Z",
     "kind": "hn",
     "impact": {
@@ -110,8 +182,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51053188",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 412,
-    "comments": 265,
+    "points": 445,
+    "comments": 283,
     "publishedAt": "2026-12-25T19:58:31.000Z",
     "kind": "hn",
     "impact": {
@@ -128,8 +200,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51050669",
     "source": "Hacker News",
     "site": "docs.inference.coop",
-    "points": 392,
-    "comments": 134,
+    "points": 419,
+    "comments": 141,
     "publishedAt": "2026-12-25T15:49:54.000Z",
     "kind": "hn",
     "impact": {
@@ -146,8 +218,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51050528",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 330,
-    "comments": 221,
+    "points": 340,
+    "comments": 231,
     "publishedAt": "2026-12-25T15:34:21.000Z",
     "kind": "hn",
     "impact": {
@@ -164,7 +236,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51043481",
     "source": "Hacker News",
     "site": "rockdesk.io",
-    "points": 113,
+    "points": 114,
     "comments": 36,
     "publishedAt": "2026-12-24T22:16:21.000Z",
     "kind": "hn",
@@ -182,7 +254,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51042083",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 524,
+    "points": 527,
     "comments": 231,
     "publishedAt": "2026-12-24T20:02:13.000Z",
     "kind": "hn",
@@ -191,24 +263,6 @@
      "real": false,
      "rule": "Excluded: drama or controversy (\"refuses\")",
      "category": "drama"
-    }
-   },
-   {
-    "id": "hn-51039208",
-    "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-    "url": "https://news.ycombinator.com/item?id=51039208",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51039208",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 135,
-    "comments": 130,
-    "publishedAt": "2026-12-24T15:58:39.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: product or how-to (\"subscription\")",
-     "category": "product"
     }
    },
    {
@@ -428,21 +482,6 @@
     "source": "Google DeepMind",
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-12-16T20:03:38.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-    "title": "Advancing frontier cyber defense with Gemini Titanium",
-    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-    "source": "Google DeepMind",
-    "site": "https://deepmind.google/blog/",
-    "publishedAt": "2026-12-16T16:00:35.000Z",
     "kind": "lab",
     "impact": {
      "score": 1,

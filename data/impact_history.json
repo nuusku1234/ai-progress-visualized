@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-26T13:19:03.508Z",
+ "fetchedAt": "2026-12-26T18:55:26.541Z",
  "dataAsOf": "2026-12-26",
  "status": "ok",
  "note": "",
@@ -11026,7 +11026,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51042083",
     "source": "Hacker News",
     "date": "2026-12-24T20:02:13.000Z",
-    "points": 524
+    "points": 527
    },
    {
     "id": "hn-51043481",
@@ -11036,7 +11036,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51043481",
     "source": "Hacker News",
     "date": "2026-12-24T22:16:21.000Z",
-    "points": 113
+    "points": 114
    },
    {
     "id": "hn-51050528",
@@ -11046,7 +11046,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51050528",
     "source": "Hacker News",
     "date": "2026-12-25T15:34:21.000Z",
-    "points": 330
+    "points": 340
    },
    {
     "id": "hn-51050669",
@@ -11056,7 +11056,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51050669",
     "source": "Hacker News",
     "date": "2026-12-25T15:49:54.000Z",
-    "points": 392
+    "points": 419
    },
    {
     "id": "hn-51053188",
@@ -11066,7 +11066,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51053188",
     "source": "Hacker News",
     "date": "2026-12-25T19:58:31.000Z",
-    "points": 412
+    "points": 445
    },
    {
     "id": "hn-51054983",
@@ -11076,7 +11076,47 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51054983",
     "source": "Hacker News",
     "date": "2026-12-25T23:17:07.000Z",
-    "points": 226
+    "points": 240
+   },
+   {
+    "id": "hn-51058031",
+    "kind": "hn",
+    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51058031",
+    "source": "Hacker News",
+    "date": "2026-12-26T06:21:09.000Z",
+    "points": 136
+   },
+   {
+    "id": "hn-51062008",
+    "kind": "hn",
+    "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+    "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51062008",
+    "source": "Hacker News",
+    "date": "2026-12-26T15:20:23.000Z",
+    "points": 216
+   },
+   {
+    "id": "hn-51062125",
+    "kind": "hn",
+    "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+    "url": "https://github.com/CyberTofue/Superintelligence-1",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51062125",
+    "source": "Hacker News",
+    "date": "2026-12-26T15:29:30.000Z",
+    "points": 160
+   },
+   {
+    "id": "hn-51062875",
+    "kind": "hn",
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51062875",
+    "source": "Hacker News",
+    "date": "2026-12-26T16:19:19.000Z",
+    "points": 322
    }
   ],
   "finals": [
@@ -30012,6 +30052,22 @@
     "firstScore": 1
    },
    "hn-51054983": {
+    "firstSeen": "2026-12-26",
+    "firstScore": 1
+   },
+   "hn-51062875": {
+    "firstSeen": "2026-12-26",
+    "firstScore": 1
+   },
+   "hn-51062008": {
+    "firstSeen": "2026-12-26",
+    "firstScore": 1
+   },
+   "hn-51062125": {
+    "firstSeen": "2026-12-26",
+    "firstScore": 1
+   },
+   "hn-51058031": {
     "firstSeen": "2026-12-26",
     "firstScore": 1
    }
