@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-27T02:38:44.007Z",
+ "fetchedAt": "2026-12-27T10:26:14.972Z",
  "dataAsOf": "2026-12-27",
  "status": "ok",
  "note": "",
@@ -10880,7 +10880,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51050669",
     "source": "Hacker News",
     "date": "2026-12-25T15:49:54.000Z",
-    "points": 425
+    "points": 426
    },
    {
     "id": "hn-51053188",
@@ -10890,7 +10890,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51053188",
     "source": "Hacker News",
     "date": "2026-12-25T19:58:31.000Z",
-    "points": 464
+    "points": 469
    },
    {
     "id": "hn-51054983",
@@ -10910,7 +10910,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51058031",
     "source": "Hacker News",
     "date": "2026-12-26T06:21:09.000Z",
-    "points": 191
+    "points": 209
    },
    {
     "id": "hn-51062008",
@@ -10920,7 +10920,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062008",
     "source": "Hacker News",
     "date": "2026-12-26T15:20:23.000Z",
-    "points": 249
+    "points": 258
    },
    {
     "id": "hn-51062125",
@@ -10930,7 +10930,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062125",
     "source": "Hacker News",
     "date": "2026-12-26T15:29:30.000Z",
-    "points": 220
+    "points": 236
    },
    {
     "id": "hn-51062875",
@@ -10940,7 +10940,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062875",
     "source": "Hacker News",
     "date": "2026-12-26T16:19:19.000Z",
-    "points": 807
+    "points": 1040
    },
    {
     "id": "hn-51063812",
@@ -10950,7 +10950,17 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51063812",
     "source": "Hacker News",
     "date": "2026-12-26T17:23:59.000Z",
-    "points": 163
+    "points": 191
+   },
+   {
+    "id": "hn-51068225",
+    "kind": "hn",
+    "title": "US bill would require identity checks to download certain AI models",
+    "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51068225",
+    "source": "Hacker News",
+    "date": "2026-12-26T23:38:35.000Z",
+    "points": 126
    }
   ],
   "finals": [
@@ -29888,6 +29898,10 @@
    },
    "hn-51063812": {
     "firstSeen": "2026-12-26",
+    "firstScore": 1
+   },
+   "hn-51068225": {
+    "firstSeen": "2026-12-27",
     "firstScore": 1
    }
   },

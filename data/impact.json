@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-27T02:38:44.007Z",
+ "fetchedAt": "2026-12-27T10:26:14.972Z",
  "dataAsOf": "2026-12-23",
  "status": "ok",
  "note": "",
@@ -4195,7 +4195,7 @@
    "finance": 63,
    "policy": 45,
    "drama": 10,
-   "business": 51,
+   "business": 52,
    "marketing": 40,
    "old": 3
   },
