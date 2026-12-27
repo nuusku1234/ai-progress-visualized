@@ -4,8 +4,8 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-27T10:26:06.887Z",
- "dataAsOf": "2026-12-23T15:21:10.000Z",
+ "fetchedAt": "2026-12-27T17:24:52.782Z",
+ "dataAsOf": "2026-12-27T14:50:31.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -20,7 +20,7 @@
     "name": "Google DeepMind",
     "feed": "https://deepmind.google/blog/rss.xml",
     "ok": true,
-    "newest": "2026-12-22T14:02:46.000Z"
+    "newest": "2026-12-27T14:50:31.000Z"
    },
    {
     "name": "Mistral AI",
@@ -48,6 +48,14 @@
    }
   ],
   "items": [
+   {
+    "id": "lab-https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "source": "Google DeepMind",
+    "site": "https://deepmind.google/blog/",
+    "publishedAt": "2026-12-27T14:50:31.000Z"
+   },
    {
     "id": "lab-https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
     "title": "Transforming raw NMR spectra into precise molecular structures",
@@ -673,17 +681,17 @@
     "publishedAt": "2026-12-08T17:00:00.000Z"
    },
    {
-    "id": "lab-https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-    "title": "Nano Banana 3 brings precise creative control to your images",
-    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "id": "lab-https://deepmind.google/blog/introducing-gemini-helium/",
+    "title": "Introducing Gemini Helium",
+    "url": "https://deepmind.google/blog/introducing-gemini-helium/",
     "source": "Google DeepMind",
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-12-08T14:20:38.000Z"
    },
    {
-    "id": "lab-https://deepmind.google/blog/introducing-gemini-helium/",
-    "title": "Introducing Gemini Helium",
-    "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+    "id": "lab-https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
     "source": "Google DeepMind",
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-12-08T14:20:38.000Z"

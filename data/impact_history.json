@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-27T10:26:14.972Z",
+ "fetchedAt": "2026-12-27T17:25:01.198Z",
  "dataAsOf": "2026-12-27",
  "status": "ok",
  "note": "",
@@ -10890,7 +10890,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51053188",
     "source": "Hacker News",
     "date": "2026-12-25T19:58:31.000Z",
-    "points": 469
+    "points": 472
    },
    {
     "id": "hn-51054983",
@@ -10900,7 +10900,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51054983",
     "source": "Hacker News",
     "date": "2026-12-25T23:17:07.000Z",
-    "points": 246
+    "points": 251
    },
    {
     "id": "hn-51058031",
@@ -10910,7 +10910,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51058031",
     "source": "Hacker News",
     "date": "2026-12-26T06:21:09.000Z",
-    "points": 209
+    "points": 215
    },
    {
     "id": "hn-51062008",
@@ -10920,7 +10920,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062008",
     "source": "Hacker News",
     "date": "2026-12-26T15:20:23.000Z",
-    "points": 258
+    "points": 268
    },
    {
     "id": "hn-51062125",
@@ -10930,7 +10930,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062125",
     "source": "Hacker News",
     "date": "2026-12-26T15:29:30.000Z",
-    "points": 236
+    "points": 243
    },
    {
     "id": "hn-51062875",
@@ -10940,7 +10940,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062875",
     "source": "Hacker News",
     "date": "2026-12-26T16:19:19.000Z",
-    "points": 1040
+    "points": 1132
    },
    {
     "id": "hn-51063812",
@@ -10950,7 +10950,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51063812",
     "source": "Hacker News",
     "date": "2026-12-26T17:23:59.000Z",
-    "points": 191
+    "points": 204
    },
    {
     "id": "hn-51068225",
@@ -10960,7 +10960,55 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51068225",
     "source": "Hacker News",
     "date": "2026-12-26T23:38:35.000Z",
-    "points": 126
+    "points": 132
+   },
+   {
+    "id": "hn-51070459",
+    "kind": "hn",
+    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51070459",
+    "source": "Hacker News",
+    "date": "2026-12-27T04:46:00.000Z",
+    "points": 110
+   },
+   {
+    "id": "hn-51072023",
+    "kind": "hn",
+    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "url": "https://www.nippon.com/en/articles/-/58275",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51072023",
+    "source": "Hacker News",
+    "date": "2026-12-27T09:16:39.000Z",
+    "points": 350
+   },
+   {
+    "id": "hn-51073598",
+    "kind": "hn",
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51073598",
+    "source": "Hacker News",
+    "date": "2026-12-27T13:29:24.000Z",
+    "points": 146
+   },
+   {
+    "id": "lab-https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "kind": "lab",
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "source": "Google DeepMind",
+    "date": "2026-12-27T14:50:31.000Z"
+   },
+   {
+    "id": "hn-51074534",
+    "kind": "hn",
+    "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51074534",
+    "source": "Hacker News",
+    "date": "2026-12-27T15:01:07.000Z",
+    "points": 101
    }
   ],
   "finals": [
@@ -29903,6 +29951,22 @@
    "hn-51068225": {
     "firstSeen": "2026-12-27",
     "firstScore": 1
+   },
+   "hn-51072023": {
+    "firstSeen": "2026-12-27",
+    "firstScore": 1
+   },
+   "hn-51073598": {
+    "firstSeen": "2026-12-27",
+    "firstScore": 1
+   },
+   "hn-51070459": {
+    "firstSeen": "2026-12-27",
+    "firstScore": 1
+   },
+   "lab-https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/": {
+    "firstSeen": "2026-12-27",
+    "firstScore": 2
    }
   },
   "backfill": {

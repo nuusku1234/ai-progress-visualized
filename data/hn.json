@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-27T10:26:06.451Z",
- "dataAsOf": "2026-12-26T23:38:35.000Z",
+ "fetchedAt": "2026-12-27T17:24:51.726Z",
+ "dataAsOf": "2026-12-27T15:01:07.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 72,
+  "checked": 68,
   "items": [
    {
     "id": "hn-51062875",
@@ -18,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062875",
     "source": "Hacker News",
     "site": "epoch.ai",
-    "points": 1040,
-    "comments": 404,
+    "points": 1132,
+    "comments": 445,
     "publishedAt": "2026-12-26T16:19:19.000Z"
    },
    {
@@ -29,31 +29,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51053188",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 469,
-    "comments": 297,
+    "points": 472,
+    "comments": 299,
     "publishedAt": "2026-12-25T19:58:31.000Z"
    },
    {
-    "id": "hn-51050669",
-    "title": "Inference Cooperative",
-    "url": "https://docs.inference.coop/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51050669",
+    "id": "hn-51072023",
+    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "url": "https://www.nippon.com/en/articles/-/58275",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51072023",
     "source": "Hacker News",
-    "site": "docs.inference.coop",
-    "points": 426,
-    "comments": 145,
-    "publishedAt": "2026-12-25T15:49:54.000Z"
-   },
-   {
-    "id": "hn-51050528",
-    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-    "url": "https://news.ycombinator.com/item?id=51050528",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51050528",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 348,
-    "comments": 243,
-    "publishedAt": "2026-12-25T15:34:21.000Z"
+    "site": "nippon.com",
+    "points": 350,
+    "comments": 209,
+    "publishedAt": "2026-12-27T09:16:39.000Z"
    },
    {
     "id": "hn-51062008",
@@ -62,8 +51,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062008",
     "source": "Hacker News",
     "site": "futurism.com",
-    "points": 258,
-    "comments": 145,
+    "points": 268,
+    "comments": 147,
     "publishedAt": "2026-12-26T15:20:23.000Z"
    },
    {
@@ -73,7 +62,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51054983",
     "source": "Hacker News",
     "site": "lesswrong.com",
-    "points": 246,
+    "points": 251,
     "comments": 171,
     "publishedAt": "2026-12-25T23:17:07.000Z"
    },
@@ -84,8 +73,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062125",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 236,
-    "comments": 150,
+    "points": 243,
+    "comments": 158,
     "publishedAt": "2026-12-26T15:29:30.000Z"
    },
    {
@@ -95,8 +84,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51058031",
     "source": "Hacker News",
     "site": "science.org",
-    "points": 209,
-    "comments": 213,
+    "points": 215,
+    "comments": 220,
     "publishedAt": "2026-12-26T06:21:09.000Z"
    },
    {
@@ -106,9 +95,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51063812",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 191,
-    "comments": 272,
+    "points": 204,
+    "comments": 327,
     "publishedAt": "2026-12-26T17:23:59.000Z"
+   },
+   {
+    "id": "hn-51073598",
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51073598",
+    "source": "Hacker News",
+    "site": "epoch.ai",
+    "points": 146,
+    "comments": 82,
+    "publishedAt": "2026-12-27T13:29:24.000Z"
    },
    {
     "id": "hn-51068225",
@@ -117,9 +117,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51068225",
     "source": "Hacker News",
     "site": "biometricupdate.com",
-    "points": 126,
-    "comments": 62,
+    "points": 132,
+    "comments": 73,
     "publishedAt": "2026-12-26T23:38:35.000Z"
+   },
+   {
+    "id": "hn-51070459",
+    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51070459",
+    "source": "Hacker News",
+    "site": "intel.com",
+    "points": 110,
+    "comments": 53,
+    "publishedAt": "2026-12-27T04:46:00.000Z"
+   },
+   {
+    "id": "hn-51074534",
+    "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51074534",
+    "source": "Hacker News",
+    "site": "deepmind.google",
+    "points": 101,
+    "comments": 120,
+    "publishedAt": "2026-12-27T15:01:07.000Z"
    }
   ]
  }

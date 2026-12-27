@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-27T10:26:14.972Z",
- "dataAsOf": "2026-12-26T23:38:35.000Z",
+ "fetchedAt": "2026-12-27T17:25:01.198Z",
+ "dataAsOf": "2026-12-27T14:50:31.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -56,14 +56,31 @@
     }
    },
    {
+    "id": "lab-https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "source": "Google DeepMind",
+    "site": "https://deepmind.google/blog/",
+    "publishedAt": "2026-12-27T14:50:31.000Z",
+    "kind": "lab",
+    "points": 101,
+    "discussionUrl": "https://news.ycombinator.com/item?id=51074534",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "hn-51062875",
     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
     "discussionUrl": "https://news.ycombinator.com/item?id=51062875",
     "source": "Hacker News",
     "site": "epoch.ai",
-    "points": 1040,
-    "comments": 404,
+    "points": 1132,
+    "comments": 445,
     "publishedAt": "2026-12-26T16:19:19.000Z",
     "kind": "hn",
     "impact": {
@@ -89,15 +106,54 @@
     }
    },
    {
-    "id": "lab-https://mistral.ai/news/mistral-5/",
-    "title": "Mistral 5. Nano and Flash",
-    "url": "https://mistral.ai/news/mistral-5/",
-    "source": "Mistral AI",
-    "site": "https://mistral.ai/news",
-    "publishedAt": "2026-12-17T12:00:06.000Z",
-    "kind": "lab",
+    "id": "hn-51073598",
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51073598",
+    "source": "Hacker News",
+    "site": "epoch.ai",
+    "points": 146,
+    "comments": 82,
+    "publishedAt": "2026-12-27T13:29:24.000Z",
+    "kind": "hn",
     "impact": {
-     "score": 2,
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51072023",
+    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "url": "https://www.nippon.com/en/articles/-/58275",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51072023",
+    "source": "Hacker News",
+    "site": "nippon.com",
+    "points": 350,
+    "comments": 209,
+    "publishedAt": "2026-12-27T09:16:39.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51070459",
+    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51070459",
+    "source": "Hacker News",
+    "site": "intel.com",
+    "points": 110,
+    "comments": 53,
+    "publishedAt": "2026-12-27T04:46:00.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
@@ -110,8 +166,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51068225",
     "source": "Hacker News",
     "site": "biometricupdate.com",
-    "points": 126,
-    "comments": 62,
+    "points": 132,
+    "comments": 73,
     "publishedAt": "2026-12-26T23:38:35.000Z",
     "kind": "hn",
     "impact": {
@@ -128,8 +184,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51063812",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 191,
-    "comments": 272,
+    "points": 204,
+    "comments": 327,
     "publishedAt": "2026-12-26T17:23:59.000Z",
     "kind": "hn",
     "impact": {
@@ -146,8 +202,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062125",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 236,
-    "comments": 150,
+    "points": 243,
+    "comments": 158,
     "publishedAt": "2026-12-26T15:29:30.000Z",
     "kind": "hn",
     "impact": {
@@ -164,8 +220,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062008",
     "source": "Hacker News",
     "site": "futurism.com",
-    "points": 258,
-    "comments": 145,
+    "points": 268,
+    "comments": 147,
     "publishedAt": "2026-12-26T15:20:23.000Z",
     "kind": "hn",
     "impact": {
@@ -182,8 +238,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51058031",
     "source": "Hacker News",
     "site": "science.org",
-    "points": 209,
-    "comments": 213,
+    "points": 215,
+    "comments": 220,
     "publishedAt": "2026-12-26T06:21:09.000Z",
     "kind": "hn",
     "impact": {
@@ -200,7 +256,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51054983",
     "source": "Hacker News",
     "site": "lesswrong.com",
-    "points": 246,
+    "points": 251,
     "comments": 171,
     "publishedAt": "2026-12-25T23:17:07.000Z",
     "kind": "hn",
@@ -218,8 +274,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51053188",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 469,
-    "comments": 297,
+    "points": 472,
+    "comments": 299,
     "publishedAt": "2026-12-25T19:58:31.000Z",
     "kind": "hn",
     "impact": {
@@ -227,42 +283,6 @@
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
-    }
-   },
-   {
-    "id": "hn-51050669",
-    "title": "Inference Cooperative",
-    "url": "https://docs.inference.coop/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51050669",
-    "source": "Hacker News",
-    "site": "docs.inference.coop",
-    "points": 426,
-    "comments": 145,
-    "publishedAt": "2026-12-25T15:49:54.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-51050528",
-    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-    "url": "https://news.ycombinator.com/item?id=51050528",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51050528",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 348,
-    "comments": 243,
-    "publishedAt": "2026-12-25T15:34:21.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: a question, not a result",
-     "category": "opinion"
     }
    },
    {
@@ -437,36 +457,6 @@
     "source": "Hugging Face",
     "site": "https://huggingface.co/blog",
     "publishedAt": "2026-12-17T19:24:18.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-12-17T17:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: product or how-to (\"app\")",
-     "category": "product"
-    }
-   },
-   {
-    "id": "lab-https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "title": "Introducing EmbeddingGemma for Biomedicine",
-    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-12-17T17:00:00.000Z",
     "kind": "lab",
     "impact": {
      "score": 1,
