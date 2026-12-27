@@ -4,188 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-26T22:50:06.881Z",
- "dataAsOf": "2026-12-26",
+ "fetchedAt": "2026-12-27T02:38:44.007Z",
+ "dataAsOf": "2026-12-27",
  "status": "ok",
  "note": "",
  "data": {
   "news": [
-   {
-    "id": "lab-https://openai.com/form/codex-originals",
-    "kind": "lab",
-    "title": "Are you a Codex Original?",
-    "url": "https://openai.com/form/codex-originals",
-    "source": "OpenAI",
-    "date": "2026-09-28T00:00:00.000Z"
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/rl-environments",
-    "kind": "lab",
-    "title": "Welcome RL Environments to the hub",
-    "url": "https://huggingface.co/blog/rl-environments",
-    "source": "Hugging Face",
-    "date": "2026-09-28T00:00:00.000Z"
-   },
-   {
-    "id": "hn-49872723",
-    "kind": "hn",
-    "title": "Owed a billion dollars in Nvidia stock",
-    "url": "https://colo.to/nvidia-stock-narrative.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49872723",
-    "source": "Hacker News",
-    "date": "2026-09-28T02:05:13.000Z",
-    "points": 1092
-   },
-   {
-    "id": "hn-49873241",
-    "kind": "hn",
-    "title": "Thinking fast and slow in AI: The role of metacognition (2021)",
-    "url": "https://arxiv.org/abs/2110.01834",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49873241",
-    "source": "Hacker News",
-    "date": "2026-09-28T03:23:53.000Z",
-    "points": 177
-   },
-   {
-    "id": "lab-https://openai.com/index/lenfest-ai-collaborative-expansion",
-    "kind": "lab",
-    "title": "The Lenfest Institute grows landmark program with expanded OpenAI support",
-    "url": "https://openai.com/index/lenfest-ai-collaborative-expansion",
-    "source": "OpenAI",
-    "date": "2026-09-28T07:00:00.000Z"
-   },
-   {
-    "id": "hn-49875148",
-    "kind": "hn",
-    "title": "AI companies in race to demonstrate their model most threatening to humanity",
-    "url": "https://thecivilian.co.nz/2026/09/27/ai-companies-in-fierce-arms-race-to-demonstrate-their-model-is-the-most-existentially-threatening-to-humanity/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49875148",
-    "source": "Hacker News",
-    "date": "2026-09-28T08:35:40.000Z",
-    "points": 442
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/Hcompany/holo4",
-    "kind": "lab",
-    "title": "Holo4: powering generalist computer-use agents",
-    "url": "https://huggingface.co/blog/Hcompany/holo4",
-    "source": "Hugging Face",
-    "date": "2026-09-28T09:44:05.000Z"
-   },
-   {
-    "id": "hn-49876148",
-    "kind": "hn",
-    "title": "What would a serious AI product look like?",
-    "url": "https://blog.glyph.im/2026/09/serious-ai-product.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49876148",
-    "source": "Hacker News",
-    "date": "2026-09-28T11:02:12.000Z",
-    "points": 176
-   },
-   {
-    "id": "hn-49879577",
-    "kind": "hn",
-    "title": "Cf: The Agentic CLI for the Cloudflare API",
-    "url": "https://blog.cloudflare.com/cloudflare-cf-cli-launch/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49879577",
-    "source": "Hacker News",
-    "date": "2026-09-28T15:28:13.000Z",
-    "points": 171
-   },
-   {
-    "id": "hn-49879883",
-    "kind": "hn",
-    "title": "Nvidia wants to put a watchdog chip next to every AI agent",
-    "url": "https://www.cnbc.com/2026/09/28/nvidia-releases.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49879883",
-    "source": "Hacker News",
-    "date": "2026-09-28T15:46:36.000Z",
-    "points": 230
-   },
-   {
-    "id": "lab-https://mistral.ai/news/hallo-deutschland/",
-    "kind": "lab",
-    "title": "Hallo, Deutschland!",
-    "url": "https://mistral.ai/news/hallo-deutschland/",
-    "source": "Mistral AI",
-    "date": "2026-09-28T15:57:59.000Z"
-   },
-   {
-    "id": "hn-49880312",
-    "kind": "hn",
-    "title": "The problem is not AI code, but not knowing about system architecture or intent",
-    "url": "https://www.ssp.sh/brain/the-problem-is-not-the-ai-code-but-nobody-knows-anything-anymore/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49880312",
-    "source": "Hacker News",
-    "date": "2026-09-28T16:11:42.000Z",
-    "points": 388
-   },
-   {
-    "id": "hn-49881484",
-    "kind": "hn",
-    "title": "OpenAI still doesn't seem to have a handle on all of its rogue AI activity",
-    "url": "https://techcrunch.com/2026/09/28/openai-still-doesnt-seem-to-have-a-handle-on-all-of-its-rogue-ai-activity/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49881484",
-    "source": "Hacker News",
-    "date": "2026-09-28T17:33:34.000Z",
-    "points": 108
-   },
-   {
-    "id": "hn-49882781",
-    "kind": "hn",
-    "title": "MicroLLM Lab – Try 7 tiny LLM's in the browser",
-    "url": "https://stateofutopia.com/experiments/microllmlab/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49882781",
-    "source": "Hacker News",
-    "date": "2026-09-28T18:58:53.000Z",
-    "points": 284
-   },
-   {
-    "id": "lab-https://openai.com/index/how-we-will-do-better-for-australia",
-    "kind": "lab",
-    "title": "How we will do better for Australia",
-    "url": "https://openai.com/index/how-we-will-do-better-for-australia",
-    "source": "OpenAI",
-    "date": "2026-09-28T19:00:00.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/index/towards-safety-cases-for-frontier-ai-training",
-    "kind": "lab",
-    "title": "Towards safety cases for frontier AI training",
-    "url": "https://openai.com/index/towards-safety-cases-for-frontier-ai-training",
-    "source": "OpenAI",
-    "date": "2026-09-28T19:00:00.000Z"
-   },
-   {
-    "id": "hn-49883471",
-    "kind": "hn",
-    "title": "It's Time to Investigate the AI Labs",
-    "url": "https://calnewport.com/its-time-to-investigate-the-ai-labs/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49883471",
-    "source": "Hacker News",
-    "date": "2026-09-28T19:53:35.000Z",
-    "points": 630
-   },
-   {
-    "id": "hn-49884625",
-    "kind": "hn",
-    "title": "ESP32S3 cluster running 1.58-bit (BitNet) Language model",
-    "url": "https://github.com/Low-Zi-Hong/ESP32s3-LLM-Cluster",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49884625",
-    "source": "Hacker News",
-    "date": "2026-09-28T21:26:41.000Z",
-    "points": 150
-   },
-   {
-    "id": "hn-49886005",
-    "kind": "hn",
-    "title": "Anthropic's IPO prospectus shows AI vision, surging costs",
-    "url": "https://www.reuters.com/business/finance/anthropics-ipo-prospectus-shows-sweeping-ai-vision-surging-costs-2026-09-28/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49886005",
-    "source": "Hacker News",
-    "date": "2026-09-28T23:40:59.000Z",
-    "points": 145
-   },
    {
     "id": "lab-https://openai.com/index/introducing-dots",
     "kind": "lab",
@@ -11046,7 +10870,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51050528",
     "source": "Hacker News",
     "date": "2026-12-25T15:34:21.000Z",
-    "points": 347
+    "points": 348
    },
    {
     "id": "hn-51050669",
@@ -11056,7 +10880,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51050669",
     "source": "Hacker News",
     "date": "2026-12-25T15:49:54.000Z",
-    "points": 422
+    "points": 425
    },
    {
     "id": "hn-51053188",
@@ -11066,7 +10890,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51053188",
     "source": "Hacker News",
     "date": "2026-12-25T19:58:31.000Z",
-    "points": 459
+    "points": 464
    },
    {
     "id": "hn-51054983",
@@ -11076,7 +10900,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51054983",
     "source": "Hacker News",
     "date": "2026-12-25T23:17:07.000Z",
-    "points": 245
+    "points": 246
    },
    {
     "id": "hn-51058031",
@@ -11086,7 +10910,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51058031",
     "source": "Hacker News",
     "date": "2026-12-26T06:21:09.000Z",
-    "points": 167
+    "points": 191
    },
    {
     "id": "hn-51062008",
@@ -11096,7 +10920,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062008",
     "source": "Hacker News",
     "date": "2026-12-26T15:20:23.000Z",
-    "points": 241
+    "points": 249
    },
    {
     "id": "hn-51062125",
@@ -11106,7 +10930,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062125",
     "source": "Hacker News",
     "date": "2026-12-26T15:29:30.000Z",
-    "points": 210
+    "points": 220
    },
    {
     "id": "hn-51062875",
@@ -11116,7 +10940,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062875",
     "source": "Hacker News",
     "date": "2026-12-26T16:19:19.000Z",
-    "points": 638
+    "points": 807
    },
    {
     "id": "hn-51063812",
@@ -11126,7 +10950,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51063812",
     "source": "Hacker News",
     "date": "2026-12-26T17:23:59.000Z",
-    "points": 150
+    "points": 163
    }
   ],
   "finals": [
@@ -21674,6 +21498,60 @@
     "firstScore": 1,
     "day30Score": 1,
     "scoredLate": false
+   },
+   {
+    "id": "model:claude sonnet 5.5",
+    "kind": "model",
+    "date": "2026-09-28",
+    "title": "Claude Sonnet 5.5 (Anthropic)",
+    "url": "https://epoch.ai/data/ai-models",
+    "model": "Claude Sonnet 5.5",
+    "org": "Anthropic",
+    "discussionUrl": null,
+    "newsIds": [],
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 2,
+    "raw": 1.75,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-27",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": false
+   },
+   {
+    "id": "hn-49872723",
+    "kind": "news",
+    "date": "2026-09-28",
+    "title": "Owed a billion dollars in Nvidia stock",
+    "url": "https://colo.to/nvidia-stock-narrative.html",
+    "model": null,
+    "org": "",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49872723",
+    "newsIds": [
+     "hn-49872723"
+    ],
+    "category": "finance",
+    "rule": "Excluded: finance (\"stock\")",
+    "score": 2,
+    "raw": 1.61,
+    "parts": [
+     {
+      "label": "1092 points on Hacker News",
+      "points": 0.61
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-27",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": false
    }
   ],
   "finalScore1": {
@@ -24730,6 +24608,26 @@
     "EpjRywAlVh",
     "g0USlT3kRZ",
     "rA6QdjNpZ0"
+   ],
+   "2026-09-28": [
+    "0BwjfOjyPu",
+    "39GubwOZP5",
+    "52IGSxprqp",
+    "6n68TrhOxB",
+    "75TDu__DF4",
+    "7xDP9RBZu0",
+    "L9aJGi6yJp",
+    "NaU78Hdw06",
+    "NjnH_vqx3N",
+    "RCMGrvpUKg",
+    "SNqWUFopQv",
+    "VlfqUJzu60",
+    "VvdM-jaTBR",
+    "jME9hj-4XD",
+    "m0mIFJD11H",
+    "pfbYtn2f0Z",
+    "sy3bUcXcc0",
+    "za-HfGFPO3"
    ]
   },
   "provisional": {
@@ -24854,11 +24752,6 @@
     "firstScore": 2,
     "day30Score": 2
    },
-   "model:claude sonnet 5.5": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
-   },
    "model:ripple 65b preview": {
     "firstSeen": "2026-12-05",
     "firstScore": 3,
@@ -24876,101 +24769,6 @@
     "firstSeen": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3
-   },
-   "lab-https://openai.com/form/codex-originals": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://huggingface.co/blog/rl-environments": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49872723": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
-   },
-   "hn-49873241": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://openai.com/index/lenfest-ai-collaborative-expansion": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49875148": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://huggingface.co/blog/Hcompany/holo4": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49876148": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49879577": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49879883": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://mistral.ai/news/hallo-deutschland/": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49880312": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49881484": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49882781": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://openai.com/index/how-we-will-do-better-for-australia": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://openai.com/index/towards-safety-cases-for-frontier-ai-training": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49883471": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49884625": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49886005": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
    },
    "lab-https://openai.com/index/introducing-dots": {
     "firstSeen": "2026-12-05",
@@ -28459,31 +28257,38 @@
    },
    "lab-https://huggingface.co/blog/video-trainium3": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50662933": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50663595": {
     "firstSeen": "2026-12-05",
-    "firstScore": 2
+    "firstScore": 2,
+    "day30Score": 2
    },
    "hn-50664325": {
     "firstSeen": "2026-12-05",
-    "firstScore": 2
+    "firstScore": 2,
+    "day30Score": 2
    },
    "hn-50665488": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50669561": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50670855": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://huggingface.co/blog/agent-evals-on-the-hub": {
     "firstSeen": "2026-12-05",

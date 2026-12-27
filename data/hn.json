@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-26T22:49:58.085Z",
+ "fetchedAt": "2026-12-27T02:38:35.249Z",
  "dataAsOf": "2026-12-26T17:23:59.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 66,
+  "checked": 70,
   "items": [
    {
     "id": "hn-51062875",
@@ -18,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062875",
     "source": "Hacker News",
     "site": "epoch.ai",
-    "points": 638,
-    "comments": 259,
+    "points": 807,
+    "comments": 340,
     "publishedAt": "2026-12-26T16:19:19.000Z"
    },
    {
@@ -29,7 +29,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51053188",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 459,
+    "points": 464,
     "comments": 289,
     "publishedAt": "2026-12-25T19:58:31.000Z"
    },
@@ -40,7 +40,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51050669",
     "source": "Hacker News",
     "site": "docs.inference.coop",
-    "points": 422,
+    "points": 425,
     "comments": 143,
     "publishedAt": "2026-12-25T15:49:54.000Z"
    },
@@ -51,20 +51,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51050528",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 347,
-    "comments": 235,
+    "points": 348,
+    "comments": 239,
     "publishedAt": "2026-12-25T15:34:21.000Z"
-   },
-   {
-    "id": "hn-51054983",
-    "title": "Evil Attractor States in LLMs",
-    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51054983",
-    "source": "Hacker News",
-    "site": "lesswrong.com",
-    "points": 245,
-    "comments": 168,
-    "publishedAt": "2026-12-25T23:17:07.000Z"
    },
    {
     "id": "hn-51062008",
@@ -73,9 +62,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062008",
     "source": "Hacker News",
     "site": "futurism.com",
-    "points": 241,
-    "comments": 138,
+    "points": 249,
+    "comments": 142,
     "publishedAt": "2026-12-26T15:20:23.000Z"
+   },
+   {
+    "id": "hn-51054983",
+    "title": "Evil Attractor States in LLMs",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51054983",
+    "source": "Hacker News",
+    "site": "lesswrong.com",
+    "points": 246,
+    "comments": 171,
+    "publishedAt": "2026-12-25T23:17:07.000Z"
    },
    {
     "id": "hn-51062125",
@@ -84,8 +84,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062125",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 210,
-    "comments": 128,
+    "points": 220,
+    "comments": 137,
     "publishedAt": "2026-12-26T15:29:30.000Z"
    },
    {
@@ -95,8 +95,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51058031",
     "source": "Hacker News",
     "site": "science.org",
-    "points": 167,
-    "comments": 180,
+    "points": 191,
+    "comments": 198,
     "publishedAt": "2026-12-26T06:21:09.000Z"
    },
    {
@@ -106,8 +106,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51063812",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 150,
-    "comments": 175,
+    "points": 163,
+    "comments": 218,
     "publishedAt": "2026-12-26T17:23:59.000Z"
    }
   ]

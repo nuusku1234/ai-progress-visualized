@@ -4,7 +4,7 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-26T22:50:06.881Z",
+ "fetchedAt": "2026-12-27T02:38:44.007Z",
  "dataAsOf": "2026-12-26T17:23:59.000Z",
  "status": "ok",
  "note": "",
@@ -56,6 +56,24 @@
     }
    },
    {
+    "id": "hn-51062875",
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51062875",
+    "source": "Hacker News",
+    "site": "epoch.ai",
+    "points": 807,
+    "comments": 340,
+    "publishedAt": "2026-12-26T16:19:19.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "lab-https://mistral.ai/news/mistral-discovery/",
     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
     "url": "https://mistral.ai/news/mistral-discovery/",
@@ -92,8 +110,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51063812",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 150,
-    "comments": 175,
+    "points": 163,
+    "comments": 218,
     "publishedAt": "2026-12-26T17:23:59.000Z",
     "kind": "hn",
     "impact": {
@@ -104,32 +122,14 @@
     }
    },
    {
-    "id": "hn-51062875",
-    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51062875",
-    "source": "Hacker News",
-    "site": "epoch.ai",
-    "points": 638,
-    "comments": 259,
-    "publishedAt": "2026-12-26T16:19:19.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
     "id": "hn-51062125",
     "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
     "url": "https://github.com/CyberTofue/Superintelligence-1",
     "discussionUrl": "https://news.ycombinator.com/item?id=51062125",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 210,
-    "comments": 128,
+    "points": 220,
+    "comments": 137,
     "publishedAt": "2026-12-26T15:29:30.000Z",
     "kind": "hn",
     "impact": {
@@ -146,8 +146,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062008",
     "source": "Hacker News",
     "site": "futurism.com",
-    "points": 241,
-    "comments": 138,
+    "points": 249,
+    "comments": 142,
     "publishedAt": "2026-12-26T15:20:23.000Z",
     "kind": "hn",
     "impact": {
@@ -164,8 +164,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51058031",
     "source": "Hacker News",
     "site": "science.org",
-    "points": 167,
-    "comments": 180,
+    "points": 191,
+    "comments": 198,
     "publishedAt": "2026-12-26T06:21:09.000Z",
     "kind": "hn",
     "impact": {
@@ -182,8 +182,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51054983",
     "source": "Hacker News",
     "site": "lesswrong.com",
-    "points": 245,
-    "comments": 168,
+    "points": 246,
+    "comments": 171,
     "publishedAt": "2026-12-25T23:17:07.000Z",
     "kind": "hn",
     "impact": {
@@ -200,7 +200,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51053188",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 459,
+    "points": 464,
     "comments": 289,
     "publishedAt": "2026-12-25T19:58:31.000Z",
     "kind": "hn",
@@ -218,7 +218,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51050669",
     "source": "Hacker News",
     "site": "docs.inference.coop",
-    "points": 422,
+    "points": 425,
     "comments": 143,
     "publishedAt": "2026-12-25T15:49:54.000Z",
     "kind": "hn",
@@ -236,8 +236,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51050528",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 347,
-    "comments": 235,
+    "points": 348,
+    "comments": 239,
     "publishedAt": "2026-12-25T15:34:21.000Z",
     "kind": "hn",
     "impact": {
