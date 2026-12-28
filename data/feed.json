@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-28T14:28:46.066Z",
- "dataAsOf": "2026-12-28T02:37:09.000Z",
+ "fetchedAt": "2026-12-28T22:35:35.529Z",
+ "dataAsOf": "2026-12-28T20:36:56.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -41,18 +41,21 @@
     }
    },
    {
-    "id": "lab-https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-    "title": "Mathematical proof discovery with Gemini",
-    "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-    "source": "Google Research",
-    "site": "https://research.google/blog/",
-    "publishedAt": "2026-12-18T19:40:00.000Z",
-    "kind": "lab",
+    "id": "hn-51086611",
+    "title": "Anthropic is stealing researchers' work and banning their accounts?",
+    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51086611",
+    "source": "Hacker News",
+    "site": "twitter.com",
+    "points": 1660,
+    "comments": 504,
+    "publishedAt": "2026-12-28T12:36:17.000Z",
+    "kind": "hn",
     "impact": {
-     "score": 3,
-     "real": true,
-     "rule": "Research result: a science or math topic (\"mathematical\") from a lab",
-     "category": "research"
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: a question, not a result",
+     "category": "opinion"
     }
    },
    {
@@ -62,8 +65,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51080837",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 1605,
-    "comments": 453,
+    "points": 2752,
+    "comments": 736,
     "publishedAt": "2026-12-28T02:32:15.000Z",
     "kind": "hn",
     "impact": {
@@ -81,26 +84,8 @@
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-12-27T14:50:31.000Z",
     "kind": "lab",
-    "points": 176,
+    "points": 183,
     "discussionUrl": "https://news.ycombinator.com/item?id=51074534",
-    "impact": {
-     "score": 2,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-51062875",
-    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51062875",
-    "source": "Hacker News",
-    "site": "epoch.ai",
-    "points": 1183,
-    "comments": 471,
-    "publishedAt": "2026-12-26T16:19:19.000Z",
-    "kind": "hn",
     "impact": {
      "score": 2,
      "real": false,
@@ -124,14 +109,101 @@
     }
    },
    {
+    "id": "hn-51093851",
+    "title": "Check if Claude's trojan ran on your device",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51093851",
+    "source": "Hacker News",
+    "site": "github.com",
+    "points": 327,
+    "comments": 111,
+    "publishedAt": "2026-12-28T20:36:56.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51093131",
+    "title": "The Mind of a DeepSeek Engineer",
+    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51093131",
+    "source": "Hacker News",
+    "site": "fredgao.com",
+    "points": 135,
+    "comments": 56,
+    "publishedAt": "2026-12-28T19:51:59.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51091536",
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51091536",
+    "source": "Hacker News",
+    "site": "bleepingcomputer.com",
+    "points": 131,
+    "comments": 23,
+    "publishedAt": "2026-12-28T18:06:20.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51086663",
+    "title": "SomebodyGPT – Humans Replace AI",
+    "url": "https://somebodygpt.com/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51086663",
+    "source": "Hacker News",
+    "site": "somebodygpt.com",
+    "points": 368,
+    "comments": 175,
+    "publishedAt": "2026-12-28T12:39:41.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "hn-51080871",
     "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
     "url": "https://news.ycombinator.com/item?id=51080871",
     "discussionUrl": "https://news.ycombinator.com/item?id=51080871",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 302,
-    "comments": 88,
+    "points": 335,
+    "comments": 106,
     "publishedAt": "2026-12-28T02:37:09.000Z",
     "kind": "hn",
     "impact": {
@@ -148,8 +220,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51080089",
     "source": "Hacker News",
     "site": "kotaku.com",
-    "points": 155,
-    "comments": 8,
+    "points": 157,
+    "comments": 9,
     "publishedAt": "2026-12-28T01:04:18.000Z",
     "kind": "hn",
     "impact": {
@@ -166,8 +238,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51079804",
     "source": "Hacker News",
     "site": "royalsociety.org",
-    "points": 143,
-    "comments": 84,
+    "points": 180,
+    "comments": 147,
     "publishedAt": "2026-12-28T00:19:36.000Z",
     "kind": "hn",
     "impact": {
@@ -184,7 +256,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51079731",
     "source": "Hacker News",
     "site": "zerohedge.com",
-    "points": 152,
+    "points": 154,
     "comments": 4,
     "publishedAt": "2026-12-28T00:07:54.000Z",
     "kind": "hn",
@@ -202,8 +274,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51079241",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 460,
-    "comments": 330,
+    "points": 581,
+    "comments": 419,
     "publishedAt": "2026-12-27T23:05:55.000Z",
     "kind": "hn",
     "impact": {
@@ -220,8 +292,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51077249",
     "source": "Hacker News",
     "site": "ft.com",
-    "points": 225,
-    "comments": 157,
+    "points": 236,
+    "comments": 164,
     "publishedAt": "2026-12-27T19:28:49.000Z",
     "kind": "hn",
     "impact": {
@@ -238,8 +310,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51077159",
     "source": "Hacker News",
     "site": "arnoldkling.substack.com",
-    "points": 114,
-    "comments": 99,
+    "points": 115,
+    "comments": 101,
     "publishedAt": "2026-12-27T19:18:59.000Z",
     "kind": "hn",
     "impact": {
@@ -256,8 +328,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51073598",
     "source": "Hacker News",
     "site": "epoch.ai",
-    "points": 412,
-    "comments": 321,
+    "points": 431,
+    "comments": 340,
     "publishedAt": "2026-12-27T13:29:24.000Z",
     "kind": "hn",
     "impact": {
@@ -274,8 +346,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51072023",
     "source": "Hacker News",
     "site": "nippon.com",
-    "points": 551,
-    "comments": 274,
+    "points": 567,
+    "comments": 276,
     "publishedAt": "2026-12-27T09:16:39.000Z",
     "kind": "hn",
     "impact": {
@@ -292,8 +364,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51070459",
     "source": "Hacker News",
     "site": "intel.com",
-    "points": 145,
-    "comments": 77,
+    "points": 147,
+    "comments": 80,
     "publishedAt": "2026-12-27T04:46:00.000Z",
     "kind": "hn",
     "impact": {
@@ -319,60 +391,6 @@
      "real": false,
      "rule": "Excluded: business (\"bill\")",
      "category": "business"
-    }
-   },
-   {
-    "id": "hn-51063812",
-    "title": "Ask HN: How are you hoping to build a business in the AI era?",
-    "url": "https://news.ycombinator.com/item?id=51063812",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51063812",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 225,
-    "comments": 365,
-    "publishedAt": "2026-12-26T17:23:59.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: a question, not a result",
-     "category": "opinion"
-    }
-   },
-   {
-    "id": "hn-51062125",
-    "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-    "url": "https://github.com/CyberTofue/Superintelligence-1",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51062125",
-    "source": "Hacker News",
-    "site": "github.com",
-    "points": 248,
-    "comments": 160,
-    "publishedAt": "2026-12-26T15:29:30.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-51062008",
-    "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-    "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51062008",
-    "source": "Hacker News",
-    "site": "futurism.com",
-    "points": 276,
-    "comments": 147,
-    "publishedAt": "2026-12-26T15:20:23.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
     }
    },
    {
@@ -493,21 +511,6 @@
      "real": false,
      "rule": "Excluded: product or how-to (\"tips\")",
      "category": "product"
-    }
-   },
-   {
-    "id": "lab-https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
-    "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
-    "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
-    "source": "Google Research",
-    "site": "https://research.google/blog/",
-    "publishedAt": "2026-12-18T22:05:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: opinion or personal story (\"why\")",
-     "category": "opinion"
     }
    }
   ]
