@@ -4,13 +4,13 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-27T22:23:59.350Z",
+ "fetchedAt": "2026-12-28T02:53:22.963Z",
  "dataAsOf": "2026-12-27T19:28:49.000Z",
  "status": "ok",
  "note": "",
  "data": {
-  "from": "2025-12-27",
-  "headlinesFrom": "2026-09-29",
+  "from": "2025-12-28",
+  "headlinesFrom": "2026-09-30",
   "items": [
    {
     "title": "AI debt insurance cost surges to record level",
@@ -18,11 +18,23 @@
     "source": "ft.com",
     "kind": "hn",
     "at": "2026-12-27T19:28:49.000Z",
-    "points": 102,
+    "points": 190,
     "hn": 51077249,
     "score": 1,
     "category": "opinion",
     "event": "d1hBKgef"
+   },
+   {
+    "title": "Things AI won't do in 2027",
+    "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+    "source": "arnoldkling.substack.com",
+    "kind": "hn",
+    "at": "2026-12-27T19:18:59.000Z",
+    "points": 101,
+    "hn": 51077159,
+    "score": 1,
+    "category": "other",
+    "event": "K_OUvBhM"
    },
    {
     "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -33,7 +45,7 @@
     "score": 2,
     "category": "other",
     "event": "PO4xTMj1",
-    "points": 161,
+    "points": 171,
     "hn": 51074534
    },
    {
@@ -42,7 +54,7 @@
     "source": "epoch.ai",
     "kind": "hn",
     "at": "2026-12-27T13:29:24.000Z",
-    "points": 309,
+    "points": 362,
     "hn": 51073598,
     "score": 1,
     "category": "other",
@@ -54,7 +66,7 @@
     "source": "nippon.com",
     "kind": "hn",
     "at": "2026-12-27T09:16:39.000Z",
-    "points": 471,
+    "points": 526,
     "hn": 51072023,
     "score": 1,
     "category": "other",
@@ -66,7 +78,7 @@
     "source": "intel.com",
     "kind": "hn",
     "at": "2026-12-27T04:46:00.000Z",
-    "points": 138,
+    "points": 143,
     "hn": 51070459,
     "score": 1,
     "category": "other",
@@ -90,7 +102,7 @@
     "source": "news.ycombinator.com",
     "kind": "hn",
     "at": "2026-12-26T17:23:59.000Z",
-    "points": 212,
+    "points": 217,
     "hn": 51063812,
     "score": 1,
     "category": "opinion",
@@ -102,7 +114,7 @@
     "source": "epoch.ai",
     "kind": "hn",
     "at": "2026-12-26T16:19:19.000Z",
-    "points": 1163,
+    "points": 1171,
     "hn": 51062875,
     "score": 2,
     "category": "other",
@@ -114,7 +126,7 @@
     "source": "github.com",
     "kind": "hn",
     "at": "2026-12-26T15:29:30.000Z",
-    "points": 245,
+    "points": 247,
     "hn": 51062125,
     "score": 1,
     "category": "other",
@@ -126,7 +138,7 @@
     "source": "futurism.com",
     "kind": "hn",
     "at": "2026-12-26T15:20:23.000Z",
-    "points": 271,
+    "points": 275,
     "hn": 51062008,
     "score": 1,
     "category": "other",
@@ -138,7 +150,7 @@
     "source": "science.org",
     "kind": "hn",
     "at": "2026-12-26T06:21:09.000Z",
-    "points": 215,
+    "points": 216,
     "hn": 51058031,
     "score": 1,
     "category": "other",
@@ -8371,16 +8383,6 @@
     "event": "6zixxSWh"
    },
    {
-    "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
-    "url": "https://openai.com/index/devrev-enterprise-self-service",
-    "source": "OpenAI",
-    "kind": "lab",
-    "at": "2026-11-04T00:00:00.000Z",
-    "score": 3,
-    "category": "model",
-    "event": "FZh40iiT"
-   },
-   {
     "title": "Introducing Images 2.6",
     "url": "https://openai.com/index/introducing-images-2-6",
     "source": "OpenAI",
@@ -9815,18 +9817,6 @@
     "event": "mjAE1EDB"
    },
    {
-    "title": "Introducing GPT-6.1 Terra",
-    "url": "https://openai.com/index/introducing-gpt-6-1-terra",
-    "source": "OpenAI",
-    "kind": "lab",
-    "at": "2026-10-26T18:00:00.000Z",
-    "score": 3,
-    "category": "model",
-    "event": "FZh40iiT",
-    "points": 638,
-    "hn": 50248124
-   },
-   {
     "title": "ChatGPT Keeps Telling People 404 Media Can Solve Their Tech Support Problems",
     "url": "https://www.404media.co/chatgpt-keeps-telling-people-404-media-can-solve-their-tech-support-problems/",
     "source": "404media.co",
@@ -9871,16 +9861,6 @@
     "score": 1,
     "category": "other",
     "event": "N4xHM8u5"
-   },
-   {
-    "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
-    "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-    "source": "OpenAI",
-    "kind": "lab",
-    "at": "2026-10-26T13:45:00.000Z",
-    "score": 3,
-    "category": "model",
-    "event": "FZh40iiT"
    },
    {
     "title": "Anthropic S-1",
@@ -10571,16 +10551,6 @@
     "score": 2,
     "category": "other",
     "event": "Ux1ee8e8"
-   },
-   {
-    "title": "Terminal X matches senior investor judgment 88.6% with GPT-6.1",
-    "url": "https://openai.com/index/terminal-x",
-    "source": "OpenAI",
-    "kind": "lab",
-    "at": "2026-10-20T07:00:00.000Z",
-    "score": 3,
-    "category": "model",
-    "event": "FZh40iiT"
    },
    {
     "title": "MPS in PyTorch 2.15",
@@ -11987,16 +11957,6 @@
     "event": "uX5qnzbD"
    },
    {
-    "title": "Asana cuts model costs 76x in browser tests with GPT-6.1 Sol",
-    "url": "https://openai.com/index/asana-browser-agent",
-    "source": "OpenAI",
-    "kind": "lab",
-    "at": "2026-10-09T07:00:00.000Z",
-    "score": 3,
-    "category": "model",
-    "event": "FZh40iiT"
-   },
-   {
     "title": "Sophos cuts threat investigation time by 96% with OpenAI Daybreak",
     "url": "https://openai.com/index/sophos",
     "source": "OpenAI",
@@ -13013,128 +12973,30 @@
     "event": "FoUJZAb1"
    },
    {
-    "title": "AI needs $6T in annual revenue to justify data centre boom",
-    "url": "https://www.thenationalnews.com/future/technology/2026/09/29/ai-industry-needs-to-earn-6-trillion-by-2031-to-justify-data-centres/",
-    "source": "thenationalnews.com",
-    "kind": "hn",
-    "at": "2026-09-29T19:21:25.000Z",
-    "points": 222,
-    "hn": 49898952,
-    "score": 1,
-    "category": "finance",
-    "event": "XpN2c8Ds"
-   },
-   {
-    "title": "How Diffusion Controller unifies and simplifies AI image generation",
-    "url": "https://research.google/blog/how-diffusion-controller-unifies-and-simplifies-ai-image-generation/",
-    "source": "Google Research",
-    "kind": "lab",
-    "at": "2026-09-29T18:38:27.000Z",
-    "score": 1,
-    "category": "other",
-    "event": "ejVDd7sb"
-   },
-   {
-    "title": "ChatGPT Pro 500",
-    "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
-    "source": "help.openai.com",
-    "kind": "hn",
-    "at": "2026-09-29T17:26:27.000Z",
-    "points": 219,
-    "hn": 49896975,
-    "score": 1,
-    "category": "other",
-    "event": "DynFJnSv"
-   },
-   {
     "title": "Introducing GPT-6.1 Sol",
     "url": "https://openai.com/index/introducing-gpt-6-1-sol",
     "source": "OpenAI",
     "kind": "lab",
-    "at": "2026-09-29T17:00:00.000Z",
+    "at": "2026-09-29",
+    "points": 1067,
+    "hn": 49896586,
     "score": 3,
     "category": "model",
-    "event": "FZh40iiT",
-    "points": 1067,
-    "hn": 49896586
-   },
-   {
-    "title": "DraftKings is using AI to behaviorally target chronic gamblers",
-    "url": "https://www.eff.org/deeplinks/2026/09/draftkings-using-ai-supercharge-harms-online-behavioral-advertising",
-    "source": "eff.org",
-    "kind": "hn",
-    "at": "2026-09-29T16:30:48.000Z",
-    "points": 571,
-    "hn": 49896050,
-    "score": 1,
-    "category": "other",
-    "event": "EqOMQ77Z"
-   },
-   {
-    "title": "Claude partial outage",
-    "url": "https://status.claude.com/incidents/4xvtc2gnq73l",
-    "source": "status.claude.com",
-    "kind": "hn",
-    "at": "2026-09-29T14:25:41.000Z",
-    "points": 171,
-    "hn": 49893876,
-    "score": 1,
-    "category": "drama",
-    "event": "2cG1AgDB"
-   },
-   {
-    "title": "Unsurprisingly, Meta's new Muse AI agent blatantly ignores users permissions",
-    "url": "https://appleinsider.com/articles/26/09/28/metas-new-ai-agent-blatantly-ignores-users-permissions",
-    "source": "appleinsider.com",
-    "kind": "hn",
-    "at": "2026-09-29T14:15:24.000Z",
-    "points": 164,
-    "hn": 49893709,
-    "score": 1,
-    "category": "other",
-    "event": "-65UkryB"
-   },
-   {
-    "title": "Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents",
-    "url": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
-    "source": "Hugging Face",
-    "kind": "lab",
-    "at": "2026-09-29T13:07:00.000Z",
-    "score": 1,
-    "category": "other",
-    "event": "4yJ7wOC_"
-   },
-   {
-    "title": "DevDay 2026 Recap",
-    "url": "https://openai.com/index/devday-2026-recap",
-    "source": "OpenAI",
-    "kind": "lab",
-    "at": "2026-09-29T10:00:00.000Z",
-    "score": 1,
-    "category": "product",
-    "event": "StkeUrjb"
+    "final": true,
+    "event": "FZh40iiT"
    },
    {
     "title": "A Privacy Analysis of Web and Mobile Conversational AI Agents [pdf]",
     "url": "https://jorgegarciaherrero.com/wp-content/interactivos/20260916-Prompt-like-a-butterfly-sting-like-a-tracker-(clean).pdf",
     "source": "jorgegarciaherrero.com",
     "kind": "hn",
-    "at": "2026-09-29T09:03:41.000Z",
+    "at": "2026-09-29",
     "points": 426,
     "hn": 49890226,
     "score": 3,
     "category": "research",
+    "final": true,
     "event": "di_qlyoG"
-   },
-   {
-    "title": "Introducing dots",
-    "url": "https://openai.com/index/introducing-dots",
-    "source": "OpenAI",
-    "kind": "lab",
-    "at": "2026-09-29T00:00:00.000Z",
-    "score": 1,
-    "category": "other",
-    "event": "ZvIhDdsy"
    },
    {
     "title": "Claude Sonnet 5.5 (Anthropic)",

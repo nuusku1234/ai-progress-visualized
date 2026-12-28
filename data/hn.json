@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-27T22:23:50.036Z",
+ "fetchedAt": "2026-12-28T02:53:13.378Z",
  "dataAsOf": "2026-12-27T19:28:49.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 61,
+  "checked": 58,
   "items": [
    {
     "id": "hn-51062875",
@@ -18,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062875",
     "source": "Hacker News",
     "site": "epoch.ai",
-    "points": 1163,
-    "comments": 460,
+    "points": 1171,
+    "comments": 465,
     "publishedAt": "2026-12-26T16:19:19.000Z"
    },
    {
@@ -29,8 +29,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51072023",
     "source": "Hacker News",
     "site": "nippon.com",
-    "points": 471,
-    "comments": 241,
+    "points": 526,
+    "comments": 258,
     "publishedAt": "2026-12-27T09:16:39.000Z"
    },
    {
@@ -40,8 +40,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51073598",
     "source": "Hacker News",
     "site": "epoch.ai",
-    "points": 309,
-    "comments": 223,
+    "points": 362,
+    "comments": 289,
     "publishedAt": "2026-12-27T13:29:24.000Z"
    },
    {
@@ -51,20 +51,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062008",
     "source": "Hacker News",
     "site": "futurism.com",
-    "points": 271,
+    "points": 275,
     "comments": 147,
     "publishedAt": "2026-12-26T15:20:23.000Z"
-   },
-   {
-    "id": "hn-51054983",
-    "title": "Evil Attractor States in LLMs",
-    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51054983",
-    "source": "Hacker News",
-    "site": "lesswrong.com",
-    "points": 253,
-    "comments": 172,
-    "publishedAt": "2026-12-25T23:17:07.000Z"
    },
    {
     "id": "hn-51062125",
@@ -73,20 +62,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062125",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 245,
+    "points": 247,
     "comments": 159,
     "publishedAt": "2026-12-26T15:29:30.000Z"
-   },
-   {
-    "id": "hn-51058031",
-    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51058031",
-    "source": "Hacker News",
-    "site": "science.org",
-    "points": 215,
-    "comments": 225,
-    "publishedAt": "2026-12-26T06:21:09.000Z"
    },
    {
     "id": "hn-51063812",
@@ -95,9 +73,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51063812",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 212,
-    "comments": 347,
+    "points": 217,
+    "comments": 356,
     "publishedAt": "2026-12-26T17:23:59.000Z"
+   },
+   {
+    "id": "hn-51058031",
+    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51058031",
+    "source": "Hacker News",
+    "site": "science.org",
+    "points": 216,
+    "comments": 229,
+    "publishedAt": "2026-12-26T06:21:09.000Z"
+   },
+   {
+    "id": "hn-51077249",
+    "title": "AI debt insurance cost surges to record level",
+    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51077249",
+    "source": "Hacker News",
+    "site": "ft.com",
+    "points": 190,
+    "comments": 131,
+    "publishedAt": "2026-12-27T19:28:49.000Z"
    },
    {
     "id": "hn-51074534",
@@ -106,8 +106,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51074534",
     "source": "Hacker News",
     "site": "deepmind.google",
-    "points": 161,
-    "comments": 186,
+    "points": 171,
+    "comments": 200,
     "publishedAt": "2026-12-27T15:01:07.000Z"
    },
    {
@@ -117,8 +117,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51070459",
     "source": "Hacker News",
     "site": "intel.com",
-    "points": 138,
-    "comments": 66,
+    "points": 143,
+    "comments": 70,
     "publishedAt": "2026-12-27T04:46:00.000Z"
    },
    {
@@ -133,15 +133,15 @@
     "publishedAt": "2026-12-26T23:38:35.000Z"
    },
    {
-    "id": "hn-51077249",
-    "title": "AI debt insurance cost surges to record level",
-    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51077249",
+    "id": "hn-51077159",
+    "title": "Things AI won't do in 2027",
+    "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51077159",
     "source": "Hacker News",
-    "site": "ft.com",
-    "points": 102,
-    "comments": 49,
-    "publishedAt": "2026-12-27T19:28:49.000Z"
+    "site": "arnoldkling.substack.com",
+    "points": 101,
+    "comments": 97,
+    "publishedAt": "2026-12-27T19:18:59.000Z"
    }
   ]
  }

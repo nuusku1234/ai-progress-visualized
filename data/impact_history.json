@@ -4,122 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-27T22:23:59.350Z",
- "dataAsOf": "2026-12-27",
+ "fetchedAt": "2026-12-28T02:53:22.963Z",
+ "dataAsOf": "2026-12-28",
  "status": "ok",
  "note": "",
  "data": {
   "news": [
-   {
-    "id": "lab-https://openai.com/index/introducing-dots",
-    "kind": "lab",
-    "title": "Introducing dots",
-    "url": "https://openai.com/index/introducing-dots",
-    "source": "OpenAI",
-    "date": "2026-09-29T00:00:00.000Z"
-   },
-   {
-    "id": "hn-49890226",
-    "kind": "hn",
-    "title": "A Privacy Analysis of Web and Mobile Conversational AI Agents [pdf]",
-    "url": "https://jorgegarciaherrero.com/wp-content/interactivos/20260916-Prompt-like-a-butterfly-sting-like-a-tracker-(clean).pdf",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49890226",
-    "source": "Hacker News",
-    "date": "2026-09-29T09:03:41.000Z",
-    "points": 426
-   },
-   {
-    "id": "lab-https://openai.com/index/devday-2026-recap",
-    "kind": "lab",
-    "title": "DevDay 2026 Recap",
-    "url": "https://openai.com/index/devday-2026-recap",
-    "source": "OpenAI",
-    "date": "2026-09-29T10:00:00.000Z"
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
-    "kind": "lab",
-    "title": "Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents",
-    "url": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
-    "source": "Hugging Face",
-    "date": "2026-09-29T13:07:00.000Z"
-   },
-   {
-    "id": "hn-49893709",
-    "kind": "hn",
-    "title": "Unsurprisingly, Meta's new Muse AI agent blatantly ignores users permissions",
-    "url": "https://appleinsider.com/articles/26/09/28/metas-new-ai-agent-blatantly-ignores-users-permissions",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49893709",
-    "source": "Hacker News",
-    "date": "2026-09-29T14:15:24.000Z",
-    "points": 164
-   },
-   {
-    "id": "hn-49893876",
-    "kind": "hn",
-    "title": "Claude partial outage",
-    "url": "https://status.claude.com/incidents/4xvtc2gnq73l",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49893876",
-    "source": "Hacker News",
-    "date": "2026-09-29T14:25:41.000Z",
-    "points": 171
-   },
-   {
-    "id": "hn-49896050",
-    "kind": "hn",
-    "title": "DraftKings is using AI to behaviorally target chronic gamblers",
-    "url": "https://www.eff.org/deeplinks/2026/09/draftkings-using-ai-supercharge-harms-online-behavioral-advertising",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49896050",
-    "source": "Hacker News",
-    "date": "2026-09-29T16:30:48.000Z",
-    "points": 571
-   },
-   {
-    "id": "lab-https://openai.com/index/introducing-gpt-6-1-sol",
-    "kind": "lab",
-    "title": "Introducing GPT-6.1 Sol",
-    "url": "https://openai.com/index/introducing-gpt-6-1-sol",
-    "source": "OpenAI",
-    "date": "2026-09-29T17:00:00.000Z"
-   },
-   {
-    "id": "hn-49896586",
-    "kind": "hn",
-    "title": "GPT 6.1 Sol: Near-Astra intelligence for a fifth of the price",
-    "url": "https://openai.com/index/introducing-gpt-6-1-sol/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49896586",
-    "source": "Hacker News",
-    "date": "2026-09-29T17:06:45.000Z",
-    "points": 1067
-   },
-   {
-    "id": "hn-49896975",
-    "kind": "hn",
-    "title": "ChatGPT Pro 500",
-    "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49896975",
-    "source": "Hacker News",
-    "date": "2026-09-29T17:26:27.000Z",
-    "points": 219
-   },
-   {
-    "id": "lab-https://research.google/blog/how-diffusion-controller-unifies-and-simplifies-ai-image-generation/",
-    "kind": "lab",
-    "title": "How Diffusion Controller unifies and simplifies AI image generation",
-    "url": "https://research.google/blog/how-diffusion-controller-unifies-and-simplifies-ai-image-generation/",
-    "source": "Google Research",
-    "date": "2026-09-29T18:38:27.000Z"
-   },
-   {
-    "id": "hn-49898952",
-    "kind": "hn",
-    "title": "AI needs $6T in annual revenue to justify data centre boom",
-    "url": "https://www.thenationalnews.com/future/technology/2026/09/29/ai-industry-needs-to-earn-6-trillion-by-2031-to-justify-data-centres/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49898952",
-    "source": "Hacker News",
-    "date": "2026-09-29T19:21:25.000Z",
-    "points": 222
-   },
    {
     "id": "lab-https://huggingface.co/blog/open-tts-leaderboard",
     "kind": "lab",
@@ -969,14 +859,6 @@
     "kind": "lab",
     "title": "Sophos cuts threat investigation time by 96% with OpenAI Daybreak",
     "url": "https://openai.com/index/sophos",
-    "source": "OpenAI",
-    "date": "2026-10-09T07:00:00.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/index/asana-browser-agent",
-    "kind": "lab",
-    "title": "Asana cuts model costs 76x in browser tests with GPT-6.1 Sol",
-    "url": "https://openai.com/index/asana-browser-agent",
     "source": "OpenAI",
     "date": "2026-10-09T07:00:00.000Z"
    },
@@ -2151,14 +2033,6 @@
     "date": "2026-10-20T00:00:00.000Z"
    },
    {
-    "id": "lab-https://openai.com/index/terminal-x",
-    "kind": "lab",
-    "title": "Terminal X matches senior investor judgment 88.6% with GPT-6.1",
-    "url": "https://openai.com/index/terminal-x",
-    "source": "OpenAI",
-    "date": "2026-10-20T07:00:00.000Z"
-   },
-   {
     "id": "hn-50163277",
     "kind": "hn",
     "title": "DeepInfer: High-performance inference framework for DeepSeek models",
@@ -2751,14 +2625,6 @@
     "points": 1710
    },
    {
-    "id": "lab-https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-    "kind": "lab",
-    "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
-    "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-    "source": "OpenAI",
-    "date": "2026-10-26T13:45:00.000Z"
-   },
-   {
     "id": "lab-https://openai.com/index/building-scientific-understanding-with-academic-communities",
     "kind": "lab",
     "title": "Working with academic communities to build scientific understanding",
@@ -2795,24 +2661,6 @@
     "source": "Hacker News",
     "date": "2026-10-26T17:32:16.000Z",
     "points": 265
-   },
-   {
-    "id": "lab-https://openai.com/index/introducing-gpt-6-1-terra",
-    "kind": "lab",
-    "title": "Introducing GPT-6.1 Terra",
-    "url": "https://openai.com/index/introducing-gpt-6-1-terra",
-    "source": "OpenAI",
-    "date": "2026-10-26T18:00:00.000Z"
-   },
-   {
-    "id": "hn-50248124",
-    "kind": "hn",
-    "title": "GPT-6.1 Terra",
-    "url": "https://openai.com/index/introducing-gpt-6-1-terra/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=50248124",
-    "source": "Hacker News",
-    "date": "2026-10-26T18:01:17.000Z",
-    "points": 638
    },
    {
     "id": "hn-50251062",
@@ -4009,14 +3857,6 @@
     "kind": "lab",
     "title": "Introducing Images 2.6",
     "url": "https://openai.com/index/introducing-images-2-6",
-    "source": "OpenAI",
-    "date": "2026-11-04T00:00:00.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/index/devrev-enterprise-self-service",
-    "kind": "lab",
-    "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
-    "url": "https://openai.com/index/devrev-enterprise-self-service",
     "source": "OpenAI",
     "date": "2026-11-04T00:00:00.000Z"
    },
@@ -10910,7 +10750,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51058031",
     "source": "Hacker News",
     "date": "2026-12-26T06:21:09.000Z",
-    "points": 215
+    "points": 216
    },
    {
     "id": "hn-51062008",
@@ -10920,7 +10760,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062008",
     "source": "Hacker News",
     "date": "2026-12-26T15:20:23.000Z",
-    "points": 271
+    "points": 275
    },
    {
     "id": "hn-51062125",
@@ -10930,7 +10770,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062125",
     "source": "Hacker News",
     "date": "2026-12-26T15:29:30.000Z",
-    "points": 245
+    "points": 247
    },
    {
     "id": "hn-51062875",
@@ -10940,7 +10780,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062875",
     "source": "Hacker News",
     "date": "2026-12-26T16:19:19.000Z",
-    "points": 1163
+    "points": 1171
    },
    {
     "id": "hn-51063812",
@@ -10950,7 +10790,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51063812",
     "source": "Hacker News",
     "date": "2026-12-26T17:23:59.000Z",
-    "points": 212
+    "points": 217
    },
    {
     "id": "hn-51068225",
@@ -10970,7 +10810,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51070459",
     "source": "Hacker News",
     "date": "2026-12-27T04:46:00.000Z",
-    "points": 138
+    "points": 143
    },
    {
     "id": "hn-51072023",
@@ -10980,7 +10820,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51072023",
     "source": "Hacker News",
     "date": "2026-12-27T09:16:39.000Z",
-    "points": 471
+    "points": 526
    },
    {
     "id": "hn-51073598",
@@ -10990,7 +10830,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51073598",
     "source": "Hacker News",
     "date": "2026-12-27T13:29:24.000Z",
-    "points": 309
+    "points": 362
    },
    {
     "id": "lab-https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
@@ -11008,7 +10848,17 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51074534",
     "source": "Hacker News",
     "date": "2026-12-27T15:01:07.000Z",
-    "points": 161
+    "points": 171
+   },
+   {
+    "id": "hn-51077159",
+    "kind": "hn",
+    "title": "Things AI won't do in 2027",
+    "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51077159",
+    "source": "Hacker News",
+    "date": "2026-12-27T19:18:59.000Z",
+    "points": 101
    },
    {
     "id": "hn-51077249",
@@ -11018,7 +10868,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51077249",
     "source": "Hacker News",
     "date": "2026-12-27T19:28:49.000Z",
-    "points": 102
+    "points": 190
    }
   ],
   "finals": [
@@ -21620,6 +21470,81 @@
     "firstScore": 2,
     "day30Score": 2,
     "scoredLate": false
+   },
+   {
+    "id": "model:gpt 6.1 sol",
+    "kind": "model",
+    "date": "2026-09-29",
+    "title": "Introducing GPT-6.1 Sol",
+    "url": "https://openai.com/index/introducing-gpt-6-1-sol",
+    "model": "GPT-6.1 Sol",
+    "org": "OpenAI",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49896586",
+    "newsIds": [
+     "lab-https://openai.com/index/introducing-gpt-6-1-sol",
+     "hn-49896586",
+     "lab-https://openai.com/index/asana-browser-agent",
+     "lab-https://openai.com/index/terminal-x",
+     "lab-https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
+     "lab-https://openai.com/index/introducing-gpt-6-1-terra",
+     "hn-50248124",
+     "lab-https://openai.com/index/devrev-enterprise-self-service"
+    ],
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 3,
+    "raw": 3.36,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     },
+     {
+      "label": "Covered by 3 independent source types (official lab blog, Hacker News, Epoch AI or METR records)",
+      "points": 1
+     },
+     {
+      "label": "1067 points on Hacker News",
+      "points": 0.61
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-28",
+    "firstScore": 3,
+    "day30Score": 3,
+    "scoredLate": false
+   },
+   {
+    "id": "hn-49890226",
+    "kind": "news",
+    "date": "2026-09-29",
+    "title": "A Privacy Analysis of Web and Mobile Conversational AI Agents [pdf]",
+    "url": "https://jorgegarciaherrero.com/wp-content/interactivos/20260916-Prompt-like-a-butterfly-sting-like-a-tracker-(clean).pdf",
+    "model": null,
+    "org": "",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49890226",
+    "newsIds": [
+     "hn-49890226"
+    ],
+    "category": "research",
+    "rule": "Research result: a paper with 426 Hacker News points",
+    "score": 3,
+    "raw": 3.37,
+    "parts": [
+     {
+      "label": "Research result, from a lab or a paper",
+      "points": 2
+     },
+     {
+      "label": "426 points on Hacker News",
+      "points": 0.37
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-28",
+    "firstScore": 1,
+    "day30Score": 1,
+    "scoredLate": false
    }
   ],
   "finalScore1": {
@@ -24696,6 +24621,17 @@
     "pfbYtn2f0Z",
     "sy3bUcXcc0",
     "za-HfGFPO3"
+   ],
+   "2026-09-29": [
+    "-65UkryBPW",
+    "2cG1AgDBt0",
+    "4yJ7wOC_Cd",
+    "DynFJnSvDD",
+    "EqOMQ77ZkC",
+    "StkeUrjb-F",
+    "XpN2c8DsYv",
+    "ZvIhDdsy8b",
+    "ejVDd7sbRN"
    ]
   },
   "provisional": {
@@ -24751,11 +24687,6 @@
     "firstSeen": "2026-12-05",
     "firstScore": 2,
     "day30Score": 2
-   },
-   "model:gpt 6.1 sol": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 3,
-    "day30Score": 3
    },
    "model:gpt 6.3 astra": {
     "firstSeen": "2026-12-16",
@@ -24837,56 +24768,6 @@
     "firstSeen": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3
-   },
-   "lab-https://openai.com/index/introducing-dots": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49890226": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://openai.com/index/devday-2026-recap": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49893709": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49893876": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49896050": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49896975": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://research.google/blog/how-diffusion-controller-unifies-and-simplifies-ai-image-generation/": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49898952": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
    },
    "lab-https://huggingface.co/blog/open-tts-leaderboard": {
     "firstSeen": "2026-12-05",
@@ -28360,23 +28241,28 @@
    },
    "lab-https://huggingface.co/blog/agent-evals-on-the-hub": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50673521": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50676390": {
     "firstSeen": "2026-12-05",
-    "firstScore": 2
+    "firstScore": 2,
+    "day30Score": 2
    },
    "hn-50676752": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50677861": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50687973": {
     "firstSeen": "2026-12-05",
@@ -29980,6 +29866,10 @@
    },
    "hn-51077249": {
     "firstSeen": "2026-12-27",
+    "firstScore": 1
+   },
+   "hn-51077159": {
+    "firstSeen": "2026-12-28",
     "firstScore": 1
    }
   },

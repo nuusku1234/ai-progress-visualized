@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-27T22:23:59.350Z",
+ "fetchedAt": "2026-12-28T02:53:22.963Z",
  "dataAsOf": "2026-12-23",
  "status": "ok",
  "note": "",
@@ -2764,11 +2764,12 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=49896586",
     "org": "OpenAI",
     "model": "GPT-6.1 Sol",
+    "finalizedAt": "2026-12-28",
     "category": "model",
     "rule": "A new AI model in Epoch AI's or METR's records",
     "score": 3,
     "raw": 3.36,
-    "final": false,
+    "final": true,
     "parts": [
      {
       "label": "Listed in Epoch AI's notable models",
@@ -2793,11 +2794,12 @@
     "url": "https://jorgegarciaherrero.com/wp-content/interactivos/20260916-Prompt-like-a-butterfly-sting-like-a-tracker-(clean).pdf",
     "discussionUrl": "https://news.ycombinator.com/item?id=49890226",
     "org": "",
+    "finalizedAt": "2026-12-28",
     "category": "research",
     "rule": "Research result: a paper with 426 Hacker News points",
     "score": 3,
     "raw": 3.37,
-    "final": false,
+    "final": true,
     "parts": [
      {
       "label": "Research result, from a lab or a paper",
@@ -4189,18 +4191,18 @@
    "6": 1
   },
   "excluded": {
-   "other": 860,
+   "other": 855,
    "opinion": 144,
-   "product": 94,
-   "finance": 63,
+   "product": 93,
+   "finance": 62,
    "policy": 45,
-   "drama": 10,
+   "drama": 9,
    "business": 52,
    "marketing": 40,
    "old": 3
   },
-  "minor": 2366,
-  "showFrom": "2025-12-27",
+  "minor": 2372,
+  "showFrom": "2025-12-28",
   "inputs": {
    "missing": [],
    "notFresh": [],

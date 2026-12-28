@@ -4,7 +4,7 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-27T22:23:59.350Z",
+ "fetchedAt": "2026-12-28T02:53:22.963Z",
  "dataAsOf": "2026-12-27T19:28:49.000Z",
  "status": "ok",
  "note": "",
@@ -63,7 +63,7 @@
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-12-27T14:50:31.000Z",
     "kind": "lab",
-    "points": 161,
+    "points": 171,
     "discussionUrl": "https://news.ycombinator.com/item?id=51074534",
     "impact": {
      "score": 2,
@@ -79,8 +79,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062875",
     "source": "Hacker News",
     "site": "epoch.ai",
-    "points": 1163,
-    "comments": 460,
+    "points": 1171,
+    "comments": 465,
     "publishedAt": "2026-12-26T16:19:19.000Z",
     "kind": "hn",
     "impact": {
@@ -112,8 +112,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51077249",
     "source": "Hacker News",
     "site": "ft.com",
-    "points": 102,
-    "comments": 49,
+    "points": 190,
+    "comments": 131,
     "publishedAt": "2026-12-27T19:28:49.000Z",
     "kind": "hn",
     "impact": {
@@ -124,14 +124,32 @@
     }
    },
    {
+    "id": "hn-51077159",
+    "title": "Things AI won't do in 2027",
+    "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51077159",
+    "source": "Hacker News",
+    "site": "arnoldkling.substack.com",
+    "points": 101,
+    "comments": 97,
+    "publishedAt": "2026-12-27T19:18:59.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "hn-51073598",
     "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
     "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
     "discussionUrl": "https://news.ycombinator.com/item?id=51073598",
     "source": "Hacker News",
     "site": "epoch.ai",
-    "points": 309,
-    "comments": 223,
+    "points": 362,
+    "comments": 289,
     "publishedAt": "2026-12-27T13:29:24.000Z",
     "kind": "hn",
     "impact": {
@@ -148,8 +166,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51072023",
     "source": "Hacker News",
     "site": "nippon.com",
-    "points": 471,
-    "comments": 241,
+    "points": 526,
+    "comments": 258,
     "publishedAt": "2026-12-27T09:16:39.000Z",
     "kind": "hn",
     "impact": {
@@ -166,8 +184,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51070459",
     "source": "Hacker News",
     "site": "intel.com",
-    "points": 138,
-    "comments": 66,
+    "points": 143,
+    "comments": 70,
     "publishedAt": "2026-12-27T04:46:00.000Z",
     "kind": "hn",
     "impact": {
@@ -202,8 +220,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51063812",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 212,
-    "comments": 347,
+    "points": 217,
+    "comments": 356,
     "publishedAt": "2026-12-26T17:23:59.000Z",
     "kind": "hn",
     "impact": {
@@ -220,7 +238,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062125",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 245,
+    "points": 247,
     "comments": 159,
     "publishedAt": "2026-12-26T15:29:30.000Z",
     "kind": "hn",
@@ -238,7 +256,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062008",
     "source": "Hacker News",
     "site": "futurism.com",
-    "points": 271,
+    "points": 275,
     "comments": 147,
     "publishedAt": "2026-12-26T15:20:23.000Z",
     "kind": "hn",
@@ -256,27 +274,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51058031",
     "source": "Hacker News",
     "site": "science.org",
-    "points": 215,
-    "comments": 225,
+    "points": 216,
+    "comments": 229,
     "publishedAt": "2026-12-26T06:21:09.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-51054983",
-    "title": "Evil Attractor States in LLMs",
-    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51054983",
-    "source": "Hacker News",
-    "site": "lesswrong.com",
-    "points": 253,
-    "comments": 172,
-    "publishedAt": "2026-12-25T23:17:07.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
@@ -427,21 +427,6 @@
     "source": "Google AI blog",
     "site": "https://blog.google/technology/ai/",
     "publishedAt": "2026-12-18T16:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/qwen4-harness-adapters",
-    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-18T00:00:00.000Z",
     "kind": "lab",
     "impact": {
      "score": 1,
