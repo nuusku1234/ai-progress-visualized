@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-28T02:53:22.963Z",
- "dataAsOf": "2026-12-27T19:28:49.000Z",
+ "fetchedAt": "2026-12-28T11:43:39.622Z",
+ "dataAsOf": "2026-12-28T02:37:09.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -31,7 +31,7 @@
     "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
     "source": "Google Research",
     "site": "https://research.google/blog/",
-    "publishedAt": "2026-12-23T15:21:10.000Z",
+    "publishedAt": "2026-12-23T15:21:00.000Z",
     "kind": "lab",
     "impact": {
      "score": 3,
@@ -56,6 +56,24 @@
     }
    },
    {
+    "id": "hn-51080837",
+    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51080837",
+    "source": "Hacker News",
+    "site": "twitter.com",
+    "points": 1605,
+    "comments": 453,
+    "publishedAt": "2026-12-28T02:32:15.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "lab-https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
     "title": "Dedicated cryptanalysis safeguards for Gemini",
     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
@@ -63,7 +81,7 @@
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-12-27T14:50:31.000Z",
     "kind": "lab",
-    "points": 171,
+    "points": 176,
     "discussionUrl": "https://news.ycombinator.com/item?id=51074534",
     "impact": {
      "score": 2,
@@ -79,8 +97,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062875",
     "source": "Hacker News",
     "site": "epoch.ai",
-    "points": 1171,
-    "comments": 465,
+    "points": 1183,
+    "comments": 471,
     "publishedAt": "2026-12-26T16:19:19.000Z",
     "kind": "hn",
     "impact": {
@@ -106,14 +124,104 @@
     }
    },
    {
+    "id": "hn-51080871",
+    "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+    "url": "https://news.ycombinator.com/item?id=51080871",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51080871",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 302,
+    "comments": 88,
+    "publishedAt": "2026-12-28T02:37:09.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51080089",
+    "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+    "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51080089",
+    "source": "Hacker News",
+    "site": "kotaku.com",
+    "points": 155,
+    "comments": 8,
+    "publishedAt": "2026-12-28T01:04:18.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: opinion or personal story (\"should\")",
+     "category": "opinion"
+    }
+   },
+   {
+    "id": "hn-51079804",
+    "title": "AI in 2050: Three obsessions and a utopia",
+    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51079804",
+    "source": "Hacker News",
+    "site": "royalsociety.org",
+    "points": 143,
+    "comments": 84,
+    "publishedAt": "2026-12-28T00:19:36.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51079731",
+    "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+    "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51079731",
+    "source": "Hacker News",
+    "site": "zerohedge.com",
+    "points": 152,
+    "comments": 4,
+    "publishedAt": "2026-12-28T00:07:54.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: opinion or personal story (\"should\")",
+     "category": "opinion"
+    }
+   },
+   {
+    "id": "hn-51079241",
+    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51079241",
+    "source": "Hacker News",
+    "site": "twitter.com",
+    "points": 460,
+    "comments": 330,
+    "publishedAt": "2026-12-27T23:05:55.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: opinion or personal story (\"should\")",
+     "category": "opinion"
+    }
+   },
+   {
     "id": "hn-51077249",
     "title": "AI debt insurance cost surges to record level",
     "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
     "discussionUrl": "https://news.ycombinator.com/item?id=51077249",
     "source": "Hacker News",
     "site": "ft.com",
-    "points": 190,
-    "comments": 131,
+    "points": 225,
+    "comments": 157,
     "publishedAt": "2026-12-27T19:28:49.000Z",
     "kind": "hn",
     "impact": {
@@ -130,8 +238,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51077159",
     "source": "Hacker News",
     "site": "arnoldkling.substack.com",
-    "points": 101,
-    "comments": 97,
+    "points": 114,
+    "comments": 99,
     "publishedAt": "2026-12-27T19:18:59.000Z",
     "kind": "hn",
     "impact": {
@@ -148,8 +256,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51073598",
     "source": "Hacker News",
     "site": "epoch.ai",
-    "points": 362,
-    "comments": 289,
+    "points": 412,
+    "comments": 321,
     "publishedAt": "2026-12-27T13:29:24.000Z",
     "kind": "hn",
     "impact": {
@@ -166,8 +274,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51072023",
     "source": "Hacker News",
     "site": "nippon.com",
-    "points": 526,
-    "comments": 258,
+    "points": 551,
+    "comments": 274,
     "publishedAt": "2026-12-27T09:16:39.000Z",
     "kind": "hn",
     "impact": {
@@ -184,8 +292,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51070459",
     "source": "Hacker News",
     "site": "intel.com",
-    "points": 143,
-    "comments": 70,
+    "points": 145,
+    "comments": 77,
     "publishedAt": "2026-12-27T04:46:00.000Z",
     "kind": "hn",
     "impact": {
@@ -203,7 +311,7 @@
     "source": "Hacker News",
     "site": "biometricupdate.com",
     "points": 136,
-    "comments": 73,
+    "comments": 76,
     "publishedAt": "2026-12-26T23:38:35.000Z",
     "kind": "hn",
     "impact": {
@@ -220,8 +328,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51063812",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 217,
-    "comments": 356,
+    "points": 225,
+    "comments": 365,
     "publishedAt": "2026-12-26T17:23:59.000Z",
     "kind": "hn",
     "impact": {
@@ -238,8 +346,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062125",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 247,
-    "comments": 159,
+    "points": 248,
+    "comments": 160,
     "publishedAt": "2026-12-26T15:29:30.000Z",
     "kind": "hn",
     "impact": {
@@ -256,27 +364,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062008",
     "source": "Hacker News",
     "site": "futurism.com",
-    "points": 275,
+    "points": 276,
     "comments": 147,
     "publishedAt": "2026-12-26T15:20:23.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-51058031",
-    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51058031",
-    "source": "Hacker News",
-    "site": "science.org",
-    "points": 216,
-    "comments": 229,
-    "publishedAt": "2026-12-26T06:21:09.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
@@ -418,21 +508,6 @@
      "real": false,
      "rule": "Excluded: opinion or personal story (\"why\")",
      "category": "opinion"
-    }
-   },
-   {
-    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-12-18T16:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
     }
    }
   ]

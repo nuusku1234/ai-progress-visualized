@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-28T02:53:22.963Z",
+ "fetchedAt": "2026-12-28T11:43:39.622Z",
  "dataAsOf": "2026-12-28",
  "status": "ok",
  "note": "",
@@ -10560,7 +10560,7 @@
     "title": "Transforming raw NMR spectra into precise molecular structures",
     "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
     "source": "Google Research",
-    "date": "2026-12-23T15:21:10.000Z"
+    "date": "2026-12-23T15:21:00.000Z"
    },
    {
     "id": "hn-51025030",
@@ -10760,7 +10760,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062008",
     "source": "Hacker News",
     "date": "2026-12-26T15:20:23.000Z",
-    "points": 275
+    "points": 276
    },
    {
     "id": "hn-51062125",
@@ -10770,7 +10770,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062125",
     "source": "Hacker News",
     "date": "2026-12-26T15:29:30.000Z",
-    "points": 247
+    "points": 248
    },
    {
     "id": "hn-51062875",
@@ -10780,7 +10780,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51062875",
     "source": "Hacker News",
     "date": "2026-12-26T16:19:19.000Z",
-    "points": 1171
+    "points": 1183
    },
    {
     "id": "hn-51063812",
@@ -10790,7 +10790,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51063812",
     "source": "Hacker News",
     "date": "2026-12-26T17:23:59.000Z",
-    "points": 217
+    "points": 225
    },
    {
     "id": "hn-51068225",
@@ -10810,7 +10810,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51070459",
     "source": "Hacker News",
     "date": "2026-12-27T04:46:00.000Z",
-    "points": 143
+    "points": 145
    },
    {
     "id": "hn-51072023",
@@ -10820,7 +10820,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51072023",
     "source": "Hacker News",
     "date": "2026-12-27T09:16:39.000Z",
-    "points": 526
+    "points": 551
    },
    {
     "id": "hn-51073598",
@@ -10830,7 +10830,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51073598",
     "source": "Hacker News",
     "date": "2026-12-27T13:29:24.000Z",
-    "points": 362
+    "points": 412
    },
    {
     "id": "lab-https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
@@ -10848,7 +10848,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51074534",
     "source": "Hacker News",
     "date": "2026-12-27T15:01:07.000Z",
-    "points": 171
+    "points": 176
    },
    {
     "id": "hn-51077159",
@@ -10858,7 +10858,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51077159",
     "source": "Hacker News",
     "date": "2026-12-27T19:18:59.000Z",
-    "points": 101
+    "points": 114
    },
    {
     "id": "hn-51077249",
@@ -10868,7 +10868,67 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51077249",
     "source": "Hacker News",
     "date": "2026-12-27T19:28:49.000Z",
-    "points": 190
+    "points": 225
+   },
+   {
+    "id": "hn-51079241",
+    "kind": "hn",
+    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51079241",
+    "source": "Hacker News",
+    "date": "2026-12-27T23:05:55.000Z",
+    "points": 460
+   },
+   {
+    "id": "hn-51079731",
+    "kind": "hn",
+    "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+    "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51079731",
+    "source": "Hacker News",
+    "date": "2026-12-28T00:07:54.000Z",
+    "points": 152
+   },
+   {
+    "id": "hn-51079804",
+    "kind": "hn",
+    "title": "AI in 2050: Three obsessions and a utopia",
+    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51079804",
+    "source": "Hacker News",
+    "date": "2026-12-28T00:19:36.000Z",
+    "points": 143
+   },
+   {
+    "id": "hn-51080089",
+    "kind": "hn",
+    "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+    "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51080089",
+    "source": "Hacker News",
+    "date": "2026-12-28T01:04:18.000Z",
+    "points": 155
+   },
+   {
+    "id": "hn-51080837",
+    "kind": "hn",
+    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51080837",
+    "source": "Hacker News",
+    "date": "2026-12-28T02:32:15.000Z",
+    "points": 1605
+   },
+   {
+    "id": "hn-51080871",
+    "kind": "hn",
+    "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+    "url": "https://news.ycombinator.com/item?id=51080871",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51080871",
+    "source": "Hacker News",
+    "date": "2026-12-28T02:37:09.000Z",
+    "points": 302
    }
   ],
   "finals": [
@@ -29864,11 +29924,35 @@
     "firstSeen": "2026-12-27",
     "firstScore": 2
    },
+   "hn-51077159": {
+    "firstSeen": "2026-12-28",
+    "firstScore": 1
+   },
    "hn-51077249": {
     "firstSeen": "2026-12-27",
     "firstScore": 1
    },
-   "hn-51077159": {
+   "hn-51080837": {
+    "firstSeen": "2026-12-28",
+    "firstScore": 2
+   },
+   "hn-51079241": {
+    "firstSeen": "2026-12-28",
+    "firstScore": 1
+   },
+   "hn-51080871": {
+    "firstSeen": "2026-12-28",
+    "firstScore": 1
+   },
+   "hn-51080089": {
+    "firstSeen": "2026-12-28",
+    "firstScore": 1
+   },
+   "hn-51079731": {
+    "firstSeen": "2026-12-28",
+    "firstScore": 1
+   },
+   "hn-51079804": {
     "firstSeen": "2026-12-28",
     "firstScore": 1
    }
