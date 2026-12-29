@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-28T14:28:44.511Z",
+ "fetchedAt": "2026-12-29T13:39:00.904Z",
  "dataAsOf": "2026-12-17",
  "status": "ok",
  "note": "",
@@ -3388,7 +3388,7 @@
     "model": "Grok 3",
     "org": "xAI",
     "date": "2025-02-17",
-    "flop": 3.5e+26,
+    "flop": 2.3e+26,
     "frontier": true
    },
    {
@@ -3402,7 +3402,7 @@
     "model": "GPT-4.5",
     "org": "OpenAI",
     "date": "2025-02-27",
-    "flop": 3.8e+26,
+    "flop": 2.5e+26,
     "frontier": true
    },
    {
@@ -3493,7 +3493,7 @@
     "model": "Grok 4",
     "org": "xAI",
     "date": "2025-07-09",
-    "flop": 5.0000000000001e+26,
+    "flop": 3.00001e+26,
     "frontier": true
    },
    {
@@ -3843,7 +3843,7 @@
     "model": "Inkling 2 Small",
     "org": "Thinking Machines",
     "date": "2026-11-05",
-    "flop": 2.13418e+23,
+    "flop": 1.280508e+24,
     "frontier": false
    },
    {
@@ -3862,13 +3862,13 @@
    }
   ],
   "fit": {
-   "doublingDaysLow95": 150.86336360221398,
-   "doublingDaysHigh95": 176.2161195560452,
-   "log2PerDay": 0.006151682141983387,
-   "log2Intercept": -37.300921222743575,
-   "doublingDays": 162.5571635399202,
-   "growthPerYear": 4.746624427689554,
-   "r2": 0.9402708760827478,
+   "doublingDaysLow95": 153.36094009697428,
+   "doublingDaysHigh95": 178.38387138804887,
+   "log2PerDay": 0.006063226559307684,
+   "log2Intercept": -35.65833300791229,
+   "doublingDays": 164.92868775699893,
+   "growthPerYear": 4.641507664511236,
+   "r2": 0.9432600506348736,
    "n": 45,
    "from": "2018-05-02",
    "to": "2026-09-03",
