@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-28T22:35:35.529Z",
- "dataAsOf": "2026-12-28T20:36:56.000Z",
+ "fetchedAt": "2026-12-29T04:40:27.724Z",
+ "dataAsOf": "2026-12-29T01:18:53.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -41,14 +41,32 @@
     }
    },
    {
+    "id": "hn-51093851",
+    "title": "Check if Claude Desktop's hidden device check ran on your computer",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51093851",
+    "source": "Hacker News",
+    "site": "github.com",
+    "points": 789,
+    "comments": 283,
+    "publishedAt": "2026-12-28T20:36:56.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "hn-51086611",
     "title": "Anthropic is stealing researchers' work and banning their accounts?",
     "url": "https://twitter.com/centendwiz/status/2137249654743941211",
     "discussionUrl": "https://news.ycombinator.com/item?id=51086611",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 1660,
-    "comments": 504,
+    "points": 1915,
+    "comments": 554,
     "publishedAt": "2026-12-28T12:36:17.000Z",
     "kind": "hn",
     "impact": {
@@ -65,8 +83,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51080837",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 2752,
-    "comments": 736,
+    "points": 2966,
+    "comments": 779,
     "publishedAt": "2026-12-28T02:32:15.000Z",
     "kind": "hn",
     "impact": {
@@ -109,15 +127,33 @@
     }
    },
    {
-    "id": "hn-51093851",
-    "title": "Check if Claude's trojan ran on your device",
-    "url": "https://github.com/LayoutXML/Umber-Finch-check",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51093851",
+    "id": "hn-51097445",
+    "title": "Removing a fraud prevention test from Claude",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51097445",
     "source": "Hacker News",
-    "site": "github.com",
-    "points": 327,
-    "comments": 111,
-    "publishedAt": "2026-12-28T20:36:56.000Z",
+    "site": "support.claude.com",
+    "points": 150,
+    "comments": 125,
+    "publishedAt": "2026-12-29T01:18:53.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51093899",
+    "title": "Fraude – Anthropic Wall of Shame",
+    "url": "https://edison-land.github.io/fraude/?lang=en",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51093899",
+    "source": "Hacker News",
+    "site": "edison-land.github.io",
+    "points": 463,
+    "comments": 93,
+    "publishedAt": "2026-12-28T20:39:57.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
@@ -133,8 +169,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51093131",
     "source": "Hacker News",
     "site": "fredgao.com",
-    "points": 135,
-    "comments": 56,
+    "points": 383,
+    "comments": 205,
     "publishedAt": "2026-12-28T19:51:59.000Z",
     "kind": "hn",
     "impact": {
@@ -151,8 +187,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51091536",
     "source": "Hacker News",
     "site": "bleepingcomputer.com",
-    "points": 131,
-    "comments": 23,
+    "points": 154,
+    "comments": 26,
     "publishedAt": "2026-12-28T18:06:20.000Z",
     "kind": "hn",
     "impact": {
@@ -184,8 +220,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51086663",
     "source": "Hacker News",
     "site": "somebodygpt.com",
-    "points": 368,
-    "comments": 175,
+    "points": 385,
+    "comments": 176,
     "publishedAt": "2026-12-28T12:39:41.000Z",
     "kind": "hn",
     "impact": {
@@ -203,7 +239,7 @@
     "source": "Hacker News",
     "site": "news.ycombinator.com",
     "points": 335,
-    "comments": 106,
+    "comments": 107,
     "publishedAt": "2026-12-28T02:37:09.000Z",
     "kind": "hn",
     "impact": {
@@ -220,7 +256,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51080089",
     "source": "Hacker News",
     "site": "kotaku.com",
-    "points": 157,
+    "points": 159,
     "comments": 9,
     "publishedAt": "2026-12-28T01:04:18.000Z",
     "kind": "hn",
@@ -238,8 +274,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51079804",
     "source": "Hacker News",
     "site": "royalsociety.org",
-    "points": 180,
-    "comments": 147,
+    "points": 182,
+    "comments": 153,
     "publishedAt": "2026-12-28T00:19:36.000Z",
     "kind": "hn",
     "impact": {
@@ -256,7 +292,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51079731",
     "source": "Hacker News",
     "site": "zerohedge.com",
-    "points": 154,
+    "points": 155,
     "comments": 4,
     "publishedAt": "2026-12-28T00:07:54.000Z",
     "kind": "hn",
@@ -274,8 +310,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51079241",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 581,
-    "comments": 419,
+    "points": 602,
+    "comments": 427,
     "publishedAt": "2026-12-27T23:05:55.000Z",
     "kind": "hn",
     "impact": {
@@ -293,7 +329,7 @@
     "source": "Hacker News",
     "site": "ft.com",
     "points": 236,
-    "comments": 164,
+    "comments": 166,
     "publishedAt": "2026-12-27T19:28:49.000Z",
     "kind": "hn",
     "impact": {
@@ -328,8 +364,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51073598",
     "source": "Hacker News",
     "site": "epoch.ai",
-    "points": 431,
-    "comments": 340,
+    "points": 434,
+    "comments": 341,
     "publishedAt": "2026-12-27T13:29:24.000Z",
     "kind": "hn",
     "impact": {
@@ -346,7 +382,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51072023",
     "source": "Hacker News",
     "site": "nippon.com",
-    "points": 567,
+    "points": 568,
     "comments": 276,
     "publishedAt": "2026-12-27T09:16:39.000Z",
     "kind": "hn",
@@ -364,8 +400,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51070459",
     "source": "Hacker News",
     "site": "intel.com",
-    "points": 147,
-    "comments": 80,
+    "points": 149,
+    "comments": 81,
     "publishedAt": "2026-12-27T04:46:00.000Z",
     "kind": "hn",
     "impact": {
@@ -373,24 +409,6 @@
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
-    }
-   },
-   {
-    "id": "hn-51068225",
-    "title": "US bill would require identity checks to download certain AI models",
-    "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51068225",
-    "source": "Hacker News",
-    "site": "biometricupdate.com",
-    "points": 136,
-    "comments": 76,
-    "publishedAt": "2026-12-26T23:38:35.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: business (\"bill\")",
-     "category": "business"
     }
    },
    {
@@ -496,21 +514,6 @@
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-    "title": "70 of our most helpful tips and prompts of 2026",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-12-21T16:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: product or how-to (\"tips\")",
-     "category": "product"
     }
    }
   ]

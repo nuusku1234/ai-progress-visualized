@@ -4,132 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-28T22:35:35.529Z",
- "dataAsOf": "2026-12-28",
+ "fetchedAt": "2026-12-29T04:40:27.724Z",
+ "dataAsOf": "2026-12-29",
  "status": "ok",
  "note": "",
  "data": {
   "news": [
-   {
-    "id": "lab-https://huggingface.co/blog/open-tts-leaderboard",
-    "kind": "lab",
-    "title": "Open TTS Leaderboard: Scalable Evaluation for Multilingual Text-to-Speech and Voice Cloning",
-    "url": "https://huggingface.co/blog/open-tts-leaderboard",
-    "source": "Hugging Face",
-    "date": "2026-09-30T00:00:00.000Z"
-   },
-   {
-    "id": "hn-49903713",
-    "kind": "hn",
-    "title": "Responsible Release of AI-Generated Mathematics",
-    "url": "https://agmai.org/general-sep29/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49903713",
-    "source": "Hacker News",
-    "date": "2026-09-30T02:36:12.000Z",
-    "points": 123
-   },
-   {
-    "id": "hn-49905644",
-    "kind": "hn",
-    "title": "Doing a Machine Learning PhD While Working in Japan",
-    "url": "https://www.tokyodev.com/articles/doing-a-machine-learning-phd-while-working-in-japan",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49905644",
-    "source": "Hacker News",
-    "date": "2026-09-30T07:33:45.000Z",
-    "points": 147
-   },
-   {
-    "id": "hn-49906100",
-    "kind": "hn",
-    "title": "OpenDLSS: A Vulkan Reimplementation of Nvidia's DLSS 5 Neural Rendering Network",
-    "url": "https://github.com/maanHimself/OpenDLSS-NR",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49906100",
-    "source": "Hacker News",
-    "date": "2026-09-30T08:43:21.000Z",
-    "points": 279
-   },
-   {
-    "id": "lab-https://openai.com/index/helping-small-businesses-put-ai-to-work",
-    "kind": "lab",
-    "title": "Helping small businesses put AI to work",
-    "url": "https://openai.com/index/helping-small-businesses-put-ai-to-work",
-    "source": "OpenAI",
-    "date": "2026-09-30T10:00:00.000Z"
-   },
-   {
-    "id": "lab-https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
-    "kind": "lab",
-    "title": "Disrupting a coordinated model-distillation campaign",
-    "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
-    "source": "OpenAI",
-    "date": "2026-09-30T10:30:00.000Z"
-   },
-   {
-    "id": "lab-https://deepmind.google/blog/introducing-synthid-bio/",
-    "kind": "lab",
-    "title": "Introducing SynthID Bio",
-    "url": "https://deepmind.google/blog/introducing-synthid-bio/",
-    "source": "Google DeepMind",
-    "date": "2026-09-30T15:03:07.000Z"
-   },
-   {
-    "id": "hn-49910553",
-    "kind": "hn",
-    "title": "The AI Race Just Got Awkward",
-    "url": "https://insufferable.dev/posts/the-ai-race-just-got-awkward/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49910553",
-    "source": "Hacker News",
-    "date": "2026-09-30T15:50:11.000Z",
-    "points": 413
-   },
-   {
-    "id": "hn-49911995",
-    "kind": "hn",
-    "title": "Launch HN: Magnitude (YC S25) – Self-optimizing inference engine for agents",
-    "url": "https://github.com/magnitudedev/magnitude",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49911995",
-    "source": "Hacker News",
-    "date": "2026-09-30T17:37:40.000Z",
-    "points": 194
-   },
-   {
-    "id": "hn-49913458",
-    "kind": "hn",
-    "title": "CS240 AI Cheating Retrospective",
-    "url": "https://turkeyland.net/thoughts/ai.php",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49913458",
-    "source": "Hacker News",
-    "date": "2026-09-30T19:54:29.000Z",
-    "points": 121
-   },
-   {
-    "id": "lab-https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
-    "kind": "lab",
-    "title": "Gemini 4 Argon: our next era of frontier intelligence",
-    "url": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
-    "source": "Google DeepMind",
-    "date": "2026-09-30T20:01:45.000Z"
-   },
-   {
-    "id": "hn-49913571",
-    "kind": "hn",
-    "title": "Gemini 4 Argon",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49913571",
-    "source": "Hacker News",
-    "date": "2026-09-30T20:04:37.000Z",
-    "points": 1705
-   },
-   {
-    "id": "hn-49914236",
-    "kind": "hn",
-    "title": "Gemini 4 Argon (High): Intelligence, Performance and Price Analysis",
-    "url": "https://artificialanalysis.ai/models/gemini-4-argon",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49914236",
-    "source": "Hacker News",
-    "date": "2026-09-30T20:50:28.000Z",
-    "points": 113
-   },
    {
     "id": "lab-https://openai.com/index/the-den-family-social",
     "kind": "lab",
@@ -10810,7 +10690,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51070459",
     "source": "Hacker News",
     "date": "2026-12-27T04:46:00.000Z",
-    "points": 147
+    "points": 149
    },
    {
     "id": "hn-51072023",
@@ -10820,7 +10700,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51072023",
     "source": "Hacker News",
     "date": "2026-12-27T09:16:39.000Z",
-    "points": 567
+    "points": 568
    },
    {
     "id": "hn-51073598",
@@ -10830,7 +10710,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51073598",
     "source": "Hacker News",
     "date": "2026-12-27T13:29:24.000Z",
-    "points": 431
+    "points": 434
    },
    {
     "id": "lab-https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
@@ -10878,7 +10758,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51079241",
     "source": "Hacker News",
     "date": "2026-12-27T23:05:55.000Z",
-    "points": 581
+    "points": 602
    },
    {
     "id": "hn-51079731",
@@ -10888,7 +10768,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51079731",
     "source": "Hacker News",
     "date": "2026-12-28T00:07:54.000Z",
-    "points": 154
+    "points": 155
    },
    {
     "id": "hn-51079804",
@@ -10898,7 +10778,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51079804",
     "source": "Hacker News",
     "date": "2026-12-28T00:19:36.000Z",
-    "points": 180
+    "points": 182
    },
    {
     "id": "hn-51080089",
@@ -10908,7 +10788,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51080089",
     "source": "Hacker News",
     "date": "2026-12-28T01:04:18.000Z",
-    "points": 157
+    "points": 159
    },
    {
     "id": "hn-51080837",
@@ -10918,7 +10798,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51080837",
     "source": "Hacker News",
     "date": "2026-12-28T02:32:15.000Z",
-    "points": 2752
+    "points": 2966
    },
    {
     "id": "hn-51080871",
@@ -10938,7 +10818,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51086611",
     "source": "Hacker News",
     "date": "2026-12-28T12:36:17.000Z",
-    "points": 1660
+    "points": 1915
    },
    {
     "id": "hn-51086663",
@@ -10948,7 +10828,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51086663",
     "source": "Hacker News",
     "date": "2026-12-28T12:39:41.000Z",
-    "points": 368
+    "points": 385
    },
    {
     "id": "lab-https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
@@ -10966,7 +10846,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51091536",
     "source": "Hacker News",
     "date": "2026-12-28T18:06:20.000Z",
-    "points": 131
+    "points": 154
    },
    {
     "id": "hn-51093131",
@@ -10976,17 +10856,37 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51093131",
     "source": "Hacker News",
     "date": "2026-12-28T19:51:59.000Z",
-    "points": 135
+    "points": 383
    },
    {
     "id": "hn-51093851",
     "kind": "hn",
-    "title": "Check if Claude's trojan ran on your device",
+    "title": "Check if Claude Desktop's hidden device check ran on your computer",
     "url": "https://github.com/LayoutXML/Umber-Finch-check",
     "discussionUrl": "https://news.ycombinator.com/item?id=51093851",
     "source": "Hacker News",
     "date": "2026-12-28T20:36:56.000Z",
-    "points": 327
+    "points": 789
+   },
+   {
+    "id": "hn-51093899",
+    "kind": "hn",
+    "title": "Fraude – Anthropic Wall of Shame",
+    "url": "https://edison-land.github.io/fraude/?lang=en",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51093899",
+    "source": "Hacker News",
+    "date": "2026-12-28T20:39:57.000Z",
+    "points": 463
+   },
+   {
+    "id": "hn-51097445",
+    "kind": "hn",
+    "title": "Removing a fraud prevention test from Claude",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51097445",
+    "source": "Hacker News",
+    "date": "2026-12-29T01:18:53.000Z",
+    "points": 150
    }
   ],
   "finals": [
@@ -21663,6 +21563,34 @@
     "firstScore": 1,
     "day30Score": 1,
     "scoredLate": false
+   },
+   {
+    "id": "hn-49913571",
+    "kind": "news",
+    "date": "2026-09-30",
+    "title": "Gemini 4 Argon",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
+    "model": null,
+    "org": "",
+    "discussionUrl": "https://news.ycombinator.com/item?id=49913571",
+    "newsIds": [
+     "hn-49913571"
+    ],
+    "category": "other",
+    "rule": "Excluded: not a new model, a record or a research result",
+    "score": 2,
+    "raw": 1.72,
+    "parts": [
+     {
+      "label": "1705 points on Hacker News",
+      "points": 0.72
+     }
+    ],
+    "final": true,
+    "finalizedAt": "2026-12-29",
+    "firstScore": 2,
+    "day30Score": 2,
+    "scoredLate": false
    }
   ],
   "finalScore1": {
@@ -24750,6 +24678,20 @@
     "XpN2c8DsYv",
     "ZvIhDdsy8b",
     "ejVDd7sbRN"
+   ],
+   "2026-09-30": [
+    "-21YEGUfgt",
+    "-e5lTbbTIo",
+    "4ThEWZXsi0",
+    "4tywLYpkn_",
+    "9ZivnItgZ0",
+    "FoUJZAb1Ip",
+    "HKyk82pkH4",
+    "ZZ7S3bDBDa",
+    "hNxiyG74Xo",
+    "lfyM7xkEs2",
+    "wUhSu1XtsS",
+    "ypfheAjQ4l"
    ]
   },
   "provisional": {
@@ -24886,71 +24828,6 @@
     "firstSeen": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3
-   },
-   "lab-https://huggingface.co/blog/open-tts-leaderboard": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49903713": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49905644": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49906100": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://openai.com/index/helping-small-businesses-put-ai-to-work": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://deepmind.google/blog/introducing-synthid-bio/": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49910553": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49911995": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49913458": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49913571": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 2,
-    "day30Score": 2
-   },
-   "hn-49914236": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
    },
    "lab-https://openai.com/index/the-den-family-social": {
     "firstSeen": "2026-12-05",
@@ -28384,27 +28261,33 @@
    },
    "hn-50687973": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50689389": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50690625": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50691466": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50692564": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50693649": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/people-must-remain-in-control-of-the-future": {
     "firstSeen": "2026-12-05",
@@ -30022,11 +29905,7 @@
     "firstSeen": "2026-12-28",
     "firstScore": 1
    },
-   "hn-51093851": {
-    "firstSeen": "2026-12-28",
-    "firstScore": 1
-   },
-   "hn-51093131": {
+   "lab-https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/": {
     "firstSeen": "2026-12-28",
     "firstScore": 1
    },
@@ -30034,8 +29913,20 @@
     "firstSeen": "2026-12-28",
     "firstScore": 1
    },
-   "lab-https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/": {
+   "hn-51093131": {
     "firstSeen": "2026-12-28",
+    "firstScore": 1
+   },
+   "hn-51093851": {
+    "firstSeen": "2026-12-28",
+    "firstScore": 1
+   },
+   "hn-51093899": {
+    "firstSeen": "2026-12-29",
+    "firstScore": 1
+   },
+   "hn-51097445": {
+    "firstSeen": "2026-12-29",
     "firstScore": 1
    }
   },
