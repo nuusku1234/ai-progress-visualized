@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-29T04:40:27.724Z",
- "dataAsOf": "2026-12-29T01:18:53.000Z",
+ "fetchedAt": "2026-12-29T13:37:35.994Z",
+ "dataAsOf": "2026-12-29T11:37:46.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -41,15 +41,51 @@
     }
    },
    {
+    "id": "hn-51097445",
+    "title": "Removing a fraud prevention test from Claude",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51097445",
+    "source": "Hacker News",
+    "site": "support.claude.com",
+    "points": 845,
+    "comments": 614,
+    "publishedAt": "2026-12-29T01:18:53.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "hn-51093851",
     "title": "Check if Claude Desktop's hidden device check ran on your computer",
     "url": "https://github.com/LayoutXML/Umber-Finch-check",
     "discussionUrl": "https://news.ycombinator.com/item?id=51093851",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 789,
-    "comments": 283,
+    "points": 1028,
+    "comments": 344,
     "publishedAt": "2026-12-28T20:36:56.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51093131",
+    "title": "The Mind of a DeepSeek Engineer",
+    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51093131",
+    "source": "Hacker News",
+    "site": "fredgao.com",
+    "points": 735,
+    "comments": 340,
+    "publishedAt": "2026-12-28T19:51:59.000Z",
     "kind": "hn",
     "impact": {
      "score": 2,
@@ -65,8 +101,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51086611",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 1915,
-    "comments": 554,
+    "points": 2001,
+    "comments": 581,
     "publishedAt": "2026-12-28T12:36:17.000Z",
     "kind": "hn",
     "impact": {
@@ -83,8 +119,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51080837",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 2966,
-    "comments": 779,
+    "points": 3028,
+    "comments": 795,
     "publishedAt": "2026-12-28T02:32:15.000Z",
     "kind": "hn",
     "impact": {
@@ -127,15 +163,87 @@
     }
    },
    {
-    "id": "hn-51097445",
-    "title": "Removing a fraud prevention test from Claude",
-    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51097445",
+    "id": "hn-51102198",
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51102198",
     "source": "Hacker News",
-    "site": "support.claude.com",
-    "points": 150,
-    "comments": 125,
-    "publishedAt": "2026-12-29T01:18:53.000Z",
+    "site": "notebookcheck.net",
+    "points": 225,
+    "comments": 140,
+    "publishedAt": "2026-12-29T11:37:46.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: policy, law or government (\"policy\")",
+     "category": "policy"
+    }
+   },
+   {
+    "id": "hn-51101985",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51101985",
+    "source": "Hacker News",
+    "site": "theverge.com",
+    "points": 168,
+    "comments": 67,
+    "publishedAt": "2026-12-29T11:12:53.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: product or how-to (\"feature\")",
+     "category": "product"
+    }
+   },
+   {
+    "id": "hn-51099528",
+    "title": "AI is making everything sound the same",
+    "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51099528",
+    "source": "Hacker News",
+    "site": "thereader.mitpress.mit.edu",
+    "points": 140,
+    "comments": 74,
+    "publishedAt": "2026-12-29T05:47:47.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51098769",
+    "title": "Every \"rogue AI\" incident was prompted to go rogue",
+    "url": "https://emeraldbook.org/news/dec-2526-2/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51098769",
+    "source": "Hacker News",
+    "site": "emeraldbook.org",
+    "points": 392,
+    "comments": 195,
+    "publishedAt": "2026-12-29T04:13:21.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51096845",
+    "title": "Inference Cooperative",
+    "url": "https://inference.coop/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51096845",
+    "source": "Hacker News",
+    "site": "inference.coop",
+    "points": 114,
+    "comments": 16,
+    "publishedAt": "2026-12-29T00:18:46.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
@@ -151,27 +259,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51093899",
     "source": "Hacker News",
     "site": "edison-land.github.io",
-    "points": 463,
-    "comments": 93,
+    "points": 501,
+    "comments": 98,
     "publishedAt": "2026-12-28T20:39:57.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-51093131",
-    "title": "The Mind of a DeepSeek Engineer",
-    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51093131",
-    "source": "Hacker News",
-    "site": "fredgao.com",
-    "points": 383,
-    "comments": 205,
-    "publishedAt": "2026-12-28T19:51:59.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
@@ -187,8 +277,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51091536",
     "source": "Hacker News",
     "site": "bleepingcomputer.com",
-    "points": 154,
-    "comments": 26,
+    "points": 165,
+    "comments": 27,
     "publishedAt": "2026-12-28T18:06:20.000Z",
     "kind": "hn",
     "impact": {
@@ -220,8 +310,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51086663",
     "source": "Hacker News",
     "site": "somebodygpt.com",
-    "points": 385,
-    "comments": 176,
+    "points": 392,
+    "comments": 177,
     "publishedAt": "2026-12-28T12:39:41.000Z",
     "kind": "hn",
     "impact": {
@@ -238,8 +328,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51080871",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 335,
-    "comments": 107,
+    "points": 341,
+    "comments": 110,
     "publishedAt": "2026-12-28T02:37:09.000Z",
     "kind": "hn",
     "impact": {
@@ -256,7 +346,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51080089",
     "source": "Hacker News",
     "site": "kotaku.com",
-    "points": 159,
+    "points": 160,
     "comments": 9,
     "publishedAt": "2026-12-28T01:04:18.000Z",
     "kind": "hn",
@@ -274,8 +364,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51079804",
     "source": "Hacker News",
     "site": "royalsociety.org",
-    "points": 182,
-    "comments": 153,
+    "points": 186,
+    "comments": 155,
     "publishedAt": "2026-12-28T00:19:36.000Z",
     "kind": "hn",
     "impact": {
@@ -292,7 +382,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51079731",
     "source": "Hacker News",
     "site": "zerohedge.com",
-    "points": 155,
+    "points": 156,
     "comments": 4,
     "publishedAt": "2026-12-28T00:07:54.000Z",
     "kind": "hn",
@@ -310,8 +400,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51079241",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 602,
-    "comments": 427,
+    "points": 622,
+    "comments": 440,
     "publishedAt": "2026-12-27T23:05:55.000Z",
     "kind": "hn",
     "impact": {
@@ -328,7 +418,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51077249",
     "source": "Hacker News",
     "site": "ft.com",
-    "points": 236,
+    "points": 237,
     "comments": 166,
     "publishedAt": "2026-12-27T19:28:49.000Z",
     "kind": "hn",
@@ -349,60 +439,6 @@
     "points": 115,
     "comments": 101,
     "publishedAt": "2026-12-27T19:18:59.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-51073598",
-    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51073598",
-    "source": "Hacker News",
-    "site": "epoch.ai",
-    "points": 434,
-    "comments": 341,
-    "publishedAt": "2026-12-27T13:29:24.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-51072023",
-    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-    "url": "https://www.nippon.com/en/articles/-/58275",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51072023",
-    "source": "Hacker News",
-    "site": "nippon.com",
-    "points": 568,
-    "comments": 276,
-    "publishedAt": "2026-12-27T09:16:39.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-51070459",
-    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51070459",
-    "source": "Hacker News",
-    "site": "intel.com",
-    "points": 149,
-    "comments": 81,
-    "publishedAt": "2026-12-27T04:46:00.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
@@ -478,36 +514,6 @@
     "source": "OpenAI",
     "site": "https://openai.com/news/",
     "publishedAt": "2026-12-22T12:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-21T18:12:39.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-21T17:08:49.000Z",
     "kind": "lab",
     "impact": {
      "score": 1,

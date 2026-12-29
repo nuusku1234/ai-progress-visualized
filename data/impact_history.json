@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-29T04:40:27.724Z",
+ "fetchedAt": "2026-12-29T13:37:35.994Z",
  "dataAsOf": "2026-12-29",
  "status": "ok",
  "note": "",
@@ -10748,7 +10748,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51077249",
     "source": "Hacker News",
     "date": "2026-12-27T19:28:49.000Z",
-    "points": 236
+    "points": 237
    },
    {
     "id": "hn-51079241",
@@ -10758,7 +10758,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51079241",
     "source": "Hacker News",
     "date": "2026-12-27T23:05:55.000Z",
-    "points": 602
+    "points": 622
    },
    {
     "id": "hn-51079731",
@@ -10768,7 +10768,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51079731",
     "source": "Hacker News",
     "date": "2026-12-28T00:07:54.000Z",
-    "points": 155
+    "points": 156
    },
    {
     "id": "hn-51079804",
@@ -10778,7 +10778,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51079804",
     "source": "Hacker News",
     "date": "2026-12-28T00:19:36.000Z",
-    "points": 182
+    "points": 186
    },
    {
     "id": "hn-51080089",
@@ -10788,7 +10788,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51080089",
     "source": "Hacker News",
     "date": "2026-12-28T01:04:18.000Z",
-    "points": 159
+    "points": 160
    },
    {
     "id": "hn-51080837",
@@ -10798,7 +10798,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51080837",
     "source": "Hacker News",
     "date": "2026-12-28T02:32:15.000Z",
-    "points": 2966
+    "points": 3028
    },
    {
     "id": "hn-51080871",
@@ -10808,7 +10808,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51080871",
     "source": "Hacker News",
     "date": "2026-12-28T02:37:09.000Z",
-    "points": 335
+    "points": 341
    },
    {
     "id": "hn-51086611",
@@ -10818,7 +10818,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51086611",
     "source": "Hacker News",
     "date": "2026-12-28T12:36:17.000Z",
-    "points": 1915
+    "points": 2001
    },
    {
     "id": "hn-51086663",
@@ -10828,7 +10828,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51086663",
     "source": "Hacker News",
     "date": "2026-12-28T12:39:41.000Z",
-    "points": 385
+    "points": 392
    },
    {
     "id": "lab-https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
@@ -10846,7 +10846,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51091536",
     "source": "Hacker News",
     "date": "2026-12-28T18:06:20.000Z",
-    "points": 154
+    "points": 165
    },
    {
     "id": "hn-51093131",
@@ -10856,7 +10856,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51093131",
     "source": "Hacker News",
     "date": "2026-12-28T19:51:59.000Z",
-    "points": 383
+    "points": 735
    },
    {
     "id": "hn-51093851",
@@ -10866,7 +10866,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51093851",
     "source": "Hacker News",
     "date": "2026-12-28T20:36:56.000Z",
-    "points": 789
+    "points": 1028
    },
    {
     "id": "hn-51093899",
@@ -10876,7 +10876,17 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51093899",
     "source": "Hacker News",
     "date": "2026-12-28T20:39:57.000Z",
-    "points": 463
+    "points": 501
+   },
+   {
+    "id": "hn-51096845",
+    "kind": "hn",
+    "title": "Inference Cooperative",
+    "url": "https://inference.coop/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51096845",
+    "source": "Hacker News",
+    "date": "2026-12-29T00:18:46.000Z",
+    "points": 114
    },
    {
     "id": "hn-51097445",
@@ -10886,7 +10896,47 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51097445",
     "source": "Hacker News",
     "date": "2026-12-29T01:18:53.000Z",
-    "points": 150
+    "points": 845
+   },
+   {
+    "id": "hn-51098769",
+    "kind": "hn",
+    "title": "Every \"rogue AI\" incident was prompted to go rogue",
+    "url": "https://emeraldbook.org/news/dec-2526-2/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51098769",
+    "source": "Hacker News",
+    "date": "2026-12-29T04:13:21.000Z",
+    "points": 392
+   },
+   {
+    "id": "hn-51099528",
+    "kind": "hn",
+    "title": "AI is making everything sound the same",
+    "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51099528",
+    "source": "Hacker News",
+    "date": "2026-12-29T05:47:47.000Z",
+    "points": 140
+   },
+   {
+    "id": "hn-51101985",
+    "kind": "hn",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51101985",
+    "source": "Hacker News",
+    "date": "2026-12-29T11:12:53.000Z",
+    "points": 168
+   },
+   {
+    "id": "hn-51102198",
+    "kind": "hn",
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51102198",
+    "source": "Hacker News",
+    "date": "2026-12-29T11:37:46.000Z",
+    "points": 225
    }
   ],
   "finals": [
@@ -29926,6 +29976,26 @@
     "firstScore": 1
    },
    "hn-51097445": {
+    "firstSeen": "2026-12-29",
+    "firstScore": 1
+   },
+   "hn-51098769": {
+    "firstSeen": "2026-12-29",
+    "firstScore": 1
+   },
+   "hn-51102198": {
+    "firstSeen": "2026-12-29",
+    "firstScore": 1
+   },
+   "hn-51101985": {
+    "firstSeen": "2026-12-29",
+    "firstScore": 1
+   },
+   "hn-51099528": {
+    "firstSeen": "2026-12-29",
+    "firstScore": 1
+   },
+   "hn-51096845": {
     "firstSeen": "2026-12-29",
     "firstScore": 1
    }

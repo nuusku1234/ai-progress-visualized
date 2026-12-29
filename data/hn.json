@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-29T04:40:19.121Z",
- "dataAsOf": "2026-12-29T01:18:53.000Z",
+ "fetchedAt": "2026-12-29T13:37:26.873Z",
+ "dataAsOf": "2026-12-29T11:37:46.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 72,
+  "checked": 73,
   "items": [
    {
     "id": "hn-51080837",
@@ -18,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51080837",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 2966,
-    "comments": 779,
+    "points": 3028,
+    "comments": 795,
     "publishedAt": "2026-12-28T02:32:15.000Z"
    },
    {
@@ -29,8 +29,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51086611",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 1915,
-    "comments": 554,
+    "points": 2001,
+    "comments": 581,
     "publishedAt": "2026-12-28T12:36:17.000Z"
    },
    {
@@ -40,64 +40,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51093851",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 789,
-    "comments": 283,
+    "points": 1028,
+    "comments": 344,
     "publishedAt": "2026-12-28T20:36:56.000Z"
    },
    {
-    "id": "hn-51079241",
-    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51079241",
+    "id": "hn-51097445",
+    "title": "Removing a fraud prevention test from Claude",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51097445",
     "source": "Hacker News",
-    "site": "twitter.com",
-    "points": 602,
-    "comments": 427,
-    "publishedAt": "2026-12-27T23:05:55.000Z"
-   },
-   {
-    "id": "hn-51072023",
-    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-    "url": "https://www.nippon.com/en/articles/-/58275",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51072023",
-    "source": "Hacker News",
-    "site": "nippon.com",
-    "points": 568,
-    "comments": 276,
-    "publishedAt": "2026-12-27T09:16:39.000Z"
-   },
-   {
-    "id": "hn-51093899",
-    "title": "Fraude – Anthropic Wall of Shame",
-    "url": "https://edison-land.github.io/fraude/?lang=en",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51093899",
-    "source": "Hacker News",
-    "site": "edison-land.github.io",
-    "points": 463,
-    "comments": 93,
-    "publishedAt": "2026-12-28T20:39:57.000Z"
-   },
-   {
-    "id": "hn-51073598",
-    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51073598",
-    "source": "Hacker News",
-    "site": "epoch.ai",
-    "points": 434,
-    "comments": 341,
-    "publishedAt": "2026-12-27T13:29:24.000Z"
-   },
-   {
-    "id": "hn-51086663",
-    "title": "SomebodyGPT – Humans Replace AI",
-    "url": "https://somebodygpt.com/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51086663",
-    "source": "Hacker News",
-    "site": "somebodygpt.com",
-    "points": 385,
-    "comments": 176,
-    "publishedAt": "2026-12-28T12:39:41.000Z"
+    "site": "support.claude.com",
+    "points": 845,
+    "comments": 614,
+    "publishedAt": "2026-12-29T01:18:53.000Z"
    },
    {
     "id": "hn-51093131",
@@ -106,9 +62,53 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51093131",
     "source": "Hacker News",
     "site": "fredgao.com",
-    "points": 383,
-    "comments": 205,
+    "points": 735,
+    "comments": 340,
     "publishedAt": "2026-12-28T19:51:59.000Z"
+   },
+   {
+    "id": "hn-51079241",
+    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51079241",
+    "source": "Hacker News",
+    "site": "twitter.com",
+    "points": 622,
+    "comments": 440,
+    "publishedAt": "2026-12-27T23:05:55.000Z"
+   },
+   {
+    "id": "hn-51093899",
+    "title": "Fraude – Anthropic Wall of Shame",
+    "url": "https://edison-land.github.io/fraude/?lang=en",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51093899",
+    "source": "Hacker News",
+    "site": "edison-land.github.io",
+    "points": 501,
+    "comments": 98,
+    "publishedAt": "2026-12-28T20:39:57.000Z"
+   },
+   {
+    "id": "hn-51098769",
+    "title": "Every \"rogue AI\" incident was prompted to go rogue",
+    "url": "https://emeraldbook.org/news/dec-2526-2/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51098769",
+    "source": "Hacker News",
+    "site": "emeraldbook.org",
+    "points": 392,
+    "comments": 195,
+    "publishedAt": "2026-12-29T04:13:21.000Z"
+   },
+   {
+    "id": "hn-51086663",
+    "title": "SomebodyGPT – Humans Replace AI",
+    "url": "https://somebodygpt.com/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51086663",
+    "source": "Hacker News",
+    "site": "somebodygpt.com",
+    "points": 392,
+    "comments": 177,
+    "publishedAt": "2026-12-28T12:39:41.000Z"
    },
    {
     "id": "hn-51080871",
@@ -117,8 +117,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51080871",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 335,
-    "comments": 107,
+    "points": 341,
+    "comments": 110,
     "publishedAt": "2026-12-28T02:37:09.000Z"
    },
    {
@@ -128,9 +128,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51077249",
     "source": "Hacker News",
     "site": "ft.com",
-    "points": 236,
+    "points": 237,
     "comments": 166,
     "publishedAt": "2026-12-27T19:28:49.000Z"
+   },
+   {
+    "id": "hn-51102198",
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51102198",
+    "source": "Hacker News",
+    "site": "notebookcheck.net",
+    "points": 225,
+    "comments": 140,
+    "publishedAt": "2026-12-29T11:37:46.000Z"
+   },
+   {
+    "id": "hn-51079804",
+    "title": "AI in 2050: Three obsessions and a utopia",
+    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51079804",
+    "source": "Hacker News",
+    "site": "royalsociety.org",
+    "points": 186,
+    "comments": 155,
+    "publishedAt": "2026-12-28T00:19:36.000Z"
    },
    {
     "id": "hn-51074534",
@@ -144,15 +166,26 @@
     "publishedAt": "2026-12-27T15:01:07.000Z"
    },
    {
-    "id": "hn-51079804",
-    "title": "AI in 2050: Three obsessions and a utopia",
-    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51079804",
+    "id": "hn-51101985",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51101985",
     "source": "Hacker News",
-    "site": "royalsociety.org",
-    "points": 182,
-    "comments": 153,
-    "publishedAt": "2026-12-28T00:19:36.000Z"
+    "site": "theverge.com",
+    "points": 168,
+    "comments": 67,
+    "publishedAt": "2026-12-29T11:12:53.000Z"
+   },
+   {
+    "id": "hn-51091536",
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51091536",
+    "source": "Hacker News",
+    "site": "bleepingcomputer.com",
+    "points": 165,
+    "comments": 27,
+    "publishedAt": "2026-12-28T18:06:20.000Z"
    },
    {
     "id": "hn-51080089",
@@ -161,7 +194,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51080089",
     "source": "Hacker News",
     "site": "kotaku.com",
-    "points": 159,
+    "points": 160,
     "comments": 9,
     "publishedAt": "2026-12-28T01:04:18.000Z"
    },
@@ -172,42 +205,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51079731",
     "source": "Hacker News",
     "site": "zerohedge.com",
-    "points": 155,
+    "points": 156,
     "comments": 4,
     "publishedAt": "2026-12-28T00:07:54.000Z"
    },
    {
-    "id": "hn-51091536",
-    "title": "Mistral AI discloses breach, asks users to rotate credentials",
-    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51091536",
+    "id": "hn-51099528",
+    "title": "AI is making everything sound the same",
+    "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51099528",
     "source": "Hacker News",
-    "site": "bleepingcomputer.com",
-    "points": 154,
-    "comments": 26,
-    "publishedAt": "2026-12-28T18:06:20.000Z"
-   },
-   {
-    "id": "hn-51097445",
-    "title": "Removing a fraud prevention test from Claude",
-    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51097445",
-    "source": "Hacker News",
-    "site": "support.claude.com",
-    "points": 150,
-    "comments": 125,
-    "publishedAt": "2026-12-29T01:18:53.000Z"
-   },
-   {
-    "id": "hn-51070459",
-    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51070459",
-    "source": "Hacker News",
-    "site": "intel.com",
-    "points": 149,
-    "comments": 81,
-    "publishedAt": "2026-12-27T04:46:00.000Z"
+    "site": "thereader.mitpress.mit.edu",
+    "points": 140,
+    "comments": 74,
+    "publishedAt": "2026-12-29T05:47:47.000Z"
    },
    {
     "id": "hn-51077159",
@@ -219,6 +230,17 @@
     "points": 115,
     "comments": 101,
     "publishedAt": "2026-12-27T19:18:59.000Z"
+   },
+   {
+    "id": "hn-51096845",
+    "title": "Inference Cooperative",
+    "url": "https://inference.coop/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51096845",
+    "source": "Hacker News",
+    "site": "inference.coop",
+    "points": 114,
+    "comments": 16,
+    "publishedAt": "2026-12-29T00:18:46.000Z"
    }
   ]
  }
