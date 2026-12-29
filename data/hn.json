@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-29T13:37:26.873Z",
- "dataAsOf": "2026-12-29T11:37:46.000Z",
+ "fetchedAt": "2026-12-29T21:15:51.944Z",
+ "dataAsOf": "2026-12-29T18:35:08.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 73,
+  "checked": 80,
   "items": [
    {
     "id": "hn-51080837",
@@ -18,8 +18,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51080837",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 3028,
-    "comments": 795,
+    "points": 3060,
+    "comments": 807,
     "publishedAt": "2026-12-28T02:32:15.000Z"
    },
    {
@@ -29,8 +29,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51086611",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 2001,
-    "comments": 581,
+    "points": 2037,
+    "comments": 588,
     "publishedAt": "2026-12-28T12:36:17.000Z"
    },
    {
@@ -40,8 +40,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51093851",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 1028,
-    "comments": 344,
+    "points": 1123,
+    "comments": 381,
     "publishedAt": "2026-12-28T20:36:56.000Z"
    },
    {
@@ -51,8 +51,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51097445",
     "source": "Hacker News",
     "site": "support.claude.com",
-    "points": 845,
-    "comments": 614,
+    "points": 1078,
+    "comments": 751,
     "publishedAt": "2026-12-29T01:18:53.000Z"
    },
    {
@@ -62,9 +62,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51093131",
     "source": "Hacker News",
     "site": "fredgao.com",
-    "points": 735,
-    "comments": 340,
+    "points": 861,
+    "comments": 410,
     "publishedAt": "2026-12-28T19:51:59.000Z"
+   },
+   {
+    "id": "hn-51104148",
+    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51104148",
+    "source": "Hacker News",
+    "site": "twitter.com",
+    "points": 821,
+    "comments": 366,
+    "publishedAt": "2026-12-29T14:26:54.000Z"
+   },
+   {
+    "id": "hn-51102198",
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51102198",
+    "source": "Hacker News",
+    "site": "notebookcheck.net",
+    "points": 668,
+    "comments": 368,
+    "publishedAt": "2026-12-29T11:37:46.000Z"
    },
    {
     "id": "hn-51079241",
@@ -73,9 +95,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51079241",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 622,
-    "comments": 440,
+    "points": 628,
+    "comments": 444,
     "publishedAt": "2026-12-27T23:05:55.000Z"
+   },
+   {
+    "id": "hn-51101985",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51101985",
+    "source": "Hacker News",
+    "site": "theverge.com",
+    "points": 607,
+    "comments": 236,
+    "publishedAt": "2026-12-29T11:12:53.000Z"
    },
    {
     "id": "hn-51093899",
@@ -84,8 +117,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51093899",
     "source": "Hacker News",
     "site": "edison-land.github.io",
-    "points": 501,
-    "comments": 98,
+    "points": 527,
+    "comments": 108,
     "publishedAt": "2026-12-28T20:39:57.000Z"
    },
    {
@@ -95,9 +128,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51098769",
     "source": "Hacker News",
     "site": "emeraldbook.org",
-    "points": 392,
-    "comments": 195,
+    "points": 450,
+    "comments": 221,
     "publishedAt": "2026-12-29T04:13:21.000Z"
+   },
+   {
+    "id": "hn-51107845",
+    "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+    "url": "https://osano.ai/words/anthropic-is-evil",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51107845",
+    "source": "Hacker News",
+    "site": "osano.ai",
+    "points": 427,
+    "comments": 182,
+    "publishedAt": "2026-12-29T18:35:08.000Z"
    },
    {
     "id": "hn-51086663",
@@ -106,9 +150,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51086663",
     "source": "Hacker News",
     "site": "somebodygpt.com",
-    "points": 392,
-    "comments": 177,
+    "points": 398,
+    "comments": 181,
     "publishedAt": "2026-12-28T12:39:41.000Z"
+   },
+   {
+    "id": "hn-51105330",
+    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "url": "https://github.com/simeronAI/marlin",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51105330",
+    "source": "Hacker News",
+    "site": "github.com",
+    "points": 358,
+    "comments": 95,
+    "publishedAt": "2026-12-29T15:45:09.000Z"
    },
    {
     "id": "hn-51080871",
@@ -117,31 +172,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51080871",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 341,
-    "comments": 110,
+    "points": 344,
+    "comments": 114,
     "publishedAt": "2026-12-28T02:37:09.000Z"
-   },
-   {
-    "id": "hn-51077249",
-    "title": "AI debt insurance cost surges to record level",
-    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51077249",
-    "source": "Hacker News",
-    "site": "ft.com",
-    "points": 237,
-    "comments": 166,
-    "publishedAt": "2026-12-27T19:28:49.000Z"
-   },
-   {
-    "id": "hn-51102198",
-    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51102198",
-    "source": "Hacker News",
-    "site": "notebookcheck.net",
-    "points": 225,
-    "comments": 140,
-    "publishedAt": "2026-12-29T11:37:46.000Z"
    },
    {
     "id": "hn-51079804",
@@ -151,30 +184,19 @@
     "source": "Hacker News",
     "site": "royalsociety.org",
     "points": 186,
-    "comments": 155,
+    "comments": 157,
     "publishedAt": "2026-12-28T00:19:36.000Z"
    },
    {
-    "id": "hn-51074534",
-    "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51074534",
+    "id": "hn-51101800",
+    "title": "Anthropic has lost the plot",
+    "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51101800",
     "source": "Hacker News",
-    "site": "deepmind.google",
-    "points": 183,
-    "comments": 221,
-    "publishedAt": "2026-12-27T15:01:07.000Z"
-   },
-   {
-    "id": "hn-51101985",
-    "title": "Anthropic removes Claude feature that silently scanned your devices",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51101985",
-    "source": "Hacker News",
-    "site": "theverge.com",
-    "points": 168,
-    "comments": 67,
-    "publishedAt": "2026-12-29T11:12:53.000Z"
+    "site": "garymarcus.substack.com",
+    "points": 173,
+    "comments": 43,
+    "publishedAt": "2026-12-29T10:49:54.000Z"
    },
    {
     "id": "hn-51091536",
@@ -183,9 +205,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51091536",
     "source": "Hacker News",
     "site": "bleepingcomputer.com",
-    "points": 165,
+    "points": 168,
     "comments": 27,
     "publishedAt": "2026-12-28T18:06:20.000Z"
+   },
+   {
+    "id": "hn-51104907",
+    "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51104907",
+    "source": "Hacker News",
+    "site": "reddit.com",
+    "points": 165,
+    "comments": 25,
+    "publishedAt": "2026-12-29T15:18:47.000Z"
    },
    {
     "id": "hn-51080089",
@@ -216,20 +249,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51099528",
     "source": "Hacker News",
     "site": "thereader.mitpress.mit.edu",
-    "points": 140,
-    "comments": 74,
+    "points": 153,
+    "comments": 80,
     "publishedAt": "2026-12-29T05:47:47.000Z"
-   },
-   {
-    "id": "hn-51077159",
-    "title": "Things AI won't do in 2027",
-    "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51077159",
-    "source": "Hacker News",
-    "site": "arnoldkling.substack.com",
-    "points": 115,
-    "comments": 101,
-    "publishedAt": "2026-12-27T19:18:59.000Z"
    },
    {
     "id": "hn-51096845",
@@ -238,8 +260,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51096845",
     "source": "Hacker News",
     "site": "inference.coop",
-    "points": 114,
-    "comments": 16,
+    "points": 124,
+    "comments": 20,
     "publishedAt": "2026-12-29T00:18:46.000Z"
    }
   ]

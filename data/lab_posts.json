@@ -4,8 +4,8 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-29T13:37:27.446Z",
- "dataAsOf": "2026-12-28T16:00:00.000Z",
+ "fetchedAt": "2026-12-29T21:15:55.080Z",
+ "dataAsOf": "2026-12-29T15:00:00.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -32,7 +32,7 @@
     "name": "Google AI blog",
     "feed": "https://blog.google/technology/ai/rss/",
     "ok": true,
-    "newest": "2026-12-28T16:00:00.000Z"
+    "newest": "2026-12-29T15:00:00.000Z"
    },
    {
     "name": "Google Research",
@@ -48,6 +48,22 @@
    }
   ],
   "items": [
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "title": "60 of our biggest announcements in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-29T15:00:00.000Z"
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "title": "The latest AI news we announced in December 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-29T15:00:00.000Z"
+   },
    {
     "id": "lab-https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
     "title": "6 ways to stick to your 2027 resolutions with Search",
@@ -681,14 +697,6 @@
     "publishedAt": "2026-12-08T17:00:00.000Z"
    },
    {
-    "id": "lab-https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-12-08T17:00:00.000Z"
-   },
-   {
     "id": "lab-https://deepmind.google/blog/introducing-gemini-helium/",
     "title": "Introducing Gemini Helium",
     "url": "https://deepmind.google/blog/introducing-gemini-helium/",
@@ -703,14 +711,6 @@
     "source": "Google DeepMind",
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-12-08T14:20:38.000Z"
-   },
-   {
-    "id": "lab-https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-12-07T18:00:00.000Z"
    },
    {
     "id": "lab-https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",

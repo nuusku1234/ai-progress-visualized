@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-29T13:39:01.756Z",
+ "fetchedAt": "2026-12-29T21:16:03.214Z",
  "dataAsOf": "2026-12-29",
  "status": "ok",
  "note": "",
@@ -10758,7 +10758,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51079241",
     "source": "Hacker News",
     "date": "2026-12-27T23:05:55.000Z",
-    "points": 622
+    "points": 628
    },
    {
     "id": "hn-51079731",
@@ -10798,7 +10798,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51080837",
     "source": "Hacker News",
     "date": "2026-12-28T02:32:15.000Z",
-    "points": 3028
+    "points": 3060
    },
    {
     "id": "hn-51080871",
@@ -10808,7 +10808,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51080871",
     "source": "Hacker News",
     "date": "2026-12-28T02:37:09.000Z",
-    "points": 341
+    "points": 344
    },
    {
     "id": "hn-51086611",
@@ -10818,7 +10818,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51086611",
     "source": "Hacker News",
     "date": "2026-12-28T12:36:17.000Z",
-    "points": 2001
+    "points": 2037
    },
    {
     "id": "hn-51086663",
@@ -10828,7 +10828,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51086663",
     "source": "Hacker News",
     "date": "2026-12-28T12:39:41.000Z",
-    "points": 392
+    "points": 398
    },
    {
     "id": "lab-https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
@@ -10846,7 +10846,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51091536",
     "source": "Hacker News",
     "date": "2026-12-28T18:06:20.000Z",
-    "points": 165
+    "points": 168
    },
    {
     "id": "hn-51093131",
@@ -10856,7 +10856,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51093131",
     "source": "Hacker News",
     "date": "2026-12-28T19:51:59.000Z",
-    "points": 735
+    "points": 861
    },
    {
     "id": "hn-51093851",
@@ -10866,7 +10866,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51093851",
     "source": "Hacker News",
     "date": "2026-12-28T20:36:56.000Z",
-    "points": 1028
+    "points": 1123
    },
    {
     "id": "hn-51093899",
@@ -10876,7 +10876,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51093899",
     "source": "Hacker News",
     "date": "2026-12-28T20:39:57.000Z",
-    "points": 501
+    "points": 527
    },
    {
     "id": "hn-51096845",
@@ -10886,7 +10886,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51096845",
     "source": "Hacker News",
     "date": "2026-12-29T00:18:46.000Z",
-    "points": 114
+    "points": 124
    },
    {
     "id": "hn-51097445",
@@ -10896,7 +10896,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51097445",
     "source": "Hacker News",
     "date": "2026-12-29T01:18:53.000Z",
-    "points": 845
+    "points": 1078
    },
    {
     "id": "hn-51098769",
@@ -10906,7 +10906,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51098769",
     "source": "Hacker News",
     "date": "2026-12-29T04:13:21.000Z",
-    "points": 392
+    "points": 450
    },
    {
     "id": "hn-51099528",
@@ -10916,7 +10916,17 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51099528",
     "source": "Hacker News",
     "date": "2026-12-29T05:47:47.000Z",
-    "points": 140
+    "points": 153
+   },
+   {
+    "id": "hn-51101800",
+    "kind": "hn",
+    "title": "Anthropic has lost the plot",
+    "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51101800",
+    "source": "Hacker News",
+    "date": "2026-12-29T10:49:54.000Z",
+    "points": 173
    },
    {
     "id": "hn-51101985",
@@ -10926,7 +10936,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51101985",
     "source": "Hacker News",
     "date": "2026-12-29T11:12:53.000Z",
-    "points": 168
+    "points": 607
    },
    {
     "id": "hn-51102198",
@@ -10936,7 +10946,63 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51102198",
     "source": "Hacker News",
     "date": "2026-12-29T11:37:46.000Z",
-    "points": 225
+    "points": 668
+   },
+   {
+    "id": "hn-51104148",
+    "kind": "hn",
+    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51104148",
+    "source": "Hacker News",
+    "date": "2026-12-29T14:26:54.000Z",
+    "points": 821
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "kind": "lab",
+    "title": "60 of our biggest announcements in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "source": "Google AI blog",
+    "date": "2026-12-29T15:00:00.000Z"
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "kind": "lab",
+    "title": "The latest AI news we announced in December 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "source": "Google AI blog",
+    "date": "2026-12-29T15:00:00.000Z"
+   },
+   {
+    "id": "hn-51104907",
+    "kind": "hn",
+    "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51104907",
+    "source": "Hacker News",
+    "date": "2026-12-29T15:18:47.000Z",
+    "points": 165
+   },
+   {
+    "id": "hn-51105330",
+    "kind": "hn",
+    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "url": "https://github.com/simeronAI/marlin",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51105330",
+    "source": "Hacker News",
+    "date": "2026-12-29T15:45:09.000Z",
+    "points": 358
+   },
+   {
+    "id": "hn-51107845",
+    "kind": "hn",
+    "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+    "url": "https://osano.ai/words/anthropic-is-evil",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51107845",
+    "source": "Hacker News",
+    "date": "2026-12-29T18:35:08.000Z",
+    "points": 427
    }
   ],
   "finals": [
@@ -29996,6 +30062,34 @@
     "firstScore": 1
    },
    "hn-51102198": {
+    "firstSeen": "2026-12-29",
+    "firstScore": 1
+   },
+   "hn-51104148": {
+    "firstSeen": "2026-12-29",
+    "firstScore": 2
+   },
+   "hn-51107845": {
+    "firstSeen": "2026-12-29",
+    "firstScore": 1
+   },
+   "hn-51105330": {
+    "firstSeen": "2026-12-29",
+    "firstScore": 1
+   },
+   "hn-51101800": {
+    "firstSeen": "2026-12-29",
+    "firstScore": 1
+   },
+   "hn-51104907": {
+    "firstSeen": "2026-12-29",
+    "firstScore": 1
+   },
+   "lab-https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/": {
+    "firstSeen": "2026-12-29",
+    "firstScore": 1
+   },
+   "lab-https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/": {
     "firstSeen": "2026-12-29",
     "firstScore": 1
    }
