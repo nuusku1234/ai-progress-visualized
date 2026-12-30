@@ -4,35 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-29T21:16:03.214Z",
+ "fetchedAt": "2026-12-30T01:56:56.697Z",
  "dataAsOf": "2026-12-23",
  "status": "ok",
  "note": "",
  "data": {
   "items": [
-   {
-    "id": "model:hyperclova x seed 32b think",
-    "date": "2025-12-29",
-    "title": "HyperCLOVA X SEED 32B Think (NAVER)",
-    "url": "https://epoch.ai/data/ai-models",
-    "discussionUrl": null,
-    "org": "NAVER",
-    "model": "HyperCLOVA X SEED 32B Think",
-    "finalizedAt": "2026-12-05",
-    "category": "model",
-    "rule": "A new AI model in Epoch AI's or METR's records",
-    "score": 2,
-    "raw": 1.75,
-    "final": true,
-    "parts": [
-     {
-      "label": "Listed in Epoch AI's notable models",
-      "points": 0.75
-     }
-    ],
-    "firstScore": 2,
-    "day30Score": 2
-   },
    {
     "id": "model:a.x k1",
     "date": "2025-12-30",
@@ -4184,16 +4161,16 @@
    }
   ],
   "counts": {
-   "2": 79,
+   "2": 78,
    "3": 56,
    "4": 16,
    "5": 7,
    "6": 1
   },
   "excluded": {
-   "other": 861,
-   "opinion": 149,
-   "product": 95,
+   "other": 853,
+   "opinion": 150,
+   "product": 93,
    "finance": 62,
    "policy": 46,
    "drama": 9,
@@ -4201,8 +4178,8 @@
    "marketing": 39,
    "old": 3
   },
-  "minor": 2382,
-  "showFrom": "2025-12-29",
+  "minor": 2379,
+  "showFrom": "2025-12-30",
   "inputs": {
    "missing": [],
    "notFresh": [],

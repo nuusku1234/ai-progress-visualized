@@ -4,7 +4,7 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-29T21:16:03.214Z",
+ "fetchedAt": "2026-12-30T01:56:56.697Z",
  "dataAsOf": "2026-12-29T18:35:08.000Z",
  "status": "ok",
  "note": "",
@@ -47,8 +47,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51104148",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 821,
-    "comments": 366,
+    "points": 902,
+    "comments": 401,
     "publishedAt": "2026-12-29T14:26:54.000Z",
     "kind": "hn",
     "impact": {
@@ -59,14 +59,32 @@
     }
    },
    {
+    "id": "hn-51102198",
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51102198",
+    "source": "Hacker News",
+    "site": "notebookcheck.net",
+    "points": 695,
+    "comments": 393,
+    "publishedAt": "2026-12-29T11:37:46.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: policy, law or government (\"policy\")",
+     "category": "policy"
+    }
+   },
+   {
     "id": "hn-51097445",
     "title": "Removing a fraud prevention test from Claude",
     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
     "discussionUrl": "https://news.ycombinator.com/item?id=51097445",
     "source": "Hacker News",
     "site": "support.claude.com",
-    "points": 1078,
-    "comments": 751,
+    "points": 1088,
+    "comments": 759,
     "publishedAt": "2026-12-29T01:18:53.000Z",
     "kind": "hn",
     "impact": {
@@ -83,8 +101,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51093851",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 1123,
-    "comments": 381,
+    "points": 1128,
+    "comments": 383,
     "publishedAt": "2026-12-28T20:36:56.000Z",
     "kind": "hn",
     "impact": {
@@ -101,8 +119,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51093131",
     "source": "Hacker News",
     "site": "fredgao.com",
-    "points": 861,
-    "comments": 410,
+    "points": 871,
+    "comments": 414,
     "publishedAt": "2026-12-28T19:51:59.000Z",
     "kind": "hn",
     "impact": {
@@ -119,8 +137,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51086611",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 2037,
-    "comments": 588,
+    "points": 2045,
+    "comments": 591,
     "publishedAt": "2026-12-28T12:36:17.000Z",
     "kind": "hn",
     "impact": {
@@ -137,8 +155,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51080837",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 3060,
-    "comments": 807,
+    "points": 3069,
+    "comments": 808,
     "publishedAt": "2026-12-28T02:32:15.000Z",
     "kind": "hn",
     "impact": {
@@ -180,13 +198,13 @@
    },
    {
     "id": "hn-51107845",
-    "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+    "title": "Why Anthropic is a bad company",
     "url": "https://osano.ai/words/anthropic-is-evil",
     "discussionUrl": "https://news.ycombinator.com/item?id=51107845",
     "source": "Hacker News",
     "site": "osano.ai",
-    "points": 427,
-    "comments": 182,
+    "points": 630,
+    "comments": 280,
     "publishedAt": "2026-12-29T18:35:08.000Z",
     "kind": "hn",
     "impact": {
@@ -203,8 +221,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51105330",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 358,
-    "comments": 95,
+    "points": 454,
+    "comments": 115,
     "publishedAt": "2026-12-29T15:45:09.000Z",
     "kind": "hn",
     "impact": {
@@ -216,20 +234,20 @@
    },
    {
     "id": "hn-51104907",
-    "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+    "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
     "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
     "discussionUrl": "https://news.ycombinator.com/item?id=51104907",
     "source": "Hacker News",
     "site": "reddit.com",
-    "points": 165,
-    "comments": 25,
+    "points": 186,
+    "comments": 27,
     "publishedAt": "2026-12-29T15:18:47.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
      "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
+     "rule": "Excluded: a question, not a result",
+     "category": "opinion"
     }
    },
    {
@@ -263,32 +281,14 @@
     }
    },
    {
-    "id": "hn-51102198",
-    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51102198",
-    "source": "Hacker News",
-    "site": "notebookcheck.net",
-    "points": 668,
-    "comments": 368,
-    "publishedAt": "2026-12-29T11:37:46.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: policy, law or government (\"policy\")",
-     "category": "policy"
-    }
-   },
-   {
     "id": "hn-51101985",
     "title": "Anthropic removes Claude feature that silently scanned your devices",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
     "discussionUrl": "https://news.ycombinator.com/item?id=51101985",
     "source": "Hacker News",
     "site": "theverge.com",
-    "points": 607,
-    "comments": 236,
+    "points": 627,
+    "comments": 247,
     "publishedAt": "2026-12-29T11:12:53.000Z",
     "kind": "hn",
     "impact": {
@@ -305,8 +305,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51101800",
     "source": "Hacker News",
     "site": "garymarcus.substack.com",
-    "points": 173,
-    "comments": 43,
+    "points": 188,
+    "comments": 47,
     "publishedAt": "2026-12-29T10:49:54.000Z",
     "kind": "hn",
     "impact": {
@@ -323,8 +323,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51099528",
     "source": "Hacker News",
     "site": "thereader.mitpress.mit.edu",
-    "points": 153,
-    "comments": 80,
+    "points": 154,
+    "comments": 81,
     "publishedAt": "2026-12-29T05:47:47.000Z",
     "kind": "hn",
     "impact": {
@@ -341,8 +341,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51098769",
     "source": "Hacker News",
     "site": "emeraldbook.org",
-    "points": 450,
-    "comments": 221,
+    "points": 459,
+    "comments": 234,
     "publishedAt": "2026-12-29T04:13:21.000Z",
     "kind": "hn",
     "impact": {
@@ -359,7 +359,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51096845",
     "source": "Hacker News",
     "site": "inference.coop",
-    "points": 124,
+    "points": 127,
     "comments": 20,
     "publishedAt": "2026-12-29T00:18:46.000Z",
     "kind": "hn",
@@ -378,7 +378,7 @@
     "source": "Hacker News",
     "site": "edison-land.github.io",
     "points": 527,
-    "comments": 108,
+    "comments": 116,
     "publishedAt": "2026-12-28T20:39:57.000Z",
     "kind": "hn",
     "impact": {
@@ -446,8 +446,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51080871",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 344,
-    "comments": 114,
+    "points": 345,
+    "comments": 117,
     "publishedAt": "2026-12-28T02:37:09.000Z",
     "kind": "hn",
     "impact": {
@@ -458,34 +458,13 @@
     }
    },
    {
-    "id": "hn-51080089",
-    "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
-    "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51080089",
-    "source": "Hacker News",
-    "site": "kotaku.com",
-    "points": 160,
-    "comments": 9,
-    "publishedAt": "2026-12-28T01:04:18.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: opinion or personal story (\"should\")",
-     "category": "opinion"
-    }
-   },
-   {
-    "id": "hn-51079804",
-    "title": "AI in 2050: Three obsessions and a utopia",
-    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51079804",
-    "source": "Hacker News",
-    "site": "royalsociety.org",
-    "points": 186,
-    "comments": 157,
-    "publishedAt": "2026-12-28T00:19:36.000Z",
-    "kind": "hn",
+    "id": "lab-https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "kind": "lab",
     "impact": {
      "score": 1,
      "real": false,
@@ -494,39 +473,48 @@
     }
    },
    {
-    "id": "hn-51079731",
-    "title": "Anthropic engineer argues Claude should have conditional lethal authority",
-    "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51079731",
-    "source": "Hacker News",
-    "site": "zerohedge.com",
-    "points": 156,
-    "comments": 4,
-    "publishedAt": "2026-12-28T00:07:54.000Z",
-    "kind": "hn",
+    "id": "lab-https://openai.com/index/animating-worlds",
+    "title": "Animating worlds",
+    "url": "https://openai.com/index/animating-worlds",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "kind": "lab",
     "impact": {
      "score": 1,
      "real": false,
-     "rule": "Excluded: opinion or personal story (\"should\")",
-     "category": "opinion"
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
     }
    },
    {
-    "id": "hn-51079241",
-    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51079241",
-    "source": "Hacker News",
-    "site": "twitter.com",
-    "points": 628,
-    "comments": 444,
-    "publishedAt": "2026-12-27T23:05:55.000Z",
-    "kind": "hn",
+    "id": "lab-https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+    "title": "Embedding-free topic discovery in Google Shopping",
+    "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+    "source": "Google Research",
+    "site": "https://research.google/blog/",
+    "publishedAt": "2026-12-22T15:57:40.000Z",
+    "kind": "lab",
     "impact": {
      "score": 1,
      "real": false,
-     "rule": "Excluded: opinion or personal story (\"should\")",
-     "category": "opinion"
+     "rule": "Excluded: product or how-to (\"shopping\")",
+     "category": "product"
+    }
+   },
+   {
+    "id": "lab-https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "title": "Bringing real-time security oversight to AI agents",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "source": "Google DeepMind",
+    "site": "https://deepmind.google/blog/",
+    "publishedAt": "2026-12-22T14:02:46.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
     }
    }
   ]
