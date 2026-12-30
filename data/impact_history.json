@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-30T01:56:56.697Z",
+ "fetchedAt": "2026-12-30T09:26:53.965Z",
  "dataAsOf": "2026-12-30",
  "status": "ok",
  "note": "",
@@ -10734,7 +10734,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51086611",
     "source": "Hacker News",
     "date": "2026-12-28T12:36:17.000Z",
-    "points": 2045
+    "points": 2053
    },
    {
     "id": "hn-51086663",
@@ -10744,7 +10744,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51086663",
     "source": "Hacker News",
     "date": "2026-12-28T12:39:41.000Z",
-    "points": 398
+    "points": 399
    },
    {
     "id": "lab-https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
@@ -10772,7 +10772,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51093131",
     "source": "Hacker News",
     "date": "2026-12-28T19:51:59.000Z",
-    "points": 871
+    "points": 881
    },
    {
     "id": "hn-51093851",
@@ -10782,7 +10782,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51093851",
     "source": "Hacker News",
     "date": "2026-12-28T20:36:56.000Z",
-    "points": 1128
+    "points": 1135
    },
    {
     "id": "hn-51093899",
@@ -10792,7 +10792,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51093899",
     "source": "Hacker News",
     "date": "2026-12-28T20:39:57.000Z",
-    "points": 527
+    "points": 531
    },
    {
     "id": "hn-51096845",
@@ -10802,7 +10802,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51096845",
     "source": "Hacker News",
     "date": "2026-12-29T00:18:46.000Z",
-    "points": 127
+    "points": 128
    },
    {
     "id": "hn-51097445",
@@ -10812,7 +10812,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51097445",
     "source": "Hacker News",
     "date": "2026-12-29T01:18:53.000Z",
-    "points": 1088
+    "points": 1096
    },
    {
     "id": "hn-51098769",
@@ -10822,7 +10822,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51098769",
     "source": "Hacker News",
     "date": "2026-12-29T04:13:21.000Z",
-    "points": 459
+    "points": 466
    },
    {
     "id": "hn-51099528",
@@ -10832,7 +10832,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51099528",
     "source": "Hacker News",
     "date": "2026-12-29T05:47:47.000Z",
-    "points": 154
+    "points": 155
    },
    {
     "id": "hn-51101800",
@@ -10842,7 +10842,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51101800",
     "source": "Hacker News",
     "date": "2026-12-29T10:49:54.000Z",
-    "points": 188
+    "points": 194
    },
    {
     "id": "hn-51101985",
@@ -10852,7 +10852,17 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51101985",
     "source": "Hacker News",
     "date": "2026-12-29T11:12:53.000Z",
-    "points": 627
+    "points": 646
+   },
+   {
+    "id": "hn-51102137",
+    "kind": "hn",
+    "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+    "url": "https://github.com/colombo-77/trapman",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51102137",
+    "source": "Hacker News",
+    "date": "2026-12-29T11:30:35.000Z",
+    "points": 118
    },
    {
     "id": "hn-51102198",
@@ -10862,7 +10872,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51102198",
     "source": "Hacker News",
     "date": "2026-12-29T11:37:46.000Z",
-    "points": 695
+    "points": 708
    },
    {
     "id": "hn-51104148",
@@ -10872,7 +10882,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51104148",
     "source": "Hacker News",
     "date": "2026-12-29T14:26:54.000Z",
-    "points": 902
+    "points": 952
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
@@ -10898,7 +10908,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51104907",
     "source": "Hacker News",
     "date": "2026-12-29T15:18:47.000Z",
-    "points": 186
+    "points": 208
    },
    {
     "id": "hn-51105330",
@@ -10908,7 +10918,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51105330",
     "source": "Hacker News",
     "date": "2026-12-29T15:45:09.000Z",
-    "points": 454
+    "points": 522
    },
    {
     "id": "hn-51107845",
@@ -10918,7 +10928,27 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51107845",
     "source": "Hacker News",
     "date": "2026-12-29T18:35:08.000Z",
-    "points": 630
+    "points": 719
+   },
+   {
+    "id": "hn-51112813",
+    "kind": "hn",
+    "title": "ChatGPT is not your friend",
+    "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51112813",
+    "source": "Hacker News",
+    "date": "2026-12-30T01:09:28.000Z",
+    "points": 214
+   },
+   {
+    "id": "hn-51114459",
+    "kind": "hn",
+    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51114459",
+    "source": "Hacker News",
+    "date": "2026-12-30T04:39:27.000Z",
+    "points": 418
    }
   ],
   "finals": [
@@ -29955,6 +29985,18 @@
    },
    "hn-51107845": {
     "firstSeen": "2026-12-29",
+    "firstScore": 1
+   },
+   "hn-51114459": {
+    "firstSeen": "2026-12-30",
+    "firstScore": 1
+   },
+   "hn-51112813": {
+    "firstSeen": "2026-12-30",
+    "firstScore": 1
+   },
+   "hn-51102137": {
+    "firstSeen": "2026-12-30",
     "firstScore": 1
    }
   },

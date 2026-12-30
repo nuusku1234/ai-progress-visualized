@@ -4,8 +4,8 @@
  "sourceUrl": "https://arxiv.org/list/cs.AI/new",
  "license": "Metadata is free to use (CC0); thank you to arXiv for use of its open access interoperability",
  "staleAfterHours": 6,
- "fetchedAt": "2026-12-30T01:56:52.690Z",
- "dataAsOf": "2026-12-29",
+ "fetchedAt": "2026-12-30T09:26:50.008Z",
+ "dataAsOf": "2026-12-30",
  "status": "ok",
  "note": "",
  "data": {
@@ -15,19 +15,19 @@
    "cs.CL"
   ],
   "latestAnnouncement": {
-   "date": "2026-12-29",
-   "count": 933,
+   "date": "2026-12-30",
+   "count": 412,
    "byType": {
-    "new": 600,
-    "cross": 333,
-    "replace": 548,
-    "replace-cross": 257
+    "new": 265,
+    "cross": 147,
+    "replace": 204,
+    "replace-cross": 101
    }
   },
   "weekSubmitted": {
    "from": "2026-12-23",
    "to": "2026-12-30",
-   "count": 1657
+   "count": 2064
   },
   "history": {
    "2026-12-04": 512,
@@ -46,7 +46,8 @@
    "2026-12-23": 507,
    "2026-12-24": 484,
    "2026-12-25": 421,
-   "2026-12-29": 933
+   "2026-12-29": 933,
+   "2026-12-30": 412
   }
  }
 }

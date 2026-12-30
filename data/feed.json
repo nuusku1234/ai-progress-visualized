@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-30T01:56:56.697Z",
- "dataAsOf": "2026-12-29T18:35:08.000Z",
+ "fetchedAt": "2026-12-30T09:26:53.965Z",
+ "dataAsOf": "2026-12-30T04:39:27.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -41,14 +41,32 @@
     }
    },
    {
+    "id": "hn-51107845",
+    "title": "Why Anthropic is a bad company",
+    "url": "https://osano.ai/words/anthropic-is-evil",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51107845",
+    "source": "Hacker News",
+    "site": "osano.ai",
+    "points": 719,
+    "comments": 335,
+    "publishedAt": "2026-12-29T18:35:08.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: business (\"company\")",
+     "category": "business"
+    }
+   },
+   {
     "id": "hn-51104148",
     "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
     "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
     "discussionUrl": "https://news.ycombinator.com/item?id=51104148",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 902,
-    "comments": 401,
+    "points": 952,
+    "comments": 420,
     "publishedAt": "2026-12-29T14:26:54.000Z",
     "kind": "hn",
     "impact": {
@@ -65,8 +83,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51102198",
     "source": "Hacker News",
     "site": "notebookcheck.net",
-    "points": 695,
-    "comments": 393,
+    "points": 708,
+    "comments": 408,
     "publishedAt": "2026-12-29T11:37:46.000Z",
     "kind": "hn",
     "impact": {
@@ -83,8 +101,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51097445",
     "source": "Hacker News",
     "site": "support.claude.com",
-    "points": 1088,
-    "comments": 759,
+    "points": 1096,
+    "comments": 768,
     "publishedAt": "2026-12-29T01:18:53.000Z",
     "kind": "hn",
     "impact": {
@@ -101,8 +119,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51093851",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 1128,
-    "comments": 383,
+    "points": 1135,
+    "comments": 386,
     "publishedAt": "2026-12-28T20:36:56.000Z",
     "kind": "hn",
     "impact": {
@@ -119,8 +137,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51093131",
     "source": "Hacker News",
     "site": "fredgao.com",
-    "points": 871,
-    "comments": 414,
+    "points": 881,
+    "comments": 419,
     "publishedAt": "2026-12-28T19:51:59.000Z",
     "kind": "hn",
     "impact": {
@@ -137,8 +155,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51086611",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 2045,
-    "comments": 591,
+    "points": 2053,
+    "comments": 593,
     "publishedAt": "2026-12-28T12:36:17.000Z",
     "kind": "hn",
     "impact": {
@@ -146,24 +164,6 @@
      "real": false,
      "rule": "Excluded: a question, not a result",
      "category": "opinion"
-    }
-   },
-   {
-    "id": "hn-51080837",
-    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51080837",
-    "source": "Hacker News",
-    "site": "twitter.com",
-    "points": 3069,
-    "comments": 808,
-    "publishedAt": "2026-12-28T02:32:15.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 2,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
     }
    },
    {
@@ -197,21 +197,39 @@
     }
    },
    {
-    "id": "hn-51107845",
-    "title": "Why Anthropic is a bad company",
-    "url": "https://osano.ai/words/anthropic-is-evil",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51107845",
+    "id": "hn-51114459",
+    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51114459",
     "source": "Hacker News",
-    "site": "osano.ai",
-    "points": 630,
-    "comments": 280,
-    "publishedAt": "2026-12-29T18:35:08.000Z",
+    "site": "twitter.com",
+    "points": 418,
+    "comments": 182,
+    "publishedAt": "2026-12-30T04:39:27.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
      "real": false,
-     "rule": "Excluded: business (\"company\")",
-     "category": "business"
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51112813",
+    "title": "ChatGPT is not your friend",
+    "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51112813",
+    "source": "Hacker News",
+    "site": "schwitzsplinters.blogspot.com",
+    "points": 214,
+    "comments": 227,
+    "publishedAt": "2026-12-30T01:09:28.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
     }
    },
    {
@@ -221,8 +239,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51105330",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 454,
-    "comments": 115,
+    "points": 522,
+    "comments": 133,
     "publishedAt": "2026-12-29T15:45:09.000Z",
     "kind": "hn",
     "impact": {
@@ -239,7 +257,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51104907",
     "source": "Hacker News",
     "site": "reddit.com",
-    "points": 186,
+    "points": 208,
     "comments": 27,
     "publishedAt": "2026-12-29T15:18:47.000Z",
     "kind": "hn",
@@ -281,14 +299,32 @@
     }
    },
    {
+    "id": "hn-51102137",
+    "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+    "url": "https://github.com/colombo-77/trapman",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51102137",
+    "source": "Hacker News",
+    "site": "github.com",
+    "points": 118,
+    "comments": 21,
+    "publishedAt": "2026-12-29T11:30:35.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "hn-51101985",
     "title": "Anthropic removes Claude feature that silently scanned your devices",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
     "discussionUrl": "https://news.ycombinator.com/item?id=51101985",
     "source": "Hacker News",
     "site": "theverge.com",
-    "points": 627,
-    "comments": 247,
+    "points": 646,
+    "comments": 256,
     "publishedAt": "2026-12-29T11:12:53.000Z",
     "kind": "hn",
     "impact": {
@@ -305,8 +341,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51101800",
     "source": "Hacker News",
     "site": "garymarcus.substack.com",
-    "points": 188,
-    "comments": 47,
+    "points": 194,
+    "comments": 50,
     "publishedAt": "2026-12-29T10:49:54.000Z",
     "kind": "hn",
     "impact": {
@@ -323,7 +359,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51099528",
     "source": "Hacker News",
     "site": "thereader.mitpress.mit.edu",
-    "points": 154,
+    "points": 155,
     "comments": 81,
     "publishedAt": "2026-12-29T05:47:47.000Z",
     "kind": "hn",
@@ -341,8 +377,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51098769",
     "source": "Hacker News",
     "site": "emeraldbook.org",
-    "points": 459,
-    "comments": 234,
+    "points": 466,
+    "comments": 238,
     "publishedAt": "2026-12-29T04:13:21.000Z",
     "kind": "hn",
     "impact": {
@@ -359,8 +395,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51096845",
     "source": "Hacker News",
     "site": "inference.coop",
-    "points": 127,
-    "comments": 20,
+    "points": 128,
+    "comments": 21,
     "publishedAt": "2026-12-29T00:18:46.000Z",
     "kind": "hn",
     "impact": {
@@ -377,7 +413,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51093899",
     "source": "Hacker News",
     "site": "edison-land.github.io",
-    "points": 527,
+    "points": 531,
     "comments": 116,
     "publishedAt": "2026-12-28T20:39:57.000Z",
     "kind": "hn",
@@ -428,27 +464,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51086663",
     "source": "Hacker News",
     "site": "somebodygpt.com",
-    "points": 398,
+    "points": 399,
     "comments": 181,
     "publishedAt": "2026-12-28T12:39:41.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-51080871",
-    "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-    "url": "https://news.ycombinator.com/item?id=51080871",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51080871",
-    "source": "Hacker News",
-    "site": "news.ycombinator.com",
-    "points": 345,
-    "comments": 117,
-    "publishedAt": "2026-12-28T02:37:09.000Z",
     "kind": "hn",
     "impact": {
      "score": 1,
@@ -500,21 +518,6 @@
      "real": false,
      "rule": "Excluded: product or how-to (\"shopping\")",
      "category": "product"
-    }
-   },
-   {
-    "id": "lab-https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-    "title": "Bringing real-time security oversight to AI agents",
-    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-    "source": "Google DeepMind",
-    "site": "https://deepmind.google/blog/",
-    "publishedAt": "2026-12-22T14:02:46.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
     }
    }
   ]
