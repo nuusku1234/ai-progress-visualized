@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0 (Epoch AI)",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-30T01:56:56.697Z",
+ "fetchedAt": "2026-12-30T12:55:19.946Z",
  "dataAsOf": "2026-12-21",
  "status": "ok",
  "note": "",
@@ -82,11 +82,11 @@
     "lab": "DeepSeek",
     "site": "https://api-docs.deepseek.com/",
     "latestModel": {
-     "model": "DeepSeek V4.1 Flash 1017",
-     "date": "2026-10-17",
+     "model": "DeepSeek V4.1 Flash 1214",
+     "date": "2026-12-14",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 74
+     "daysAgo": 16
     },
     "latestPost": null
    },

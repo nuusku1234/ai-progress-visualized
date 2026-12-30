@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-29T13:39:00.904Z",
+ "fetchedAt": "2026-12-30T12:55:06.897Z",
  "dataAsOf": "2026-12-17",
  "status": "ok",
  "note": "",
@@ -5530,11 +5530,6 @@
     "model": "Palmyra X 003",
     "org": "Writer",
     "date": "2024-01-01"
-   },
-   {
-    "model": "CoRe",
-    "org": "Tsinghua University",
-    "date": "2023-12-29"
    }
   ]
  }

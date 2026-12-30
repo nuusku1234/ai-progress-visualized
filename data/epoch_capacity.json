@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-data-centers",
  "license": "CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-28T14:28:44.758Z",
+ "fetchedAt": "2026-12-30T12:55:07.149Z",
  "dataAsOf": "2026-06-30",
  "status": "ok",
  "note": "",
@@ -12,7 +12,7 @@
   "dataCenters": [
    {
     "name": "Colossus 2",
-    "owner": "SpaceXAI",
+    "owner": "SpaceXSI",
     "country": "United States",
     "h100e": 1475492.6730672056,
     "powerMW": 1246
@@ -81,7 +81,7 @@
     "powerMW": 173
    }
   ],
-  "dataCentersTracked": 81,
+  "dataCentersTracked": 82,
   "quarters": [
    {
     "date": "2022-03-31",
