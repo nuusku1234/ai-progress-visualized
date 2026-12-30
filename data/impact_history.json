@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-30T22:17:19.255Z",
+ "fetchedAt": "2026-12-30T23:42:28.996Z",
  "dataAsOf": "2026-12-30",
  "status": "ok",
  "note": "",
@@ -10822,7 +10822,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51097445",
     "source": "Hacker News",
     "date": "2026-12-29T01:18:53.000Z",
-    "points": 1119
+    "points": 1122
    },
    {
     "id": "hn-51098769",
@@ -10832,7 +10832,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51098769",
     "source": "Hacker News",
     "date": "2026-12-29T04:13:21.000Z",
-    "points": 473
+    "points": 474
    },
    {
     "id": "hn-51099528",
@@ -10842,7 +10842,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51099528",
     "source": "Hacker News",
     "date": "2026-12-29T05:47:47.000Z",
-    "points": 155
+    "points": 156
    },
    {
     "id": "hn-51101800",
@@ -10872,7 +10872,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51102137",
     "source": "Hacker News",
     "date": "2026-12-29T11:30:35.000Z",
-    "points": 185
+    "points": 189
    },
    {
     "id": "hn-51102198",
@@ -10882,7 +10882,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51102198",
     "source": "Hacker News",
     "date": "2026-12-29T11:37:46.000Z",
-    "points": 720
+    "points": 721
    },
    {
     "id": "hn-51104148",
@@ -10892,7 +10892,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51104148",
     "source": "Hacker News",
     "date": "2026-12-29T14:26:54.000Z",
-    "points": 1014
+    "points": 1018
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
@@ -10928,7 +10928,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51105330",
     "source": "Hacker News",
     "date": "2026-12-29T15:45:09.000Z",
-    "points": 594
+    "points": 595
    },
    {
     "id": "hn-51105698",
@@ -10948,7 +10948,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51107845",
     "source": "Hacker News",
     "date": "2026-12-29T18:35:08.000Z",
-    "points": 773
+    "points": 775
    },
    {
     "id": "hn-51109718",
@@ -10978,7 +10978,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51113632",
     "source": "Hacker News",
     "date": "2026-12-30T02:47:06.000Z",
-    "points": 109
+    "points": 110
    },
    {
     "id": "hn-51114459",
@@ -10988,7 +10988,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51114459",
     "source": "Hacker News",
     "date": "2026-12-30T04:39:27.000Z",
-    "points": 1341
+    "points": 1350
    },
    {
     "id": "hn-51120884",
@@ -10998,7 +10998,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51120884",
     "source": "Hacker News",
     "date": "2026-12-30T16:38:29.000Z",
-    "points": 542
+    "points": 640
    },
    {
     "id": "hn-51121955",
@@ -11008,7 +11008,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51121955",
     "source": "Hacker News",
     "date": "2026-12-30T18:09:34.000Z",
-    "points": 371
+    "points": 409
    },
    {
     "id": "hn-51122825",
@@ -11018,7 +11018,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51122825",
     "source": "Hacker News",
     "date": "2026-12-30T19:13:52.000Z",
-    "points": 107
+    "points": 109
    },
    {
     "id": "hn-51123733",
@@ -11028,7 +11028,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51123733",
     "source": "Hacker News",
     "date": "2026-12-30T20:14:05.000Z",
-    "points": 132
+    "points": 164
    }
   ],
   "finals": [
@@ -30015,6 +30015,10 @@
     "firstSeen": "2026-12-29",
     "firstScore": 1
    },
+   "hn-51096430": {
+    "firstSeen": "2026-12-30",
+    "firstScore": 1
+   },
    "hn-51096845": {
     "firstSeen": "2026-12-29",
     "firstScore": 1
@@ -30067,11 +30071,23 @@
     "firstSeen": "2026-12-29",
     "firstScore": 1
    },
+   "hn-51105698": {
+    "firstSeen": "2026-12-30",
+    "firstScore": 1
+   },
    "hn-51107845": {
     "firstSeen": "2026-12-29",
     "firstScore": 1
    },
+   "hn-51109718": {
+    "firstSeen": "2026-12-30",
+    "firstScore": 1
+   },
    "hn-51112813": {
+    "firstSeen": "2026-12-30",
+    "firstScore": 1
+   },
+   "hn-51113632": {
     "firstSeen": "2026-12-30",
     "firstScore": 1
    },
@@ -30087,27 +30103,11 @@
     "firstSeen": "2026-12-30",
     "firstScore": 1
    },
-   "hn-51123733": {
-    "firstSeen": "2026-12-30",
-    "firstScore": 1
-   },
-   "hn-51113632": {
-    "firstSeen": "2026-12-30",
-    "firstScore": 1
-   },
-   "hn-51109718": {
-    "firstSeen": "2026-12-30",
-    "firstScore": 1
-   },
    "hn-51122825": {
     "firstSeen": "2026-12-30",
     "firstScore": 1
    },
-   "hn-51105698": {
-    "firstSeen": "2026-12-30",
-    "firstScore": 1
-   },
-   "hn-51096430": {
+   "hn-51123733": {
     "firstSeen": "2026-12-30",
     "firstScore": 1
    }
