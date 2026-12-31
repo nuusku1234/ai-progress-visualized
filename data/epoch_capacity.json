@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-data-centers",
  "license": "CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-30T12:55:07.149Z",
+ "fetchedAt": "2026-12-31T13:13:25.201Z",
  "dataAsOf": "2026-06-30",
  "status": "ok",
  "note": "",
@@ -60,6 +60,13 @@
     "powerMW": 473
    },
    {
+    "name": "QTS Cedar Rapids",
+    "owner": "Meta",
+    "country": "United States",
+    "h100e": 510478.8246513189,
+    "powerMW": 448
+   },
+   {
     "name": "DayOne Kempas",
     "owner": "",
     "country": "Malaysia",
@@ -72,16 +79,9 @@
     "country": "United States",
     "h100e": 445679.63617988885,
     "powerMW": 369
-   },
-   {
-    "name": "Google Fort Wayne",
-    "owner": "Google",
-    "country": "United States",
-    "h100e": 383021.72814552806,
-    "powerMW": 173
    }
   ],
-  "dataCentersTracked": 82,
+  "dataCentersTracked": 88,
   "quarters": [
    {
     "date": "2022-03-31",
