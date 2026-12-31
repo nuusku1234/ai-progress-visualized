@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-31T15:22:32.719Z",
+ "fetchedAt": "2026-12-31T21:54:12.613Z",
  "dataAsOf": "2026-12-31",
  "status": "ok",
  "note": "",
@@ -10849,6 +10849,14 @@
     "points": 109
    },
    {
+    "id": "lab-https://huggingface.co/blog/agentic-resource-discovery",
+    "kind": "lab",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "source": "Hugging Face",
+    "date": "2026-12-30T00:00:00.000Z"
+   },
+   {
     "id": "hn-51112813",
     "kind": "hn",
     "title": "ChatGPT is not your friend",
@@ -10856,7 +10864,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51112813",
     "source": "Hacker News",
     "date": "2026-12-30T01:09:28.000Z",
-    "points": 262
+    "points": 263
    },
    {
     "id": "hn-51113632",
@@ -10876,7 +10884,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51114459",
     "source": "Hacker News",
     "date": "2026-12-30T04:39:27.000Z",
-    "points": 1409
+    "points": 1421
    },
    {
     "id": "hn-51120884",
@@ -10886,7 +10894,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51120884",
     "source": "Hacker News",
     "date": "2026-12-30T16:38:29.000Z",
-    "points": 1096
+    "points": 1117
    },
    {
     "id": "hn-51121955",
@@ -10896,7 +10904,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51121955",
     "source": "Hacker News",
     "date": "2026-12-30T18:09:34.000Z",
-    "points": 545
+    "points": 556
    },
    {
     "id": "hn-51122825",
@@ -10906,7 +10914,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51122825",
     "source": "Hacker News",
     "date": "2026-12-30T19:13:52.000Z",
-    "points": 122
+    "points": 124
    },
    {
     "id": "hn-51123733",
@@ -10916,7 +10924,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51123733",
     "source": "Hacker News",
     "date": "2026-12-30T20:14:05.000Z",
-    "points": 196
+    "points": 200
    },
    {
     "id": "hn-51127182",
@@ -10926,7 +10934,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51127182",
     "source": "Hacker News",
     "date": "2026-12-31T01:14:32.000Z",
-    "points": 567
+    "points": 594
    },
    {
     "id": "hn-51128612",
@@ -10936,7 +10944,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51128612",
     "source": "Hacker News",
     "date": "2026-12-31T04:22:03.000Z",
-    "points": 277
+    "points": 283
    },
    {
     "id": "hn-51129158",
@@ -10946,7 +10954,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51129158",
     "source": "Hacker News",
     "date": "2026-12-31T05:56:02.000Z",
-    "points": 194
+    "points": 203
    },
    {
     "id": "hn-51129875",
@@ -10956,7 +10964,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51129875",
     "source": "Hacker News",
     "date": "2026-12-31T08:00:01.000Z",
-    "points": 163
+    "points": 183
    },
    {
     "id": "hn-51130170",
@@ -10966,7 +10974,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51130170",
     "source": "Hacker News",
     "date": "2026-12-31T08:50:46.000Z",
-    "points": 898
+    "points": 1332
    },
    {
     "id": "hn-51130327",
@@ -10976,7 +10984,77 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51130327",
     "source": "Hacker News",
     "date": "2026-12-31T09:16:33.000Z",
-    "points": 352
+    "points": 478
+   },
+   {
+    "id": "hn-51132673",
+    "kind": "hn",
+    "title": "Unrequested \"safety\" changes by Claude",
+    "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51132673",
+    "source": "Hacker News",
+    "date": "2026-12-31T13:49:01.000Z",
+    "points": 110
+   },
+   {
+    "id": "hn-51132881",
+    "kind": "hn",
+    "title": "\"Good Enough\" Local Inference on Mac",
+    "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51132881",
+    "source": "Hacker News",
+    "date": "2026-12-31T14:04:36.000Z",
+    "points": 219
+   },
+   {
+    "id": "hn-51133672",
+    "kind": "hn",
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51133672",
+    "source": "Hacker News",
+    "date": "2026-12-31T15:01:25.000Z",
+    "points": 1190
+   },
+   {
+    "id": "hn-51133791",
+    "kind": "hn",
+    "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+    "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51133791",
+    "source": "Hacker News",
+    "date": "2026-12-31T15:09:24.000Z",
+    "points": 242
+   },
+   {
+    "id": "hn-51134890",
+    "kind": "hn",
+    "title": "Claude Sift Beacon Evidence",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51134890",
+    "source": "Hacker News",
+    "date": "2026-12-31T16:22:24.000Z",
+    "points": 461
+   },
+   {
+    "id": "hn-51137223",
+    "kind": "hn",
+    "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+    "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51137223",
+    "source": "Hacker News",
+    "date": "2026-12-31T19:00:34.000Z",
+    "points": 281
+   },
+   {
+    "id": "hn-51138528",
+    "kind": "hn",
+    "title": "Grok 5",
+    "url": "https://spacexsi.com/news/grok-5",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51138528",
+    "source": "Hacker News",
+    "date": "2026-12-31T20:43:39.000Z",
+    "points": 285
    }
   ],
   "finals": [
@@ -30035,6 +30113,10 @@
     "firstSeen": "2026-12-31",
     "firstScore": 1
    },
+   "hn-51129875": {
+    "firstSeen": "2026-12-31",
+    "firstScore": 1
+   },
    "hn-51130170": {
     "firstSeen": "2026-12-31",
     "firstScore": 2
@@ -30043,7 +30125,31 @@
     "firstSeen": "2026-12-31",
     "firstScore": 1
    },
-   "hn-51129875": {
+   "hn-51133672": {
+    "firstSeen": "2026-12-31",
+    "firstScore": 2
+   },
+   "hn-51138528": {
+    "firstSeen": "2026-12-31",
+    "firstScore": 1
+   },
+   "hn-51137223": {
+    "firstSeen": "2026-12-31",
+    "firstScore": 1
+   },
+   "hn-51133791": {
+    "firstSeen": "2026-12-31",
+    "firstScore": 1
+   },
+   "hn-51132881": {
+    "firstSeen": "2026-12-31",
+    "firstScore": 1
+   },
+   "hn-51132673": {
+    "firstSeen": "2026-12-31",
+    "firstScore": 1
+   },
+   "lab-https://huggingface.co/blog/agentic-resource-discovery": {
     "firstSeen": "2026-12-31",
     "firstScore": 1
    }
