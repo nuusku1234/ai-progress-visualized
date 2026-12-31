@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-31T13:13:25.763Z",
- "dataAsOf": "2026-12-31T05:56:02.000Z",
+ "fetchedAt": "2026-12-31T15:22:32.719Z",
+ "dataAsOf": "2026-12-31T09:16:33.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -41,14 +41,32 @@
     }
    },
    {
+    "id": "hn-51130170",
+    "title": "Claude Sift Beacon Evidence",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51130170",
+    "source": "Hacker News",
+    "site": "github.com",
+    "points": 898,
+    "comments": 340,
+    "publishedAt": "2026-12-31T08:50:46.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 2,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "hn-51120884",
     "title": "How LLMs work, an intuitive and visual guide",
     "url": "https://www.jonathanlhuang.com/llms/",
     "discussionUrl": "https://news.ycombinator.com/item?id=51120884",
     "source": "Hacker News",
     "site": "jonathanlhuang.com",
-    "points": 912,
-    "comments": 194,
+    "points": 1096,
+    "comments": 233,
     "publishedAt": "2026-12-30T16:38:29.000Z",
     "kind": "hn",
     "impact": {
@@ -65,8 +83,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51114459",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 1390,
-    "comments": 589,
+    "points": 1409,
+    "comments": 604,
     "publishedAt": "2026-12-30T04:39:27.000Z",
     "kind": "hn",
     "impact": {
@@ -83,8 +101,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51107845",
     "source": "Hacker News",
     "site": "osano.ai",
-    "points": 780,
-    "comments": 364,
+    "points": 788,
+    "comments": 367,
     "publishedAt": "2026-12-29T18:35:08.000Z",
     "kind": "hn",
     "impact": {
@@ -92,42 +110,6 @@
      "real": false,
      "rule": "Excluded: business (\"company\")",
      "category": "business"
-    }
-   },
-   {
-    "id": "hn-51104148",
-    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51104148",
-    "source": "Hacker News",
-    "site": "twitter.com",
-    "points": 1029,
-    "comments": 450,
-    "publishedAt": "2026-12-29T14:26:54.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 2,
-     "real": false,
-     "rule": "Excluded: opinion or personal story (\"i\")",
-     "category": "opinion"
-    }
-   },
-   {
-    "id": "hn-51102198",
-    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51102198",
-    "source": "Hacker News",
-    "site": "notebookcheck.net",
-    "points": 722,
-    "comments": 423,
-    "publishedAt": "2026-12-29T11:37:46.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 2,
-     "real": false,
-     "rule": "Excluded: policy, law or government (\"policy\")",
-     "category": "policy"
     }
    },
    {
@@ -161,14 +143,50 @@
     }
    },
    {
+    "id": "hn-51130327",
+    "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+    "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51130327",
+    "source": "Hacker News",
+    "site": "tamilguardian.com",
+    "points": 352,
+    "comments": 376,
+    "publishedAt": "2026-12-31T09:16:33.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51129875",
+    "title": "California outlaws free AI tools that won't tag your pictures",
+    "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51129875",
+    "source": "Hacker News",
+    "site": "reclaimthenet.org",
+    "points": 163,
+    "comments": 75,
+    "publishedAt": "2026-12-31T08:00:01.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "hn-51129158",
     "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
     "url": "https://www.hallattorneys.com/dockets/anthropic",
     "discussionUrl": "https://news.ycombinator.com/item?id=51129158",
     "source": "Hacker News",
     "site": "hallattorneys.com",
-    "points": 114,
-    "comments": 19,
+    "points": 194,
+    "comments": 46,
     "publishedAt": "2026-12-31T05:56:02.000Z",
     "kind": "hn",
     "impact": {
@@ -185,8 +203,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51128612",
     "source": "Hacker News",
     "site": "declauding.org",
-    "points": 202,
-    "comments": 21,
+    "points": 277,
+    "comments": 42,
     "publishedAt": "2026-12-31T04:22:03.000Z",
     "kind": "hn",
     "impact": {
@@ -203,8 +221,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51127182",
     "source": "Hacker News",
     "site": "reddit.com",
-    "points": 400,
-    "comments": 99,
+    "points": 567,
+    "comments": 141,
     "publishedAt": "2026-12-31T01:14:32.000Z",
     "kind": "hn",
     "impact": {
@@ -221,8 +239,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51123733",
     "source": "Hacker News",
     "site": "natesilver.net",
-    "points": 186,
-    "comments": 202,
+    "points": 196,
+    "comments": 216,
     "publishedAt": "2026-12-30T20:14:05.000Z",
     "kind": "hn",
     "impact": {
@@ -239,8 +257,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51122825",
     "source": "Hacker News",
     "site": "imgur.com",
-    "points": 119,
-    "comments": 88,
+    "points": 122,
+    "comments": 90,
     "publishedAt": "2026-12-30T19:13:52.000Z",
     "kind": "hn",
     "impact": {
@@ -257,8 +275,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51121955",
     "source": "Hacker News",
     "site": "nytimes.com",
-    "points": 499,
-    "comments": 408,
+    "points": 545,
+    "comments": 435,
     "publishedAt": "2026-12-30T18:09:34.000Z",
     "kind": "hn",
     "impact": {
@@ -275,8 +293,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51113632",
     "source": "Hacker News",
     "site": "soullessmusic.com",
-    "points": 112,
-    "comments": 127,
+    "points": 116,
+    "comments": 132,
     "publishedAt": "2026-12-30T02:47:06.000Z",
     "kind": "hn",
     "impact": {
@@ -293,8 +311,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51112813",
     "source": "Hacker News",
     "site": "schwitzsplinters.blogspot.com",
-    "points": 259,
-    "comments": 302,
+    "points": 262,
+    "comments": 307,
     "publishedAt": "2026-12-30T01:09:28.000Z",
     "kind": "hn",
     "impact": {
@@ -312,7 +330,7 @@
     "source": "Hacker News",
     "site": "daringfireball.net",
     "points": 109,
-    "comments": 28,
+    "comments": 29,
     "publishedAt": "2026-12-29T20:46:58.000Z",
     "kind": "hn",
     "impact": {
@@ -347,8 +365,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51105330",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 597,
-    "comments": 161,
+    "points": 599,
+    "comments": 165,
     "publishedAt": "2026-12-29T15:45:09.000Z",
     "kind": "hn",
     "impact": {
@@ -356,24 +374,6 @@
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
-    }
-   },
-   {
-    "id": "hn-51104907",
-    "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
-    "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51104907",
-    "source": "Hacker News",
-    "site": "reddit.com",
-    "points": 262,
-    "comments": 31,
-    "publishedAt": "2026-12-29T15:18:47.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: a question, not a result",
-     "category": "opinion"
     }
    },
    {
@@ -399,60 +399,6 @@
     "site": "https://blog.google/technology/ai/",
     "publishedAt": "2026-12-29T15:00:00.000Z",
     "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-51102137",
-    "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-    "url": "https://github.com/colombo-77/trapman",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51102137",
-    "source": "Hacker News",
-    "site": "github.com",
-    "points": 191,
-    "comments": 52,
-    "publishedAt": "2026-12-29T11:30:35.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "hn-51101985",
-    "title": "Anthropic removes Claude feature that silently scanned your devices",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51101985",
-    "source": "Hacker News",
-    "site": "theverge.com",
-    "points": 662,
-    "comments": 265,
-    "publishedAt": "2026-12-29T11:12:53.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: product or how-to (\"feature\")",
-     "category": "product"
-    }
-   },
-   {
-    "id": "hn-51101800",
-    "title": "Anthropic has lost the plot",
-    "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51101800",
-    "source": "Hacker News",
-    "site": "garymarcus.substack.com",
-    "points": 199,
-    "comments": 52,
-    "publishedAt": "2026-12-29T10:49:54.000Z",
-    "kind": "hn",
     "impact": {
      "score": 1,
      "real": false,
@@ -518,6 +464,51 @@
      "real": false,
      "rule": "Excluded: product or how-to (\"shopping\")",
      "category": "product"
+    }
+   },
+   {
+    "id": "lab-https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "title": "Bringing real-time security oversight to AI agents",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "source": "Google DeepMind",
+    "site": "https://deepmind.google/blog/",
+    "publishedAt": "2026-12-22T14:02:46.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://openai.com/index/openai-safety-cases-update",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "source": "OpenAI",
+    "site": "https://openai.com/news/",
+    "publishedAt": "2026-12-22T12:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-21T18:12:39.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
     }
    }
   ]

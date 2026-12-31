@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-31T06:37:59.361Z",
+ "fetchedAt": "2026-12-31T15:22:32.719Z",
  "dataAsOf": "2026-12-31",
  "status": "ok",
  "note": "",
@@ -10816,7 +10816,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51105330",
     "source": "Hacker News",
     "date": "2026-12-29T15:45:09.000Z",
-    "points": 597
+    "points": 599
    },
    {
     "id": "hn-51105698",
@@ -10836,7 +10836,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51107845",
     "source": "Hacker News",
     "date": "2026-12-29T18:35:08.000Z",
-    "points": 780
+    "points": 788
    },
    {
     "id": "hn-51109718",
@@ -10856,7 +10856,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51112813",
     "source": "Hacker News",
     "date": "2026-12-30T01:09:28.000Z",
-    "points": 259
+    "points": 262
    },
    {
     "id": "hn-51113632",
@@ -10866,7 +10866,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51113632",
     "source": "Hacker News",
     "date": "2026-12-30T02:47:06.000Z",
-    "points": 112
+    "points": 116
    },
    {
     "id": "hn-51114459",
@@ -10876,7 +10876,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51114459",
     "source": "Hacker News",
     "date": "2026-12-30T04:39:27.000Z",
-    "points": 1390
+    "points": 1409
    },
    {
     "id": "hn-51120884",
@@ -10886,7 +10886,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51120884",
     "source": "Hacker News",
     "date": "2026-12-30T16:38:29.000Z",
-    "points": 912
+    "points": 1096
    },
    {
     "id": "hn-51121955",
@@ -10896,7 +10896,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51121955",
     "source": "Hacker News",
     "date": "2026-12-30T18:09:34.000Z",
-    "points": 499
+    "points": 545
    },
    {
     "id": "hn-51122825",
@@ -10906,7 +10906,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51122825",
     "source": "Hacker News",
     "date": "2026-12-30T19:13:52.000Z",
-    "points": 119
+    "points": 122
    },
    {
     "id": "hn-51123733",
@@ -10916,7 +10916,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51123733",
     "source": "Hacker News",
     "date": "2026-12-30T20:14:05.000Z",
-    "points": 186
+    "points": 196
    },
    {
     "id": "hn-51127182",
@@ -10926,7 +10926,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51127182",
     "source": "Hacker News",
     "date": "2026-12-31T01:14:32.000Z",
-    "points": 400
+    "points": 567
    },
    {
     "id": "hn-51128612",
@@ -10936,7 +10936,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51128612",
     "source": "Hacker News",
     "date": "2026-12-31T04:22:03.000Z",
-    "points": 202
+    "points": 277
    },
    {
     "id": "hn-51129158",
@@ -10946,7 +10946,37 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51129158",
     "source": "Hacker News",
     "date": "2026-12-31T05:56:02.000Z",
-    "points": 114
+    "points": 194
+   },
+   {
+    "id": "hn-51129875",
+    "kind": "hn",
+    "title": "California outlaws free AI tools that won't tag your pictures",
+    "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51129875",
+    "source": "Hacker News",
+    "date": "2026-12-31T08:00:01.000Z",
+    "points": 163
+   },
+   {
+    "id": "hn-51130170",
+    "kind": "hn",
+    "title": "Claude Sift Beacon Evidence",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51130170",
+    "source": "Hacker News",
+    "date": "2026-12-31T08:50:46.000Z",
+    "points": 898
+   },
+   {
+    "id": "hn-51130327",
+    "kind": "hn",
+    "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+    "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51130327",
+    "source": "Hacker News",
+    "date": "2026-12-31T09:16:33.000Z",
+    "points": 352
    }
   ],
   "finals": [
@@ -30002,6 +30032,18 @@
     "firstScore": 1
    },
    "hn-51129158": {
+    "firstSeen": "2026-12-31",
+    "firstScore": 1
+   },
+   "hn-51130170": {
+    "firstSeen": "2026-12-31",
+    "firstScore": 2
+   },
+   "hn-51130327": {
+    "firstSeen": "2026-12-31",
+    "firstScore": 1
+   },
+   "hn-51129875": {
     "firstSeen": "2026-12-31",
     "firstScore": 1
    }

@@ -4,7 +4,7 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-31T06:37:51.354Z",
+ "fetchedAt": "2026-12-31T15:22:24.237Z",
  "dataAsOf": "2026-12-29T15:00:00.000Z",
  "status": "ok",
  "note": "",
@@ -775,14 +775,6 @@
     "source": "Google DeepMind",
     "site": "https://deepmind.google/blog/",
     "publishedAt": "2026-12-01T16:58:29.000Z"
-   },
-   {
-    "id": "lab-https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
-    "title": "Voxtral Transcribe 3: Under the hood.",
-    "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
-    "source": "Mistral AI",
-    "site": "https://mistral.ai/news",
-    "publishedAt": "2026-12-01T12:00:23.000Z"
    }
   ]
  }
