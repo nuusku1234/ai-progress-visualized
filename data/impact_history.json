@@ -4,124 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-30T23:42:28.996Z",
- "dataAsOf": "2026-12-30",
+ "fetchedAt": "2026-12-31T06:37:59.361Z",
+ "dataAsOf": "2026-12-31",
  "status": "ok",
  "note": "",
  "data": {
   "news": [
-   {
-    "id": "lab-https://openai.com/index/chatham-financial",
-    "kind": "lab",
-    "title": "Chatham scales its capital markets expertise with OpenAI",
-    "url": "https://openai.com/index/chatham-financial",
-    "source": "OpenAI",
-    "date": "2026-10-02T00:00:00.000Z"
-   },
-   {
-    "id": "hn-49929391",
-    "kind": "hn",
-    "title": "Greg Kroah-Hartman – Security in the LLM Age [video]",
-    "url": "https://www.youtube.com/watch?v=NnV_cWeoo5Q",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49929391",
-    "source": "Hacker News",
-    "date": "2026-10-02T02:51:27.000Z",
-    "points": 346
-   },
-   {
-    "id": "hn-49929489",
-    "kind": "hn",
-    "title": "DeepSeek Harness Desktop for macOS and Windows",
-    "url": "https://www.deepseek.com/en/harness/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49929489",
-    "source": "Hacker News",
-    "date": "2026-10-02T03:11:20.000Z",
-    "points": 417
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
-    "kind": "lab",
-    "title": "AutoSynthData: Generating Training Data for Enterprise Agents",
-    "url": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
-    "source": "Hugging Face",
-    "date": "2026-10-02T04:01:31.000Z"
-   },
-   {
-    "id": "hn-49933476",
-    "kind": "hn",
-    "title": "Decision models like Jev don't beat LLM-as-a-judge or traditional classifiers",
-    "url": "https://developers.redhat.com/articles/2026/10/02/benchmarking-ai-decision-models-against-traditional-guardrails",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49933476",
-    "source": "Hacker News",
-    "date": "2026-10-02T13:47:41.000Z",
-    "points": 168
-   },
-   {
-    "id": "hn-49933740",
-    "kind": "hn",
-    "title": "With most information hidden, the game Stratego had stumped AI until now",
-    "url": "https://arstechnica.com/science/2026/10/ai-finally-beat-the-best-stratego-player-in-history-and-did-it-on-a-budget/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49933740",
-    "source": "Hacker News",
-    "date": "2026-10-02T14:11:24.000Z",
-    "points": 289
-   },
-   {
-    "id": "lab-https://research.google/blog/toward-provably-private-learning-from-federated-data/",
-    "kind": "lab",
-    "title": "Toward provably private learning from federated data",
-    "url": "https://research.google/blog/toward-provably-private-learning-from-federated-data/",
-    "source": "Google Research",
-    "date": "2026-10-02T14:57:41.000Z"
-   },
-   {
-    "id": "hn-49934487",
-    "kind": "hn",
-    "title": "AI Makes Me Sad",
-    "url": "https://mondobe.com/ai-makes-me-sad",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49934487",
-    "source": "Hacker News",
-    "date": "2026-10-02T15:18:00.000Z",
-    "points": 199
-   },
-   {
-    "id": "hn-49934511",
-    "kind": "hn",
-    "title": "The Four Horsemen of Agentic Coding",
-    "url": "https://distantprovince.substack.com/p/the-four-horsemen-of-agentic-coding",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49934511",
-    "source": "Hacker News",
-    "date": "2026-10-02T15:19:56.000Z",
-    "points": 115
-   },
-   {
-    "id": "lab-https://openai.com/index/practical-guide-building-gpt-6",
-    "kind": "lab",
-    "title": "A model guide for the GPT-6 family",
-    "url": "https://openai.com/index/practical-guide-building-gpt-6",
-    "source": "OpenAI",
-    "date": "2026-10-02T16:15:00.000Z"
-   },
-   {
-    "id": "hn-49936575",
-    "kind": "hn",
-    "title": "From the creator of Redis; run LLM locally with ds4",
-    "url": "https://dwarfstar.sh/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49936575",
-    "source": "Hacker News",
-    "date": "2026-10-02T18:01:16.000Z",
-    "points": 368
-   },
-   {
-    "id": "hn-49937916",
-    "kind": "hn",
-    "title": "Show HN: Made an open-source Lego AI generator",
-    "url": "https://github.com/anteloc/ldraw-nova",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49937916",
-    "source": "Hacker News",
-    "date": "2026-10-02T20:00:15.000Z",
-    "points": 170
-   },
    {
     "id": "hn-49943034",
     "kind": "hn",
@@ -10852,7 +10740,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51101800",
     "source": "Hacker News",
     "date": "2026-12-29T10:49:54.000Z",
-    "points": 198
+    "points": 199
    },
    {
     "id": "hn-51101985",
@@ -10862,7 +10750,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51101985",
     "source": "Hacker News",
     "date": "2026-12-29T11:12:53.000Z",
-    "points": 661
+    "points": 662
    },
    {
     "id": "hn-51102137",
@@ -10872,7 +10760,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51102137",
     "source": "Hacker News",
     "date": "2026-12-29T11:30:35.000Z",
-    "points": 189
+    "points": 191
    },
    {
     "id": "hn-51102198",
@@ -10882,7 +10770,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51102198",
     "source": "Hacker News",
     "date": "2026-12-29T11:37:46.000Z",
-    "points": 721
+    "points": 722
    },
    {
     "id": "hn-51104148",
@@ -10892,7 +10780,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51104148",
     "source": "Hacker News",
     "date": "2026-12-29T14:26:54.000Z",
-    "points": 1018
+    "points": 1029
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
@@ -10918,7 +10806,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51104907",
     "source": "Hacker News",
     "date": "2026-12-29T15:18:47.000Z",
-    "points": 222
+    "points": 262
    },
    {
     "id": "hn-51105330",
@@ -10928,7 +10816,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51105330",
     "source": "Hacker News",
     "date": "2026-12-29T15:45:09.000Z",
-    "points": 595
+    "points": 597
    },
    {
     "id": "hn-51105698",
@@ -10948,7 +10836,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51107845",
     "source": "Hacker News",
     "date": "2026-12-29T18:35:08.000Z",
-    "points": 775
+    "points": 780
    },
    {
     "id": "hn-51109718",
@@ -10958,7 +10846,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51109718",
     "source": "Hacker News",
     "date": "2026-12-29T20:46:58.000Z",
-    "points": 108
+    "points": 109
    },
    {
     "id": "hn-51112813",
@@ -10968,7 +10856,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51112813",
     "source": "Hacker News",
     "date": "2026-12-30T01:09:28.000Z",
-    "points": 255
+    "points": 259
    },
    {
     "id": "hn-51113632",
@@ -10978,7 +10866,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51113632",
     "source": "Hacker News",
     "date": "2026-12-30T02:47:06.000Z",
-    "points": 110
+    "points": 112
    },
    {
     "id": "hn-51114459",
@@ -10988,7 +10876,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51114459",
     "source": "Hacker News",
     "date": "2026-12-30T04:39:27.000Z",
-    "points": 1350
+    "points": 1390
    },
    {
     "id": "hn-51120884",
@@ -10998,7 +10886,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51120884",
     "source": "Hacker News",
     "date": "2026-12-30T16:38:29.000Z",
-    "points": 640
+    "points": 912
    },
    {
     "id": "hn-51121955",
@@ -11008,7 +10896,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51121955",
     "source": "Hacker News",
     "date": "2026-12-30T18:09:34.000Z",
-    "points": 409
+    "points": 499
    },
    {
     "id": "hn-51122825",
@@ -11018,7 +10906,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51122825",
     "source": "Hacker News",
     "date": "2026-12-30T19:13:52.000Z",
-    "points": 109
+    "points": 119
    },
    {
     "id": "hn-51123733",
@@ -11028,7 +10916,37 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51123733",
     "source": "Hacker News",
     "date": "2026-12-30T20:14:05.000Z",
-    "points": 164
+    "points": 186
+   },
+   {
+    "id": "hn-51127182",
+    "kind": "hn",
+    "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+    "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51127182",
+    "source": "Hacker News",
+    "date": "2026-12-31T01:14:32.000Z",
+    "points": 400
+   },
+   {
+    "id": "hn-51128612",
+    "kind": "hn",
+    "title": "Request Your Claude Data",
+    "url": "https://declauding.org/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51128612",
+    "source": "Hacker News",
+    "date": "2026-12-31T04:22:03.000Z",
+    "points": 202
+   },
+   {
+    "id": "hn-51129158",
+    "kind": "hn",
+    "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+    "url": "https://www.hallattorneys.com/dockets/anthropic",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51129158",
+    "source": "Hacker News",
+    "date": "2026-12-31T05:56:02.000Z",
+    "points": 114
    }
   ],
   "finals": [
@@ -24805,6 +24723,20 @@
     "q0GEMJJJ7Y",
     "rIeRwGp4GP",
     "u4oU6e75fk"
+   ],
+   "2026-10-02": [
+    "7ZV1X07Qaj",
+    "GIPatXf6ie",
+    "PHPNnbzyUq",
+    "Pw8lOLEOrx",
+    "Qbg-qK-9oc",
+    "R1l8dh8Ly9",
+    "U49oad3oe_",
+    "VJNw-KP-UJ",
+    "jFEYbHtyqE",
+    "mlNxXYCPiQ",
+    "pTmuSQFK50",
+    "yno5c8Hb3e"
    ]
   },
   "provisional": {
@@ -24844,7 +24776,8 @@
    },
    "model:amazon ergo": {
     "firstSeen": "2026-12-19",
-    "firstScore": 2
+    "firstScore": 2,
+    "day30Score": 2
    },
    "model:gpt 6.2 sol": {
     "firstSeen": "2026-12-19",
@@ -24941,66 +24874,6 @@
     "firstSeen": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3
-   },
-   "lab-https://openai.com/index/chatham-financial": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49929391": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49929489": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://huggingface.co/blog/ServiceNow-AI/autosynthdata": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49933476": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49933740": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://research.google/blog/toward-provably-private-learning-from-federated-data/": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49934487": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49934511": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://openai.com/index/practical-guide-building-gpt-6": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49936575": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49937916": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
    },
    "hn-49943034": {
     "firstSeen": "2026-12-05",
@@ -28469,39 +28342,48 @@
    },
    "hn-50712416": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50713966": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50716345": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50717029": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/openai-aws-reinvent-2026": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/business/customer-stories/godaddy": {
     "firstSeen": "2026-12-05",
@@ -30109,6 +29991,18 @@
    },
    "hn-51123733": {
     "firstSeen": "2026-12-30",
+    "firstScore": 1
+   },
+   "hn-51127182": {
+    "firstSeen": "2026-12-31",
+    "firstScore": 1
+   },
+   "hn-51128612": {
+    "firstSeen": "2026-12-31",
+    "firstScore": 1
+   },
+   "hn-51129158": {
+    "firstSeen": "2026-12-31",
     "firstScore": 1
    }
   },

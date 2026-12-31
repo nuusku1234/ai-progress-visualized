@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-30T23:42:20.037Z",
- "dataAsOf": "2026-12-30T20:14:05.000Z",
+ "fetchedAt": "2026-12-31T06:37:50.873Z",
+ "dataAsOf": "2026-12-31T05:56:02.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 79,
+  "checked": 77,
   "items": [
    {
     "id": "hn-51114459",
@@ -18,20 +18,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51114459",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 1350,
-    "comments": 574,
+    "points": 1390,
+    "comments": 589,
     "publishedAt": "2026-12-30T04:39:27.000Z"
-   },
-   {
-    "id": "hn-51097445",
-    "title": "Removing a fraud prevention test from Claude",
-    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51097445",
-    "source": "Hacker News",
-    "site": "support.claude.com",
-    "points": 1122,
-    "comments": 781,
-    "publishedAt": "2026-12-29T01:18:53.000Z"
    },
    {
     "id": "hn-51104148",
@@ -40,9 +29,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51104148",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 1018,
-    "comments": 443,
+    "points": 1029,
+    "comments": 450,
     "publishedAt": "2026-12-29T14:26:54.000Z"
+   },
+   {
+    "id": "hn-51120884",
+    "title": "How LLMs work, an intuitive and visual guide",
+    "url": "https://www.jonathanlhuang.com/llms/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51120884",
+    "source": "Hacker News",
+    "site": "jonathanlhuang.com",
+    "points": 912,
+    "comments": 194,
+    "publishedAt": "2026-12-30T16:38:29.000Z"
    },
    {
     "id": "hn-51107845",
@@ -51,8 +51,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51107845",
     "source": "Hacker News",
     "site": "osano.ai",
-    "points": 775,
-    "comments": 362,
+    "points": 780,
+    "comments": 364,
     "publishedAt": "2026-12-29T18:35:08.000Z"
    },
    {
@@ -62,7 +62,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51102198",
     "source": "Hacker News",
     "site": "notebookcheck.net",
-    "points": 721,
+    "points": 722,
     "comments": 423,
     "publishedAt": "2026-12-29T11:37:46.000Z"
    },
@@ -73,20 +73,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51101985",
     "source": "Hacker News",
     "site": "theverge.com",
-    "points": 661,
+    "points": 662,
     "comments": 265,
     "publishedAt": "2026-12-29T11:12:53.000Z"
-   },
-   {
-    "id": "hn-51120884",
-    "title": "How LLMs work, an intuitive and visual guide",
-    "url": "https://www.jonathanlhuang.com/llms/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51120884",
-    "source": "Hacker News",
-    "site": "jonathanlhuang.com",
-    "points": 640,
-    "comments": 134,
-    "publishedAt": "2026-12-30T16:38:29.000Z"
    },
    {
     "id": "hn-51105330",
@@ -95,20 +84,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51105330",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 595,
-    "comments": 158,
+    "points": 597,
+    "comments": 161,
     "publishedAt": "2026-12-29T15:45:09.000Z"
-   },
-   {
-    "id": "hn-51098769",
-    "title": "Every \"rogue AI\" incident was prompted to go rogue",
-    "url": "https://emeraldbook.org/news/dec-2526-2/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51098769",
-    "source": "Hacker News",
-    "site": "emeraldbook.org",
-    "points": 474,
-    "comments": 240,
-    "publishedAt": "2026-12-29T04:13:21.000Z"
    },
    {
     "id": "hn-51121955",
@@ -117,20 +95,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51121955",
     "source": "Hacker News",
     "site": "nytimes.com",
-    "points": 409,
-    "comments": 353,
+    "points": 499,
+    "comments": 408,
     "publishedAt": "2026-12-30T18:09:34.000Z"
    },
    {
-    "id": "hn-51112813",
-    "title": "ChatGPT is not your friend",
-    "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51112813",
+    "id": "hn-51127182",
+    "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+    "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51127182",
     "source": "Hacker News",
-    "site": "schwitzsplinters.blogspot.com",
-    "points": 255,
-    "comments": 297,
-    "publishedAt": "2026-12-30T01:09:28.000Z"
+    "site": "reddit.com",
+    "points": 400,
+    "comments": 99,
+    "publishedAt": "2026-12-31T01:14:32.000Z"
    },
    {
     "id": "hn-51104907",
@@ -139,9 +117,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51104907",
     "source": "Hacker News",
     "site": "reddit.com",
-    "points": 222,
-    "comments": 27,
+    "points": 262,
+    "comments": 31,
     "publishedAt": "2026-12-29T15:18:47.000Z"
+   },
+   {
+    "id": "hn-51112813",
+    "title": "ChatGPT is not your friend",
+    "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51112813",
+    "source": "Hacker News",
+    "site": "schwitzsplinters.blogspot.com",
+    "points": 259,
+    "comments": 302,
+    "publishedAt": "2026-12-30T01:09:28.000Z"
+   },
+   {
+    "id": "hn-51128612",
+    "title": "Request Your Claude Data",
+    "url": "https://declauding.org/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51128612",
+    "source": "Hacker News",
+    "site": "declauding.org",
+    "points": 202,
+    "comments": 21,
+    "publishedAt": "2026-12-31T04:22:03.000Z"
    },
    {
     "id": "hn-51101800",
@@ -150,7 +150,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51101800",
     "source": "Hacker News",
     "site": "garymarcus.substack.com",
-    "points": 198,
+    "points": 199,
     "comments": 52,
     "publishedAt": "2026-12-29T10:49:54.000Z"
    },
@@ -161,8 +161,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51102137",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 189,
-    "comments": 49,
+    "points": 191,
+    "comments": 52,
     "publishedAt": "2026-12-29T11:30:35.000Z"
    },
    {
@@ -172,42 +172,9 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51123733",
     "source": "Hacker News",
     "site": "natesilver.net",
-    "points": 164,
-    "comments": 147,
+    "points": 186,
+    "comments": 202,
     "publishedAt": "2026-12-30T20:14:05.000Z"
-   },
-   {
-    "id": "hn-51099528",
-    "title": "AI is making everything sound the same",
-    "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51099528",
-    "source": "Hacker News",
-    "site": "thereader.mitpress.mit.edu",
-    "points": 156,
-    "comments": 82,
-    "publishedAt": "2026-12-29T05:47:47.000Z"
-   },
-   {
-    "id": "hn-51096845",
-    "title": "Inference Cooperative",
-    "url": "https://inference.coop/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51096845",
-    "source": "Hacker News",
-    "site": "inference.coop",
-    "points": 128,
-    "comments": 21,
-    "publishedAt": "2026-12-29T00:18:46.000Z"
-   },
-   {
-    "id": "hn-51113632",
-    "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-    "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51113632",
-    "source": "Hacker News",
-    "site": "soullessmusic.com",
-    "points": 110,
-    "comments": 125,
-    "publishedAt": "2026-12-30T02:47:06.000Z"
    },
    {
     "id": "hn-51122825",
@@ -216,9 +183,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51122825",
     "source": "Hacker News",
     "site": "imgur.com",
-    "points": 109,
+    "points": 119,
     "comments": 88,
     "publishedAt": "2026-12-30T19:13:52.000Z"
+   },
+   {
+    "id": "hn-51129158",
+    "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+    "url": "https://www.hallattorneys.com/dockets/anthropic",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51129158",
+    "source": "Hacker News",
+    "site": "hallattorneys.com",
+    "points": 114,
+    "comments": 19,
+    "publishedAt": "2026-12-31T05:56:02.000Z"
+   },
+   {
+    "id": "hn-51113632",
+    "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+    "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51113632",
+    "source": "Hacker News",
+    "site": "soullessmusic.com",
+    "points": 112,
+    "comments": 127,
+    "publishedAt": "2026-12-30T02:47:06.000Z"
    },
    {
     "id": "hn-51109718",
@@ -227,7 +216,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51109718",
     "source": "Hacker News",
     "site": "daringfireball.net",
-    "points": 108,
+    "points": 109,
     "comments": 28,
     "publishedAt": "2026-12-29T20:46:58.000Z"
    },

@@ -4,58 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-30T22:17:19.255Z",
+ "fetchedAt": "2026-12-31T06:37:59.361Z",
  "dataAsOf": "2026-12-23",
  "status": "ok",
  "note": "",
  "data": {
   "items": [
-   {
-    "id": "model:a.x k1",
-    "date": "2025-12-30",
-    "title": "A.X K1 (SK Telecom)",
-    "url": "https://epoch.ai/data/ai-models",
-    "discussionUrl": null,
-    "org": "SK Telecom",
-    "model": "A.X K1",
-    "finalizedAt": "2026-12-05",
-    "category": "model",
-    "rule": "A new AI model in Epoch AI's or METR's records",
-    "score": 2,
-    "raw": 1.75,
-    "final": true,
-    "parts": [
-     {
-      "label": "Listed in Epoch AI's notable models",
-      "points": 0.75
-     }
-    ],
-    "firstScore": 2,
-    "day30Score": 2
-   },
-   {
-    "id": "model:vaetki",
-    "date": "2025-12-30",
-    "title": "VAETKI (NC AI)",
-    "url": "https://epoch.ai/data/ai-models",
-    "discussionUrl": null,
-    "org": "NC AI",
-    "model": "VAETKI",
-    "finalizedAt": "2026-12-05",
-    "category": "model",
-    "rule": "A new AI model in Epoch AI's or METR's records",
-    "score": 2,
-    "raw": 1.75,
-    "final": true,
-    "parts": [
-     {
-      "label": "Listed in Epoch AI's notable models",
-      "points": 0.75
-     }
-    ],
-    "firstScore": 2,
-    "day30Score": 2
-   },
    {
     "id": "model:k exaone",
     "date": "2025-12-31",
@@ -3812,7 +3766,7 @@
      }
     ],
     "firstScore": 2,
-    "day30Score": null
+    "day30Score": 2
    },
    {
     "id": "model:qwen4 35b a3b",
@@ -4161,25 +4115,25 @@
    }
   ],
   "counts": {
-   "2": 78,
+   "2": 76,
    "3": 56,
    "4": 16,
    "5": 7,
    "6": 1
   },
   "excluded": {
-   "other": 862,
-   "opinion": 150,
-   "product": 94,
-   "finance": 62,
-   "policy": 47,
+   "other": 858,
+   "opinion": 149,
+   "product": 92,
+   "finance": 61,
+   "policy": 46,
    "drama": 9,
    "business": 53,
    "marketing": 39,
    "old": 3
   },
-  "minor": 2379,
-  "showFrom": "2025-12-30",
+  "minor": 2389,
+  "showFrom": "2025-12-31",
   "inputs": {
    "missing": [],
    "notFresh": [],
