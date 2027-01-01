@@ -4,80 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-31T21:54:12.613Z",
- "dataAsOf": "2026-12-31",
+ "fetchedAt": "2027-01-01T02:48:24.035Z",
+ "dataAsOf": "2027-01-01",
  "status": "ok",
  "note": "",
  "data": {
   "news": [
-   {
-    "id": "hn-49943034",
-    "kind": "hn",
-    "title": "Aleph Alpha Kolibri: How the sovereign German LLM works",
-    "url": "https://tej.as/blog/aleph-alpha-kolibri",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49943034",
-    "source": "Hacker News",
-    "date": "2026-10-03T10:43:51.000Z",
-    "points": 424
-   },
-   {
-    "id": "hn-49944227",
-    "kind": "hn",
-    "title": "I quit OpenAI because its culture is broken",
-    "url": "https://www.theatlantic.com/technology/2026/10/openai-safety-team-resignation/688881/?gift=v5U_UzUTothfWXsPxtvNVAh7esWToMRD6XnbXmc5WgA",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49944227",
-    "source": "Hacker News",
-    "date": "2026-10-03T13:46:34.000Z",
-    "points": 497
-   },
-   {
-    "id": "hn-49946228",
-    "kind": "hn",
-    "title": "LeCun has \"zero concerns\" about AI wiping out humanity, recent \"rogue\" incidents",
-    "url": "https://fortune.com/2026/10/01/ai-godfather-yann-lecun-has-zero-concerns-about-human-extinction-says-anthropic-ceo-dario-amodei-is-deuded/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49946228",
-    "source": "Hacker News",
-    "date": "2026-10-03T17:44:29.000Z",
-    "points": 423
-   },
-   {
-    "id": "hn-49946321",
-    "kind": "hn",
-    "title": "Pop!_OS bans AI-generated code from much of its codebase",
-    "url": "https://www.neowin.net/news/system76-bans-ai-generated-code-across-many-of-its-cosmic-codebases/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49946321",
-    "source": "Hacker News",
-    "date": "2026-10-03T17:57:03.000Z",
-    "points": 122
-   },
-   {
-    "id": "hn-49946567",
-    "kind": "hn",
-    "title": "Getting the most out of Opus 5.5 in Claude and Claude Code",
-    "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-5/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49946567",
-    "source": "Hacker News",
-    "date": "2026-10-03T18:29:30.000Z",
-    "points": 252
-   },
-   {
-    "id": "hn-49948332",
-    "kind": "hn",
-    "title": "OpenAI safety leader quits, warning AI company's culture is 'broken'",
-    "url": "https://www.theguardian.com/technology/2026/oct/03/openai-safety-leader-quits-warning-ai-companys-culture-is-broken",
-    "discussionUrl": "https://news.ycombinator.com/item?id=49948332",
-    "source": "Hacker News",
-    "date": "2026-10-03T22:18:13.000Z",
-    "points": 268
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/microsoft/thinkingbox",
-    "kind": "lab",
-    "title": "The Agent Said It Was Done. The Database Disagreed.",
-    "url": "https://huggingface.co/blog/microsoft/thinkingbox",
-    "source": "Hugging Face",
-    "date": "2026-10-03T22:56:48.000Z"
-   },
    {
     "id": "hn-49950052",
     "kind": "hn",
@@ -10884,7 +10816,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51114459",
     "source": "Hacker News",
     "date": "2026-12-30T04:39:27.000Z",
-    "points": 1421
+    "points": 1428
    },
    {
     "id": "hn-51120884",
@@ -10894,7 +10826,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51120884",
     "source": "Hacker News",
     "date": "2026-12-30T16:38:29.000Z",
-    "points": 1117
+    "points": 1127
    },
    {
     "id": "hn-51121955",
@@ -10904,7 +10836,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51121955",
     "source": "Hacker News",
     "date": "2026-12-30T18:09:34.000Z",
-    "points": 556
+    "points": 560
    },
    {
     "id": "hn-51122825",
@@ -10934,7 +10866,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51127182",
     "source": "Hacker News",
     "date": "2026-12-31T01:14:32.000Z",
-    "points": 594
+    "points": 603
    },
    {
     "id": "hn-51128612",
@@ -10944,7 +10876,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51128612",
     "source": "Hacker News",
     "date": "2026-12-31T04:22:03.000Z",
-    "points": 283
+    "points": 284
    },
    {
     "id": "hn-51129158",
@@ -10954,7 +10886,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51129158",
     "source": "Hacker News",
     "date": "2026-12-31T05:56:02.000Z",
-    "points": 203
+    "points": 205
    },
    {
     "id": "hn-51129875",
@@ -10964,7 +10896,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51129875",
     "source": "Hacker News",
     "date": "2026-12-31T08:00:01.000Z",
-    "points": 183
+    "points": 188
    },
    {
     "id": "hn-51130170",
@@ -10974,7 +10906,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51130170",
     "source": "Hacker News",
     "date": "2026-12-31T08:50:46.000Z",
-    "points": 1332
+    "points": 1344
    },
    {
     "id": "hn-51130327",
@@ -10984,7 +10916,17 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51130327",
     "source": "Hacker News",
     "date": "2026-12-31T09:16:33.000Z",
-    "points": 478
+    "points": 499
+   },
+   {
+    "id": "hn-51131794",
+    "kind": "hn",
+    "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
+    "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51131794",
+    "source": "Hacker News",
+    "date": "2026-12-31T12:16:33.000Z",
+    "points": 102
    },
    {
     "id": "hn-51132673",
@@ -10994,7 +10936,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51132673",
     "source": "Hacker News",
     "date": "2026-12-31T13:49:01.000Z",
-    "points": 110
+    "points": 122
    },
    {
     "id": "hn-51132881",
@@ -11004,7 +10946,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51132881",
     "source": "Hacker News",
     "date": "2026-12-31T14:04:36.000Z",
-    "points": 219
+    "points": 253
    },
    {
     "id": "hn-51133672",
@@ -11014,7 +10956,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51133672",
     "source": "Hacker News",
     "date": "2026-12-31T15:01:25.000Z",
-    "points": 1190
+    "points": 1327
    },
    {
     "id": "hn-51133791",
@@ -11024,7 +10966,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51133791",
     "source": "Hacker News",
     "date": "2026-12-31T15:09:24.000Z",
-    "points": 242
+    "points": 254
    },
    {
     "id": "hn-51134890",
@@ -11034,7 +10976,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51134890",
     "source": "Hacker News",
     "date": "2026-12-31T16:22:24.000Z",
-    "points": 461
+    "points": 691
    },
    {
     "id": "hn-51137223",
@@ -11044,7 +10986,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51137223",
     "source": "Hacker News",
     "date": "2026-12-31T19:00:34.000Z",
-    "points": 281
+    "points": 310
    },
    {
     "id": "hn-51138528",
@@ -11054,7 +10996,37 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51138528",
     "source": "Hacker News",
     "date": "2026-12-31T20:43:39.000Z",
-    "points": 285
+    "points": 734
+   },
+   {
+    "id": "hn-51138850",
+    "kind": "hn",
+    "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+    "url": "https://twitter.com/thdxr/status/2138493207973376212",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51138850",
+    "source": "Hacker News",
+    "date": "2026-12-31T21:12:35.000Z",
+    "points": 351
+   },
+   {
+    "id": "hn-51139409",
+    "kind": "hn",
+    "title": "Ask HN: Good Alternatives to Claude?",
+    "url": "https://news.ycombinator.com/item?id=51139409",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51139409",
+    "source": "Hacker News",
+    "date": "2026-12-31T22:05:00.000Z",
+    "points": 160
+   },
+   {
+    "id": "hn-51139415",
+    "kind": "hn",
+    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51139415",
+    "source": "Hacker News",
+    "date": "2026-12-31T22:05:10.000Z",
+    "points": 139
    }
   ],
   "finals": [
@@ -24845,6 +24817,15 @@
     "mlNxXYCPiQ",
     "pTmuSQFK50",
     "yno5c8Hb3e"
+   ],
+   "2026-10-03": [
+    "1Sf_e0l0x-",
+    "FOVbm6DMaR",
+    "KKt9bbG6pj",
+    "YCeMWzn5-W",
+    "dMc9flaGgb",
+    "fZOZ1Dkdzy",
+    "yAbU_EBS3n"
    ]
   },
   "provisional": {
@@ -24982,41 +24963,6 @@
     "firstSeen": "2026-12-05",
     "firstScore": 3,
     "day30Score": 3
-   },
-   "hn-49943034": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49944227": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49946228": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49946321": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49946567": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "hn-49948332": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
-   },
-   "lab-https://huggingface.co/blog/microsoft/thinkingbox": {
-    "firstSeen": "2026-12-05",
-    "firstScore": 1,
-    "day30Score": 1
    },
    "hn-49950052": {
     "firstSeen": "2026-12-05",
@@ -28495,95 +28441,118 @@
    },
    "lab-https://openai.com/business/customer-stories/godaddy": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/business/customer-stories/momentic": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://huggingface.co/blog/voice-code-bench": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/expanding-our-salesforce-partnership": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50724017": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/joint-statement-post-quantum-cryptography": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://mistral.ai/news/content-authenticity/": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://mistral.ai/news/keyrings-textorca-watermark/": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50727922": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50729515": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50729675": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50730556": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50730923": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50731700": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50732125": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50733215": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/index/the-demand-for-frontier-intelligence": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "lab-https://openai.com/business/customer-stories/leave-a-nest": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50735572": {
     "firstSeen": "2026-12-05",
-    "firstScore": 2
+    "firstScore": 2,
+    "day30Score": 2
    },
    "hn-50736151": {
     "firstSeen": "2026-12-05",
-    "firstScore": 1
+    "firstScore": 1,
+    "day30Score": 1
    },
    "hn-50736464": {
     "firstSeen": "2026-12-05",
-    "firstScore": 2
+    "firstScore": 2,
+    "day30Score": 2
    },
    "lab-https://huggingface.co/blog/qvac/visionpsy2-blog": {
     "firstSeen": "2026-12-05",
@@ -30073,6 +30042,10 @@
     "firstSeen": "2026-12-30",
     "firstScore": 1
    },
+   "lab-https://huggingface.co/blog/agentic-resource-discovery": {
+    "firstSeen": "2026-12-31",
+    "firstScore": 1
+   },
    "hn-51112813": {
     "firstSeen": "2026-12-30",
     "firstScore": 1
@@ -30125,19 +30098,7 @@
     "firstSeen": "2026-12-31",
     "firstScore": 1
    },
-   "hn-51133672": {
-    "firstSeen": "2026-12-31",
-    "firstScore": 2
-   },
-   "hn-51138528": {
-    "firstSeen": "2026-12-31",
-    "firstScore": 1
-   },
-   "hn-51137223": {
-    "firstSeen": "2026-12-31",
-    "firstScore": 1
-   },
-   "hn-51133791": {
+   "hn-51132673": {
     "firstSeen": "2026-12-31",
     "firstScore": 1
    },
@@ -30145,12 +30106,36 @@
     "firstSeen": "2026-12-31",
     "firstScore": 1
    },
-   "hn-51132673": {
+   "hn-51133672": {
+    "firstSeen": "2026-12-31",
+    "firstScore": 2
+   },
+   "hn-51133791": {
     "firstSeen": "2026-12-31",
     "firstScore": 1
    },
-   "lab-https://huggingface.co/blog/agentic-resource-discovery": {
+   "hn-51137223": {
     "firstSeen": "2026-12-31",
+    "firstScore": 1
+   },
+   "hn-51138528": {
+    "firstSeen": "2026-12-31",
+    "firstScore": 1
+   },
+   "hn-51138850": {
+    "firstSeen": "2027-01-01",
+    "firstScore": 1
+   },
+   "hn-51139409": {
+    "firstSeen": "2027-01-01",
+    "firstScore": 1
+   },
+   "hn-51139415": {
+    "firstSeen": "2027-01-01",
+    "firstScore": 1
+   },
+   "hn-51131794": {
+    "firstSeen": "2027-01-01",
     "firstScore": 1
    }
   },

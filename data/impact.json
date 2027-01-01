@@ -4,58 +4,12 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-31T21:54:12.613Z",
+ "fetchedAt": "2027-01-01T02:48:24.035Z",
  "dataAsOf": "2026-12-23",
  "status": "ok",
  "note": "",
  "data": {
   "items": [
-   {
-    "id": "model:k exaone",
-    "date": "2025-12-31",
-    "title": "K-EXAONE (LG AI Research)",
-    "url": "https://epoch.ai/data/ai-models",
-    "discussionUrl": null,
-    "org": "LG AI Research",
-    "model": "K-EXAONE",
-    "finalizedAt": "2026-12-05",
-    "category": "model",
-    "rule": "A new AI model in Epoch AI's or METR's records",
-    "score": 2,
-    "raw": 1.75,
-    "final": true,
-    "parts": [
-     {
-      "label": "Listed in Epoch AI's notable models",
-      "points": 0.75
-     }
-    ],
-    "firstScore": 2,
-    "day30Score": 2
-   },
-   {
-    "id": "model:solar open 100b",
-    "date": "2025-12-31",
-    "title": "Solar Open 100B (Upstage)",
-    "url": "https://epoch.ai/data/ai-models",
-    "discussionUrl": null,
-    "org": "Upstage",
-    "model": "Solar Open 100B",
-    "finalizedAt": "2026-12-05",
-    "category": "model",
-    "rule": "A new AI model in Epoch AI's or METR's records",
-    "score": 2,
-    "raw": 1.75,
-    "final": true,
-    "parts": [
-     {
-      "label": "Listed in Epoch AI's notable models",
-      "points": 0.75
-     }
-    ],
-    "firstScore": 2,
-    "day30Score": 2
-   },
    {
     "id": "model:qwen3 max thinking",
     "date": "2026-01-25",
@@ -4115,25 +4069,25 @@
    }
   ],
   "counts": {
-   "2": 76,
+   "2": 74,
    "3": 56,
    "4": 16,
    "5": 7,
    "6": 1
   },
   "excluded": {
-   "other": 867,
    "opinion": 149,
+   "other": 863,
    "product": 92,
-   "finance": 61,
-   "policy": 46,
-   "drama": 9,
-   "business": 53,
+   "finance": 62,
+   "policy": 45,
+   "drama": 10,
+   "business": 52,
    "marketing": 40,
    "old": 3
   },
-  "minor": 2389,
-  "showFrom": "2025-12-31",
+  "minor": 2391,
+  "showFrom": "2026-01-01",
   "inputs": {
    "missing": [],
    "notFresh": [],

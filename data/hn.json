@@ -4,12 +4,12 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Public API; titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2026-12-31T21:54:02.612Z",
- "dataAsOf": "2026-12-31T20:43:39.000Z",
+ "fetchedAt": "2027-01-01T02:48:15.277Z",
+ "dataAsOf": "2026-12-31T22:05:10.000Z",
  "status": "ok",
  "note": "Stories from the last 48 hours with at least 100 points whose title mentions AI.",
  "data": {
-  "checked": 73,
+  "checked": 78,
   "items": [
    {
     "id": "hn-51114459",
@@ -18,7 +18,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51114459",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 1421,
+    "points": 1428,
     "comments": 606,
     "publishedAt": "2026-12-30T04:39:27.000Z"
    },
@@ -29,7 +29,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51130170",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 1332,
+    "points": 1344,
     "comments": 2,
     "publishedAt": "2026-12-31T08:50:46.000Z"
    },
@@ -40,8 +40,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51133672",
     "source": "Hacker News",
     "site": "mooth.ai",
-    "points": 1190,
-    "comments": 415,
+    "points": 1327,
+    "comments": 473,
     "publishedAt": "2026-12-31T15:01:25.000Z"
    },
    {
@@ -51,9 +51,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51120884",
     "source": "Hacker News",
     "site": "jonathanlhuang.com",
-    "points": 1117,
-    "comments": 234,
+    "points": 1127,
+    "comments": 238,
     "publishedAt": "2026-12-30T16:38:29.000Z"
+   },
+   {
+    "id": "hn-51138528",
+    "title": "Grok 5",
+    "url": "https://spacexsi.com/news/grok-5",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51138528",
+    "source": "Hacker News",
+    "site": "spacexsi.com",
+    "points": 734,
+    "comments": 528,
+    "publishedAt": "2026-12-31T20:43:39.000Z"
+   },
+   {
+    "id": "hn-51134890",
+    "title": "Claude Sift Beacon Evidence",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51134890",
+    "source": "Hacker News",
+    "site": "github.com",
+    "points": 691,
+    "comments": 541,
+    "publishedAt": "2026-12-31T16:22:24.000Z"
    },
    {
     "id": "hn-51127182",
@@ -62,8 +84,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51127182",
     "source": "Hacker News",
     "site": "reddit.com",
-    "points": 594,
-    "comments": 154,
+    "points": 603,
+    "comments": 160,
     "publishedAt": "2026-12-31T01:14:32.000Z"
    },
    {
@@ -73,8 +95,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51121955",
     "source": "Hacker News",
     "site": "nytimes.com",
-    "points": 556,
-    "comments": 438,
+    "points": 560,
+    "comments": 445,
     "publishedAt": "2026-12-30T18:09:34.000Z"
    },
    {
@@ -84,42 +106,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51130327",
     "source": "Hacker News",
     "site": "tamilguardian.com",
-    "points": 478,
-    "comments": 487,
+    "points": 499,
+    "comments": 512,
     "publishedAt": "2026-12-31T09:16:33.000Z"
    },
    {
-    "id": "hn-51134890",
-    "title": "Claude Sift Beacon Evidence",
-    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51134890",
+    "id": "hn-51138850",
+    "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+    "url": "https://twitter.com/thdxr/status/2138493207973376212",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51138850",
     "source": "Hacker News",
-    "site": "github.com",
-    "points": 461,
-    "comments": 504,
-    "publishedAt": "2026-12-31T16:22:24.000Z"
-   },
-   {
-    "id": "hn-51138528",
-    "title": "Grok 5",
-    "url": "https://spacexsi.com/news/grok-5",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51138528",
-    "source": "Hacker News",
-    "site": "spacexsi.com",
-    "points": 285,
-    "comments": 210,
-    "publishedAt": "2026-12-31T20:43:39.000Z"
-   },
-   {
-    "id": "hn-51128612",
-    "title": "Request Your Claude Data",
-    "url": "https://declauding.org/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51128612",
-    "source": "Hacker News",
-    "site": "declauding.org",
-    "points": 283,
-    "comments": 44,
-    "publishedAt": "2026-12-31T04:22:03.000Z"
+    "site": "twitter.com",
+    "points": 351,
+    "comments": 137,
+    "publishedAt": "2026-12-31T21:12:35.000Z"
    },
    {
     "id": "hn-51137223",
@@ -128,20 +128,20 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51137223",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 281,
-    "comments": 163,
+    "points": 310,
+    "comments": 176,
     "publishedAt": "2026-12-31T19:00:34.000Z"
    },
    {
-    "id": "hn-51112813",
-    "title": "ChatGPT is not your friend",
-    "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51112813",
+    "id": "hn-51128612",
+    "title": "Request Your Claude Data",
+    "url": "https://declauding.org/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51128612",
     "source": "Hacker News",
-    "site": "schwitzsplinters.blogspot.com",
-    "points": 263,
-    "comments": 314,
-    "publishedAt": "2026-12-30T01:09:28.000Z"
+    "site": "declauding.org",
+    "points": 284,
+    "comments": 44,
+    "publishedAt": "2026-12-31T04:22:03.000Z"
    },
    {
     "id": "hn-51133791",
@@ -150,8 +150,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51133791",
     "source": "Hacker News",
     "site": "247wallst.com",
-    "points": 242,
-    "comments": 241,
+    "points": 254,
+    "comments": 262,
     "publishedAt": "2026-12-31T15:09:24.000Z"
    },
    {
@@ -161,8 +161,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51132881",
     "source": "Hacker News",
     "site": "wwws.nightwatchcybersecurity.com",
-    "points": 219,
-    "comments": 136,
+    "points": 253,
+    "comments": 148,
     "publishedAt": "2026-12-31T14:04:36.000Z"
    },
    {
@@ -172,7 +172,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51129158",
     "source": "Hacker News",
     "site": "hallattorneys.com",
-    "points": 203,
+    "points": 205,
     "comments": 48,
     "publishedAt": "2026-12-31T05:56:02.000Z"
    },
@@ -184,7 +184,7 @@
     "source": "Hacker News",
     "site": "natesilver.net",
     "points": 200,
-    "comments": 229,
+    "comments": 227,
     "publishedAt": "2026-12-30T20:14:05.000Z"
    },
    {
@@ -194,9 +194,31 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51129875",
     "source": "Hacker News",
     "site": "reclaimthenet.org",
-    "points": 183,
-    "comments": 96,
+    "points": 188,
+    "comments": 99,
     "publishedAt": "2026-12-31T08:00:01.000Z"
+   },
+   {
+    "id": "hn-51139409",
+    "title": "Ask HN: Good Alternatives to Claude?",
+    "url": "https://news.ycombinator.com/item?id=51139409",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51139409",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 160,
+    "comments": 116,
+    "publishedAt": "2026-12-31T22:05:00.000Z"
+   },
+   {
+    "id": "hn-51139415",
+    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51139415",
+    "source": "Hacker News",
+    "site": "science.org",
+    "points": 139,
+    "comments": 100,
+    "publishedAt": "2026-12-31T22:05:10.000Z"
    },
    {
     "id": "hn-51122825",
@@ -210,26 +232,26 @@
     "publishedAt": "2026-12-30T19:13:52.000Z"
    },
    {
-    "id": "hn-51113632",
-    "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-    "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51113632",
-    "source": "Hacker News",
-    "site": "soullessmusic.com",
-    "points": 116,
-    "comments": 132,
-    "publishedAt": "2026-12-30T02:47:06.000Z"
-   },
-   {
     "id": "hn-51132673",
     "title": "Unrequested \"safety\" changes by Claude",
     "url": "https://claude-safety-audit.hambonethewise.workers.dev",
     "discussionUrl": "https://news.ycombinator.com/item?id=51132673",
     "source": "Hacker News",
     "site": "claude-safety-audit.hambonethewise.workers.dev",
-    "points": 110,
-    "comments": 27,
+    "points": 122,
+    "comments": 31,
     "publishedAt": "2026-12-31T13:49:01.000Z"
+   },
+   {
+    "id": "hn-51131794",
+    "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
+    "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51131794",
+    "source": "Hacker News",
+    "site": "gnu.org",
+    "points": 102,
+    "comments": 111,
+    "publishedAt": "2026-12-31T12:16:33.000Z"
    }
   ]
  }

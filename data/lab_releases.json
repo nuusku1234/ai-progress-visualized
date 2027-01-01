@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0 (Epoch AI)",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-31T06:37:59.361Z",
+ "fetchedAt": "2027-01-01T02:48:24.035Z",
  "dataAsOf": "2026-12-21",
  "status": "ok",
  "note": "",
@@ -18,7 +18,7 @@
      "date": "2026-12-21",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 10
+     "daysAgo": 11
     },
     "latestPost": {
      "title": "Animating worlds",
@@ -34,7 +34,7 @@
      "date": "2026-12-21",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 10
+     "daysAgo": 11
     },
     "latestPost": null
    },
@@ -46,7 +46,7 @@
      "date": "2026-12-18",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 13
+     "daysAgo": 14
     },
     "latestPost": {
      "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -62,7 +62,7 @@
      "date": "2026-12-18",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 13
+     "daysAgo": 14
     },
     "latestPost": null
    },
@@ -74,7 +74,7 @@
      "date": "2026-10-14",
      "datedBy": "Epoch AI notable models",
      "datedByUrl": "https://epoch.ai/data/ai-models",
-     "daysAgo": 78
+     "daysAgo": 79
     },
     "latestPost": null
    },
@@ -86,7 +86,7 @@
      "date": "2026-12-14",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 17
+     "daysAgo": 18
     },
     "latestPost": null
    },
@@ -98,7 +98,7 @@
      "date": "2026-12-04",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 27
+     "daysAgo": 28
     },
     "latestPost": null
    },
@@ -110,7 +110,7 @@
      "date": "2026-12-17",
      "datedBy": "Epoch AI Capabilities Index",
      "datedByUrl": "https://epoch.ai/benchmarks/eci",
-     "daysAgo": 14
+     "daysAgo": 15
     },
     "latestPost": {
      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
