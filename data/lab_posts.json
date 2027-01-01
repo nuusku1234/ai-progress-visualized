@@ -4,8 +4,8 @@
  "sourceUrl": "https://openai.com/news/",
  "license": "Titles and links only; posts belong to each lab",
  "staleAfterHours": 4,
- "fetchedAt": "2027-01-01T11:16:32.465Z",
- "dataAsOf": "2026-12-30T00:00:00.000Z",
+ "fetchedAt": "2027-01-01T18:56:06.562Z",
+ "dataAsOf": "2026-12-31T00:00:00.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -44,7 +44,7 @@
     "name": "Hugging Face",
     "feed": "https://huggingface.co/blog/feed.xml",
     "ok": true,
-    "newest": "2026-12-30T00:00:00.000Z"
+    "newest": "2026-12-31T00:00:00.000Z"
    }
   ],
   "items": [
@@ -54,7 +54,7 @@
     "url": "https://huggingface.co/blog/agentic-resource-discovery",
     "source": "Hugging Face",
     "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-30T00:00:00.000Z"
+    "publishedAt": "2026-12-31T00:00:00.000Z"
    },
    {
     "id": "lab-https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",

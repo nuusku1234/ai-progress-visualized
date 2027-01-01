@@ -4,8 +4,8 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2027-01-01T13:44:46.338Z",
- "dataAsOf": "2027-01-01T01:20:18.000Z",
+ "fetchedAt": "2027-01-01T18:56:15.053Z",
+ "dataAsOf": "2027-01-01T15:42:20.000Z",
  "status": "ok",
  "note": "",
  "data": {
@@ -32,7 +32,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51140320",
     "source": "Hacker News",
     "site": "simonwillison.net",
-    "points": 118,
+    "points": 119,
     "comments": 36,
     "publishedAt": "2026-12-31T23:40:31.000Z",
     "kind": "hn",
@@ -50,8 +50,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51138528",
     "source": "Hacker News",
     "site": "spacexsi.com",
-    "points": 1020,
-    "comments": 704,
+    "points": 1180,
+    "comments": 826,
     "publishedAt": "2026-12-31T20:43:39.000Z",
     "kind": "hn",
     "impact": {
@@ -83,8 +83,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51133672",
     "source": "Hacker News",
     "site": "mooth.ai",
-    "points": 1413,
-    "comments": 488,
+    "points": 1455,
+    "comments": 735,
     "publishedAt": "2026-12-31T15:01:25.000Z",
     "kind": "hn",
     "impact": {
@@ -101,7 +101,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51130170",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 1354,
+    "points": 1360,
     "comments": 2,
     "publishedAt": "2026-12-31T08:50:46.000Z",
     "kind": "hn",
@@ -110,24 +110,6 @@
      "real": false,
      "rule": "Excluded: not a new model, a record or a research result",
      "category": "other"
-    }
-   },
-   {
-    "id": "hn-51120884",
-    "title": "How LLMs work, an intuitive and visual guide",
-    "url": "https://www.jonathanlhuang.com/llms/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51120884",
-    "source": "Hacker News",
-    "site": "jonathanlhuang.com",
-    "points": 1136,
-    "comments": 244,
-    "publishedAt": "2026-12-30T16:38:29.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 2,
-     "real": false,
-     "rule": "Excluded: product or how-to (\"guide\")",
-     "category": "product"
     }
    },
    {
@@ -146,14 +128,86 @@
     }
    },
    {
+    "id": "hn-51147905",
+    "title": "The frustrations of Show HN in the AI age",
+    "url": "https://timjansen.id/p/feed/post/21",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51147905",
+    "source": "Hacker News",
+    "site": "timjansen.id",
+    "points": 167,
+    "comments": 117,
+    "publishedAt": "2027-01-01T15:42:20.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "hn-51147543",
+    "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+    "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51147543",
+    "source": "Hacker News",
+    "site": "thereader.mitpress.mit.edu",
+    "points": 336,
+    "comments": 264,
+    "publishedAt": "2027-01-01T15:04:49.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: an older item posted again (2024)",
+     "category": "old"
+    }
+   },
+   {
+    "id": "hn-51146328",
+    "title": "Ask HN: What career will you switch to when AI replaces developers?",
+    "url": "https://news.ycombinator.com/item?id=51146328",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51146328",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 130,
+    "comments": 272,
+    "publishedAt": "2027-01-01T13:04:49.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: a question, not a result",
+     "category": "opinion"
+    }
+   },
+   {
+    "id": "hn-51145835",
+    "title": "Tell HN: You can't ever change your Anthropic email",
+    "url": "https://news.ycombinator.com/item?id=51145835",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51145835",
+    "source": "Hacker News",
+    "site": "news.ycombinator.com",
+    "points": 381,
+    "comments": 241,
+    "publishedAt": "2027-01-01T12:02:37.000Z",
+    "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
     "id": "hn-51141318",
     "title": "AI isn't out of control. Its CEOs are",
     "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
     "discussionUrl": "https://news.ycombinator.com/item?id=51141318",
     "source": "Hacker News",
     "site": "broligarchy.substack.com",
-    "points": 174,
-    "comments": 43,
+    "points": 187,
+    "comments": 46,
     "publishedAt": "2027-01-01T01:20:18.000Z",
     "kind": "hn",
     "impact": {
@@ -170,8 +224,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51140488",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 136,
-    "comments": 128,
+    "points": 149,
+    "comments": 140,
     "publishedAt": "2026-12-31T23:58:38.000Z",
     "kind": "hn",
     "impact": {
@@ -188,8 +242,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51139415",
     "source": "Hacker News",
     "site": "science.org",
-    "points": 203,
-    "comments": 141,
+    "points": 208,
+    "comments": 169,
     "publishedAt": "2026-12-31T22:05:10.000Z",
     "kind": "hn",
     "impact": {
@@ -206,8 +260,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51139409",
     "source": "Hacker News",
     "site": "news.ycombinator.com",
-    "points": 383,
-    "comments": 228,
+    "points": 518,
+    "comments": 329,
     "publishedAt": "2026-12-31T22:05:00.000Z",
     "kind": "hn",
     "impact": {
@@ -224,8 +278,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51138850",
     "source": "Hacker News",
     "site": "twitter.com",
-    "points": 394,
-    "comments": 155,
+    "points": 405,
+    "comments": 162,
     "publishedAt": "2026-12-31T21:12:35.000Z",
     "kind": "hn",
     "impact": {
@@ -242,7 +296,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51137617",
     "source": "Hacker News",
     "site": "theguardian.com",
-    "points": 101,
+    "points": 102,
     "comments": 36,
     "publishedAt": "2026-12-31T19:27:22.000Z",
     "kind": "hn",
@@ -260,7 +314,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51137223",
     "source": "Hacker News",
     "site": "github.com",
-    "points": 328,
+    "points": 334,
     "comments": 177,
     "publishedAt": "2026-12-31T19:00:34.000Z",
     "kind": "hn",
@@ -278,8 +332,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51133791",
     "source": "Hacker News",
     "site": "247wallst.com",
-    "points": 262,
-    "comments": 265,
+    "points": 264,
+    "comments": 270,
     "publishedAt": "2026-12-31T15:09:24.000Z",
     "kind": "hn",
     "impact": {
@@ -296,8 +350,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51132881",
     "source": "Hacker News",
     "site": "wwws.nightwatchcybersecurity.com",
-    "points": 271,
-    "comments": 155,
+    "points": 278,
+    "comments": 158,
     "publishedAt": "2026-12-31T14:04:36.000Z",
     "kind": "hn",
     "impact": {
@@ -314,7 +368,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51132673",
     "source": "Hacker News",
     "site": "claude-safety-audit.hambonethewise.workers.dev",
-    "points": 125,
+    "points": 127,
     "comments": 33,
     "publishedAt": "2026-12-31T13:49:01.000Z",
     "kind": "hn",
@@ -332,8 +386,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51131794",
     "source": "Hacker News",
     "site": "gnu.org",
-    "points": 104,
-    "comments": 113,
+    "points": 105,
+    "comments": 117,
     "publishedAt": "2026-12-31T12:16:33.000Z",
     "kind": "hn",
     "impact": {
@@ -350,8 +404,8 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51130327",
     "source": "Hacker News",
     "site": "tamilguardian.com",
-    "points": 514,
-    "comments": 525,
+    "points": 527,
+    "comments": 543,
     "publishedAt": "2026-12-31T09:16:33.000Z",
     "kind": "hn",
     "impact": {
@@ -368,7 +422,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51129875",
     "source": "Hacker News",
     "site": "reclaimthenet.org",
-    "points": 193,
+    "points": 194,
     "comments": 102,
     "publishedAt": "2026-12-31T08:00:01.000Z",
     "kind": "hn",
@@ -404,7 +458,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51128612",
     "source": "Hacker News",
     "site": "declauding.org",
-    "points": 285,
+    "points": 286,
     "comments": 45,
     "publishedAt": "2026-12-31T04:22:03.000Z",
     "kind": "hn",
@@ -422,10 +476,25 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51127182",
     "source": "Hacker News",
     "site": "reddit.com",
-    "points": 612,
-    "comments": 159,
+    "points": 618,
+    "comments": 161,
     "publishedAt": "2026-12-31T01:14:32.000Z",
     "kind": "hn",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
+    }
+   },
+   {
+    "id": "lab-https://huggingface.co/blog/agentic-resource-discovery",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "source": "Hugging Face",
+    "site": "https://huggingface.co/blog",
+    "publishedAt": "2026-12-31T00:00:00.000Z",
+    "kind": "lab",
     "impact": {
      "score": 1,
      "real": false,
@@ -467,69 +536,6 @@
      "real": false,
      "rule": "Excluded: policy, law or government (\"bans\")",
      "category": "policy"
-    }
-   },
-   {
-    "id": "hn-51121955",
-    "title": "SpaceX used Anthropic AI to train Grok",
-    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51121955",
-    "source": "Hacker News",
-    "site": "nytimes.com",
-    "points": 565,
-    "comments": 447,
-    "publishedAt": "2026-12-30T18:09:34.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://huggingface.co/blog/agentic-resource-discovery",
-    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-    "url": "https://huggingface.co/blog/agentic-resource-discovery",
-    "source": "Hugging Face",
-    "site": "https://huggingface.co/blog",
-    "publishedAt": "2026-12-30T00:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
-    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-    "title": "The latest AI news we announced in December 2026",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-12-29T15:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: product or how-to (\"we announced\")",
-     "category": "product"
-    }
-   },
-   {
-    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-    "title": "60 of our biggest announcements in 2026",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-    "source": "Google AI blog",
-    "site": "https://blog.google/technology/ai/",
-    "publishedAt": "2026-12-29T15:00:00.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
     }
    }
   ]

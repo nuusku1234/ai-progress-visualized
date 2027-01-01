@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2027-01-01T13:44:46.338Z",
+ "fetchedAt": "2027-01-01T18:56:15.053Z",
  "dataAsOf": "2027-01-01",
  "status": "ok",
  "note": "",
@@ -10781,14 +10781,6 @@
     "points": 109
    },
    {
-    "id": "lab-https://huggingface.co/blog/agentic-resource-discovery",
-    "kind": "lab",
-    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-    "url": "https://huggingface.co/blog/agentic-resource-discovery",
-    "source": "Hugging Face",
-    "date": "2026-12-30T00:00:00.000Z"
-   },
-   {
     "id": "hn-51112813",
     "kind": "hn",
     "title": "ChatGPT is not your friend",
@@ -10859,6 +10851,14 @@
     "points": 201
    },
    {
+    "id": "lab-https://huggingface.co/blog/agentic-resource-discovery",
+    "kind": "lab",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "source": "Hugging Face",
+    "date": "2026-12-31T00:00:00.000Z"
+   },
+   {
     "id": "hn-51127182",
     "kind": "hn",
     "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
@@ -10866,7 +10866,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51127182",
     "source": "Hacker News",
     "date": "2026-12-31T01:14:32.000Z",
-    "points": 612
+    "points": 618
    },
    {
     "id": "hn-51128612",
@@ -10876,7 +10876,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51128612",
     "source": "Hacker News",
     "date": "2026-12-31T04:22:03.000Z",
-    "points": 285
+    "points": 286
    },
    {
     "id": "hn-51129158",
@@ -10896,7 +10896,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51129875",
     "source": "Hacker News",
     "date": "2026-12-31T08:00:01.000Z",
-    "points": 193
+    "points": 194
    },
    {
     "id": "hn-51130170",
@@ -10906,7 +10906,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51130170",
     "source": "Hacker News",
     "date": "2026-12-31T08:50:46.000Z",
-    "points": 1354
+    "points": 1360
    },
    {
     "id": "hn-51130327",
@@ -10916,7 +10916,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51130327",
     "source": "Hacker News",
     "date": "2026-12-31T09:16:33.000Z",
-    "points": 514
+    "points": 527
    },
    {
     "id": "hn-51131794",
@@ -10926,7 +10926,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51131794",
     "source": "Hacker News",
     "date": "2026-12-31T12:16:33.000Z",
-    "points": 104
+    "points": 105
    },
    {
     "id": "hn-51132673",
@@ -10936,7 +10936,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51132673",
     "source": "Hacker News",
     "date": "2026-12-31T13:49:01.000Z",
-    "points": 125
+    "points": 127
    },
    {
     "id": "hn-51132881",
@@ -10946,7 +10946,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51132881",
     "source": "Hacker News",
     "date": "2026-12-31T14:04:36.000Z",
-    "points": 271
+    "points": 278
    },
    {
     "id": "hn-51133672",
@@ -10956,7 +10956,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51133672",
     "source": "Hacker News",
     "date": "2026-12-31T15:01:25.000Z",
-    "points": 1413
+    "points": 1455
    },
    {
     "id": "hn-51133791",
@@ -10966,7 +10966,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51133791",
     "source": "Hacker News",
     "date": "2026-12-31T15:09:24.000Z",
-    "points": 262
+    "points": 264
    },
    {
     "id": "hn-51134890",
@@ -10976,7 +10976,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51134890",
     "source": "Hacker News",
     "date": "2026-12-31T16:22:24.000Z",
-    "points": 908
+    "points": 946
    },
    {
     "id": "hn-51137223",
@@ -10986,7 +10986,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51137223",
     "source": "Hacker News",
     "date": "2026-12-31T19:00:34.000Z",
-    "points": 328
+    "points": 334
    },
    {
     "id": "hn-51137617",
@@ -10996,7 +10996,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51137617",
     "source": "Hacker News",
     "date": "2026-12-31T19:27:22.000Z",
-    "points": 101
+    "points": 102
    },
    {
     "id": "hn-51138528",
@@ -11006,7 +11006,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51138528",
     "source": "Hacker News",
     "date": "2026-12-31T20:43:39.000Z",
-    "points": 1020
+    "points": 1180
    },
    {
     "id": "hn-51138850",
@@ -11016,7 +11016,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51138850",
     "source": "Hacker News",
     "date": "2026-12-31T21:12:35.000Z",
-    "points": 394
+    "points": 405
    },
    {
     "id": "hn-51139409",
@@ -11026,7 +11026,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51139409",
     "source": "Hacker News",
     "date": "2026-12-31T22:05:00.000Z",
-    "points": 383
+    "points": 518
    },
    {
     "id": "hn-51139415",
@@ -11036,7 +11036,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51139415",
     "source": "Hacker News",
     "date": "2026-12-31T22:05:10.000Z",
-    "points": 203
+    "points": 208
    },
    {
     "id": "hn-51140320",
@@ -11046,7 +11046,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51140320",
     "source": "Hacker News",
     "date": "2026-12-31T23:40:31.000Z",
-    "points": 118
+    "points": 119
    },
    {
     "id": "hn-51140488",
@@ -11056,7 +11056,7 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51140488",
     "source": "Hacker News",
     "date": "2026-12-31T23:58:38.000Z",
-    "points": 136
+    "points": 149
    },
    {
     "id": "hn-51141318",
@@ -11066,7 +11066,47 @@
     "discussionUrl": "https://news.ycombinator.com/item?id=51141318",
     "source": "Hacker News",
     "date": "2027-01-01T01:20:18.000Z",
-    "points": 174
+    "points": 187
+   },
+   {
+    "id": "hn-51145835",
+    "kind": "hn",
+    "title": "Tell HN: You can't ever change your Anthropic email",
+    "url": "https://news.ycombinator.com/item?id=51145835",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51145835",
+    "source": "Hacker News",
+    "date": "2027-01-01T12:02:37.000Z",
+    "points": 381
+   },
+   {
+    "id": "hn-51146328",
+    "kind": "hn",
+    "title": "Ask HN: What career will you switch to when AI replaces developers?",
+    "url": "https://news.ycombinator.com/item?id=51146328",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51146328",
+    "source": "Hacker News",
+    "date": "2027-01-01T13:04:49.000Z",
+    "points": 130
+   },
+   {
+    "id": "hn-51147543",
+    "kind": "hn",
+    "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+    "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51147543",
+    "source": "Hacker News",
+    "date": "2027-01-01T15:04:49.000Z",
+    "points": 336
+   },
+   {
+    "id": "hn-51147905",
+    "kind": "hn",
+    "title": "The frustrations of Show HN in the AI age",
+    "url": "https://timjansen.id/p/feed/post/21",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51147905",
+    "source": "Hacker News",
+    "date": "2027-01-01T15:42:20.000Z",
+    "points": 167
    }
   ],
   "finals": [
@@ -30187,6 +30227,22 @@
     "firstScore": 1
    },
    "hn-51141318": {
+    "firstSeen": "2027-01-01",
+    "firstScore": 1
+   },
+   "hn-51145835": {
+    "firstSeen": "2027-01-01",
+    "firstScore": 1
+   },
+   "hn-51147543": {
+    "firstSeen": "2027-01-01",
+    "firstScore": 1
+   },
+   "hn-51147905": {
+    "firstSeen": "2027-01-01",
+    "firstScore": 1
+   },
+   "hn-51146328": {
     "firstSeen": "2027-01-01",
     "firstScore": 1
    }
