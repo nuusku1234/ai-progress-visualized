@@ -4,8 +4,8 @@
  "sourceUrl": "https://epoch.ai/data/ai-data-centers",
  "license": "CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-31T13:13:25.201Z",
- "dataAsOf": "2026-06-30",
+ "fetchedAt": "2027-01-01T13:44:46.043Z",
+ "dataAsOf": "2026-09-30",
  "status": "ok",
  "note": "",
  "data": {
@@ -81,188 +81,196 @@
     "powerMW": 369
    }
   ],
-  "dataCentersTracked": 88,
+  "dataCentersTracked": 87,
   "quarters": [
    {
     "date": "2022-03-31",
     "byDesigner": {
-     "Nvidia": 66883
+     "Nvidia": 66885
     },
-    "total": 66883
+    "total": 66885
    },
    {
     "date": "2022-06-30",
     "byDesigner": {
-     "Nvidia": 138356
+     "Nvidia": 138360
     },
-    "total": 138356
+    "total": 138360
    },
    {
     "date": "2022-09-30",
     "byDesigner": {
-     "Nvidia": 212491
+     "Nvidia": 212532
     },
-    "total": 212491
+    "total": 212532
    },
    {
     "date": "2022-12-31",
     "byDesigner": {
-     "Nvidia": 289671,
-     "Google": 13917
+     "Nvidia": 290115,
+     "Google": 13844
     },
-    "total": 303588
+    "total": 303959
    },
    {
     "date": "2023-03-31",
     "byDesigner": {
-     "Nvidia": 381697,
-     "Google": 39171
+     "Nvidia": 382531,
+     "Google": 38938
     },
-    "total": 420868
+    "total": 421469
    },
    {
     "date": "2023-06-30",
     "byDesigner": {
-     "Nvidia": 594337,
-     "Google": 72652
+     "Nvidia": 594932,
+     "Google": 72319
     },
-    "total": 666989
+    "total": 667251
    },
    {
     "date": "2023-09-30",
     "byDesigner": {
-     "Nvidia": 938873,
-     "Google": 124223
+     "Nvidia": 939816,
+     "Google": 123640
     },
-    "total": 1063096
+    "total": 1063456
    },
    {
     "date": "2023-12-31",
     "byDesigner": {
-     "Nvidia": 1391249,
-     "Google": 208319
+     "Nvidia": 1391101,
+     "Google": 207453
     },
-    "total": 1599568
+    "total": 1598554
    },
    {
     "date": "2024-03-31",
     "byDesigner": {
-     "Nvidia": 1965484,
-     "Google": 330843,
+     "Nvidia": 1988084,
+     "Google": 328991,
      "AMD": 55200,
      "Amazon": 32654,
      "Huawei": 45028,
      "Cambricon": 142
     },
-    "total": 2429351
+    "total": 2450099
    },
    {
     "date": "2024-06-30",
     "byDesigner": {
-     "Nvidia": 2649128,
-     "Google": 474130,
+     "Nvidia": 2683497,
+     "Google": 472107,
      "AMD": 173975,
      "Amazon": 77978,
      "Huawei": 90056,
      "Cambricon": 357
     },
-    "total": 3465624
+    "total": 3497970
    },
    {
     "date": "2024-09-30",
     "byDesigner": {
-     "Nvidia": 3483078,
-     "Google": 660348,
+     "Nvidia": 3506442,
+     "Google": 657282,
      "AMD": 344148,
      "Amazon": 153989,
      "Huawei": 135084,
      "Cambricon": 1021
     },
-    "total": 4777668
+    "total": 4797966
    },
    {
     "date": "2024-12-31",
     "byDesigner": {
-     "Nvidia": 4724425,
-     "Google": 946901,
+     "Nvidia": 4732112,
+     "Google": 943594,
      "AMD": 549726,
      "Amazon": 306270,
      "Huawei": 180112,
      "Cambricon": 6468
     },
-    "total": 6713902
+    "total": 6718282
    },
    {
     "date": "2025-03-31",
     "byDesigner": {
-     "Nvidia": 6418210,
-     "Google": 1392546,
+     "Nvidia": 6418581,
+     "Google": 1386092,
      "AMD": 712234,
      "Amazon": 445095,
      "Huawei": 312076,
      "Cambricon": 11337
     },
-    "total": 9291498
+    "total": 9285415
    },
    {
     "date": "2025-06-30",
     "byDesigner": {
-     "Nvidia": 8317762,
-     "Google": 2025600,
+     "Nvidia": 8312949,
+     "Google": 2012751,
      "AMD": 820424,
      "Amazon": 608662,
      "Huawei": 444040,
      "Cambricon": 19086
     },
-    "total": 12235574
+    "total": 12217912
    },
    {
     "date": "2025-09-30",
     "byDesigner": {
-     "Nvidia": 10703369,
-     "Google": 2832174,
+     "Nvidia": 10698589,
+     "Google": 2816806,
      "AMD": 1025015,
      "Amazon": 798994,
      "Huawei": 576004,
      "Cambricon": 26649
     },
-    "total": 15962205
+    "total": 15942057
    },
    {
     "date": "2025-12-31",
     "byDesigner": {
-     "Nvidia": 13659258,
+     "Nvidia": 13661866,
      "Amazon": 1021181,
      "AMD": 1245259,
      "Huawei": 707968,
-     "Google": 3709614,
+     "Google": 3693205,
      "Cambricon": 34926
     },
-    "total": 20378206
+    "total": 20364405
    },
    {
     "date": "2026-03-31",
     "byDesigner": {
-     "Nvidia": 17048399,
-     "Google": 4639923,
+     "Nvidia": 17038637,
+     "Google": 4612643,
      "AMD": 1476712,
      "Huawei": 910382,
      "Cambricon": 47324,
      "Amazon": 1253123
     },
-    "total": 25375863
+    "total": 25338821
    },
    {
     "date": "2026-06-30",
     "byDesigner": {
-     "Nvidia": 20987084,
-     "Google": 6258434,
+     "Nvidia": 21004740,
+     "Google": 6207734,
      "AMD": 1739995,
      "Huawei": 1115058,
      "Cambricon": 59689,
      "Amazon": 1562425
     },
-    "total": 31722685
+    "total": 31689641
+   },
+   {
+    "date": "2026-09-30",
+    "byDesigner": {
+     "Nvidia": 26329258,
+     "Google": 8984210
+    },
+    "total": 35313468
    }
   ],
   "designers": [
@@ -274,16 +282,16 @@
    "Cambricon"
   ],
   "latestTotal": {
-   "date": "2026-06-30",
-   "h100e": 31722685
+   "date": "2026-09-30",
+   "h100e": 35313468
   },
   "growthLastYear": {
-   "from": "2025-06-30",
-   "to": "2026-06-30",
-   "factor": 2.5926601400146816
+   "from": "2025-09-30",
+   "to": "2026-09-30",
+   "factor": 2.215113645623021
   },
   "skippedIncompleteQuarters": [
-   "2026-09-30"
+   "2026-12-31"
   ]
  }
 }

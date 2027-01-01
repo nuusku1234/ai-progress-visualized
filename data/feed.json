@@ -4,7 +4,7 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "",
  "staleAfterHours": 4,
- "fetchedAt": "2027-01-01T11:16:40.886Z",
+ "fetchedAt": "2027-01-01T13:44:46.338Z",
  "dataAsOf": "2027-01-01T01:20:18.000Z",
  "status": "ok",
  "note": "",
@@ -26,18 +26,21 @@
     }
    },
    {
-    "id": "lab-https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
-    "title": "Transforming raw NMR spectra into precise molecular structures",
-    "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
-    "source": "Google Research",
-    "site": "https://research.google/blog/",
-    "publishedAt": "2026-12-23T15:21:00.000Z",
-    "kind": "lab",
+    "id": "hn-51140320",
+    "title": "Grok 5 and River-1-Base",
+    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51140320",
+    "source": "Hacker News",
+    "site": "simonwillison.net",
+    "points": 118,
+    "comments": 36,
+    "publishedAt": "2026-12-31T23:40:31.000Z",
+    "kind": "hn",
     "impact": {
      "score": 3,
      "real": true,
-     "rule": "Research result: a science or math topic (\"molecular\") from a lab",
-     "category": "research"
+     "rule": "A new AI model in Epoch AI's or METR's records",
+     "category": "model"
     }
    },
    {
@@ -52,10 +55,25 @@
     "publishedAt": "2026-12-31T20:43:39.000Z",
     "kind": "hn",
     "impact": {
-     "score": 2,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
+     "score": 3,
+     "real": true,
+     "rule": "A new AI model in Epoch AI's or METR's records",
+     "category": "model"
+    }
+   },
+   {
+    "id": "lab-https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+    "title": "Transforming raw NMR spectra into precise molecular structures",
+    "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+    "source": "Google Research",
+    "site": "https://research.google/blog/",
+    "publishedAt": "2026-12-23T15:21:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 3,
+     "real": true,
+     "rule": "Research result: a science or math topic (\"molecular\") from a lab",
+     "category": "research"
     }
    },
    {
@@ -128,21 +146,6 @@
     }
    },
    {
-    "id": "lab-https://mistral.ai/news/mistral-discovery/",
-    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-    "url": "https://mistral.ai/news/mistral-discovery/",
-    "source": "Mistral AI",
-    "site": "https://mistral.ai/news",
-    "publishedAt": "2026-12-22T12:00:42.000Z",
-    "kind": "lab",
-    "impact": {
-     "score": 2,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
-    }
-   },
-   {
     "id": "hn-51141318",
     "title": "AI isn't out of control. Its CEOs are",
     "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
@@ -176,24 +179,6 @@
      "real": false,
      "rule": "Excluded: a question, not a result",
      "category": "opinion"
-    }
-   },
-   {
-    "id": "hn-51140320",
-    "title": "Grok 5 and River-1-Base",
-    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-    "discussionUrl": "https://news.ycombinator.com/item?id=51140320",
-    "source": "Hacker News",
-    "site": "simonwillison.net",
-    "points": 118,
-    "comments": 36,
-    "publishedAt": "2026-12-31T23:40:31.000Z",
-    "kind": "hn",
-    "impact": {
-     "score": 1,
-     "real": false,
-     "rule": "Excluded: not a new model, a record or a research result",
-     "category": "other"
     }
    },
    {
@@ -530,6 +515,21 @@
      "real": false,
      "rule": "Excluded: product or how-to (\"we announced\")",
      "category": "product"
+    }
+   },
+   {
+    "id": "lab-https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "title": "60 of our biggest announcements in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "source": "Google AI blog",
+    "site": "https://blog.google/technology/ai/",
+    "publishedAt": "2026-12-29T15:00:00.000Z",
+    "kind": "lab",
+    "impact": {
+     "score": 1,
+     "real": false,
+     "rule": "Excluded: not a new model, a record or a research result",
+     "category": "other"
     }
    }
   ]

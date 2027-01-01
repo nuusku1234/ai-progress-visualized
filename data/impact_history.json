@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2027-01-01T11:16:40.886Z",
+ "fetchedAt": "2027-01-01T13:44:46.338Z",
  "dataAsOf": "2027-01-01",
  "status": "ok",
  "note": "",
@@ -24869,6 +24869,10 @@
    ]
   },
   "provisional": {
+   "model:grok 5": {
+    "firstSeen": "2027-01-01",
+    "firstScore": 3
+   },
    "model:glm 5.4": {
     "firstSeen": "2026-12-19",
     "firstScore": 3,
@@ -30162,8 +30166,8 @@
     "firstSeen": "2026-12-31",
     "firstScore": 1
    },
-   "hn-51138528": {
-    "firstSeen": "2026-12-31",
+   "hn-51137617": {
+    "firstSeen": "2027-01-01",
     "firstScore": 1
    },
    "hn-51138850": {
@@ -30178,19 +30182,11 @@
     "firstSeen": "2027-01-01",
     "firstScore": 1
    },
-   "hn-51141318": {
-    "firstSeen": "2027-01-01",
-    "firstScore": 1
-   },
    "hn-51140488": {
     "firstSeen": "2027-01-01",
     "firstScore": 1
    },
-   "hn-51140320": {
-    "firstSeen": "2027-01-01",
-    "firstScore": 1
-   },
-   "hn-51137617": {
+   "hn-51141318": {
     "firstSeen": "2027-01-01",
     "firstScore": 1
    }

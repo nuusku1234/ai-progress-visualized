@@ -4,8 +4,8 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0 (Epoch AI)",
  "staleAfterHours": 72,
- "fetchedAt": "2027-01-01T02:48:24.035Z",
- "dataAsOf": "2026-12-21",
+ "fetchedAt": "2027-01-01T13:44:46.338Z",
+ "dataAsOf": "2026-12-31",
  "status": "ok",
  "note": "",
  "data": {
@@ -70,11 +70,11 @@
     "lab": "xAI",
     "site": "https://x.ai/news",
     "latestModel": {
-     "model": "Grok Voice 3.0",
-     "date": "2026-10-14",
+     "model": "Grok 5",
+     "date": "2026-12-31",
      "datedBy": "Epoch AI notable models",
      "datedByUrl": "https://epoch.ai/data/ai-models",
-     "daysAgo": 79
+     "daysAgo": 1
     },
     "latestPost": null
    },

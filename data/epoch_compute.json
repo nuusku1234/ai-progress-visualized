@@ -4,8 +4,8 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2026-12-30T12:55:06.897Z",
- "dataAsOf": "2026-12-17",
+ "fetchedAt": "2027-01-01T13:44:45.772Z",
+ "dataAsOf": "2026-12-31",
  "status": "ok",
  "note": "",
  "data": {
@@ -3859,6 +3859,13 @@
     "date": "2026-12-17",
     "flop": 4.34e+24,
     "frontier": false
+   },
+   {
+    "model": "Grok 5",
+    "org": "xAI",
+    "date": "2026-12-31",
+    "flop": 1.4e+26,
+    "frontier": false
    }
   ],
   "fit": {
@@ -3881,6 +3888,11 @@
    "flop": 9.4e+26
   },
   "recentModels": [
+   {
+    "model": "Grok 5",
+    "org": "xAI",
+    "date": "2026-12-31"
+   },
    {
     "model": "Mistral 5 Flash Preview",
     "org": "Mistral AI,Nvidia",

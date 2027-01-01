@@ -4,7 +4,7 @@
  "sourceUrl": "https://news.ycombinator.com/",
  "license": "Titles and links only",
  "staleAfterHours": 4,
- "fetchedAt": "2027-01-01T11:16:40.886Z",
+ "fetchedAt": "2027-01-01T13:44:46.338Z",
  "dataAsOf": "2027-01-01T01:20:18.000Z",
  "status": "ok",
  "note": "",
@@ -44,9 +44,9 @@
     "at": "2026-12-31T23:40:31.000Z",
     "points": 118,
     "hn": 51140320,
-    "score": 1,
-    "category": "other",
-    "event": "TxJ6wVGw"
+    "score": 3,
+    "category": "model",
+    "event": "SqdgI9Y2"
    },
    {
     "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
@@ -92,9 +92,9 @@
     "at": "2026-12-31T20:43:39.000Z",
     "points": 1020,
     "hn": 51138528,
-    "score": 2,
-    "category": "other",
-    "event": "lLgu4fdw"
+    "score": 3,
+    "category": "model",
+    "event": "SqdgI9Y2"
    },
    {
     "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",

@@ -4,8 +4,8 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2027-01-01T11:16:40.886Z",
- "dataAsOf": "2026-12-23",
+ "fetchedAt": "2027-01-01T13:44:46.338Z",
+ "dataAsOf": "2026-12-31",
  "status": "ok",
  "note": "",
  "data": {
@@ -4066,18 +4066,48 @@
     ],
     "firstScore": 3,
     "day30Score": null
+   },
+   {
+    "id": "model:grok 5",
+    "date": "2026-12-31",
+    "title": "Grok 5 (xAI)",
+    "url": "https://epoch.ai/data/ai-models",
+    "discussionUrl": "https://news.ycombinator.com/item?id=51138528",
+    "org": "xAI",
+    "model": "Grok 5",
+    "category": "model",
+    "rule": "A new AI model in Epoch AI's or METR's records",
+    "score": 3,
+    "raw": 2.84,
+    "final": false,
+    "parts": [
+     {
+      "label": "Listed in Epoch AI's notable models",
+      "points": 0.75
+     },
+     {
+      "label": "Covered by 2 independent source types (Hacker News, Epoch AI or METR records)",
+      "points": 0.5
+     },
+     {
+      "label": "1020 points on Hacker News",
+      "points": 0.59
+     }
+    ],
+    "firstScore": 3,
+    "day30Score": null
    }
   ],
   "counts": {
    "2": 74,
-   "3": 56,
+   "3": 57,
    "4": 16,
    "5": 7,
    "6": 1
   },
   "excluded": {
    "opinion": 150,
-   "other": 865,
+   "other": 863,
    "product": 92,
    "finance": 63,
    "policy": 45,
