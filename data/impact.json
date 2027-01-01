@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2027-01-01T02:48:24.035Z",
+ "fetchedAt": "2027-01-01T11:16:40.886Z",
  "dataAsOf": "2026-12-23",
  "status": "ok",
  "note": "",
@@ -4076,10 +4076,10 @@
    "6": 1
   },
   "excluded": {
-   "opinion": 149,
-   "other": 863,
+   "opinion": 150,
+   "other": 865,
    "product": 92,
-   "finance": 62,
+   "finance": 63,
    "policy": 45,
    "drama": 10,
    "business": 52,
