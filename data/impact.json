@@ -4,7 +4,7 @@
  "sourceUrl": "https://epoch.ai/data/ai-models",
  "license": "Titles and links only; Epoch AI data CC BY 4.0",
  "staleAfterHours": 72,
- "fetchedAt": "2027-01-01T18:56:15.053Z",
+ "fetchedAt": "2027-01-02T00:46:47.322Z",
  "dataAsOf": "2026-12-31",
  "status": "ok",
  "note": "",
@@ -4078,7 +4078,7 @@
     "category": "model",
     "rule": "A new AI model in Epoch AI's or METR's records",
     "score": 3,
-    "raw": 2.88,
+    "raw": 2.89,
     "final": false,
     "parts": [
      {
@@ -4090,8 +4090,8 @@
       "points": 0.5
      },
      {
-      "label": "1180 points on Hacker News",
-      "points": 0.63
+      "label": "1202 points on Hacker News",
+      "points": 0.64
      }
     ],
     "firstScore": 3,
@@ -4106,9 +4106,9 @@
    "6": 1
   },
   "excluded": {
-   "opinion": 151,
-   "other": 865,
-   "product": 92,
+   "opinion": 152,
+   "other": 866,
+   "product": 91,
    "finance": 63,
    "policy": 45,
    "drama": 10,
@@ -4116,8 +4116,8 @@
    "marketing": 40,
    "old": 4
   },
-  "minor": 2391,
-  "showFrom": "2026-01-01",
+  "minor": 2394,
+  "showFrom": "2026-01-02",
   "inputs": {
    "missing": [],
    "notFresh": [],
